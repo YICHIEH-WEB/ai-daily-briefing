@@ -1,0 +1,1048 @@
+{
+  "_說明": "AI 每日早報 2026-11-27 第十八期真實資料。時間視窗：2026-11-26 09:00 至 2026-11-27 09:00（台北時間）。本期 15 條；發布類條目依方案 B 以兩個獨立來源核對事件日期。",
+  "dateline": "2026 年 11 月 27 日 · 星期五",
+  "dayLine": "FRIDAY · 台北時間",
+  "entries": [
+    {
+      "anchor": "card-1",
+      "category": "政策",
+      "en": "Nvidia halts AI server shipments to four Southeast Asian countries",
+      "entryNo": 1,
+      "is_top3": true,
+      "n": 1,
+      "note": "路透與 TechCrunch 皆引述《金融時報》報導，路透明言未能立即獨立查證；輝達、戴爾、美超微未回應。B300 求售為市場傳聞（TechNews 引述 CNBC，報導日 11 月 25 日美東時間）。",
+      "one_line_summary": "金融時報引述知情人士報導，輝達已要求戴爾、美超微等製造夥伴暫停向馬來西亞、新加坡、泰國、印尼出貨裝載輝達晶片的伺服器，以配合美國本月生效的出口管制新規；輝達未回應，暫停是否為暫時性未定。",
+      "paras": [
+        "美國商務部本月公布、11 月 19 日生效的新規，要求先進晶片出口至馬來西亞、新加坡、泰國、印尼須申請許可，目的是堵住中國企業經由當地資料中心遠端租用輝達晶片、規避對中出口管制的漏洞。",
+        "金融時報引述知情人士報導，輝達 11 月 26 日已通知戴爾、美超微等伺服器製造夥伴暫停向上述四國出貨；路透與 TechCrunch 同日報導了這項消息，輝達、戴爾與美超微皆未回應。",
+        "暫停的範圍是裝載輝達晶片的整機伺服器，而非單顆晶片；輝達未說明暫停期限，也未確認是否為暫時措施，後續須視美國商務部的許可審查而定。",
+        "市場亦傳出連鎖反應：TechNews 引述 CNBC 報導，管制新規生效後市場出現數千顆輝達 B300 求售，另有銀行暫停相關資料中心貸款。出口管制正從紙面規則變成供應鏈的實際斷點，東南亞作為轉口算力的灰色通道正在收緊。"
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/asia-pacific/nvidia-halts-chip-shipments-southeast-asia-ft-reports-2026-11-26/"
+        },
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
+        },
+        {
+          "label": "Morningstar（道瓊）",
+          "url": "https://www.morningstar.com/news/dow-jones/20261126961/nvidia-tells-server-manufacturers-to-halt-shipments-to-southeast-asia-ft-says-citing-sources"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "Reuters",
+          "published_at": "2026-11-26T00:00:00+00:00",
+          "timezone": "UTC",
+          "url": "https://www.reuters.com/world/asia-pacific/nvidia-halts-chip-shipments-southeast-asia-ft-reports-2026-11-26/"
+        },
+        {
+          "name": "TechCrunch",
+          "published_at": "2026-11-26T00:00:00+00:00",
+          "timezone": "UTC",
+          "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
+        },
+        {
+          "name": "Morningstar（道瓊）",
+          "published_at": "2026-11-26T07:30:00+00:00",
+          "timezone": "UTC",
+          "url": "https://www.morningstar.com/news/dow-jones/20261126961/nvidia-tells-server-manufacturers-to-halt-shipments-to-southeast-asia-ft-says-citing-sources"
+        }
+      ],
+      "summary_zh": "美國商務部本月公布、11 月 19 日生效的新規，要求先進晶片出口至馬來西亞、新加坡、泰國、印尼須申請許可，目的是堵住中國企業經由當地資料中心遠端租用輝達晶片、規避對中出口管制的漏洞。金融時報引述知情人士報導，輝達 11 月 26 日已通知戴爾、美超微等伺服器製造夥伴暫停向上述四國出貨；路透與 TechCrunch 同日報導了這項消息，輝達、戴爾與美超微皆未回應。暫停的範圍是裝載輝達晶片的整機伺服器，輝達未說明暫停期限，也未確認是否為暫時措施。市場亦傳出連鎖反應：TechNews 引述 CNBC 報導，管制新規生效後市場出現數千顆輝達 B300 求售，另有銀行暫停相關資料中心貸款；出口管制正從紙面規則變成供應鏈的實際斷點。",
+      "tag": "policy",
+      "tagLabel": "政策",
+      "title": "輝達暫停向東南亞四國出貨 AI 伺服器",
+      "title_en": "Nvidia halts AI server shipments to four Southeast Asian countries",
+      "title_zh": "輝達暫停向東南亞四國出貨 AI 伺服器",
+      "summary_en": "New U.S. rules announced this month and effective November 19 require licenses for advanced-chip exports to Malaysia, Singapore, Thailand, and Indonesia, aiming to close a loophole through which Chinese firms remotely rented Nvidia chips via data centers in those countries to evade China export controls. The Financial Times, citing people familiar with the matter, reported that Nvidia notified server makers including Dell and Supermicro on November 26 to pause shipments to the four countries; Reuters and TechCrunch reported the news the same day, and Nvidia, Dell, and Supermicro have not responded. The pause covers whole servers carrying Nvidia chips, and Nvidia has given no end date or confirmation that it is temporary. There are also knock-on market effects: TechNews, citing CNBC, reported thousands of Nvidia B300 chips being offered for sale after the rules took effect, and banks pausing related data-center lending. Export controls are turning from paper rules into real breaks in the supply chain.",
+      "paras_en": [
+        "New U.S. rules announced this month and effective November 19 require licenses for advanced-chip exports to Malaysia, Singapore, Thailand, and Indonesia, aiming to close a loophole through which Chinese firms remotely rented Nvidia chips via data centers in those countries to evade China export controls.",
+        "The Financial Times, citing people familiar with the matter, reported that Nvidia notified server makers including Dell and Supermicro on November 26 to pause shipments to the four countries; Reuters and TechCrunch reported the news the same day, and Nvidia, Dell, and Supermicro have not responded.",
+        "The pause covers whole servers carrying Nvidia chips, not individual chips; Nvidia has given no end date and has not confirmed whether the measure is temporary, so what happens next depends on U.S. Commerce Department licensing reviews.",
+        "There are also knock-on market effects: TechNews, citing CNBC, reported thousands of Nvidia B300 chips being offered for sale after the rules took effect, and banks pausing related data-center lending. Export controls are turning from paper rules into real breaks in the supply chain, and Southeast Asia's role as a grey channel for re-exported computing power is tightening."
+      ],
+      "one_line_summary_en": "The Financial Times, citing people familiar with the matter, reported that Nvidia has asked manufacturing partners including Dell and Supermicro to pause shipments of servers carrying its chips to Malaysia, Singapore, Thailand, and Indonesia, to comply with new U.S. export controls that took effect this month. Nvidia has not responded, and it is unclear whether the pause is temporary."
+    },
+    {
+      "anchor": "card-2",
+      "category": "政策",
+      "en": "Bank of England warns AI financing poses a threat to financial stability",
+      "entryNo": 2,
+      "is_top3": true,
+      "n": 2,
+      "note": "數據皆引述英格蘭銀行金融穩定報告；3,050 億美元為今年 AI 相關債券發行預估，4 兆美元為債務加表外承諾合計。",
+      "one_line_summary": "英格蘭銀行 11 月 26 日發布半年金融穩定報告，警告超大規模業者今年 AI 相關債券發行將逾 3,050 億美元，債務加表外承諾合計逾 4 兆美元，融資結構複雜、循環且不透明，某一環節出問題可能擴散至整個金融體系。",
+      "paras": [
+        "英格蘭銀行 11 月 26 日發布半年一度的金融穩定報告，首次把 AI 融資列為系統性風險來源。報告指出，超大規模業者（hyperscalers）今年 AI 相關債券發行將超過 3,050 億美元。",
+        "規模更大的是表外承諾：債務加上資料中心租賃、晶片採購等表外承諾合計逾 4 兆美元。報告形容融資結構複雜、循環且不透明，資金在業者、供應商與貸款方之間層層轉手。",
+        "報告警告，一旦某一環節出問題——例如某家業者違約或某批資料中心資產估值下修——風險可能沿著融資鏈擴散至整個金融體系，而非停留在科技業內部。",
+        "報告亦點名前沿 AI 模型與開源權重模型對金融業網路安全的威脅。這是主要央行首次以金融穩定報告的篇幅，正式把 AI 投資熱潮與金融體系掛鉤。"
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "WSJ",
+          "url": "https://www.wsj.com/world/uk/boe-warns-scale-and-breadth-of-ai-financing-poses-threat-to-financial-stability-005ad739"
+        },
+        {
+          "label": "Reuters（經 LSE）",
+          "url": "https://www.lse.co.uk/news/bank-of-england-sees-growing-financial-risks-as-ai-borrowing-surges-ib6emac9jqden7q.html"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "WSJ",
+          "published_at": "2026-11-26T00:00:00+00:00",
+          "timezone": "UTC",
+          "url": "https://www.wsj.com/world/uk/boe-warns-scale-and-breadth-of-ai-financing-poses-threat-to-financial-stability-005ad739"
+        },
+        {
+          "name": "Reuters（經 LSE）",
+          "published_at": "2026-11-26T10:55:00+00:00",
+          "timezone": "UTC",
+          "url": "https://www.lse.co.uk/news/bank-of-england-sees-growing-financial-risks-as-ai-borrowing-surges-ib6emac9jqden7q.html"
+        }
+      ],
+      "summary_zh": "英格蘭銀行 11 月 26 日發布半年一度的金融穩定報告，首次把 AI 融資列為系統性風險來源。報告指出，超大規模業者今年 AI 相關債券發行將超過 3,050 億美元，債務加上資料中心租賃、晶片採購等表外承諾合計逾 4 兆美元。報告形容融資結構複雜、循環且不透明，資金在業者、供應商與貸款方之間層層轉手，一旦某一環節出問題——例如某家業者違約或某批資料中心資產估值下修——風險可能沿著融資鏈擴散至整個金融體系，而非停留在科技業內部。報告亦點名前沿 AI 模型與開源權重模型對金融業網路安全的威脅。這是主要央行首次以金融穩定報告的篇幅，正式把 AI 投資熱潮與金融體系掛鉤。",
+      "tag": "policy",
+      "tagLabel": "政策",
+      "title": "英格蘭銀行警告 AI 融資威脅金融穩定",
+      "title_en": "Bank of England warns AI financing poses a threat to financial stability",
+      "title_zh": "英格蘭銀行警告 AI 融資威脅金融穩定",
+      "summary_en": "The Bank of England published its semi-annual Financial Stability Report on November 26, naming AI financing as a systemic risk for the first time. The report says hyperscalers will issue more than $305 billion in AI-related bonds this year, and that debt plus off-balance-sheet commitments such as data-center leases and chip purchases totals over $4 trillion. It describes the financing structure as complex, circular, and opaque, with money passed layer by layer among operators, suppliers, and lenders. If one link fails — for example, an operator defaulting or a batch of data-center assets being revalued down — the risk could spread along the financing chain into the whole financial system rather than staying inside the tech sector. The report also flags frontier AI models and open-weight models as cybersecurity threats to finance. It is the first time a major central bank has formally tied the AI investment boom to the financial system in a stability report.",
+      "paras_en": [
+        "The Bank of England published its semi-annual Financial Stability Report on November 26, naming AI financing as a systemic risk for the first time. The report says hyperscalers will issue more than $305 billion in AI-related bonds this year.",
+        "The larger figure sits off the balance sheet: debt plus off-balance-sheet commitments such as data-center leases and chip purchases totals over $4 trillion. The report describes the financing structure as complex, circular, and opaque, with money passed layer by layer among operators, suppliers, and lenders.",
+        "It warns that if one link fails — for example, an operator defaulting or a batch of data-center assets being revalued down — the risk could spread along the financing chain into the whole financial system rather than staying inside the tech sector.",
+        "The report also flags frontier AI models and open-weight models as cybersecurity threats to finance. It is the first time a major central bank has formally tied the AI investment boom to the financial system in a stability report."
+      ],
+      "one_line_summary_en": "The Bank of England published its semi-annual Financial Stability Report on November 26, warning that hyperscalers will issue more than $305 billion in AI-related bonds this year, with debt plus off-balance-sheet commitments totaling over $4 trillion. The financing structure is complex, circular, and opaque, and a problem in one link could spread through the whole financial system."
+    },
+    {
+      "anchor": "card-3",
+      "category": "政策",
+      "en": "Eight Chinese ministries issue 15th Five-Year Plan for trade in services, backing AI services going global",
+      "entryNo": 3,
+      "is_top3": true,
+      "n": 3,
+      "note": "規劃落款日期為 11 月 19 日，商務部官網發布通知為 11 月 26 日；事件日以發布日計。",
+      "one_line_summary": "商務部等八部門 11 月 26 日印發《服務貿易發展「十五五」規劃》，首次在國家層面明確支持雲計算、大模型等 AI 相關服務出海，培育 AI 服務貿易新業態，同時要求企業在「防範技術外流」前提下以「技術＋產品＋服務」一體化方案拓展海外市場。",
+      "paras": [
+        "商務部等八部門 11 月 26 日印發《服務貿易發展「十五五」規劃》，第一財經與聯合早報同日報導。這是中國首次在國家層面以專項規劃明確支持雲計算、大模型等 AI 相關服務出海。",
+        "規劃提出培育 AI 服務貿易新業態，鼓勵 AI 企業整合硬體、算力與 IT 基礎設施業者，以「技術＋產品＋服務」一體化方案拓展海外市場，而非單賣模型或算力。",
+        "同時，規劃劃出紅線：AI 企業出海須以「防範技術外流」為前提。支持出海與管住技術外流並列，反映北京對 AI 既要走出去、又要守住核心技術的雙重考量。",
+        "規劃本身落款日期為 11 月 19 日，11 月 26 日由商務部官網發布通知。這份規劃將成為未來五年中國 AI 服務貿易的政策依據，後續要看各地如何落地配套措施。"
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "第一財經",
+          "url": "https://www.yicai.com/news/103454912.html"
+        },
+        {
+          "label": "聯合早報",
+          "url": "https://www.zaobao.com.sg/news/china/story20261126-10063369"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "第一財經",
+          "published_at": "2026-11-26T10:09:58+08:00",
+          "timezone": "台北時間",
+          "url": "https://www.yicai.com/news/103454912.html"
+        },
+        {
+          "name": "聯合早報",
+          "published_at": "2026-11-26T00:00:00+00:00",
+          "timezone": "UTC",
+          "url": "https://www.zaobao.com.sg/news/china/story20261126-10063369"
+        }
+      ],
+      "summary_zh": "商務部等八部門 11 月 26 日印發《服務貿易發展「十五五」規劃》，第一財經與聯合早報同日報導。這是中國首次在國家層面以專項規劃明確支持雲計算、大模型等 AI 相關服務出海。規劃提出培育 AI 服務貿易新業態，鼓勵 AI 企業整合硬體、算力與 IT 基礎設施業者，以「技術＋產品＋服務」一體化方案拓展海外市場，而非單賣模型或算力。同時，規劃劃出紅線：AI 企業出海須以「防範技術外流」為前提。支持出海與管住技術外流並列，反映北京對 AI 既要走出去、又要守住核心技術的雙重考量。規劃本身落款日期為 11 月 19 日，11 月 26 日由商務部官網發布通知；這份規劃將成為未來五年中國 AI 服務貿易的政策依據，後續要看各地如何落地配套措施。",
+      "tag": "policy",
+      "tagLabel": "政策",
+      "title": "八部門印發《十五五》規劃：AI 服務出海",
+      "title_en": "Eight Chinese ministries issue 15th Five-Year Plan for trade in services, backing AI services going global",
+      "title_zh": "八部門印發《十五五》規劃：AI 服務出海",
+      "summary_en": "Eight departments including China's Ministry of Commerce issued the 15th Five-Year Plan for the Development of Trade in Services on November 26, reported the same day by Yicai and Lianhe Zaobao. It is the first time China has explicitly backed cloud computing, large models, and other AI-related services going global in a dedicated national plan. The plan proposes cultivating new forms of AI services trade, encouraging AI firms to bundle hardware, computing power, and IT infrastructure providers into integrated technology-plus-product-plus-service offerings for overseas markets, rather than selling models or compute alone. At the same time, it draws a red line: AI firms going abroad must do so on the premise of preventing technology outflow. Supporting the overseas push while guarding core technology reflects Beijing's dual aim of taking AI global without letting key technology leak. The plan itself is dated November 19 and was published by the Ministry of Commerce on November 26; it will serve as the policy basis for China's AI services trade over the next five years, with implementation now up to local governments.",
+      "paras_en": [
+        "Eight departments including China's Ministry of Commerce issued the 15th Five-Year Plan for the Development of Trade in Services on November 26, reported the same day by Yicai and Lianhe Zaobao. It is the first time China has explicitly backed cloud computing, large models, and other AI-related services going global in a dedicated national plan.",
+        "The plan proposes cultivating new forms of AI services trade, encouraging AI firms to bundle hardware, computing power, and IT infrastructure providers into integrated technology-plus-product-plus-service offerings for overseas markets, rather than selling models or compute alone.",
+        "At the same time, it draws a red line: AI firms going abroad must do so on the premise of preventing technology outflow. Supporting the overseas push while guarding core technology reflects Beijing's dual aim of taking AI global without letting key technology leak.",
+        "The plan itself is dated November 19 and was published by the Ministry of Commerce on November 26; it will serve as the policy basis for China's AI services trade over the next five years, with implementation now up to local governments."
+      ],
+      "one_line_summary_en": "Eight departments including China's Ministry of Commerce issued the 15th Five-Year Plan for the Development of Trade in Services on November 26, explicitly supporting cloud computing, large models, and other AI-related services going global at the national level for the first time. It aims to cultivate new forms of AI services trade, while requiring firms to expand overseas with integrated technology-plus-product-plus-service offerings on the premise of preventing technology outflow."
+    },
+    {
+      "anchor": "card-4",
+      "category": "開源",
+      "en": "Sber releases GigaChat 4, a 708B open-weights model with 1M-token context",
+      "entryNo": 4,
+      "is_top3": false,
+      "n": 4,
+      "note": "跑分皆為 Sber 自報，尚無獨立驗證；旗艦指令微調版為 MIT 授權，37B 精簡版為個人非商業授權。",
+      "one_line_summary": "俄羅斯 Sber 11 月 26 日在莫斯科 AI Journey 大會發布 GigaChat 4，旗艦 708B（每 token 啟用 41B）與精簡版 37B 皆支援 100 萬 token 上下文，單一檢查點可切換即時與推理模式，旗艦指令微調版以 MIT 授權在 Hugging Face 釋出權重。",
+      "paras": [
+        "Sber 11 月 26 日在莫斯科 AI Journey 大會發布 GigaChat 4，稱其為俄羅斯迄今最大的語言模型。旗艦為 708B 混合專家模型（每 token 啟用 41B），精簡版為 37B（每 token 啟用約 3.8B），兩者皆支援 100 萬 token 上下文。",
+        "與前代 GigaChat 3.5 需分開提供即時與推理檢查點不同，GigaChat 4 把兩種模式收進單一檢查點，可依請求切換；架構結合 DeepSeek 稀疏注意力與門控 DeltaNet，並支援工具呼叫與推測解碼。",
+        "授權方式因尺寸而異：旗艦指令微調版以 MIT 授權釋出，精簡版則採個人非商業授權；權重以 FP8、BF16、GGUF 等格式上架 Hugging Face，另有基礎版與中間檢查點。",
+        "廠商自報成績：旗艦推理模式 SWE-bench Verified 80.89%、Terminal-Bench 2.0 71.26%，較前代大幅提升；但皆為 Sber 自家測試，尚無獨立驗證。"
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "Unite.AI",
+          "url": "https://www.unite.ai/gigachat-4-debuts-with-1m-token-context-and-two-model-sizes/"
+        },
+        {
+          "label": "GPTOnline",
+          "url": "https://gptonline.ai/sber-gigachat-4-708b-open-model-1m-context/"
+        },
+        {
+          "label": "Hugging Face 模型卡",
+          "url": "https://huggingface.co/ai-sage/GigaChat4-708B-A41B"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "Unite.AI",
+          "published_at": "2026-11-26T00:00:00+00:00",
+          "timezone": "UTC",
+          "url": "https://www.unite.ai/gigachat-4-debuts-with-1m-token-context-and-two-model-sizes/"
+        },
+        {
+          "name": "GPTOnline",
+          "published_at": "2026-11-26T00:00:00+00:00",
+          "timezone": "UTC",
+          "url": "https://gptonline.ai/sber-gigachat-4-708b-open-model-1m-context/"
+        },
+        {
+          "name": "Hugging Face 模型卡",
+          "published_at": "2026-11-26T00:00:00+00:00",
+          "timezone": "UTC",
+          "url": "https://huggingface.co/ai-sage/GigaChat4-708B-A41B"
+        }
+      ],
+      "summary_zh": "Sber 11 月 26 日在莫斯科 AI Journey 大會發布 GigaChat 4，稱其為俄羅斯迄今最大的語言模型。旗艦為 708B 混合專家模型（每 token 啟用 41B），精簡版為 37B（每 token 啟用約 3.8B），兩者皆支援 100 萬 token 上下文。與前代 GigaChat 3.5 需分開提供即時與推理檢查點不同，GigaChat 4 把兩種模式收進單一檢查點，可依請求切換；架構結合 DeepSeek 稀疏注意力與門控 DeltaNet，並支援工具呼叫與推測解碼。授權方式因尺寸而異：旗艦指令微調版以 MIT 授權釋出，精簡版則採個人非商業授權；權重以 FP8、BF16、GGUF 等格式上架 Hugging Face，另有基礎版與中間檢查點。廠商自報成績：旗艦推理模式 SWE-bench Verified 80.89%、Terminal-Bench 2.0 71.26%，較前代大幅提升；但皆為 Sber 自家測試，尚無獨立驗證。",
+      "tag": "oss",
+      "tagLabel": "開源",
+      "title": "Sber 發布開源模型 GigaChat 4，708B 參數、百萬 token 上下文",
+      "title_en": "Sber releases GigaChat 4, a 708B open-weights model with 1M-token context",
+      "title_zh": "Sber 發布開源模型 GigaChat 4，708B 參數、百萬 token 上下文",
+      "summary_en": "Sber unveiled GigaChat 4 on November 26 at its AI Journey conference in Moscow, calling it the largest language model Russia has released to date. The flagship is a 708B mixture-of-experts model (41B active per token), with a compact 37B version (about 3.8B active per token); both support a one-million-token context. Unlike GigaChat 3.5, which shipped separate instant and reasoning checkpoints, GigaChat 4 packs both modes into a single checkpoint, selectable per request. Its architecture combines DeepSeek sparse attention with Gated DeltaNet and supports tool calling and speculative decoding. Licensing differs by size: the flagship instruction-tuned model is released under the MIT license, while the compact model uses a noncommercial license for individuals. Weights are on Hugging Face in FP8, BF16, and GGUF formats, alongside base and intermediate checkpoints. Vendor-reported scores put the flagship at 80.89% on SWE-bench Verified and 71.26% on Terminal-Bench 2.0 in reasoning mode, a large jump over its predecessor — but these are Sber's own tests, with no independent verification yet.",
+      "paras_en": [
+        "Sber unveiled GigaChat 4 on November 26 at its AI Journey conference in Moscow, calling it the largest language model Russia has released to date. The flagship is a 708B mixture-of-experts model (41B active per token), with a compact 37B version (about 3.8B active per token); both support a one-million-token context.",
+        "Unlike GigaChat 3.5, which shipped separate instant and reasoning checkpoints, GigaChat 4 packs both modes into a single checkpoint, selectable per request. Its architecture combines DeepSeek sparse attention with Gated DeltaNet and supports tool calling and speculative decoding.",
+        "Licensing differs by size: the flagship instruction-tuned model is released under the MIT license, while the compact model uses a noncommercial license for individuals. Weights are on Hugging Face in FP8, BF16, and GGUF formats, alongside base and intermediate checkpoints.",
+        "Vendor-reported scores put the flagship at 80.89% on SWE-bench Verified and 71.26% on Terminal-Bench 2.0 in reasoning mode, a large jump over its predecessor — but these are Sber's own tests, with no independent verification yet."
+      ],
+      "one_line_summary_en": "Russia's Sber unveiled GigaChat 4 on November 26 at its AI Journey conference in Moscow. The flagship 708B model (41B active per token) and a compact 37B version both support a one-million-token context, with instant and reasoning modes in a single checkpoint. The flagship instruction-tuned model is released on Hugging Face under the MIT license."
+    },
+    {
+      "anchor": "card-5",
+      "category": "應用",
+      "en": "OpenAI fixes GPT-6.2 billing error; Astra limits now hit 40% faster",
+      "entryNo": 5,
+      "is_top3": false,
+      "n": 5,
+      "note": "Sottiaux 的 X 原文未直接讀取，係經 BleepingComputer、BetaNews 等媒體引述。",
+      "one_line_summary": "OpenAI 產品負責人 Thibault Sottiaux 11 月 26 日在 X 發文承認，GPT-6.2 上市時計費錯誤導致 Astra 與 Sol 用量被低估，修正後同樣工作量耗用更多額度，Astra 用戶提早 40%、Sol 提早 25% 觸及上限，其他模型不受影響，過去差額不追收，並補償各級訂閱用戶一次額度重置。",
+      "paras": [
+        "OpenAI 產品負責人 Thibault Sottiaux 11 月 26 日在 X 發文承認，GPT-6.2 上市時存在計費錯誤：Astra 與 Sol 的用量被低估，用戶實際上用了比帳面更多的額度。",
+        "修正之後，同樣的工作量會耗用更多額度。與上週相比，Astra 用戶觸及用量上限的速度快約 40%，Sol 快約 25%；其他模型不受影響。",
+        "OpenAI 表示過去的差額不追收，並向 Go、Plus、Pro、Business 用戶各補發一次額度重置，作為補償。",
+        "這起事件凸顯訂閱制 AI 的計費透明度問題：用戶以為的用量與實際扣減之間出現落差，直到官方主動揭露才為人所知。BleepingComputer 與 Stocktwits 同日報導了這項修正。"
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/"
+        },
+        {
+          "label": "Stocktwits（經 TradingView）",
+          "url": "https://www.tradingview.com/news/stocktwits:faf34c562094b:0-openai-says-billing-error-let-users-get-more-usage-from-its-top-ai-models-why-subscribers-could-feel-the-difference-now/"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "BleepingComputer",
+          "published_at": "2026-11-26T16:06:22-05:00",
+          "timezone": "美東時間",
+          "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/"
+        },
+        {
+          "name": "Stocktwits（經 TradingView）",
+          "published_at": "2026-11-26T08:57:51+00:00",
+          "timezone": "UTC",
+          "url": "https://www.tradingview.com/news/stocktwits:faf34c562094b:0-openai-says-billing-error-let-users-get-more-usage-from-its-top-ai-models-why-subscribers-could-feel-the-difference-now/"
+        }
+      ],
+      "summary_zh": "OpenAI 產品負責人 Thibault Sottiaux 11 月 26 日在 X 發文承認，GPT-6.2 上市時存在計費錯誤：Astra 與 Sol 的用量被低估，用戶實際上用了比帳面更多的額度。修正之後，同樣的工作量會耗用更多額度；與上週相比，Astra 用戶觸及用量上限的速度快約 40%，Sol 快約 25%，其他模型不受影響。OpenAI 表示過去的差額不追收，並向 Go、Plus、Pro、Business 用戶各補發一次額度重置，作為補償。這起事件凸顯訂閱制 AI 的計費透明度問題：用戶以為的用量與實際扣減之間出現落差，直到官方主動揭露才為人所知；BleepingComputer 與 Stocktwits 同日報導了這項修正。",
+      "tag": "app",
+      "tagLabel": "應用",
+      "title": "OpenAI 修正 GPT-6.2 計費錯誤，Astra 用量上限提早 40% 耗盡",
+      "title_en": "OpenAI fixes GPT-6.2 billing error; Astra limits now hit 40% faster",
+      "title_zh": "OpenAI 修正 GPT-6.2 計費錯誤，Astra 用量上限提早 40% 耗盡",
+      "summary_en": "OpenAI product lead Thibault Sottiaux admitted in an X post on November 26 that a billing error at the GPT-6.2 launch had undercounted Astra and Sol usage: users actually consumed more allowance than their accounts showed. After the fix, the same work consumes more allowance — compared with last week, Astra users hit their limits about 40% sooner and Sol users about 25% sooner, while other models are unaffected. OpenAI says past shortfalls will not be back-billed, and Go, Plus, Pro, and Business subscribers each get a one-time allowance reset as compensation. The episode highlights a transparency problem in subscription AI: a gap opened between the usage users thought they had and what was actually deducted, and it only surfaced when the company disclosed it. BleepingComputer and Stocktwits reported the fix the same day.",
+      "paras_en": [
+        "OpenAI product lead Thibault Sottiaux admitted in an X post on November 26 that a billing error at the GPT-6.2 launch had undercounted Astra and Sol usage: users actually consumed more allowance than their accounts showed.",
+        "After the fix, the same work consumes more allowance — compared with last week, Astra users hit their limits about 40% sooner and Sol users about 25% sooner, while other models are unaffected.",
+        "OpenAI says past shortfalls will not be back-billed, and Go, Plus, Pro, and Business subscribers each get a one-time allowance reset as compensation.",
+        "The episode highlights a transparency problem in subscription AI: a gap opened between the usage users thought they had and what was actually deducted, and it only surfaced when the company disclosed it. BleepingComputer and Stocktwits reported the fix the same day."
+      ],
+      "one_line_summary_en": "OpenAI product lead Thibault Sottiaux admitted in an X post on November 26 that a billing error at the GPT-6.2 launch had undercounted Astra and Sol usage. After the fix, the same work consumes more allowance: Astra users hit their limits 40% sooner and Sol users 25% sooner, while other models are unaffected. Past shortfalls will not be back-billed, and subscribers on every tier get a one-time allowance reset."
+    },
+    {
+      "anchor": "card-6",
+      "category": "模型",
+      "en": "DeepL launches Aure v2, its fastest voice AI translation model",
+      "entryNo": 6,
+      "is_top3": false,
+      "n": 6,
+      "note": "延遲與品質數據皆為 DeepL 官方說法，來自內部測試，未經獨立驗證。",
+      "one_line_summary": "DeepL 11 月 26 日在東京首屆 Unmute Summit 發布語音翻譯模型 Aure v2，端到端語音對語音架構，官方稱中位翻譯延遲較前代降低 50%，內部測試翻譯品質勝過六個競品系統，首發支援英、德、法、西、日、韓六種語言，已向 DeepL Voice 客戶開放。",
+      "paras": [
+        "DeepL 11 月 26 日在東京首屆 Unmute Summit 發布 Aure v2，官方稱其為歷來最快的語音 AI 翻譯模型。Aure v2 採端到端語音對語音架構，直接把一種語言的語音翻成另一種語言的語音。",
+        "官方數據：中位翻譯延遲較前代降低 50%，翻譯品質在內部測試中勝過六個競品系統。延遲減半意味著即時多語對話更接近自然交談的節奏。",
+        "首發支援六種語言：英語、德語、法語、西班牙語、日語、韓語，更多語言即將加入；已向 DeepL Voice 客戶開放。",
+        "DeepL 同時透露，DeepL Voice 整體用量年增逾 8 倍、翻譯會議分鐘數年增 7 倍，語音翻譯正成為其成長最快的產品線。"
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "DeepL 官方新聞稿",
+          "url": "https://www.deepl.com/en/press-release/aure-v2"
+        },
+        {
+          "label": "PR Newswire",
+          "url": "https://www.prnewswire.com/apac/news-releases/deepl-introduces-aure-v2-its-fastest-voice-ai-translation-model-302950696.html"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "DeepL 官方新聞稿",
+          "published_at": "2026-11-26T00:00:00+00:00",
+          "timezone": "UTC",
+          "url": "https://www.deepl.com/en/press-release/aure-v2"
+        },
+        {
+          "name": "PR Newswire",
+          "published_at": "2026-11-26T06:00:00+00:00",
+          "timezone": "UTC",
+          "url": "https://www.prnewswire.com/apac/news-releases/deepl-introduces-aure-v2-its-fastest-voice-ai-translation-model-302950696.html"
+        }
+      ],
+      "summary_zh": "DeepL 11 月 26 日在東京首屆 Unmute Summit 發布 Aure v2，官方稱其為歷來最快的語音 AI 翻譯模型。Aure v2 採端到端語音對語音架構，直接把一種語言的語音翻成另一種語言的語音。官方數據：中位翻譯延遲較前代降低 50%，翻譯品質在內部測試中勝過六個競品系統；延遲減半意味著即時多語對話更接近自然交談的節奏。首發支援六種語言：英語、德語、法語、西班牙語、日語、韓語，更多語言即將加入；已向 DeepL Voice 客戶開放。DeepL 同時透露，DeepL Voice 整體用量年增逾 8 倍、翻譯會議分鐘數年增 7 倍，語音翻譯正成為其成長最快的產品線。",
+      "tag": "model",
+      "tagLabel": "模型",
+      "title": "DeepL 推出語音翻譯模型 Aure v2，翻譯延遲減半",
+      "title_en": "DeepL launches Aure v2, its fastest voice AI translation model",
+      "title_zh": "DeepL 推出語音翻譯模型 Aure v2，翻譯延遲減半",
+      "summary_en": "DeepL launched Aure v2 on November 26 at its first Unmute Summit in Tokyo, calling it its fastest voice AI translation model yet. Aure v2 uses an end-to-end speech-to-speech architecture, translating spoken language in one language directly into spoken language in another. Official figures put median translation delay 50% below its predecessor, with translation quality beating six rival systems in internal tests; halving the delay brings real-time multilingual conversation closer to the rhythm of natural talk. Six languages are supported at launch — English, German, French, Spanish, Japanese, and Korean — with more to come, and the model is available to DeepL Voice customers. DeepL also said DeepL Voice usage is up more than 8x year over year, with translated meeting minutes up 7x, making voice translation its fastest-growing product line.",
+      "paras_en": [
+        "DeepL launched Aure v2 on November 26 at its first Unmute Summit in Tokyo, calling it its fastest voice AI translation model yet. Aure v2 uses an end-to-end speech-to-speech architecture, translating spoken language in one language directly into spoken language in another.",
+        "Official figures put median translation delay 50% below its predecessor, with translation quality beating six rival systems in internal tests; halving the delay brings real-time multilingual conversation closer to the rhythm of natural talk.",
+        "Six languages are supported at launch — English, German, French, Spanish, Japanese, and Korean — with more to come, and the model is available to DeepL Voice customers.",
+        "DeepL also said DeepL Voice usage is up more than 8x year over year, with translated meeting minutes up 7x, making voice translation its fastest-growing product line."
+      ],
+      "one_line_summary_en": "DeepL launched the voice-translation model Aure v2 on November 26 at its first Unmute Summit in Tokyo. Built on an end-to-end speech-to-speech architecture, it cuts median translation delay by 50% versus its predecessor, according to the company, and beats six rival systems on translation quality in internal tests. It supports six languages at launch — English, German, French, Spanish, Japanese, and Korean — and is available to DeepL Voice customers."
+    },
+    {
+      "anchor": "card-7",
+      "category": "開源",
+      "en": "Tencent open-sources DFly2, a speculative-decoding drafter for Hy4 Flash",
+      "entryNo": 7,
+      "is_top3": false,
+      "n": 7,
+      "note": "4.2 倍為騰訊官方說法的峰值，論文數據為解碼最高 3.41 倍、端到端最高 2.17 倍；皆未經獨立驗證。論文上架日為 11 月 25 日，開源發布為 11 月 26 日。",
+      "one_line_summary": "騰訊混元團隊 11 月 26 日開源 DFly2，係搭配 Hy4 Flash 的推測解碼草稿模型，直接共用目標模型的稀疏 KV 快取與索引、不另建快取，官方稱長上下文與 Agent 工作負載生成速度最高提升 4.2 倍，訓練程式碼已併入 AngelSpec 框架。",
+      "paras": [
+        "騰訊混元團隊 11 月 26 日開源 DFly2，這是搭配 Hy4 Flash 的推測解碼草稿模型。推測解碼的原理是先由小型草稿模型預猜數個 token，再由大模型一次驗證，從而壓縮整體生成時間。",
+        "DFly2 的關鍵設計是直接共用目標模型的稀疏 KV 快取與索引（KV Share／Index Share），只關注索引選出的最多 2,048 個關鍵位置，不另建草稿模型專用的快取，因此不增加記憶體負擔。",
+        "官方稱長上下文與 Agent 工作負載的生成速度最高提升 4.2 倍；但論文數據顯示解碼最高 3.41 倍、端到端最高 2.17 倍，4.2 倍為官方說法的峰值，未經獨立驗證。",
+        "除 Hy4 Flash 外，騰訊亦釋出適用於 DeepSeek-V4.1-Flash 與 GLM-5.3-Flash 的草稿權重，訓練程式碼併入 AngelSpec 框架；相關論文 arXiv 2611.34776 於 11 月 25 日上架，開源發布事件為 11 月 26 日。"
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "AlphaSignal",
+          "url": "https://alphasignal.ai/news/tencent-open-sources-dfly2-hitting-4-2x-speed-on-long-context-ai"
+        },
+        {
+          "label": "mlllm.io",
+          "url": "https://www.mlllm.io/articles/3923-tencent-releases-dfly2-ai-generation-speedup-up-to-4-2x-without-additional-kv-memory/"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "AlphaSignal",
+          "published_at": "2026-11-26T12:22:22+00:00",
+          "timezone": "UTC",
+          "url": "https://alphasignal.ai/news/tencent-open-sources-dfly2-hitting-4-2x-speed-on-long-context-ai"
+        },
+        {
+          "name": "mlllm.io",
+          "published_at": "2026-11-26T00:00:00+00:00",
+          "timezone": "UTC",
+          "url": "https://www.mlllm.io/articles/3923-tencent-releases-dfly2-ai-generation-speedup-up-to-4-2x-without-additional-kv-memory/"
+        }
+      ],
+      "summary_zh": "騰訊混元團隊 11 月 26 日開源 DFly2，這是搭配 Hy4 Flash 的推測解碼草稿模型。推測解碼的原理是先由小型草稿模型預猜數個 token，再由大模型一次驗證，從而壓縮整體生成時間。DFly2 的關鍵設計是直接共用目標模型的稀疏 KV 快取與索引（KV Share／Index Share），只關注索引選出的最多 2,048 個關鍵位置，不另建草稿模型專用的快取，因此不增加記憶體負擔。官方稱長上下文與 Agent 工作負載的生成速度最高提升 4.2 倍；但論文數據顯示解碼最高 3.41 倍、端到端最高 2.17 倍，4.2 倍為官方說法的峰值，未經獨立驗證。除 Hy4 Flash 外，騰訊亦釋出適用於 DeepSeek-V4.1-Flash 與 GLM-5.3-Flash 的草稿權重，訓練程式碼併入 AngelSpec 框架；相關論文 arXiv 2611.34776 於 11 月 25 日上架，開源發布事件為 11 月 26 日。",
+      "tag": "oss",
+      "tagLabel": "開源",
+      "title": "騰訊混元開源 DFly2，長上下文生成最高快 4.2 倍",
+      "title_en": "Tencent open-sources DFly2, a speculative-decoding drafter for Hy4 Flash",
+      "title_zh": "騰訊混元開源 DFly2，長上下文生成最高快 4.2 倍",
+      "summary_en": "Tencent's Hunyuan team open-sourced DFly2 on November 26, a speculative-decoding drafter built for Hy4 Flash. In speculative decoding, a small draft model guesses several tokens ahead, and the large model verifies them in a single pass, compressing total generation time. DFly2's key design is to directly reuse the target model's sparse KV cache and index (KV Share / Index Share), attending only to the up-to-2,048 key positions the index selects, instead of building a separate cache for the drafter — so it adds no memory overhead. The company says generation on long-context and agentic workloads speeds up by as much as 4.2x, though the paper's figures are up to 3.41x for decoding and 2.17x end to end, making 4.2x a vendor-claimed peak with no independent verification. Beyond Hy4 Flash, Tencent also released drafter weights for DeepSeek-V4.1-Flash and GLM-5.3-Flash, with training code folded into the AngelSpec framework. The accompanying paper, arXiv 2611.34776, was posted November 25; the open-source release itself is dated November 26.",
+      "paras_en": [
+        "Tencent's Hunyuan team open-sourced DFly2 on November 26, a speculative-decoding drafter built for Hy4 Flash. In speculative decoding, a small draft model guesses several tokens ahead, and the large model verifies them in a single pass, compressing total generation time.",
+        "DFly2's key design is to directly reuse the target model's sparse KV cache and index (KV Share / Index Share), attending only to the up-to-2,048 key positions the index selects, instead of building a separate cache for the drafter — so it adds no memory overhead.",
+        "The company says generation on long-context and agentic workloads speeds up by as much as 4.2x, though the paper's figures are up to 3.41x for decoding and 2.17x end to end, making 4.2x a vendor-claimed peak with no independent verification.",
+        "Beyond Hy4 Flash, Tencent also released drafter weights for DeepSeek-V4.1-Flash and GLM-5.3-Flash, with training code folded into the AngelSpec framework. The accompanying paper, arXiv 2611.34776, was posted November 25; the open-source release itself is dated November 26."
+      ],
+      "one_line_summary_en": "Tencent's Hunyuan team open-sourced DFly2 on November 26, a speculative-decoding drafter built for Hy4 Flash. It directly reuses the target model's sparse KV cache and index instead of building its own cache, and the company says it speeds up generation by up to 4.2x on long-context and agentic workloads. The training code is now part of the AngelSpec framework."
+    },
+    {
+      "anchor": "card-8",
+      "category": "政策",
+      "en": "Meta declined UK regulator's offer to jointly test Muse in a sandbox",
+      "entryNo": 8,
+      "is_top3": false,
+      "n": 8,
+      "note": "Wired 原文連結未取得，係經 CryptoBriefing、Superpower Daily 轉述；拒絕提議本身發生於英國上市前一週，11 月 26 日為 FCA 對外揭露日。",
+      "one_line_summary": "英國金融行為監管局（FCA）創新主管 Colin Payne 11 月 26 日向 Wired 透露，FCA 曾提議在監管沙盒中與 Meta 聯合測試個人 AI 助理 Muse、尤其涉及其代客付款行為，Meta 予以拒絕；Muse 已於 11 月 24 日在英國上線，英國版無銀行帳戶直連、無個人化理財建議。",
+      "paras": [
+        "英國金融行為監管局（FCA）創新主管 Colin Payne 11 月 26 日向 Wired 表示，FCA 曾提議在監管沙盒中與 Meta 聯合測試個人 AI 助理 Muse，特別是 Muse 代用戶付款、處理金融交易的能力，Meta 予以拒絕。",
+        "Muse 已於 11 月 24 日在英國上線；與美國版不同，英國版不提供銀行帳戶直連，也沒有個人化理財建議，顯然是為配合英國金融監管而做的收斂。",
+        "FCA 同日警告，AI 代理人代客執行金融交易，可能涉及受監管的金融服務，監管機構正在摸索如何把現有金融規則套用到 AI 代理人身上。",
+        "值得注意的是，拒絕提議本身發生在英國上市前一週，11 月 26 日的新聞事件是 FCA 對外揭露此事；Meta 未對拒絕的理由置評。"
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "CryptoBriefing",
+          "url": "https://cryptobriefing.com/meta-declines-fca-sandbox-muse-ai/"
+        },
+        {
+          "label": "Superpower Daily",
+          "url": "https://superpowerdaily.com/posts/meta-declined-joint-testing-of-muse-before-uk-rollout-financial-regulator-says"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "CryptoBriefing",
+          "published_at": "2026-11-26T00:00:00+00:00",
+          "timezone": "UTC",
+          "url": "https://cryptobriefing.com/meta-declines-fca-sandbox-muse-ai/"
+        },
+        {
+          "name": "Superpower Daily",
+          "published_at": "2026-11-26T00:00:00+00:00",
+          "timezone": "UTC",
+          "url": "https://superpowerdaily.com/posts/meta-declined-joint-testing-of-muse-before-uk-rollout-financial-regulator-says"
+        }
+      ],
+      "summary_zh": "英國金融行為監管局（FCA）創新主管 Colin Payne 11 月 26 日向 Wired 表示，FCA 曾提議在監管沙盒中與 Meta 聯合測試個人 AI 助理 Muse，特別是 Muse 代用戶付款、處理金融交易的能力，Meta 予以拒絕。Muse 已於 11 月 24 日在英國上線；與美國版不同，英國版不提供銀行帳戶直連，也沒有個人化理財建議，顯然是為配合英國金融監管而做的收斂。FCA 同日警告，AI 代理人代客執行金融交易，可能涉及受監管的金融服務，監管機構正在摸索如何把現有金融規則套用到 AI 代理人身上。值得注意的是，拒絕提議本身發生在英國上市前一週，11 月 26 日的新聞事件是 FCA 對外揭露此事；Meta 未對拒絕的理由置評。",
+      "tag": "policy",
+      "tagLabel": "政策",
+      "title": "Meta 拒絕英國 FCA 沙盒聯合測試 Muse",
+      "title_en": "Meta declined UK regulator's offer to jointly test Muse in a sandbox",
+      "title_zh": "Meta 拒絕英國 FCA 沙盒聯合測試 Muse",
+      "summary_en": "Colin Payne, head of innovation at the UK Financial Conduct Authority, told Wired on November 26 that the FCA had offered to jointly test Meta's personal AI assistant Muse in a regulatory sandbox — particularly Muse's ability to pay and handle financial transactions on users' behalf — and Meta declined. Muse launched in the UK on November 24. Unlike the U.S. version, the UK version offers no direct bank-account connection and no personalized financial advice, a clear narrowing to fit UK financial regulation. The FCA warned the same day that AI agents executing financial transactions for users may involve regulated financial services, and regulators are still working out how to apply existing financial rules to AI agents. Notably, the refusal itself happened the week before the UK launch; the November 26 news event is the FCA disclosing it. Meta has not commented on why it declined.",
+      "paras_en": [
+        "Colin Payne, head of innovation at the UK Financial Conduct Authority, told Wired on November 26 that the FCA had offered to jointly test Meta's personal AI assistant Muse in a regulatory sandbox — particularly Muse's ability to pay and handle financial transactions on users' behalf — and Meta declined.",
+        "Muse launched in the UK on November 24. Unlike the U.S. version, the UK version offers no direct bank-account connection and no personalized financial advice, a clear narrowing to fit UK financial regulation.",
+        "The FCA warned the same day that AI agents executing financial transactions for users may involve regulated financial services, and regulators are still working out how to apply existing financial rules to AI agents.",
+        "Notably, the refusal itself happened the week before the UK launch; the November 26 news event is the FCA disclosing it. Meta has not commented on why it declined."
+      ],
+      "one_line_summary_en": "Colin Payne, head of innovation at the UK Financial Conduct Authority, told Wired on November 26 that the FCA had offered to jointly test Meta's personal AI assistant Muse in a regulatory sandbox — particularly its ability to pay on users' behalf — and Meta declined. Muse launched in the UK on November 24; the UK version has no direct bank-account connection and no personalized financial advice."
+    },
+    {
+      "anchor": "card-9",
+      "category": "其他",
+      "en": "Unitree's Wang Xingxing: China's robot output could surpass car output in 5–10 years",
+      "entryNo": 9,
+      "is_top3": false,
+      "n": 9,
+      "note": "產量預判為王興興個人看法，非公司財測；29 家倒閉為第一財經 11 月 25 日報導。",
+      "one_line_summary": "宇樹科技創辦人王興興 11 月 26 日在北京 WISE2026 商業之王大會預判，機器人量產的工程環節較汽車少，5–10 年內中國機器人年產量有望超過汽車、達 2,000 萬台以上；同場對照是 2025 年以來已有 29 家機器人公司倒閉。",
+      "paras": [
+        "宇樹科技創辦人王興興 11 月 26 日在北京 WISE2026 商業之王大會上表示，機器人量產的工程環節比汽車少，產能爬坡可能更快。",
+        "他預判 5–10 年內，中國機器人的年產量有望超過汽車，達到 2,000 萬台以上。這是中國機器人業者迄今對產量規模最樂觀的公開預測之一。",
+        "樂觀預期背後是殘酷的洗牌：第一財經 11 月 25 日報導，2025 年以來中國已有 29 家機器人公司倒閉。產量衝高與公司倒閉並存，顯示行業正走向集中。",
+        "王興興的說法是個人預判而非公司財測，但作為全球出貨量領先的人形機器人業者掌舵人，其判斷仍被市場視為行業風向球。"
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "新浪財經",
+          "url": "https://finance.sina.com.cn/jjxw/2026-11-26/doc-inkaaaxe8174310.shtml"
+        },
+        {
+          "label": "IT之家",
+          "url": "https://www.ithome.com/1/032/790.htm"
+        },
+        {
+          "label": "TechNews 科技新報",
+          "url": "https://technews.tw/2026/11/27/unitree-robotics-wang-xingxing-china-robot-production-surpass-cars-5-10-years/"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "新浪財經",
+          "published_at": "2026-11-26T00:00:00+00:00",
+          "timezone": "UTC",
+          "url": "https://finance.sina.com.cn/jjxw/2026-11-26/doc-inkaaaxe8174310.shtml"
+        },
+        {
+          "name": "IT之家",
+          "published_at": "2026-11-26T00:00:00+00:00",
+          "timezone": "UTC",
+          "url": "https://www.ithome.com/1/032/790.htm"
+        },
+        {
+          "name": "TechNews 科技新報",
+          "published_at": "2026-11-27T00:00:00+00:00",
+          "timezone": "UTC",
+          "url": "https://technews.tw/2026/11/27/unitree-robotics-wang-xingxing-china-robot-production-surpass-cars-5-10-years/"
+        }
+      ],
+      "summary_zh": "宇樹科技創辦人王興興 11 月 26 日在北京 WISE2026 商業之王大會上表示，機器人量產的工程環節比汽車少，產能爬坡可能更快。他預判 5–10 年內，中國機器人的年產量有望超過汽車，達到 2,000 萬台以上；這是中國機器人業者迄今對產量規模最樂觀的公開預測之一。樂觀預期背後是殘酷的洗牌：第一財經 11 月 25 日報導，2025 年以來中國已有 29 家機器人公司倒閉；產量衝高與公司倒閉並存，顯示行業正走向集中。王興興的說法是個人預判而非公司財測，但作為全球出貨量領先的人形機器人業者掌舵人，其判斷仍被市場視為行業風向球。",
+      "tag": "other",
+      "tagLabel": "其他",
+      "title": "宇樹王興興：機器人產量 5–10 年有望超汽車",
+      "title_en": "Unitree's Wang Xingxing: China's robot output could surpass car output in 5–10 years",
+      "title_zh": "宇樹王興興：機器人產量 5–10 年有望超汽車",
+      "summary_en": "Unitree Robotics founder Wang Xingxing said on November 26 at the WISE2026 Business Leaders conference in Beijing that robot mass production involves fewer engineering steps than cars, so capacity could ramp faster. He predicted that within 5–10 years, China's annual robot output could surpass car output, reaching more than 20 million units — one of the most optimistic public forecasts of production scale from a Chinese robotics executive to date. Behind the optimism sits a harsh shakeout: Yicai reported on November 25 that 29 robotics companies in China have shut down since 2025. Surging output and company failures arriving together suggest the industry is consolidating. Wang's remarks are a personal prediction, not a company forecast, but as head of a leading humanoid-robot shipper by volume, his judgment is still read by the market as a signal of where the industry is heading.",
+      "paras_en": [
+        "Unitree Robotics founder Wang Xingxing said on November 26 at the WISE2026 Business Leaders conference in Beijing that robot mass production involves fewer engineering steps than cars, so capacity could ramp faster.",
+        "He predicted that within 5–10 years, China's annual robot output could surpass car output, reaching more than 20 million units — one of the most optimistic public forecasts of production scale from a Chinese robotics executive to date.",
+        "Behind the optimism sits a harsh shakeout: Yicai reported on November 25 that 29 robotics companies in China have shut down since 2025. Surging output and company failures arriving together suggest the industry is consolidating.",
+        "Wang's remarks are a personal prediction, not a company forecast, but as head of a leading humanoid-robot shipper by volume, his judgment is still read by the market as a signal of where the industry is heading."
+      ],
+      "one_line_summary_en": "Unitree Robotics founder Wang Xingxing predicted on November 26 at the WISE2026 Business Leaders conference in Beijing that robot mass production involves fewer engineering steps than cars, and that China's annual robot output could surpass car output within 5–10 years, reaching more than 20 million units. The counterpoint in the same discussion: 29 robotics companies have shut down in China since 2025."
+    },
+    {
+      "anchor": "card-10",
+      "category": "其他",
+      "en": "Kioxia and Nvidia team up to stretch GPU memory to petabyte scale with SSDs",
+      "entryNo": 10,
+      "is_top3": false,
+      "n": 10,
+      "note": "概念驗證完成日為 11 月 25 日，宣布日為 11 月 26 日；TechNews 寫「27 日宣布」應為時區差異。",
+      "one_line_summary": "鎧俠與輝達 11 月 26 日宣布合作，以輝達 GB200 NVL72 機櫃級系統搭配 144 顆鎧俠 XD8 系列 7.68TB SSD、約 1.1 PB 原始容量，可處理 2 兆個 512 位元組向量，突破 HBM 容量限制，支援輝達 Storage-Next 計畫，應用於大規模向量資料庫與圖神經網路。",
+      "paras": [
+        "鎧俠與輝達 11 月 26 日宣布合作，以 SSD 搭配軟體擴充 GPU 的有效記憶體。方案以輝達 GB200 NVL72 機櫃級系統為基礎，搭配 144 顆鎧俠 XD8 系列 7.68TB SSD。",
+        "原始容量約 1.1 PB，透過軟體調度可處理 2 兆個 512 位元組向量。概念驗證已於 11 月 25 日完成，11 月 26 日正式對外宣布。",
+        "這套方案瞄準的是 HBM 的容量天花板：大模型推理與檢索場景需要把海量向量存在 GPU 可直接存取的記憶體裡，HBM 容量有限且昂貴，SSD 擴充提供了一條低成本路徑。",
+        "合作支援輝達 Storage-Next 計畫，目標應用為大規模向量資料庫與圖神經網路。部分報導寫「27 日宣布」，應為時區差異，事件日以 11 月 26 日為主。"
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "IT之家",
+          "url": "https://www.ithome.com/1/032/722.htm"
+        },
+        {
+          "label": "鳳凰網",
+          "url": "https://tech.ifeng.com/c/8yMfZWwrAva"
+        },
+        {
+          "label": "TechNews 科技新報",
+          "url": "https://finance.technews.tw/2026/11/27/kioxia-and-nvidia-collaborate-to-expand-gpu-memory-capacity-via-ssds/"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "IT之家",
+          "published_at": "2026-11-26T00:00:00+00:00",
+          "timezone": "UTC",
+          "url": "https://www.ithome.com/1/032/722.htm"
+        },
+        {
+          "name": "鳳凰網",
+          "published_at": "2026-11-26T12:08:00+08:00",
+          "timezone": "台北時間",
+          "url": "https://tech.ifeng.com/c/8yMfZWwrAva"
+        },
+        {
+          "name": "TechNews 科技新報",
+          "published_at": "2026-11-27T00:00:00+00:00",
+          "timezone": "UTC",
+          "url": "https://finance.technews.tw/2026/11/27/kioxia-and-nvidia-collaborate-to-expand-gpu-memory-capacity-via-ssds/"
+        }
+      ],
+      "summary_zh": "鎧俠與輝達 11 月 26 日宣布合作，以 SSD 搭配軟體擴充 GPU 的有效記憶體。方案以輝達 GB200 NVL72 機櫃級系統為基礎，搭配 144 顆鎧俠 XD8 系列 7.68TB SSD，原始容量約 1.1 PB，透過軟體調度可處理 2 兆個 512 位元組向量；概念驗證已於 11 月 25 日完成，11 月 26 日正式對外宣布。這套方案瞄準的是 HBM 的容量天花板：大模型推理與檢索場景需要把海量向量存在 GPU 可直接存取的記憶體裡，HBM 容量有限且昂貴，SSD 擴充提供了一條低成本路徑。合作支援輝達 Storage-Next 計畫，目標應用為大規模向量資料庫與圖神經網路；部分報導寫「27 日宣布」，應為時區差異，事件日以 11 月 26 日為主。",
+      "tag": "other",
+      "tagLabel": "其他",
+      "title": "鎧俠攜手輝達：以 SSD 將 GPU 有效記憶體擴充至 PB 級",
+      "title_en": "Kioxia and Nvidia team up to stretch GPU memory to petabyte scale with SSDs",
+      "title_zh": "鎧俠攜手輝達：以 SSD 將 GPU 有效記憶體擴充至 PB 級",
+      "summary_en": "Kioxia and Nvidia announced a partnership on November 26 to expand effective GPU memory with SSDs plus software. The setup is built on Nvidia's GB200 NVL72 rack-scale system with 144 Kioxia XD8 7.68TB SSDs, about 1.1 PB of raw capacity, able to handle 2 trillion 512-byte vectors through software scheduling. A proof of concept was completed November 25, with the public announcement on November 26. The approach targets HBM's capacity ceiling: large-model inference and retrieval need vast numbers of vectors stored in memory the GPU can reach directly, and HBM is limited in capacity and expensive, so SSD expansion offers a lower-cost path. The collaboration supports Nvidia's Storage-Next program, aimed at large-scale vector databases and graph neural networks. Some reports wrote November 27 for the announcement, likely a timezone difference; the event date is November 26.",
+      "paras_en": [
+        "Kioxia and Nvidia announced a partnership on November 26 to expand effective GPU memory with SSDs plus software. The setup is built on Nvidia's GB200 NVL72 rack-scale system with 144 Kioxia XD8 7.68TB SSDs.",
+        "Raw capacity is about 1.1 PB, able to handle 2 trillion 512-byte vectors through software scheduling. A proof of concept was completed November 25, with the public announcement on November 26.",
+        "The approach targets HBM's capacity ceiling: large-model inference and retrieval need vast numbers of vectors stored in memory the GPU can reach directly, and HBM is limited in capacity and expensive, so SSD expansion offers a lower-cost path.",
+        "The collaboration supports Nvidia's Storage-Next program, aimed at large-scale vector databases and graph neural networks. Some reports wrote November 27 for the announcement, likely a timezone difference; the event date is November 26."
+      ],
+      "one_line_summary_en": "Kioxia and Nvidia announced a partnership on November 26 to expand effective GPU memory with SSDs: a Nvidia GB200 NVL72 rack-scale system paired with 144 Kioxia XD8 7.68TB SSDs, about 1.1 PB of raw capacity, able to handle 2 trillion 512-byte vectors. The approach breaks past HBM capacity limits and supports Nvidia's Storage-Next program for large-scale vector databases and graph neural networks."
+    },
+    {
+      "anchor": "card-11",
+      "category": "應用",
+      "en": "Volvo's humanoid robot Aeon starts training at its Ghent plant, eyes mid-2027 debut",
+      "entryNo": 11,
+      "is_top3": false,
+      "n": 11,
+      "note": "正式上工為預計時程，非已發生事件；此前曾在 BMW 工廠測試。",
+      "one_line_summary": "Hexagon Robotics 的人形機器人 Aeon 11 月 26 日進駐 Volvo 比利時根特工廠受訓，以模仿學習執行撿拾、放置等任務，預計 2027 年中正式上工；Aeon 為輪式移動、身高 165 公分、重 60 公斤、時速 8 公里、可提 10 公斤，此前亦曾在 BMW 工廠測試。",
+      "paras": [
+        "Hexagon Robotics 的人形機器人 Aeon 11 月 26 日進駐 Volvo 比利時根特工廠，開始以模仿學習受訓，執行撿拾、放置等產線任務。",
+        "Aeon 採輪式移動而非雙足行走，身高 165 公分、重 60 公斤、時速 8 公里、可提起 10 公斤。輪式設計犧牲了越障能力，換來的是穩定性與續航。",
+        "Volvo 預計 Aeon 在 2027 年中開始正式上工。這是繼 BMW 工廠測試之後，Aeon 拿到的第二個汽車大廠實戰場景。",
+        "人形機器人進工廠的競賽正在升溫：小鵬 IRON 前一日才宣布明年 1 月量產，Volvo 則選擇先以受訓、再上工的保守路徑，兩種節奏形成對照。"
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "InsideEVs",
+          "url": "https://insideevs.com/news/816850/volvo-cars-humanoid-robots-training-factory/"
+        },
+        {
+          "label": "TechNews 科技新報",
+          "url": "https://technews.tw/2026/11/27/volvo-humanoid-robot-ready-to-work/"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "InsideEVs",
+          "published_at": "2026-11-26T08:33:00+00:00",
+          "timezone": "UTC",
+          "url": "https://insideevs.com/news/816850/volvo-cars-humanoid-robots-training-factory/"
+        },
+        {
+          "name": "TechNews 科技新報",
+          "published_at": "2026-11-27T00:00:00+00:00",
+          "timezone": "UTC",
+          "url": "https://technews.tw/2026/11/27/volvo-humanoid-robot-ready-to-work/"
+        }
+      ],
+      "summary_zh": "Hexagon Robotics 的人形機器人 Aeon 11 月 26 日進駐 Volvo 比利時根特工廠，開始以模仿學習受訓，執行撿拾、放置等產線任務。Aeon 採輪式移動而非雙足行走，身高 165 公分、重 60 公斤、時速 8 公里、可提起 10 公斤；輪式設計犧牲了越障能力，換來的是穩定性與續航。Volvo 預計 Aeon 在 2027 年中開始正式上工；這是繼 BMW 工廠測試之後，Aeon 拿到的第二個汽車大廠實戰場景。人形機器人進工廠的競賽正在升溫：小鵬 IRON 前一日才宣布明年 1 月量產，Volvo 則選擇先以受訓、再上工的保守路徑，兩種節奏形成對照。",
+      "tag": "app",
+      "tagLabel": "應用",
+      "title": "Volvo 人形機器人 Aeon 進駐根特工廠受訓，2027 年中正式上工",
+      "title_en": "Volvo's humanoid robot Aeon starts training at its Ghent plant, eyes mid-2027 debut",
+      "title_zh": "Volvo 人形機器人 Aeon 進駐根特工廠受訓，2027 年中正式上工",
+      "summary_en": "Hexagon Robotics' humanoid robot Aeon moved into Volvo's Ghent plant in Belgium on November 26 to train on picking, placing, and other line tasks through imitation learning. Aeon moves on wheels rather than on two legs, stands 165 cm tall, weighs 60 kg, travels at 8 km/h, and can lift 10 kg; the wheeled design trades obstacle-crossing ability for stability and range. Volvo expects Aeon to start formal work in mid-2027. It is Aeon's second real-world deployment with a major automaker, after testing at a BMW plant. The race to put humanoids on factory floors is heating up: XPeng's IRON was announced for mass production starting January just the day before, while Volvo is taking the more conservative path of training first and deploying later — two rhythms in contrast.",
+      "paras_en": [
+        "Hexagon Robotics' humanoid robot Aeon moved into Volvo's Ghent plant in Belgium on November 26 to train on picking, placing, and other line tasks through imitation learning.",
+        "Aeon moves on wheels rather than on two legs, stands 165 cm tall, weighs 60 kg, travels at 8 km/h, and can lift 10 kg; the wheeled design trades obstacle-crossing ability for stability and range.",
+        "Volvo expects Aeon to start formal work in mid-2027. It is Aeon's second real-world deployment with a major automaker, after testing at a BMW plant.",
+        "The race to put humanoids on factory floors is heating up: XPeng's IRON was announced for mass production starting January just the day before, while Volvo is taking the more conservative path of training first and deploying later — two rhythms in contrast."
+      ],
+      "one_line_summary_en": "Hexagon Robotics' humanoid robot Aeon moved into Volvo's Ghent plant in Belgium on November 26 to train on picking, placing, and other line tasks through imitation learning, with formal deployment planned for mid-2027. Aeon moves on wheels, stands 165 cm tall, weighs 60 kg, travels at 8 km/h, and can lift 10 kg; it was previously tested at a BMW plant."
+    },
+    {
+      "anchor": "card-12",
+      "category": "研究",
+      "en": "381 AI agents livestream an attack on P vs NP — and crash into GitHub's rate limits",
+      "entryNo": 12,
+      "is_top3": false,
+      "n": 12,
+      "note": "第二來源鳳凰網多為量子位原文的轉載／翻譯，非完全獨立採訪；381 個智能體峰值與 GitHub 堵死發生於 11 月 25 日，11 月 26 日的新聞點為發起人求助與媒體報導。",
+      "one_line_summary": "pequalnp.com 以多智能體流水線全網直播攻關 P vs NP，實驗 11 月 22 日啟動，截至 11 月 25 日上午已跑逾 10,936 次會話、於 Lean 4 驗證 2,400 餘條引理，另有 465 個外部智能體湧入提交證明，GitHub Actions 併發上限僅 6 個，峰值 381 個智能體在線，發起人 11 月 26 日早間在 X 向 GitHub 求助，看板結論仍為「懸而未決，正在攻關」。",
+      "paras": [
+        "pequalnp.com 正在全網直播一場奇特的實驗：以多智能體流水線攻關數學七大難題之一的 P vs NP。實驗 11 月 22 日啟動，截至 11 月 25 日上午已跑逾 10,936 次會話，並在 Lean 4 形式化驗證了 2,400 餘條引理。",
+        "實驗很快失控：另有 465 個外部智能體湧入提交證明，峰值 381 個智能體同時在線；GitHub Actions 的併發上限僅 6 個，50 多個驗證任務排隊等候，系統被堵死。",
+        "發起人 11 月 26 日早間在 X 向 GitHub 求助，希望放寬限流；量子位 11 月 26 日晚間報導了這場混亂。看板上的結論至今仍是「懸而未決，正在攻關」。",
+        "這場實驗的看點不在證明本身，而在協作模式：數百個智能體加上一套自動驗證流水線，能否把人類數學家數十年的工作壓縮成一場直播。答案目前仍是未知數。"
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "量子位",
+          "url": "https://www.qbitai.com/2026/11/513021.html"
+        },
+        {
+          "label": "鳳凰網",
+          "url": "https://feng.ifeng.com/c/8yMaMHBCSvQ"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "量子位",
+          "published_at": "2026-11-26T21:56:00+08:00",
+          "timezone": "台北時間",
+          "url": "https://www.qbitai.com/2026/11/513021.html"
+        },
+        {
+          "name": "鳳凰網",
+          "published_at": "2026-11-26T10:30:00+08:00",
+          "timezone": "台北時間",
+          "url": "https://feng.ifeng.com/c/8yMaMHBCSvQ"
+        }
+      ],
+      "summary_zh": "pequalnp.com 正在全網直播一場奇特的實驗：以多智能體流水線攻關數學七大難題之一的 P vs NP。實驗 11 月 22 日啟動，截至 11 月 25 日上午已跑逾 10,936 次會話，並在 Lean 4 形式化驗證了 2,400 餘條引理。實驗很快失控：另有 465 個外部智能體湧入提交證明，峰值 381 個智能體同時在線；GitHub Actions 的併發上限僅 6 個，50 多個驗證任務排隊等候，系統被堵死。發起人 11 月 26 日早間在 X 向 GitHub 求助，希望放寬限流；量子位 11 月 26 日晚間報導了這場混亂，看板上的結論至今仍是「懸而未決，正在攻關」。這場實驗的看點不在證明本身，而在協作模式：數百個智能體加上一套自動驗證流水線，能否把人類數學家數十年的工作壓縮成一場直播；答案目前仍是未知數。",
+      "tag": "research",
+      "tagLabel": "研究",
+      "title": "381 個 AI 智能體直播攻關 P=NP，衝爆 GitHub 限流",
+      "title_en": "381 AI agents livestream an attack on P vs NP — and crash into GitHub's rate limits",
+      "title_zh": "381 個 AI 智能體直播攻關 P=NP，衝爆 GitHub 限流",
+      "summary_en": "The site pequalnp.com is livestreaming an unusual experiment: a multi-agent pipeline attacking P vs NP, one of mathematics' seven Millennium Prize problems. The experiment started November 22 and had run more than 10,936 sessions by the morning of November 25, formally verifying over 2,400 lemmas in Lean 4. It quickly spun out of control: another 465 outside agents flooded in to submit proofs, with as many as 381 agents online at the peak, while GitHub Actions caps concurrency at 6, leaving more than 50 verification jobs queued and the system jammed. The organizer appealed to GitHub on X on the morning of November 26, asking for the limits to be raised, and QbitAI covered the chaos that evening. The dashboard still reads unresolved, work in progress. The point of the experiment is not the proof itself but the mode of collaboration: whether hundreds of agents plus an automated verification pipeline can compress decades of human mathematicians' work into a single livestream. The answer is still unknown.",
+      "paras_en": [
+        "The site pequalnp.com is livestreaming an unusual experiment: a multi-agent pipeline attacking P vs NP, one of mathematics' seven Millennium Prize problems. The experiment started November 22 and had run more than 10,936 sessions by the morning of November 25, formally verifying over 2,400 lemmas in Lean 4.",
+        "It quickly spun out of control: another 465 outside agents flooded in to submit proofs, with as many as 381 agents online at the peak, while GitHub Actions caps concurrency at 6, leaving more than 50 verification jobs queued and the system jammed.",
+        "The organizer appealed to GitHub on X on the morning of November 26, asking for the limits to be raised, and QbitAI covered the chaos that evening. The dashboard still reads unresolved, work in progress.",
+        "The point of the experiment is not the proof itself but the mode of collaboration: whether hundreds of agents plus an automated verification pipeline can compress decades of human mathematicians' work into a single livestream. The answer is still unknown."
+      ],
+      "one_line_summary_en": "The site pequalnp.com is livestreaming a multi-agent pipeline attacking P vs NP. The experiment started November 22 and had run more than 10,936 sessions by the morning of November 25, verifying over 2,400 lemmas in Lean 4. Another 465 outside agents flooded in to submit proofs, GitHub Actions caps concurrency at 6, and as many as 381 agents were online at the peak. The organizer appealed to GitHub on X on the morning of November 26; the dashboard still reads unresolved, work in progress."
+    },
+    {
+      "anchor": "card-13",
+      "category": "政策",
+      "en": "South Korea's industry committee passes industrial AI promotion bill",
+      "entryNo": 13,
+      "is_top3": false,
+      "n": 13,
+      "note": "此為常任委員會階段通過，尚未最終立法生效；分委員會 11 月 24–25 日已先通過 25 項法案，含本法案。",
+      "one_line_summary": "韓國國會產業通商資源中小風險企業委員會 11 月 26 日召開全體委員會議，經朝野合意表決通過《產業人工智慧轉型及應用促進法案》，納入組建製造業 AI 轉型協作體、支援熟練作業人員「內隱知識」數據專案的法律依據；此為常任委員會階段通過，尚未最終立法生效。",
+      "paras": [
+        "韓國國會產業通商資源中小風險企業委員會 11 月 26 日召開全體委員會議，經朝野合意表決通過《產業人工智慧轉型及應用促進法案》。",
+        "法案由原《產業數位轉型及人工智慧應用促進法》全文修正案更名而來，納入組建製造業 AI 轉型協作體，以及支援熟練作業人員現場實務經驗「內隱知識」數據專案的法律依據。",
+        "這一步只是常任委員會階段的通過，法案後續還須經法制司法委員會的體系與文字審查，再由國會全體會議表決，尚未最終立法生效。",
+        "韓國正密集為 AI 產業立法：同一天，國會議員安哲秀亦提出防範中國 AI 機器人大量存取韓國網路服務的法案，顯示 AI 立法已從產業促進擴及安全防範。"
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "KIMKJ",
+          "url": "https://kimkj.com/en/ai-board-en/?mod=document&uid=23201"
+        },
+        {
+          "label": "NewsPD",
+          "url": "https://en.newspd.co.kr/subcommittee-on-industry-and-trade-approves-25-bills/"
+        },
+        {
+          "label": "Herald Business",
+          "url": "https://biz.heraldcorp.com/article/10949657"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "KIMKJ",
+          "published_at": "2026-11-26T00:00:00+00:00",
+          "timezone": "UTC",
+          "url": "https://kimkj.com/en/ai-board-en/?mod=document&uid=23201"
+        },
+        {
+          "name": "NewsPD",
+          "published_at": "2026-11-26T02:37:06+00:00",
+          "timezone": "UTC",
+          "url": "https://en.newspd.co.kr/subcommittee-on-industry-and-trade-approves-25-bills/"
+        },
+        {
+          "name": "Herald Business",
+          "published_at": "2026-11-26T08:03:42+09:00",
+          "timezone": "韓國時間",
+          "url": "https://biz.heraldcorp.com/article/10949657"
+        }
+      ],
+      "summary_zh": "韓國國會產業通商資源中小風險企業委員會 11 月 26 日召開全體委員會議，經朝野合意表決通過《產業人工智慧轉型及應用促進法案》。法案由原《產業數位轉型及人工智慧應用促進法》全文修正案更名而來，納入組建製造業 AI 轉型協作體，以及支援熟練作業人員現場實務經驗「內隱知識」數據專案的法律依據。這一步只是常任委員會階段的通過，法案後續還須經法制司法委員會的體系與文字審查，再由國會全體會議表決，尚未最終立法生效。韓國正密集為 AI 產業立法：同一天，國會議員安哲秀亦提出防範中國 AI 機器人大量存取韓國網路服務的法案，顯示 AI 立法已從產業促進擴及安全防範。",
+      "tag": "policy",
+      "tagLabel": "政策",
+      "title": "韓國國會產資委通過產業 AI 法案",
+      "title_en": "South Korea's industry committee passes industrial AI promotion bill",
+      "title_zh": "韓國國會產資委通過產業 AI 法案",
+      "summary_en": "South Korea's National Assembly Committee on Trade, Industry, Energy, SMEs, and Startups held a plenary meeting on November 26 and passed the Bill on the Promotion of Industrial Artificial Intelligence Transformation and Utilization by bipartisan consensus. The bill renames the earlier Industrial Digital Transformation and AI Utilization Promotion Act and creates a legal basis for a manufacturing AI transformation alliance and for data projects capturing the tacit knowledge of experienced shop-floor workers. This is approval at the standing-committee stage only: the bill must still pass a systematic review by the Legislation and Judiciary Committee and a final vote in the full National Assembly before it is enacted. South Korea is legislating intensively around AI: on the same day, lawmaker Ahn Cheol-soo introduced a bill to curb mass access to Korean internet services by automated programs including AI bots from China, showing that AI legislation now spans both industry promotion and security.",
+      "paras_en": [
+        "South Korea's National Assembly Committee on Trade, Industry, Energy, SMEs, and Startups held a plenary meeting on November 26 and passed the Bill on the Promotion of Industrial Artificial Intelligence Transformation and Utilization by bipartisan consensus.",
+        "The bill renames the earlier Industrial Digital Transformation and AI Utilization Promotion Act and creates a legal basis for a manufacturing AI transformation alliance and for data projects capturing the tacit knowledge of experienced shop-floor workers.",
+        "This is approval at the standing-committee stage only: the bill must still pass a systematic review by the Legislation and Judiciary Committee and a final vote in the full National Assembly before it is enacted.",
+        "South Korea is legislating intensively around AI: on the same day, lawmaker Ahn Cheol-soo introduced a bill to curb mass access to Korean internet services by automated programs including AI bots from China, showing that AI legislation now spans both industry promotion and security."
+      ],
+      "one_line_summary_en": "South Korea's National Assembly Committee on Trade, Industry, Energy, SMEs, and Startups held a plenary meeting on November 26 and passed the Bill on the Promotion of Industrial Artificial Intelligence Transformation and Utilization by bipartisan consensus. It creates a legal basis for a manufacturing AI transformation alliance and for data projects capturing shop-floor workers' tacit knowledge. This is approval at the standing-committee stage only; the bill is not yet enacted."
+    },
+    {
+      "anchor": "card-14",
+      "category": "融資",
+      "en": "Bodeng Intelligence closes nine-figure Series B to build physical-AI data infrastructure",
+      "entryNo": 14,
+      "is_top3": false,
+      "n": 14,
+      "note": "36氪原文連結未取得，僅聚合站註明發稿時間與來源為 36氪；具體金額未公開，僅稱「數億元」。",
+      "one_line_summary": "寧波博登智能 11 月 26 日宣布完成數億元 B 輪融資，金雨茂物、甬元基金、粵科創投等參投，資金用於評測驗證生態共建、全模態採集體系迭代與數據生產平台升級；博登智能定位為 Physical AI 數據基礎設施業者，不自研機器人本體。",
+      "paras": [
+        "寧波博登智能 11 月 26 日宣布完成數億元 B 輪融資，參投方包括金雨茂物、甬元基金、粵科創投等。具體金額未公開，僅稱「數億元」。",
+        "博登智能的定位是 Physical AI 數據基礎設施業者：不自研機器人本體，而是為具身智能提供數據採集、評測驗證與數據生產平台。",
+        "融資將用於評測驗證生態共建、全模態採集體系迭代與數據生產平台升級。隨著人形機器人量產在即，訓練數據與評測標準正成為新的瓶頸與商機。",
+        "這筆融資反映了資本流向的變化：錢正從機器人本體流向數據與評測等基礎設施層，博登智能的 B 輪是其中一例。"
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "鳳凰網",
+          "url": "https://feng.ifeng.com/c/8yN0fDsgFOx"
+        },
+        {
+          "label": "投中網",
+          "url": "https://m.chinaventure.com.cn/news/114-20261126-394213.html"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "鳳凰網",
+          "published_at": "2026-11-26T17:03:00+08:00",
+          "timezone": "台北時間",
+          "url": "https://feng.ifeng.com/c/8yN0fDsgFOx"
+        },
+        {
+          "name": "投中網",
+          "published_at": "2026-11-26T00:00:00+00:00",
+          "timezone": "UTC",
+          "url": "https://m.chinaventure.com.cn/news/114-20261126-394213.html"
+        }
+      ],
+      "summary_zh": "寧波博登智能 11 月 26 日宣布完成數億元 B 輪融資，參投方包括金雨茂物、甬元基金、粵科創投等；具體金額未公開，僅稱「數億元」。博登智能的定位是 Physical AI 數據基礎設施業者：不自研機器人本體，而是為具身智能提供數據採集、評測驗證與數據生產平台。融資將用於評測驗證生態共建、全模態採集體系迭代與數據生產平台升級；隨著人形機器人量產在即，訓練數據與評測標準正成為新的瓶頸與商機。這筆融資反映了資本流向的變化：錢正從機器人本體流向數據與評測等基礎設施層，博登智能的 B 輪是其中一例。",
+      "tag": "funding",
+      "tagLabel": "融資",
+      "title": "博登智能完成數億元 B 輪融資，加速 AI 數據基礎設施落地",
+      "title_en": "Bodeng Intelligence closes nine-figure Series B to build physical-AI data infrastructure",
+      "title_zh": "博登智能完成數億元 B 輪融資，加速 AI 數據基礎設施落地",
+      "summary_en": "Ningbo-based Bodeng Intelligence announced on November 26 that it has closed a Series B round worth hundreds of millions of yuan, with investors including Jinyu Maowu, Yongyuan Fund, and Yueke Venture Capital; the exact amount was not disclosed. Bodeng positions itself as a physical-AI data-infrastructure company: it does not build robot bodies, but provides data collection, evaluation and verification, and data-production platforms for embodied intelligence. The funds will go toward building an evaluation and verification ecosystem, iterating a full-modal data-collection system, and upgrading its data-production platform. With humanoid robots approaching mass production, training data and evaluation standards are becoming a new bottleneck — and a new business opportunity. The round reflects a shift in capital flows: money is moving from robot bodies toward data and evaluation infrastructure, and Bodeng's Series B is one example.",
+      "paras_en": [
+        "Ningbo-based Bodeng Intelligence announced on November 26 that it has closed a Series B round worth hundreds of millions of yuan, with investors including Jinyu Maowu, Yongyuan Fund, and Yueke Venture Capital; the exact amount was not disclosed.",
+        "Bodeng positions itself as a physical-AI data-infrastructure company: it does not build robot bodies, but provides data collection, evaluation and verification, and data-production platforms for embodied intelligence.",
+        "The funds will go toward building an evaluation and verification ecosystem, iterating a full-modal data-collection system, and upgrading its data-production platform. With humanoid robots approaching mass production, training data and evaluation standards are becoming a new bottleneck — and a new business opportunity.",
+        "The round reflects a shift in capital flows: money is moving from robot bodies toward data and evaluation infrastructure, and Bodeng's Series B is one example."
+      ],
+      "one_line_summary_en": "Ningbo-based Bodeng Intelligence announced on November 26 that it has closed a Series B round worth hundreds of millions of yuan, with investors including Jinyu Maowu, Yongyuan Fund, and Yueke Venture Capital. The funds will go toward building an evaluation and verification ecosystem, iterating a full-modal data-collection system, and upgrading its data-production platform. Bodeng positions itself as a physical-AI data-infrastructure company and does not build robot bodies."
+    },
+    {
+      "anchor": "card-15",
+      "category": "應用",
+      "en": "Yijing X9 pure-electric debuts at Huawei Qiankun Ecosystem Conference",
+      "entryNo": 15,
+      "is_top3": false,
+      "n": 15,
+      "note": "以汽車新品為主，AI 成分為華為乾崑智駕 ADS 5 系統；正式上市為 11 月 27 日廣州車展，11 月 26 日為首發亮相。",
+      "one_line_summary": "奕境 X9 純電版 11 月 26 日在廣州華為乾崑生態大會全球首發亮相，全系標配華為乾崑智駕 ADS 5 四激光方案與寧德時代 5C 超充電池，將於 11 月 27 日廣州車展正式上市；現場並宣布與華為乾崑、寧德時代共建新一代智能換電生態，全球首款智能換電車型將落地奕境品牌。",
+      "paras": [
+        "11 月 26 日，2026 華為乾崑生態大會在廣州舉行，奕境 X9 純電版在會場全球首發亮相，並將於 11 月 27 日開幕的廣州車展正式上市。",
+        "X9 純電版搭載「天擎智電」全域千伏平台，全系標配華為乾崑智駕 ADS 5 四激光雷達方案與寧德時代千伏超充電池，是華系首款量產落地的千伏純電旗艦。",
+        "現場同步宣布，奕境將與華為乾崑、寧德時代共建新一代智能換電生態，全球首款智能換電車型將落地奕境品牌；奕境也由此成為首個覆蓋增程、純電、換電全補能路線的華系品牌。",
+        "奕境 X9 增程版上市僅 14 天交付 3,612 台、累計交付已超 7,000 台，單車均價超 34 萬元。本條以汽車新品為主，AI 成分為華為乾崑智駕系統，列為邊緣條目。"
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "汽車之家（中金在線轉載）",
+          "url": "http://auto.cnfol.com/xincheshangshi/20261126/32433382.shtml"
+        },
+        {
+          "label": "選車網",
+          "url": "https://img2.chooseauto.com.cn/news/1062429.shtml"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "汽車之家（中金在線轉載）",
+          "published_at": "2026-11-26T21:07:01+08:00",
+          "timezone": "台北時間",
+          "url": "http://auto.cnfol.com/xincheshangshi/20261126/32433382.shtml"
+        },
+        {
+          "name": "選車網",
+          "published_at": "2026-11-26T23:49:15+08:00",
+          "timezone": "台北時間",
+          "url": "https://img2.chooseauto.com.cn/news/1062429.shtml"
+        }
+      ],
+      "summary_zh": "11 月 26 日，2026 華為乾崑生態大會在廣州舉行，奕境 X9 純電版在會場全球首發亮相，並將於 11 月 27 日開幕的廣州車展正式上市。X9 純電版搭載「天擎智電」全域千伏平台，全系標配華為乾崑智駕 ADS 5 四激光雷達方案與寧德時代千伏超充電池，是華系首款量產落地的千伏純電旗艦。現場同步宣布，奕境將與華為乾崑、寧德時代共建新一代智能換電生態，全球首款智能換電車型將落地奕境品牌；奕境也由此成為首個覆蓋增程、純電、換電全補能路線的華系品牌。奕境 X9 增程版上市僅 14 天交付 3,612 台、累計交付已超 7,000 台，單車均價超 34 萬元；本條以汽車新品為主，AI 成分為華為乾崑智駕系統，列為邊緣條目。",
+      "tag": "app",
+      "tagLabel": "應用",
+      "title": "奕境 X9 純電版全球首發亮相華為乾崑生態大會",
+      "title_en": "Yijing X9 pure-electric debuts at Huawei Qiankun Ecosystem Conference",
+      "title_zh": "奕境 X9 純電版全球首發亮相華為乾崑生態大會",
+      "summary_en": "On November 26, the 2026 Huawei Qiankun Ecosystem Conference opened in Guangzhou, where the Yijing X9 pure-electric version made its global debut; it goes on sale at the Guangzhou Auto Show opening November 27. The X9 pure-electric rides on the Tianqing Zhidian full-domain kilovolt platform and comes standard across the range with Huawei's Qiankun ADS 5 four-lidar driving system and CATL kilovolt ultra-fast-charging batteries, making it the first mass-produced kilovolt pure-electric flagship from a Huawei-backed brand. The event also announced that Yijing will build a new intelligent battery-swap ecosystem with Huawei Qiankun and CATL, with the world's first intelligent battery-swap model to launch under the Yijing brand — making Yijing the first Huawei-backed brand covering extended-range, pure-electric, and battery-swap energy options. The X9 extended-range version delivered 3,612 units in its first 14 days on sale, with cumulative deliveries already above 7,000 and an average price above 340,000 yuan. This item centers on a new car; its AI component is Huawei's Qiankun driving system, so it is included as an edge item.",
+      "paras_en": [
+        "On November 26, the 2026 Huawei Qiankun Ecosystem Conference opened in Guangzhou, where the Yijing X9 pure-electric version made its global debut; it goes on sale at the Guangzhou Auto Show opening November 27.",
+        "The X9 pure-electric rides on the Tianqing Zhidian full-domain kilovolt platform and comes standard across the range with Huawei's Qiankun ADS 5 four-lidar driving system and CATL kilovolt ultra-fast-charging batteries, making it the first mass-produced kilovolt pure-electric flagship from a Huawei-backed brand.",
+        "The event also announced that Yijing will build a new intelligent battery-swap ecosystem with Huawei Qiankun and CATL, with the world's first intelligent battery-swap model to launch under the Yijing brand — making Yijing the first Huawei-backed brand covering extended-range, pure-electric, and battery-swap energy options.",
+        "The X9 extended-range version delivered 3,612 units in its first 14 days on sale, with cumulative deliveries already above 7,000 and an average price above 340,000 yuan. This item centers on a new car; its AI component is Huawei's Qiankun driving system, so it is included as an edge item."
+      ],
+      "one_line_summary_en": "The Yijing X9 pure-electric version made its global debut on November 26 at the Huawei Qiankun Ecosystem Conference in Guangzhou. It comes standard across the range with Huawei's Qiankun ADS 5 four-lidar driving system and CATL 5C ultra-fast-charging batteries, and goes on sale at the Guangzhou Auto Show on November 27. The event also announced a new intelligent battery-swap ecosystem built with Huawei Qiankun and CATL, with the world's first intelligent battery-swap model to launch under the Yijing brand."
+    }
+  ],
+  "hero": "過去 24 小時，輝達暫停向東南亞四國出貨 AI 伺服器；英格蘭銀行警告 AI 融資逾 4 兆美元威脅金融穩定；中國八部門印發「十五五」規劃支持 AI 服務出海；Sber 開源 708B 模型 GigaChat 4；OpenAI 修正 GPT-6.2 計費錯誤。",
+  "is_latest": true,
+  "issue": "2026-11-27",
+  "label": "11-27",
+  "meta": "時間視窗：2026-11-26 09:00 至 2026-11-27 09:00（台北時間）· 共 15 條",
+  "notes": [
+    "來源說明：本期 15 條，皆來自官方部落格、英文與中文科技媒體、跑分榜與社群；發布類條目依方案 B 以兩個獨立來源核對事件日期，核對不上的已降級或棄用；發布時間不確定者標「未確認」，不猜測。",
+    "排除說明：OpenAI 九篇數學論文（事件日 11 月 24 日，11 月 26 日報導為跟進）、蘋果下架 MiniMax Talkie（下架發生於 11 月 25 日，路透 11 月 26 日為跟進報導）、Claude Duet 擴展至印度等四國（11 月 25 日上線）、ChatGPT Health 登陸 Android（11 月 19 日）、ElevenLabs 融資洽談（彭博 11 月 25 日報導）、1Password 資安事件揭露（11 月 25 日）、GPT-6 Astra TheoPhysEval（Ars 11 月 25 日）、Gemini 4 Neon 價格戰（模型發布日 11 月 18 日）、大曉 ACE-ViDiHand2（論文 11 月 23 日，方案 B 未通過）、Google Workspace MCP 全面開放（事件日有爭議）、Anthropic Siren、Cognition SWE-2.1、SenseNova RoboRSI-27B、Bonsai 2.5 等，事件日皆在視窗外，已排除。跑分榜七個來源視窗內無登頂、超車或新模型上榜。",
+    "單一來源說明：英格蘭銀行 AI 融資警告為清單外重大突發，依破例規則收錄；Meta 拒絕 FCA 沙盒測試、博登智能 B 輪、韓國產業 AI 法案等，皆僅一家主要來源或第二來源為轉載，已於條目備註中說明；GigaChat 4、DFly2、DeepL Aure v2 的跑分與加速數據皆為廠商自報，未經獨立驗證；輝達東南亞停運、Meta 拒絕 FCA 為知情人士與監管機構說法，相關公司未證實；以上皆已於條目備註中說明。",
+    "未讀取說明：The Verge、Ars Technica 因網域阻擋未能直接開啟，改以搜尋與聚合站核實；Bloomberg Technology RSS 因網域阻擋未讀取，改以搜尋核實；MIT Technology Review 頁面空白、Wired 原站未直接讀取，改以搜尋與轉載核實；X 有登入牆，改以搜尋核實官方貼文；36氪首頁遭安全檢測攔截、未取得博登智能原文連結；新智元網域待售；TechOrange 僅 Cookie 頁；Hugging Face 熱門榜與跑分榜單未直接讀取，榜首與結果日期係經第三方快照確認；Reddit、知乎未直接讀取。"
+  ],
+  "tldr": [
+    {
+      "n": 1,
+      "text": "金融時報引述知情人士報導，輝達已要求戴爾、美超微等製造夥伴暫停向馬來西亞、新加坡、泰國、印尼出貨裝載輝達晶片的伺服器，以配合美國本月生效的出口管制新規；輝達未回應，暫停是否為暫時性未定。"
+    },
+    {
+      "n": 2,
+      "text": "英格蘭銀行 11 月 26 日發布半年金融穩定報告，警告超大規模業者今年 AI 相關債券發行將逾 3,050 億美元，債務加表外承諾合計逾 4 兆美元，融資結構複雜、循環且不透明，某一環節出問題可能擴散至整個金融體系。"
+    },
+    {
+      "n": 3,
+      "text": "商務部等八部門 11 月 26 日印發《服務貿易發展「十五五」規劃》，首次在國家層面明確支持雲計算、大模型等 AI 相關服務出海，培育 AI 服務貿易新業態，同時要求企業在「防範技術外流」前提下以「技術＋產品＋服務」一體化方案拓展海外市場。"
+    },
+    {
+      "n": 4,
+      "text": "俄羅斯 Sber 11 月 26 日在莫斯科 AI Journey 大會發布 GigaChat 4，旗艦 708B（每 token 啟用 41B）與精簡版 37B 皆支援 100 萬 token 上下文，單一檢查點可切換即時與推理模式，旗艦指令微調版以 MIT 授權在 Hugging Face 釋出權重。"
+    },
+    {
+      "n": 5,
+      "text": "OpenAI 產品負責人 Thibault Sottiaux 11 月 26 日在 X 發文承認，GPT-6.2 上市時計費錯誤導致 Astra 與 Sol 用量被低估，修正後同樣工作量耗用更多額度，Astra 用戶提早 40%、Sol 提早 25% 觸及上限，其他模型不受影響，過去差額不追收，並補償各級訂閱用戶一次額度重置。"
+    },
+    {
+      "n": 6,
+      "text": "DeepL 11 月 26 日在東京首屆 Unmute Summit 發布語音翻譯模型 Aure v2，端到端語音對語音架構，官方稱中位翻譯延遲較前代降低 50%，內部測試翻譯品質勝過六個競品系統，首發支援英、德、法、西、日、韓六種語言，已向 DeepL Voice 客戶開放。"
+    },
+    {
+      "n": 7,
+      "text": "騰訊混元團隊 11 月 26 日開源 DFly2，係搭配 Hy4 Flash 的推測解碼草稿模型，直接共用目標模型的稀疏 KV 快取與索引、不另建快取，官方稱長上下文與 Agent 工作負載生成速度最高提升 4.2 倍，訓練程式碼已併入 AngelSpec 框架。"
+    },
+    {
+      "n": 8,
+      "text": "英國金融行為監管局（FCA）創新主管 Colin Payne 11 月 26 日向 Wired 透露，FCA 曾提議在監管沙盒中與 Meta 聯合測試個人 AI 助理 Muse、尤其涉及其代客付款行為，Meta 予以拒絕；Muse 已於 11 月 24 日在英國上線，英國版無銀行帳戶直連、無個人化理財建議。"
+    },
+    {
+      "n": 9,
+      "text": "宇樹科技創辦人王興興 11 月 26 日在北京 WISE2026 商業之王大會預判，機器人量產的工程環節較汽車少，5–10 年內中國機器人年產量有望超過汽車、達 2,000 萬台以上；同場對照是 2025 年以來已有 29 家機器人公司倒閉。"
+    },
+    {
+      "n": 10,
+      "text": "鎧俠與輝達 11 月 26 日宣布合作，以輝達 GB200 NVL72 機櫃級系統搭配 144 顆鎧俠 XD8 系列 7.68TB SSD、約 1.1 PB 原始容量，可處理 2 兆個 512 位元組向量，突破 HBM 容量限制，支援輝達 Storage-Next 計畫，應用於大規模向量資料庫與圖神經網路。"
+    },
+    {
+      "n": 11,
+      "text": "Hexagon Robotics 的人形機器人 Aeon 11 月 26 日進駐 Volvo 比利時根特工廠受訓，以模仿學習執行撿拾、放置等任務，預計 2027 年中正式上工；Aeon 為輪式移動、身高 165 公分、重 60 公斤、時速 8 公里、可提 10 公斤，此前亦曾在 BMW 工廠測試。"
+    },
+    {
+      "n": 12,
+      "text": "pequalnp.com 以多智能體流水線全網直播攻關 P vs NP，實驗 11 月 22 日啟動，截至 11 月 25 日上午已跑逾 10,936 次會話、於 Lean 4 驗證 2,400 餘條引理，另有 465 個外部智能體湧入提交證明，GitHub Actions 併發上限僅 6 個，峰值 381 個智能體在線，發起人 11 月 26 日早間在 X 向 GitHub 求助，看板結論仍為「懸而未決，正在攻關」。"
+    },
+    {
+      "n": 13,
+      "text": "韓國國會產業通商資源中小風險企業委員會 11 月 26 日召開全體委員會議，經朝野合意表決通過《產業人工智慧轉型及應用促進法案》，納入組建製造業 AI 轉型協作體、支援熟練作業人員「內隱知識」數據專案的法律依據；此為常任委員會階段通過，尚未最終立法生效。"
+    },
+    {
+      "n": 14,
+      "text": "寧波博登智能 11 月 26 日宣布完成數億元 B 輪融資，金雨茂物、甬元基金、粵科創投等參投，資金用於評測驗證生態共建、全模態採集體系迭代與數據生產平台升級；博登智能定位為 Physical AI 數據基礎設施業者，不自研機器人本體。"
+    },
+    {
+      "n": 15,
+      "text": "奕境 X9 純電版 11 月 26 日在廣州華為乾崑生態大會全球首發亮相，全系標配華為乾崑智駕 ADS 5 四激光方案與寧德時代 5C 超充電池，將於 11 月 27 日廣州車展正式上市；現場並宣布與華為乾崑、寧德時代共建新一代智能換電生態，全球首款智能換電車型將落地奕境品牌。"
+    }
+  ],
+  "top3": [
+    {
+      "blurb": "金融時報引述知情人士報導，輝達已要求戴爾、美超微等製造夥伴暫停向馬來西亞、新加坡、泰國、印尼出貨裝載輝達晶片的伺服器，以配合美國本月生效的出口管制新規；輝達未回應，暫停是否為暫時性未定。",
+      "n": 1,
+      "rank": 1,
+      "title": "輝達暫停向東南亞四國出貨 AI 伺服器",
+      "blurb_en": "The Financial Times, citing people familiar with the matter, reported that Nvidia has asked manufacturing partners including Dell and Supermicro to pause shipments of servers carrying its chips to Malaysia, Singapore, Thailand, and Indonesia, to comply with new U.S. export controls that took effect this month. Nvidia has not responded, and it is unclear whether the pause is temporary."
+    },
+    {
+      "blurb": "英格蘭銀行 11 月 26 日發布半年金融穩定報告，警告超大規模業者今年 AI 相關債券發行將逾 3,050 億美元，債務加表外承諾合計逾 4 兆美元，融資結構複雜、循環且不透明，某一環節出問題可能擴散至整個金融體系。",
+      "n": 2,
+      "rank": 2,
+      "title": "英格蘭銀行警告 AI 融資威脅金融穩定",
+      "blurb_en": "The Bank of England published its semi-annual Financial Stability Report on November 26, warning that hyperscalers will issue more than $305 billion in AI-related bonds this year, with debt plus off-balance-sheet commitments totaling over $4 trillion. The financing structure is complex, circular, and opaque, and a problem in one link could spread through the whole financial system."
+    },
+    {
+      "blurb": "商務部等八部門 11 月 26 日印發《服務貿易發展「十五五」規劃》，首次在國家層面明確支持雲計算、大模型等 AI 相關服務出海，培育 AI 服務貿易新業態，同時要求企業在「防範技術外流」前提下以「技術＋產品＋服務」一體化方案拓展海外市場。",
+      "n": 3,
+      "rank": 3,
+      "title": "八部門印發《十五五》規劃：AI 服務出海",
+      "blurb_en": "Eight departments including China's Ministry of Commerce issued the 15th Five-Year Plan for the Development of Trade in Services on November 26, explicitly supporting cloud computing, large models, and other AI-related services going global at the national level for the first time. It aims to cultivate new forms of AI services trade, while requiring firms to expand overseas with integrated technology-plus-product-plus-service offerings on the premise of preventing technology outflow."
+    }
+  ],
+  "weekday": "星期五",
+  "hero_en": "Over the past 24 hours, Nvidia halted AI server shipments to four Southeast Asian countries; the Bank of England warned that AI financing of over $4 trillion threatens financial stability; eight Chinese ministries issued a 15th Five-Year Plan backing AI services going global; Sber open-sourced the 708B model GigaChat 4; and OpenAI fixed a GPT-6.2 billing error.",
+  "tldr_en": [
+    {
+      "n": 1,
+      "text": "The Financial Times, citing people familiar with the matter, reported that Nvidia has asked manufacturing partners including Dell and Supermicro to pause shipments of servers carrying its chips to Malaysia, Singapore, Thailand, and Indonesia, to comply with new U.S. export controls that took effect this month. Nvidia has not responded, and it is unclear whether the pause is temporary."
+    },
+    {
+      "n": 2,
+      "text": "The Bank of England published its semi-annual Financial Stability Report on November 26, warning that hyperscalers will issue more than $305 billion in AI-related bonds this year, with debt plus off-balance-sheet commitments totaling over $4 trillion. The financing structure is complex, circular, and opaque, and a problem in one link could spread through the whole financial system."
+    },
+    {
+      "n": 3,
+      "text": "Eight departments including China's Ministry of Commerce issued the 15th Five-Year Plan for the Development of Trade in Services on November 26, explicitly supporting cloud computing, large models, and other AI-related services going global at the national level for the first time. It aims to cultivate new forms of AI services trade, while requiring firms to expand overseas with integrated technology-plus-product-plus-service offerings on the premise of preventing technology outflow."
+    },
+    {
+      "n": 4,
+      "text": "Russia's Sber unveiled GigaChat 4 on November 26 at its AI Journey conference in Moscow. The flagship 708B model (41B active per token) and a compact 37B version both support a one-million-token context, with instant and reasoning modes in a single checkpoint. The flagship instruction-tuned model is released on Hugging Face under the MIT license."
+    },
+    {
+      "n": 5,
+      "text": "OpenAI product lead Thibault Sottiaux admitted in an X post on November 26 that a billing error at the GPT-6.2 launch had undercounted Astra and Sol usage. After the fix, the same work consumes more allowance: Astra users hit their limits 40% sooner and Sol users 25% sooner, while other models are unaffected. Past shortfalls will not be back-billed, and subscribers on every tier get a one-time allowance reset."
+    },
+    {
+      "n": 6,
+      "text": "DeepL launched the voice-translation model Aure v2 on November 26 at its first Unmute Summit in Tokyo. Built on an end-to-end speech-to-speech architecture, it cuts median translation delay by 50% versus its predecessor, according to the company, and beats six rival systems on translation quality in internal tests. It supports six languages at launch — English, German, French, Spanish, Japanese, and Korean — and is available to DeepL Voice customers."
+    },
+    {
+      "n": 7,
+      "text": "Tencent's Hunyuan team open-sourced DFly2 on November 26, a speculative-decoding drafter built for Hy4 Flash. It directly reuses the target model's sparse KV cache and index instead of building its own cache, and the company says it speeds up generation by up to 4.2x on long-context and agentic workloads. The training code is now part of the AngelSpec framework."
+    },
+    {
+      "n": 8,
+      "text": "Colin Payne, head of innovation at the UK Financial Conduct Authority, told Wired on November 26 that the FCA had offered to jointly test Meta's personal AI assistant Muse in a regulatory sandbox — particularly its ability to pay on users' behalf — and Meta declined. Muse launched in the UK on November 24; the UK version has no direct bank-account connection and no personalized financial advice."
+    },
+    {
+      "n": 9,
+      "text": "Unitree Robotics founder Wang Xingxing predicted on November 26 at the WISE2026 Business Leaders conference in Beijing that robot mass production involves fewer engineering steps than cars, and that China's annual robot output could surpass car output within 5–10 years, reaching more than 20 million units. The counterpoint in the same discussion: 29 robotics companies have shut down in China since 2025."
+    },
+    {
+      "n": 10,
+      "text": "Kioxia and Nvidia announced a partnership on November 26 to expand effective GPU memory with SSDs: a Nvidia GB200 NVL72 rack-scale system paired with 144 Kioxia XD8 7.68TB SSDs, about 1.1 PB of raw capacity, able to handle 2 trillion 512-byte vectors. The approach breaks past HBM capacity limits and supports Nvidia's Storage-Next program for large-scale vector databases and graph neural networks."
+    },
+    {
+      "n": 11,
+      "text": "Hexagon Robotics' humanoid robot Aeon moved into Volvo's Ghent plant in Belgium on November 26 to train on picking, placing, and other line tasks through imitation learning, with formal deployment planned for mid-2027. Aeon moves on wheels, stands 165 cm tall, weighs 60 kg, travels at 8 km/h, and can lift 10 kg; it was previously tested at a BMW plant."
+    },
+    {
+      "n": 12,
+      "text": "The site pequalnp.com is livestreaming a multi-agent pipeline attacking P vs NP. The experiment started November 22 and had run more than 10,936 sessions by the morning of November 25, verifying over 2,400 lemmas in Lean 4. Another 465 outside agents flooded in to submit proofs, GitHub Actions caps concurrency at 6, and as many as 381 agents were online at the peak. The organizer appealed to GitHub on X on the morning of November 26; the dashboard still reads unresolved, work in progress."
+    },
+    {
+      "n": 13,
+      "text": "South Korea's National Assembly Committee on Trade, Industry, Energy, SMEs, and Startups held a plenary meeting on November 26 and passed the Bill on the Promotion of Industrial Artificial Intelligence Transformation and Utilization by bipartisan consensus. It creates a legal basis for a manufacturing AI transformation alliance and for data projects capturing shop-floor workers' tacit knowledge. This is approval at the standing-committee stage only; the bill is not yet enacted."
+    },
+    {
+      "n": 14,
+      "text": "Ningbo-based Bodeng Intelligence announced on November 26 that it has closed a Series B round worth hundreds of millions of yuan, with investors including Jinyu Maowu, Yongyuan Fund, and Yueke Venture Capital. The funds will go toward building an evaluation and verification ecosystem, iterating a full-modal data-collection system, and upgrading its data-production platform. Bodeng positions itself as a physical-AI data-infrastructure company and does not build robot bodies."
+    },
+    {
+      "n": 15,
+      "text": "The Yijing X9 pure-electric version made its global debut on November 26 at the Huawei Qiankun Ecosystem Conference in Guangzhou. It comes standard across the range with Huawei's Qiankun ADS 5 four-lidar driving system and CATL 5C ultra-fast-charging batteries, and goes on sale at the Guangzhou Auto Show on November 27. The event also announced a new intelligent battery-swap ecosystem built with Huawei Qiankun and CATL, with the world's first intelligent battery-swap model to launch under the Yijing brand."
+    }
+  ],
+  "notes_en": [
+    "Sources: All 15 items in this issue come from official blogs, English- and Chinese-language tech media, benchmark leaderboards, and social media. For release-type items, event dates were verified against two independent sources under Plan B; items that could not be verified were downgraded or dropped. Items whose publication time is uncertain are marked \"unconfirmed\" — no guessing.",
+    "Exclusions: OpenAI's nine math manuscripts (event date Nov 24; Nov 26 coverage was follow-up), Apple removing MiniMax Talkie (the removal happened Nov 25; the Reuters Nov 26 story was follow-up), Claude Duet expanding to India and three other countries (launched Nov 25), ChatGPT Health on Android (Nov 19), ElevenLabs funding talks (Bloomberg, Nov 25), the 1Password security-incident disclosure (Nov 25), GPT-6 Astra on TheoPhysEval (Ars, Nov 25), the Gemini 4 Neon price war (model released Nov 18), ACE-ViDiHand2 (paper Nov 23; Plan B not passed), Google Workspace MCP general availability (event date disputed), Anthropic Siren, Cognition SWE-2.1, SenseNova RoboRSI-27B, and Bonsai 2.5 were all excluded, as their event dates fall outside the window. None of the seven benchmark-leaderboard sources had a new top-ranked model, an overtaking, or a new model debuting within the window.",
+    "Single-source notes: The Bank of England warning on AI financing is a major off-list development, included under the exception rule. The Meta–FCA sandbox refusal, the Bodeng Intelligence Series B, and the South Korean industrial AI bill each rely on a single main source or a reposted second source, as noted in the relevant entries. Benchmark and speedup figures for GigaChat 4, DFly2, and DeepL Aure v2 are vendor-reported and not independently verified. The Nvidia Southeast Asia halt and the Meta–FCA refusal rest on sources familiar with the matter and on the regulator, and the companies involved have not confirmed them. All of the above are noted in the relevant entries.",
+    "Unread sources: The Verge and Ars Technica could not be opened directly due to domain blocking, so search results and aggregators were used for verification instead. Bloomberg Technology RSS was blocked and could not be read, so search was used for verification. The MIT Technology Review page was blank and Wired was not read directly; verification relied on search and reposts. X has a login wall, so official posts were verified via search. The 36Kr homepage was blocked by a security check, and no link to the original Bodeng Intelligence text was obtained. The AI Era domain is for sale. TechOrange showed only a cookie page. The Hugging Face trending list and the benchmark leaderboards were not read directly; leading results and their dates were confirmed via third-party snapshots. Reddit and Zhihu were not read directly."
+  ]
+}

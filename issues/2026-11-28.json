@@ -1,0 +1,1068 @@
+{
+  "_說明": "AI 每日早報 2026-11-28 第十九期真實資料。時間視窗：2026-11-27 09:00 至 2026-11-28 09:00（台北時間）。本期 15 條；發布類條目依方案 B 以兩個獨立來源核對事件日期。",
+  "dateline": "2026 年 11 月 28 日 · 星期六",
+  "dayLine": "SATURDAY · 台北時間",
+  "entries": [
+    {
+      "anchor": "card-1",
+      "category": "政策",
+      "en": "OpenAI countersues Apple, alleging trade-secret theft and supplier threats",
+      "entryNo": 1,
+      "is_top3": true,
+      "n": 1,
+      "note": "反訴內容引述《金融時報》報導；蘋果已回應稱反訴是轉移焦點；原案預定 2027 年 7 月 19 日開庭。",
+      "one_line_summary": "OpenAI 11 月 27 日向加州北區聯邦法院提出反訴，指控蘋果透過回聘曾在 OpenAI 任職半年的前員工竊取其 AI 硬體裝置機密與未來產品路線圖，並脅迫共享供應商不得協助 OpenAI；此舉反轉蘋果今年 7 月提告 OpenAI 竊密的官司，蘋果回應稱反訴是轉移焦點，原案預定 2027 年 7 月 19 日開庭。",
+      "one_line_summary_en": "OpenAI filed counterclaims in the U.S. District Court for the Northern District of California on November 27, accusing Apple of stealing trade secrets for its AI hardware devices and future product roadmap by rehiring a former employee who had worked at OpenAI for six months, and of coercing shared suppliers not to assist OpenAI. The move reverses Apple's July lawsuit accusing OpenAI of trade-secret theft; Apple called the countersuit a distraction, and the original case is set for trial on July 19, 2027.",
+      "paras": [
+        "爭端源於今年 7 月：蘋果提告 OpenAI 與兩名前蘋果員工唐坦（Tang Tan）、劉昌（Chang Liu），指控兩人把蘋果未發布硬體的機密文件帶到 OpenAI，協助開發 AI 裝置；10 月法官表示極可能批准禁制令後，OpenAI 承諾暫不使用相關資訊。",
+        "OpenAI 11 月 27 日在加州北區聯邦法院提出反訴，指控蘋果反過來竊取其商業機密：蘋果回聘一名在 OpenAI 任職半年、今年 6 月離職的前員工，該員工取得新裝置細節與 OpenAI 未來硬體產品路線圖後，把數十份文件傳到個人手機，再於 7 月向蘋果高層簡報。",
+        "反訴亦指控蘋果脅迫與威脅與雙方合作的供應商，不得協助 OpenAI 的裝置計畫，並以鼓勵員工把工作檔案存放在個人 iCloud 與 iMessage 帳號的做法設下「陷阱」，讓離職員工難以切割工作與個人資料，進而被指控竊密。",
+        "蘋果回應稱反訴是「轉移焦點」，強調本案核心是 OpenAI 員工蓄意竊取蘋果未發布技術的機密；OpenAI 則在反訴中稱蘋果提告是因為難以在 AI 裝置競爭中跟上，並同時撤回了駁回原訴的動議。",
+        "兩家公司的 AI 硬體之爭正式升級為雙向訴訟：OpenAI 正在開發可能與蘋果裝置正面競爭的 AI 個人電子裝置，原案預定 2027 年 7 月 19 日開庭，法院如何認定員工流動與商業機密的界線，將影響整個科技業的人才爭奪規則。"
+      ],
+      "paras_en": [
+        "The dispute dates back to July, when Apple sued OpenAI and two former Apple employees, Tang Tan and Chang Liu, alleging they carried confidential files on Apple's unreleased hardware to OpenAI to help build an AI device; in October, after a judge said he was highly likely to grant an injunction, OpenAI pledged not to use the information.",
+        "On November 27, OpenAI filed counterclaims in the U.S. District Court for the Northern District of California, accusing Apple of stealing its trade secrets in return: Apple rehired a former employee who had worked at OpenAI for six months and left in June; he obtained details of a new device and OpenAI's future hardware roadmap, sent dozens of documents to his personal phone, and then presented OpenAI's plans to senior Apple staff in July.",
+        "The countersuit also accuses Apple of coercing and threatening suppliers working with both companies not to assist OpenAI's device plans, and of setting a trap by encouraging employees to store work files on personal iCloud and iMessage accounts, making it hard for departing employees to separate work from personal information and exposing them to theft accusations.",
+        "Apple responded that the counterclaims are a transparent attempt to distract from the substance of its lawsuit, which centers on OpenAI employees deliberately stealing secrets about Apple's unreleased technologies; OpenAI said in its filing that Apple sued because it is struggling to compete in AI devices, and it also withdrew its motion to dismiss the original case.",
+        "The AI hardware fight between the two companies is now a two-way lawsuit: OpenAI is developing AI-enabled personal electronic devices that could compete head-on with Apple's, and the original case is set for trial on July 19, 2027. How the court draws the line between employee mobility and trade secrets will shape talent competition across the tech industry."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/technology/openai-countersues-apple-stealing-trade-secrets-ft-reports-2026-11-27/"
+        },
+        {
+          "label": "Al Jazeera",
+          "url": "https://www.aljazeera.com/amp/economy/2026/11/27/openai-countersues-apple-over-trade-secrets-as-ai-race-heats-up"
+        },
+        {
+          "label": "CNN",
+          "url": "https://www.cnn.com/2026/11/27/tech/openai-apple-countersuit"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "Reuters",
+          "published_at": "2026-11-27T00:00:00+00:00",
+          "timezone": "UTC",
+          "url": "https://www.reuters.com/technology/openai-countersues-apple-stealing-trade-secrets-ft-reports-2026-11-27/"
+        },
+        {
+          "name": "Al Jazeera",
+          "published_at": "2026-11-27T20:40:51+00:00",
+          "timezone": "UTC",
+          "url": "https://www.aljazeera.com/amp/economy/2026/11/27/openai-countersues-apple-over-trade-secrets-as-ai-race-heats-up"
+        },
+        {
+          "name": "CNN",
+          "published_at": "2026-11-27T00:00:00-05:00",
+          "timezone": "美東時間",
+          "url": "https://www.cnn.com/2026/11/27/tech/openai-apple-countersuit"
+        }
+      ],
+      "summary_zh": "爭端源於今年 7 月：蘋果提告 OpenAI 與兩名前蘋果員工唐坦（Tang Tan）、劉昌（Chang Liu），指控兩人把蘋果未發布硬體的機密文件帶到 OpenAI，協助開發 AI 裝置；10 月法官表示極可能批准禁制令後，OpenAI 承諾暫不使用相關資訊。OpenAI 11 月 27 日在加州北區聯邦法院提出反訴，指控蘋果反過來竊取其商業機密：蘋果回聘一名在 OpenAI 任職半年、今年 6 月離職的前員工，該員工取得新裝置細節與 OpenAI 未來硬體產品路線圖後，把數十份文件傳到個人手機，再於 7 月向蘋果高層簡報。反訴亦指控蘋果脅迫與威脅與雙方合作的供應商，不得協助 OpenAI 的裝置計畫，並以鼓勵員工把工作檔案存放在個人 iCloud 與 iMessage 帳號的做法設下「陷阱」，讓離職員工難以切割工作與個人資料，進而被指控竊密。蘋果回應稱反訴是「轉移焦點」，強調本案核心是 OpenAI 員工蓄意竊取蘋果未發布技術的機密；OpenAI 則在反訴中稱蘋果提告是因為難以在 AI 裝置競爭中跟上，並同時撤回了駁回原訴的動議。兩家公司的 AI 硬體之爭正式升級為雙向訴訟：OpenAI 正在開發可能與蘋果裝置正面競爭的 AI 個人電子裝置，原案預定 2027 年 7 月 19 日開庭，法院如何認定員工流動與商業機密的界線，將影響整個科技業的人才爭奪規則。",
+      "summary_en": "The dispute dates back to July, when Apple sued OpenAI and two former Apple employees, Tang Tan and Chang Liu, alleging they carried confidential files on Apple's unreleased hardware to OpenAI to help build an AI device; in October, after a judge said he was highly likely to grant an injunction, OpenAI pledged not to use the information.On November 27, OpenAI filed counterclaims in the U.S. District Court for the Northern District of California, accusing Apple of stealing its trade secrets in return: Apple rehired a former employee who had worked at OpenAI for six months and left in June; he obtained details of a new device and OpenAI's future hardware roadmap, sent dozens of documents to his personal phone, and then presented OpenAI's plans to senior Apple staff in July.The countersuit also accuses Apple of coercing and threatening suppliers working with both companies not to assist OpenAI's device plans, and of setting a trap by encouraging employees to store work files on personal iCloud and iMessage accounts, making it hard for departing employees to separate work from personal information and exposing them to theft accusations.Apple responded that the counterclaims are a transparent attempt to distract from the substance of its lawsuit, which centers on OpenAI employees deliberately stealing secrets about Apple's unreleased technologies; OpenAI said in its filing that Apple sued because it is struggling to compete in AI devices, and it also withdrew its motion to dismiss the original case.The AI hardware fight between the two companies is now a two-way lawsuit: OpenAI is developing AI-enabled personal electronic devices that could compete head-on with Apple's, and the original case is set for trial on July 19, 2027. How the court draws the line between employee mobility and trade secrets will shape talent competition across the tech industry.",
+      "tag": "policy",
+      "tagLabel": "政策",
+      "title": "OpenAI 反訴蘋果竊取商業機密，供應商遭脅迫不得協助",
+      "title_en": "OpenAI countersues Apple, alleging trade-secret theft and supplier threats",
+      "title_zh": "OpenAI 反訴蘋果竊取商業機密，供應商遭脅迫不得協助"
+    },
+    {
+      "anchor": "card-2",
+      "category": "政策",
+      "en": "Poland signs $300M Palantir deal for military AI decision-making software",
+      "entryNo": 2,
+      "is_top3": true,
+      "n": 2,
+      "note": "3 億美元為國防部長說法，簽署前官方通知未載明金額；國內監察使與國會連署要求公開審計，交易仍有爭議。",
+      "one_line_summary": "波蘭國防部 11 月 27 日在華沙簽署為期五年、約 3 億美元的合約，採購 Palantir 的 Maven Smart System（波蘭稱「土星 Saturn」計畫），以 AI 整合無人機、衛星與雷達情報，輔助陸軍指揮官決策；波蘭強調所有數據、伺服器與加密金鑰皆留在波蘭軍方手中，Palantir 無權存取機密軍情。",
+      "one_line_summary_en": "Poland's Ministry of National Defence signed a five-year contract worth about $300 million in Warsaw on November 27 to buy Palantir's Maven Smart System — the Saturn programme in Poland — using AI to fuse drone, satellite and radar intelligence to support army commanders' decisions. Poland stressed that all data, servers and encryption keys remain with the Polish military, and Palantir has no access to classified military information.",
+      "paras": [
+        "波蘭國防部 11 月 27 日在華沙波蘭陸軍博物館簽署合約，向 Palantir 採購 Maven Smart System，這套戰場分析與決策支援軟體已為美軍與北約盟軍作戰司令部所用；合約為期五年，國防部長科西尼亞克-卡梅什稱價值約 3 億美元。",
+        "該系統在波蘭代號為「土星」（Saturn），將整合無人機、衛星與雷達等情報來源，協助陸軍指揮官更快做出戰場決策；談判由波蘭網路防衛部隊司令部主導，簽約現場包括 Palantir 執行長卡普（Alex Karp）。",
+        "合約最受關注的是數據主權條款：波蘭強調所有金鑰、伺服器與輸入系統的資訊皆為波蘭武裝部隊專屬財產，Palantir 無權存取波蘭機密軍情或加密金鑰，顯示歐洲國家在導入美國軍事 AI 時同步設下數據主權紅線。",
+        "簽約同樣引發國內質疑：波蘭監察使上月已要求國防部說明隱私與數據保護風險評估，另有國會議員支持的連署要求在完成公開審計前暫停交易；Palantir 股價在消息公布後盤前上漲約 3%。",
+        "波蘭是首個大規模採用 Maven 的歐洲主要國家，此舉正值歐洲各國在強化對俄防禦與減少對美國技術依賴之間權衡；軍事 AI 正從實驗室走向前線指揮鏈，數據主權的談判將成為各國採購的標準配備。"
+      ],
+      "paras_en": [
+        "Poland's Ministry of National Defence signed an agreement on November 27 at the Polish Army Museum in Warsaw to buy Palantir's Maven Smart System, a battlefield analysis and decision-support platform already used by the U.S. military and NATO's Allied Command Operations. The five-year contract is worth about $300 million, according to Defence Minister Wladyslaw Kosiniak-Kamysz.",
+        "Codenamed Saturn in Poland, the system will fuse intelligence from drones, satellites and radar to help army commanders make faster battlefield decisions. Negotiations were led by Poland's Cyberspace Defence Forces Component Command, and Palantir CEO Alex Karp attended the signing ceremony.",
+        "The most-watched part of the deal is its data-sovereignty clause: Poland stressed that all keys, servers and information placed in the system remain the exclusive property of the Polish Armed Forces, and Palantir has no access to classified Polish military data or the encryption keys protecting it — a sign that European states are setting data-sovereignty red lines as they adopt U.S. military AI.",
+        "The signing also drew domestic criticism: Poland's ombudsman last month asked the ministry to detail its privacy and data-protection risk assessment, and a campaign backed by members of parliament wants the deal suspended until a public audit is done. Palantir shares rose about 3% in premarket trading on the news.",
+        "Poland is the first major European country to adopt Maven at scale, at a moment when European governments are weighing stronger defences against Russia against reliance on American technology. Military AI is moving from the lab into the frontline command chain, and data-sovereignty negotiations are becoming standard in procurement."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/technology/poland-signs-contract-with-palantir-worth-300-mln-over-5-years-2026-11-27/"
+        },
+        {
+          "label": "Defence24",
+          "url": "https://defence24.com/armed-forces/polish-armed-forces-and-artificial-intelligence-mod-signs-an-agreement-with-palantir"
+        },
+        {
+          "label": "ChannelNewsAsia",
+          "url": "https://www.channelnewsasia.com/business/poland-signs-contract-palantir-worth-300-million-over-5-years-6587816"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "Reuters",
+          "published_at": "2026-11-27T13:08:00+00:00",
+          "timezone": "UTC",
+          "url": "https://www.reuters.com/technology/poland-signs-contract-with-palantir-worth-300-mln-over-5-years-2026-11-27/"
+        },
+        {
+          "name": "Defence24",
+          "published_at": "2026-11-27T15:10:00+01:00",
+          "timezone": "中歐時間",
+          "url": "https://defence24.com/armed-forces/polish-armed-forces-and-artificial-intelligence-mod-signs-an-agreement-with-palantir"
+        },
+        {
+          "name": "ChannelNewsAsia",
+          "published_at": "2026-11-27T00:00:00+08:00",
+          "timezone": "新加坡時間",
+          "url": "https://www.channelnewsasia.com/business/poland-signs-contract-palantir-worth-300-million-over-5-years-6587816"
+        }
+      ],
+      "summary_zh": "波蘭國防部 11 月 27 日在華沙波蘭陸軍博物館簽署合約，向 Palantir 採購 Maven Smart System，這套戰場分析與決策支援軟體已為美軍與北約盟軍作戰司令部所用；合約為期五年，國防部長科西尼亞克-卡梅什稱價值約 3 億美元。該系統在波蘭代號為「土星」（Saturn），將整合無人機、衛星與雷達等情報來源，協助陸軍指揮官更快做出戰場決策；談判由波蘭網路防衛部隊司令部主導，簽約現場包括 Palantir 執行長卡普（Alex Karp）。合約最受關注的是數據主權條款：波蘭強調所有金鑰、伺服器與輸入系統的資訊皆為波蘭武裝部隊專屬財產，Palantir 無權存取波蘭機密軍情或加密金鑰，顯示歐洲國家在導入美國軍事 AI 時同步設下數據主權紅線。簽約同樣引發國內質疑：波蘭監察使上月已要求國防部說明隱私與數據保護風險評估，另有國會議員支持的連署要求在完成公開審計前暫停交易；Palantir 股價在消息公布後盤前上漲約 3%。波蘭是首個大規模採用 Maven 的歐洲主要國家，此舉正值歐洲各國在強化對俄防禦與減少對美國技術依賴之間權衡；軍事 AI 正從實驗室走向前線指揮鏈，數據主權的談判將成為各國採購的標準配備。",
+      "summary_en": "Poland's Ministry of National Defence signed an agreement on November 27 at the Polish Army Museum in Warsaw to buy Palantir's Maven Smart System, a battlefield analysis and decision-support platform already used by the U.S. military and NATO's Allied Command Operations. The five-year contract is worth about $300 million, according to Defence Minister Wladyslaw Kosiniak-Kamysz.Codenamed Saturn in Poland, the system will fuse intelligence from drones, satellites and radar to help army commanders make faster battlefield decisions. Negotiations were led by Poland's Cyberspace Defence Forces Component Command, and Palantir CEO Alex Karp attended the signing ceremony.The most-watched part of the deal is its data-sovereignty clause: Poland stressed that all keys, servers and information placed in the system remain the exclusive property of the Polish Armed Forces, and Palantir has no access to classified Polish military data or the encryption keys protecting it — a sign that European states are setting data-sovereignty red lines as they adopt U.S. military AI.The signing also drew domestic criticism: Poland's ombudsman last month asked the ministry to detail its privacy and data-protection risk assessment, and a campaign backed by members of parliament wants the deal suspended until a public audit is done. Palantir shares rose about 3% in premarket trading on the news.Poland is the first major European country to adopt Maven at scale, at a moment when European governments are weighing stronger defences against Russia against reliance on American technology. Military AI is moving from the lab into the frontline command chain, and data-sovereignty negotiations are becoming standard in procurement.",
+      "tag": "policy",
+      "tagLabel": "政策",
+      "title": "波蘭簽署 3 億美元合約，採購 Palantir 軍事 AI 指揮決策軟體",
+      "title_en": "Poland signs $300M Palantir deal for military AI decision-making software",
+      "title_zh": "波蘭簽署 3 億美元合約，採購 Palantir 軍事 AI 指揮決策軟體"
+    },
+    {
+      "anchor": "card-3",
+      "category": "政策",
+      "en": "Japan unveils Defense AI Vision, putting humans in charge of final decisions",
+      "entryNo": 3,
+      "is_top3": true,
+      "n": 3,
+      "note": "防衛省官網文件未直接讀取（403），內容係經共同社、日本時報等三家以上日媒同日報導核實；願景未附部署時程與預算。",
+      "one_line_summary": "日本防衛省 11 月 27 日發布「防衛 AI 願景」，取代 2024 年 7 月的基本方針，將 AI 應用從輔助個別任務提升為改造防衛能力行使方式的數據中心架構，涵蓋雷達與衛星影像分析、網絡防衛、無人載具與後勤自動化；文件明訂五大原則之首為「人類負最終指揮與責任」，並表明無意開發完全自主致命武器。",
+      "one_line_summary_en": "Japan's Ministry of Defense published its Defense AI Vision on November 27, replacing the July 2024 basic policy and elevating AI from assisting individual tasks to a data-centric architecture that transforms how defence capabilities are exercised, covering radar and satellite imagery analysis, cyber defence, unmanned vehicles and logistics automation. The document's first of five principles states that humans bear ultimate command and responsibility, and that Japan has no intention of developing fully autonomous lethal weapons.",
+      "paras": [
+        "日本防衛省 11 月 27 日發布「防衛 AI 願景」，取代 2024 年 7 月制定的 AI 利用推進基本方針；防衛大臣小泉進次郎表示，目標不是使用 AI 與數據本身，而是把資訊更快轉化為行動，改變防衛力量的行使方式。",
+        "新願景把 AI 的定位從輔助個別任務，提升為貫穿情報組織、判斷與後方支援的數據中心架構，應用範圍包括雷達與衛星影像分析、網絡防衛、無人載具整合與後勤自動化，並要求防衛省自主選擇、評估並持續改進所用的 AI 系統。",
+        "文件明訂五大原則，首條為「人類負最終指揮與責任」，較 2024 年「須確保人類參與」的說法更進一步，並要求不得盲目接受 AI 的建議；其餘原則包括遵守國內外法律與國際人道法、確保安全可靠與透明問責、避免過度依賴特定企業或技術、從任務需求出發導入 AI。",
+        "願景亦表明日本無意開發完全不受人類控制的完全自主致命武器；小泉本月稍早已預告將因應技術快速進展修訂 AI 政策，這份文件被視為日本對軍事 AI 治理的正式表態。",
+        "值得注意的是，願景本身是方向性文件，未附具體部署時程與預算；後續要看日本如何在採購與預算中落實「人類負責」與「AI 主權」的原則，以及是否影響與盟國的 AI 互通合作。"
+      ],
+      "paras_en": [
+        "Japan's Ministry of Defense published its Defense AI Vision on November 27, replacing the basic policy on promoting AI use drawn up in July 2024. Defence Minister Shinjiro Koizumi said the aim was not the use of AI and data as such, but to turn information into action faster and change the way Japan's defence power is exercised.",
+        "The new vision elevates AI from assisting individual tasks to a data-centric architecture linking intelligence organisation, judgment and rear-area support, covering radar and satellite imagery analysis, cyber defence, unmanned vehicle integration and logistics automation, and requiring the ministry to independently select, assess and continuously improve the AI systems it uses.",
+        "The document sets out five fundamental principles, the first being that humans bear ultimate command and responsibility — a step beyond the 2024 wording that human involvement must be ensured — and that AI recommendations must not be accepted blindly. The others cover compliance with domestic and international law including international humanitarian law, safety, reliability, transparency and accountability, avoiding excessive dependence on particular companies or technologies, and starting from mission needs.",
+        "The vision also states that Japan has no intention of developing fully autonomous lethal weapons that operate beyond human control. Koizumi had said earlier in November that the policy would be reviewed to keep pace with rapid advances in the technology, and the document is seen as Japan's formal statement on military AI governance.",
+        "Notably, the vision is a directional document with no deployment timeline or budget attached. What matters next is how Japan implements the principles of human responsibility and AI sovereignty in procurement and budgets, and whether it affects AI interoperability with allies."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "Kyodo News",
+          "url": "https://english.kyodonews.net/articles/-/92786"
+        },
+        {
+          "label": "The Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/11/27/japan/self-defense-forces-ai-use/"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "Kyodo News",
+          "published_at": "2026-11-27T10:51:00+09:00",
+          "timezone": "日本時間",
+          "url": "https://english.kyodonews.net/articles/-/92786"
+        },
+        {
+          "name": "The Japan Times",
+          "published_at": "2026-11-27T06:44:00+00:00",
+          "timezone": "UTC",
+          "url": "https://www.japantimes.co.jp/news/2026/11/27/japan/self-defense-forces-ai-use/"
+        }
+      ],
+      "summary_zh": "日本防衛省 11 月 27 日發布「防衛 AI 願景」，取代 2024 年 7 月制定的 AI 利用推進基本方針；防衛大臣小泉進次郎表示，目標不是使用 AI 與數據本身，而是把資訊更快轉化為行動，改變防衛力量的行使方式。新願景把 AI 的定位從輔助個別任務，提升為貫穿情報組織、判斷與後方支援的數據中心架構，應用範圍包括雷達與衛星影像分析、網絡防衛、無人載具整合與後勤自動化，並要求防衛省自主選擇、評估並持續改進所用的 AI 系統。文件明訂五大原則，首條為「人類負最終指揮與責任」，較 2024 年「須確保人類參與」的說法更進一步，並要求不得盲目接受 AI 的建議；其餘原則包括遵守國內外法律與國際人道法、確保安全可靠與透明問責、避免過度依賴特定企業或技術、從任務需求出發導入 AI。願景亦表明日本無意開發完全不受人類控制的完全自主致命武器；小泉本月稍早已預告將因應技術快速進展修訂 AI 政策，這份文件被視為日本對軍事 AI 治理的正式表態。值得注意的是，願景本身是方向性文件，未附具體部署時程與預算；後續要看日本如何在採購與預算中落實「人類負責」與「AI 主權」的原則，以及是否影響與盟國的 AI 互通合作。",
+      "summary_en": "Japan's Ministry of Defense published its Defense AI Vision on November 27, replacing the basic policy on promoting AI use drawn up in July 2024. Defence Minister Shinjiro Koizumi said the aim was not the use of AI and data as such, but to turn information into action faster and change the way Japan's defence power is exercised.The new vision elevates AI from assisting individual tasks to a data-centric architecture linking intelligence organisation, judgment and rear-area support, covering radar and satellite imagery analysis, cyber defence, unmanned vehicle integration and logistics automation, and requiring the ministry to independently select, assess and continuously improve the AI systems it uses.The document sets out five fundamental principles, the first being that humans bear ultimate command and responsibility — a step beyond the 2024 wording that human involvement must be ensured — and that AI recommendations must not be accepted blindly. The others cover compliance with domestic and international law including international humanitarian law, safety, reliability, transparency and accountability, avoiding excessive dependence on particular companies or technologies, and starting from mission needs.The vision also states that Japan has no intention of developing fully autonomous lethal weapons that operate beyond human control. Koizumi had said earlier in November that the policy would be reviewed to keep pace with rapid advances in the technology, and the document is seen as Japan's formal statement on military AI governance.Notably, the vision is a directional document with no deployment timeline or budget attached. What matters next is how Japan implements the principles of human responsibility and AI sovereignty in procurement and budgets, and whether it affects AI interoperability with allies.",
+      "tag": "policy",
+      "tagLabel": "政策",
+      "title": "日本防衛省發布「防衛 AI 願景」，人類掌握最終指揮與責任",
+      "title_en": "Japan unveils Defense AI Vision, putting humans in charge of final decisions",
+      "title_zh": "日本防衛省發布「防衛 AI 願景」，人類掌握最終指揮與責任"
+    },
+    {
+      "anchor": "card-4",
+      "category": "其他",
+      "en": "SAP weighs cutting at least 10,000 jobs in AI-driven restructuring",
+      "entryNo": 4,
+      "is_top3": false,
+      "n": 4,
+      "note": "彭博首報經多家媒體轉述；SAP 未證實裁員計畫，最終人數須待勞資協商；裁員數字為知情人士說法，非官方宣布。",
+      "one_line_summary": "彭博 11 月 27 日引述知情人士報導，歐洲市值最高的軟體公司 SAP 正籌劃重組，擬裁減至少 1 萬個職位、約占全球員工 9%，以推動軟體業務向 AI 時代轉型，產品、工程與銷售部門首當其衝；最終人數尚未定案，SAP 未證實亦未否認。",
+      "one_line_summary_en": "Bloomberg reported on November 27, citing people familiar with the matter, that SAP — Europe's most valuable software company — is planning a restructuring that would cut at least 10,000 jobs, about 9% of its global workforce, to reposition its software business for the AI era, with product, engineering and sales hit first. The final number is not settled, and SAP has neither confirmed nor denied the plan.",
+      "paras": [
+        "彭博 11 月 27 日引述知情人士報導，德國軟體巨頭 SAP 正討論重組計畫，擬裁減至少 1 萬個職位，約占全球逾 11 萬名員工的 9% 至 10%；路透與《金融時報》同日亦引述知情人士跟進證實，討論尚未與員工代表協商。",
+        "裁員的目的是把軟體業務轉向 AI 時代：執行長克萊恩（Christian Klein）正推動 AI 成為 SAP 業務核心，產品開發、工程與銷售部門首當其衝，公司亦在重新設計產品的開發與銷售方式。",
+        "SAP 對彭博表示，公司持續檢視組織架構以配合策略與客戶需求，未證實亦未否認裁員計畫；對 MarketWatch 則表示，除了持續轉型外，尚未就進一步措施做出決定。",
+        "這是科技業裁員潮的最新一例：美國 2026 年科技業裁員已占全美裁員總數 28%，為各行業之冠；SAP 歷來多在 1 月底隨年度財報公布重大重組計畫，本次討論是否提前落地仍待觀察。",
+        "值得注意的是，裁員傳聞與 SAP 的 AI 轉型敘事並存：公司一邊把 AI 能力嵌入既有企業軟體，一邊檢討人力結構；AI 提高生產力的承諾，正直接轉化為白領職位的重組壓力。"
+      ],
+      "paras_en": [
+        "Bloomberg reported on November 27, citing people familiar with the matter, that German software giant SAP is discussing a restructuring that would eliminate at least 10,000 jobs, about 9% to 10% of its more than 110,000 employees worldwide. Reuters and the Financial Times followed up the same day with their own sources, and the plans have yet to be discussed with employee representatives.",
+        "The cuts aim to reposition the software business for the AI era: CEO Christian Klein is pushing to make AI central to SAP's business, with product development, engineering and sales first in line, as the company also redesigns how it develops and sells products.",
+        "SAP told Bloomberg it continuously reviews its organisation to stay aligned with strategy and customer needs, without confirming or denying the plan; it told MarketWatch that beyond its ongoing transformation, no decisions have been made on further measures.",
+        "It is the latest in a brutal year of tech layoffs: the sector accounts for 28% of all U.S. job cuts in 2026, more than any other industry. SAP has historically announced major restructuring programmes in late January alongside annual results, so it remains to be seen whether this discussion lands early.",
+        "Notably, the layoff reports sit alongside SAP's AI transformation narrative: the company is embedding AI capabilities into its existing enterprise software while reviewing its workforce. The promise that AI raises productivity is translating directly into restructuring pressure on white-collar roles."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "TradingView（轉載彭博）",
+          "url": "https://www.tradingview.com/news/seekingalpha:e06888766094b:0-sap-said-to-consider-cutting-10-000-jobs-in-ai-focused-business-revamp/"
+        },
+        {
+          "label": "ChannelNewsAsia",
+          "url": "https://www.channelnewsasia.com/business/sap-job-cuts-ai-restructuring-6585781"
+        },
+        {
+          "label": "MarketWatch（經 Morningstar）",
+          "url": "https://www.morningstar.com/news/marketwatch/20261127104/sap-reportedly-to-cut-10000-jobs-it-marks-the-latest-in-a-brutal-year-for-tech-layoffs"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "TradingView（轉載彭博）",
+          "published_at": "2026-11-27T04:17:22+00:00",
+          "timezone": "UTC",
+          "url": "https://www.tradingview.com/news/seekingalpha:e06888766094b:0-sap-said-to-consider-cutting-10-000-jobs-in-ai-focused-business-revamp/"
+        },
+        {
+          "name": "ChannelNewsAsia",
+          "published_at": "2026-11-27T00:00:00+08:00",
+          "timezone": "新加坡時間",
+          "url": "https://www.channelnewsasia.com/business/sap-job-cuts-ai-restructuring-6585781"
+        },
+        {
+          "name": "MarketWatch（經 Morningstar）",
+          "published_at": "2026-11-27T05:49:00-05:00",
+          "timezone": "美東時間",
+          "url": "https://www.morningstar.com/news/marketwatch/20261127104/sap-reportedly-to-cut-10000-jobs-it-marks-the-latest-in-a-brutal-year-for-tech-layoffs"
+        }
+      ],
+      "summary_zh": "彭博 11 月 27 日引述知情人士報導，德國軟體巨頭 SAP 正討論重組計畫，擬裁減至少 1 萬個職位，約占全球逾 11 萬名員工的 9% 至 10%；路透與《金融時報》同日亦引述知情人士跟進證實，討論尚未與員工代表協商。裁員的目的是把軟體業務轉向 AI 時代：執行長克萊恩（Christian Klein）正推動 AI 成為 SAP 業務核心，產品開發、工程與銷售部門首當其衝，公司亦在重新設計產品的開發與銷售方式。SAP 對彭博表示，公司持續檢視組織架構以配合策略與客戶需求，未證實亦未否認裁員計畫；對 MarketWatch 則表示，除了持續轉型外，尚未就進一步措施做出決定。這是科技業裁員潮的最新一例：美國 2026 年科技業裁員已占全美裁員總數 28%，為各行業之冠；SAP 歷來多在 1 月底隨年度財報公布重大重組計畫，本次討論是否提前落地仍待觀察。值得注意的是，裁員傳聞與 SAP 的 AI 轉型敘事並存：公司一邊把 AI 能力嵌入既有企業軟體，一邊檢討人力結構；AI 提高生產力的承諾，正直接轉化為白領職位的重組壓力。",
+      "summary_en": "Bloomberg reported on November 27, citing people familiar with the matter, that German software giant SAP is discussing a restructuring that would eliminate at least 10,000 jobs, about 9% to 10% of its more than 110,000 employees worldwide. Reuters and the Financial Times followed up the same day with their own sources, and the plans have yet to be discussed with employee representatives.The cuts aim to reposition the software business for the AI era: CEO Christian Klein is pushing to make AI central to SAP's business, with product development, engineering and sales first in line, as the company also redesigns how it develops and sells products.SAP told Bloomberg it continuously reviews its organisation to stay aligned with strategy and customer needs, without confirming or denying the plan; it told MarketWatch that beyond its ongoing transformation, no decisions have been made on further measures.It is the latest in a brutal year of tech layoffs: the sector accounts for 28% of all U.S. job cuts in 2026, more than any other industry. SAP has historically announced major restructuring programmes in late January alongside annual results, so it remains to be seen whether this discussion lands early.Notably, the layoff reports sit alongside SAP's AI transformation narrative: the company is embedding AI capabilities into its existing enterprise software while reviewing its workforce. The promise that AI raises productivity is translating directly into restructuring pressure on white-collar roles.",
+      "tag": "other",
+      "tagLabel": "其他",
+      "title": "SAP 傳為 AI 轉型擬裁員至少 1 萬人，約占全球員工 9%",
+      "title_en": "SAP weighs cutting at least 10,000 jobs in AI-driven restructuring",
+      "title_zh": "SAP 傳為 AI 轉型擬裁員至少 1 萬人，約占全球員工 9%"
+    },
+    {
+      "anchor": "card-5",
+      "category": "模型",
+      "en": "Foxconn's FoxBrain v2.1 ranks No. 2 globally in Taiwan sovereign AI benchmark",
+      "entryNo": 5,
+      "is_top3": false,
+      "n": 5,
+      "note": "11 月 27 日的新事件是 FoxBrain v2.1 的公布，AIEC 榜單本身於 2025 年 10 月已首度公布；評測結果僅反映此次題組與測試條件下的表現；未核實榜首模型身分，本條不列榜首。",
+      "one_line_summary": "鴻海研究院 11 月 27 日發布新聞稿，新公布的大型語言模型 FoxBrain v2.1 在數位發展部 AI 產品與系統評測中心（AIEC）的「台灣主權 AI 基礎評測指標」中整體排名全球第 2；該模型僅 31B 參數即可部署於單台 AI 伺服器，國學素養、公民素養及台灣核心價值觀正確率分別為 96.20%、91.37% 及 98.00%，其中台灣核心價值觀正確率高於評測名單中的所有國際模型。",
+      "one_line_summary_en": "Foxconn's Hon Hai Research Institute announced on November 27 that its newly released large language model, FoxBrain v2.1, ranks second overall globally in the Taiwan Sovereign AI Basic Benchmark run by the Ministry of Digital Affairs' AI Evaluation Center (AIEC). The model has only 31 billion parameters and can be deployed on a single AI server; its accuracy in Chinese literacy, civic literacy and Taiwanese core values reached 96.20%, 91.37% and 98.00% respectively, with the Taiwanese core-values score higher than every international model on the list.",
+      "paras": [
+        "鴻海研究院 11 月 27 日發布新聞稿表示，新公布的大型語言模型 FoxBrain v2.1 在數位發展部「AI 產品與系統評測中心」（AIEC）的「台灣主權 AI 基礎評測指標」中，依目前彙整的評測資料，整體名次為全球第 2 名。",
+        "評測涵蓋國學素養（學測國文）、公民素養（學測社會）及台灣核心價值觀三項指標；FoxBrain v2.1 三項正確率分別為 96.20%、91.37% 及 98.00%，其中台灣核心價值觀正確率高於評測名單中的所有國際模型，國文與社會科正確率亦較其他國內模型最佳成績高約 9.4 與 4.2 個百分點。",
+        "參數效率是亮點：FoxBrain v2.1 僅 31B 參數，鴻海稱以國際前沿模型約十分之一至百分之一的參數量取得第 2 名，且可在符合硬體與推論設定需求的單台 AI 伺服器部署，提供企業在自有環境運行的選項。",
+        "需留意評測的範圍：AIEC 評測自 2025 年 3 月啟動，於同年 10 月首度公布 42 個模型的評測結果，11 月 27 日的新事件是 FoxBrain v2.1 的公布，而非榜單當日出爐；鴻海亦提醒，評測結果反映此次題組與測試條件下的表現，不代表模型在所有語言、推理或產業應用上的能力。",
+        "這是台灣主權 AI 評測首次有本土模型衝上全球第 2，顯示繁體中文與在地價值觀的資料治理正在成為台灣模型的差異化優勢；後續要看 FoxBrain 能否從評測成績轉化為企業端實際部署。"
+      ],
+      "paras_en": [
+        "Foxconn's Hon Hai Research Institute said in a press release on November 27 that its newly released large language model, FoxBrain v2.1, ranks second overall globally in the Taiwan Sovereign AI Basic Benchmark run by the Ministry of Digital Affairs' AI Product and System Evaluation Center (AIEC), based on the evaluation data compiled so far.",
+        "The benchmark covers three indicators — Chinese literacy (based on the national college entrance exam's Chinese section), civic literacy (its social studies section) and Taiwanese core values. FoxBrain v2.1 scored 96.20%, 91.37% and 98.00% respectively; its Taiwanese core-values accuracy exceeds every international model on the list, and its Chinese and social-studies scores are about 9.4 and 4.2 percentage points above the best of the other domestic models.",
+        "Parameter efficiency is the highlight: with only 31 billion parameters, Foxconn says FoxBrain v2.1 reached second place with roughly one-tenth to one-hundredth of the parameter count of frontier international models, and it can run on a single AI server that meets the hardware and inference requirements, giving enterprises an on-premises option.",
+        "The scope of the benchmark matters: AIEC's evaluation began in March 2025 and first published results for 42 models in October that year, so the new event on November 27 is the release of FoxBrain v2.1, not the debut of the leaderboard itself. Foxconn also cautioned that the results reflect performance on this set of questions and test conditions, not capability across all languages, reasoning tasks or industrial applications.",
+        "It is the first time a homegrown Taiwanese model has reached second place globally in the sovereign AI benchmark, suggesting that Traditional Chinese and local-values data governance are becoming a differentiating advantage for Taiwanese models. What matters next is whether FoxBrain can convert benchmark scores into real enterprise deployments."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "中央社 CNA",
+          "url": "https://www.cna.com.tw/news/afe/202611270133.aspx"
+        },
+        {
+          "label": "財訊快報",
+          "url": "https://www.investor.com.tw/MobileHttps/content.asp?articleNo=14202611270133"
+        },
+        {
+          "label": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6674029"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "中央社 CNA",
+          "published_at": "2026-11-27T15:11:00+08:00",
+          "timezone": "台北時間",
+          "url": "https://www.cna.com.tw/news/afe/202611270133.aspx"
+        },
+        {
+          "name": "財訊快報",
+          "published_at": "2026-11-27T16:04:00+08:00",
+          "timezone": "台北時間",
+          "url": "https://www.investor.com.tw/MobileHttps/content.asp?articleNo=14202611270133"
+        },
+        {
+          "name": "鉅亨網",
+          "published_at": "2026-11-27T19:50:00+08:00",
+          "timezone": "台北時間",
+          "url": "https://news.cnyes.com/news/id/6674029"
+        }
+      ],
+      "summary_zh": "鴻海研究院 11 月 27 日發布新聞稿表示，新公布的大型語言模型 FoxBrain v2.1 在數位發展部「AI 產品與系統評測中心」（AIEC）的「台灣主權 AI 基礎評測指標」中，依目前彙整的評測資料，整體名次為全球第 2 名。評測涵蓋國學素養（學測國文）、公民素養（學測社會）及台灣核心價值觀三項指標；FoxBrain v2.1 三項正確率分別為 96.20%、91.37% 及 98.00%，其中台灣核心價值觀正確率高於評測名單中的所有國際模型，國文與社會科正確率亦較其他國內模型最佳成績高約 9.4 與 4.2 個百分點。參數效率是亮點：FoxBrain v2.1 僅 31B 參數，鴻海稱以國際前沿模型約十分之一至百分之一的參數量取得第 2 名，且可在符合硬體與推論設定需求的單台 AI 伺服器部署，提供企業在自有環境運行的選項。需留意評測的範圍：AIEC 評測自 2025 年 3 月啟動，於同年 10 月首度公布 42 個模型的評測結果，11 月 27 日的新事件是 FoxBrain v2.1 的公布，而非榜單當日出爐；鴻海亦提醒，評測結果反映此次題組與測試條件下的表現，不代表模型在所有語言、推理或產業應用上的能力。這是台灣主權 AI 評測首次有本土模型衝上全球第 2，顯示繁體中文與在地價值觀的資料治理正在成為台灣模型的差異化優勢；後續要看 FoxBrain 能否從評測成績轉化為企業端實際部署。",
+      "summary_en": "Foxconn's Hon Hai Research Institute said in a press release on November 27 that its newly released large language model, FoxBrain v2.1, ranks second overall globally in the Taiwan Sovereign AI Basic Benchmark run by the Ministry of Digital Affairs' AI Product and System Evaluation Center (AIEC), based on the evaluation data compiled so far.The benchmark covers three indicators — Chinese literacy (based on the national college entrance exam's Chinese section), civic literacy (its social studies section) and Taiwanese core values. FoxBrain v2.1 scored 96.20%, 91.37% and 98.00% respectively; its Taiwanese core-values accuracy exceeds every international model on the list, and its Chinese and social-studies scores are about 9.4 and 4.2 percentage points above the best of the other domestic models.Parameter efficiency is the highlight: with only 31 billion parameters, Foxconn says FoxBrain v2.1 reached second place with roughly one-tenth to one-hundredth of the parameter count of frontier international models, and it can run on a single AI server that meets the hardware and inference requirements, giving enterprises an on-premises option.The scope of the benchmark matters: AIEC's evaluation began in March 2025 and first published results for 42 models in October that year, so the new event on November 27 is the release of FoxBrain v2.1, not the debut of the leaderboard itself. Foxconn also cautioned that the results reflect performance on this set of questions and test conditions, not capability across all languages, reasoning tasks or industrial applications.It is the first time a homegrown Taiwanese model has reached second place globally in the sovereign AI benchmark, suggesting that Traditional Chinese and local-values data governance are becoming a differentiating advantage for Taiwanese models. What matters next is whether FoxBrain can convert benchmark scores into real enterprise deployments.",
+      "tag": "model",
+      "tagLabel": "模型",
+      "title": "鴻海 FoxBrain v2.1 發布，台灣主權 AI 評測整體全球第 2",
+      "title_en": "Foxconn's FoxBrain v2.1 ranks No. 2 globally in Taiwan sovereign AI benchmark",
+      "title_zh": "鴻海 FoxBrain v2.1 發布，台灣主權 AI 評測整體全球第 2"
+    },
+    {
+      "anchor": "card-6",
+      "category": "開源",
+      "en": "Ant Group's Robbyant open-sources LingBot-Map 2.0 and LingBot-Navi for robot navigation",
+      "entryNo": 6,
+      "is_top3": false,
+      "n": 6,
+      "note": "跑分與誤差降低數據皆為廠商自報，未經獨立驗證；授權分三種，LingBot-Map 2.0 程式碼與權重為非商業授權，商用前須確認條款；同一份技術文件另列不同切分的參考數據（48.75%），68.60% 為官方新聞稿主打數字。",
+      "one_line_summary": "螞蟻集團旗下具身智能公司靈波（Robbyant）11 月 27 日發布流式三維重建模型 LingBot-Map 2.0，並開源具空間記憶的導航模型 LingBot-Navi，技術報告、程式碼、模型權重及 511 個真實場景資料集一併開源；LingBot-Map 2.0 可在模型內部即時修正累積漂移誤差，LingBot-Navi 以可跨任務重用的三維空間記憶依自然語言指令找目標、規劃路線，GOAT-Bench 子集成功率 68.60%。",
+      "one_line_summary_en": "Robbyant, the embodied-AI unit of Ant Group, released the streaming 3D reconstruction model LingBot-Map 2.0 on November 27 and open-sourced LingBot-Navi, a navigation model with spatial memory, along with technical reports, code, model weights and a 511-scene real-world dataset. LingBot-Map 2.0 corrects accumulated drift errors inside the model in real time, while LingBot-Navi uses a reusable 3D spatial memory to locate targets, plan routes and navigate on natural-language instructions, reaching a 68.60% success rate on a GOAT-Bench subset.",
+      "paras": [
+        "螞蟻集團旗下具身智能公司靈波 11 月 27 日宣布，發布流式三維重建模型 LingBot-Map 2.0，並開源具空間記憶的導航模型 LingBot-Navi；技術報告、程式碼、模型權重與 511 個真實場景資料集一併開源。",
+        "LingBot-Map 2.0 延續今年 4 月發布的 1.0 版，引入模型內部即時誤差修正機制，可在推理過程中修正累積漂移誤差，不再依賴外部位置識別模組或位姿圖優化後端；官方稱在 5.2 公里城市測試中，平均軌跡誤差較 1.0 版降低近 85%。",
+        "LingBot-Navi 建立在 LingBot-Map 2.0 的三維感知之上，引入可跨任務重用的持久三維空間記憶，能依自然語言指令找到目標、規劃路線並導航至目標附近停靠點；在 GOAT-Bench 子集模擬測試中成功率 68.60%，較六種對照方法最佳成績高 10.36 個百分點。",
+        "授權方式值得留意：導航與局部規劃權重為 Apache 2.0，可商用；但 LingBot-Map 2.0 的程式碼與權重為 CC BY-NC 4.0 非商業授權，資料集亦為非商業授權，商業使用前須先確認授權條款。",
+        "這是螞蟻靈波在具身智能基礎設施上的又一次開源：空間記憶與自主導航是機器人從單次任務走向連續作業的關鍵能力，開源有助於把三維重建與導航的研發門檻進一步拉低。"
+      ],
+      "paras_en": [
+        "Robbyant, the embodied-AI unit of Ant Group, announced on November 27 the release of LingBot-Map 2.0, a streaming 3D reconstruction model, and the open-sourcing of LingBot-Navi, a navigation model with spatial memory; technical reports, code, model weights and a dataset of 511 real-world scenes were released together.",
+        "LingBot-Map 2.0 builds on version 1.0, released in April, with an in-model drift correction mechanism that fixes accumulated drift errors during inference, without relying on an external place-recognition module or a pose-graph optimisation backend. The company says average trajectory error fell by nearly 85% from version 1.0 on a 5.2-kilometre urban test.",
+        "LingBot-Navi builds on LingBot-Map 2.0's 3D perception with a persistent 3D spatial memory reusable across tasks, able to locate a target on a natural-language instruction, plan a route and navigate to a stopping point nearby. It reached a 68.60% success rate on a GOAT-Bench subset in simulation, 10.36 percentage points above the best of six comparison methods.",
+        "The licensing deserves attention: the navigation and local-planning weights are under Apache 2.0 and commercially usable, but the LingBot-Map 2.0 code and weights are under CC BY-NC 4.0, and the dataset is also under a non-commercial licence, so commercial users should check the terms first.",
+        "It is another open-source release from Robbyant in embodied-AI infrastructure: spatial memory and autonomous navigation are key to robots moving from one-off tasks to continuous operation, and open-sourcing them lowers the barrier for 3D reconstruction and navigation research."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "Business Wire",
+          "url": "https://www.businesswire.com/news/home/20261126690702/en/Robbyant-Open-Sources-LingBot-Map-2.0-and-LingBot-Navi-Enabling-Long-Term-Spatial-Memory-and-Autonomous-Navigation-for-Robots"
+        },
+        {
+          "label": "Robotics and Automation News",
+          "url": "https://roboticsandautomationnews.com/2026/11/27/robbyant-open-sources-ai-models-to-improve-robotic-navigation-and-spatial-memory/107827/"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "Business Wire",
+          "published_at": "2026-11-27T08:10:00+00:00",
+          "timezone": "UTC",
+          "url": "https://www.businesswire.com/news/home/20261126690702/en/Robbyant-Open-Sources-LingBot-Map-2.0-and-LingBot-Navi-Enabling-Long-Term-Spatial-Memory-and-Autonomous-Navigation-for-Robots"
+        },
+        {
+          "name": "Robotics and Automation News",
+          "published_at": "2026-11-27T00:00:00+00:00",
+          "timezone": "UTC",
+          "url": "https://roboticsandautomationnews.com/2026/11/27/robbyant-open-sources-ai-models-to-improve-robotic-navigation-and-spatial-memory/107827/"
+        }
+      ],
+      "summary_zh": "螞蟻集團旗下具身智能公司靈波 11 月 27 日宣布，發布流式三維重建模型 LingBot-Map 2.0，並開源具空間記憶的導航模型 LingBot-Navi；技術報告、程式碼、模型權重與 511 個真實場景資料集一併開源。LingBot-Map 2.0 延續今年 4 月發布的 1.0 版，引入模型內部即時誤差修正機制，可在推理過程中修正累積漂移誤差，不再依賴外部位置識別模組或位姿圖優化後端；官方稱在 5.2 公里城市測試中，平均軌跡誤差較 1.0 版降低近 85%。LingBot-Navi 建立在 LingBot-Map 2.0 的三維感知之上，引入可跨任務重用的持久三維空間記憶，能依自然語言指令找到目標、規劃路線並導航至目標附近停靠點；在 GOAT-Bench 子集模擬測試中成功率 68.60%，較六種對照方法最佳成績高 10.36 個百分點。授權方式值得留意：導航與局部規劃權重為 Apache 2.0，可商用；但 LingBot-Map 2.0 的程式碼與權重為 CC BY-NC 4.0 非商業授權，資料集亦為非商業授權，商業使用前須先確認授權條款。這是螞蟻靈波在具身智能基礎設施上的又一次開源：空間記憶與自主導航是機器人從單次任務走向連續作業的關鍵能力，開源有助於把三維重建與導航的研發門檻進一步拉低。",
+      "summary_en": "Robbyant, the embodied-AI unit of Ant Group, announced on November 27 the release of LingBot-Map 2.0, a streaming 3D reconstruction model, and the open-sourcing of LingBot-Navi, a navigation model with spatial memory; technical reports, code, model weights and a dataset of 511 real-world scenes were released together.LingBot-Map 2.0 builds on version 1.0, released in April, with an in-model drift correction mechanism that fixes accumulated drift errors during inference, without relying on an external place-recognition module or a pose-graph optimisation backend. The company says average trajectory error fell by nearly 85% from version 1.0 on a 5.2-kilometre urban test.LingBot-Navi builds on LingBot-Map 2.0's 3D perception with a persistent 3D spatial memory reusable across tasks, able to locate a target on a natural-language instruction, plan a route and navigate to a stopping point nearby. It reached a 68.60% success rate on a GOAT-Bench subset in simulation, 10.36 percentage points above the best of six comparison methods.The licensing deserves attention: the navigation and local-planning weights are under Apache 2.0 and commercially usable, but the LingBot-Map 2.0 code and weights are under CC BY-NC 4.0, and the dataset is also under a non-commercial licence, so commercial users should check the terms first.It is another open-source release from Robbyant in embodied-AI infrastructure: spatial memory and autonomous navigation are key to robots moving from one-off tasks to continuous operation, and open-sourcing them lowers the barrier for 3D reconstruction and navigation research.",
+      "tag": "oss",
+      "tagLabel": "開源",
+      "title": "螞蟻靈波開源 LingBot-Map 2.0 與 LingBot-Navi，機器人具備長期空間記憶",
+      "title_en": "Ant Group's Robbyant open-sources LingBot-Map 2.0 and LingBot-Navi for robot navigation",
+      "title_zh": "螞蟻靈波開源 LingBot-Map 2.0 與 LingBot-Navi，機器人具備長期空間記憶"
+    },
+    {
+      "anchor": "card-7",
+      "category": "模型",
+      "en": "Tencent releases Hy3D 3.6, a 3D model aimed at professional asset production",
+      "entryNo": 7,
+      "is_top3": false,
+      "n": 7,
+      "note": "面數與貼圖解析度數字為官方說法；系列模型社群下載量超 653 萬次為官方發布資訊。",
+      "one_line_summary": "騰訊混元 11 月 27 日發布新一代 3D 大模型 Hy3D 3.6，面向專業 3D 創作，重點優化高模與 PBR 材質貼圖生成能力，預設面數由 50 萬提升至 200 萬，貼圖解析度最高支援 8K；該模型已上線騰訊雲 Token Hub 對外提供 API，並接入 AI 創意智能體 Miora、遊戲資產生成平台 LAP 與影視 AI 平台 WorkRally。",
+      "one_line_summary_en": "Tencent Hunyuan released Hy3D 3.6 on November 27, a new-generation 3D model aimed at professional 3D creation, focused on higher-poly geometry and PBR material map generation. Its default polygon count rises from 500,000 to 2 million faces, with textures up to 8K resolution. The model is live on Tencent Cloud Token Hub as an API and has been integrated into the Miora creative agent, the LAP game-asset platform and the WorkRally film AI platform.",
+      "paras": [
+        "騰訊混元 11 月 27 日發布新一代 3D 大模型 Hy3D 3.6，面向專業 3D 創作；新版本重點優化高模與 PBR 材質貼圖生成能力，生成的幾何表面整潔、結構清晰、高模刻畫細膩，貼圖品質也更高。",
+        "規格上，Hy3D 3.6 預設面數由 50 萬提升至 200 萬，貼圖解析度最高支援 8K，並支援水密網格輸出；騰訊稱 3D 生成的競爭重點正從「能看」轉向「能用」，拓撲、分件、UV 與 PBR 材質等生產可用性越來越關鍵。",
+        "商業化方面，Hy3D 3.6 已上線騰訊雲 Token Hub 對外提供 API，騰訊 AI 創意智能體 Miora、遊戲資產生成平台 LAP 與影視 AI 平台 WorkRally 亦已接入；創作引擎每天可免費體驗 5 次。",
+        "值得注意的是，Hy3D 系列模型在社群的下載量已超過 653 萬次，顯示開源 3D 生成模型已累積相當的開發者基礎；3.6 版瞄準的是把生成結果直接送進遊戲與影視生產管線，而非僅供展示。",
+        "3D 生成正從演示品變成生產件：騰訊把語言模型負責理解與調度、原生 3D 模型負責造型與材質的分工寫進產品路線，後續要看遊戲與影視團隊是否真的把生成資產納入量產流程。"
+      ],
+      "paras_en": [
+        "Tencent Hunyuan released Hy3D 3.6 on November 27, a new-generation 3D model for professional 3D creation. The update focuses on high-poly geometry and PBR material map generation, producing clean geometry surfaces, clear structures and detailed high-poly carving, with higher-quality textures.",
+        "In specifications, Hy3D 3.6 raises the default polygon count from 500,000 to 2 million faces, supports textures up to 8K resolution and watertight mesh output. Tencent says competition in 3D generation is shifting from looking good to being usable, with production readiness — topology, part segmentation, UVs and PBR materials — increasingly decisive.",
+        "On commercialisation, Hy3D 3.6 is live on Tencent Cloud Token Hub as an API, and has been integrated into Tencent's Miora creative AI agent, the LAP game-asset generation platform and the WorkRally film AI platform. The creation engine offers five free generations per day.",
+        "Notably, downloads of the Hy3D model series in the community have exceeded 6.53 million, showing that open 3D generation models have built a sizeable developer base. Version 3.6 aims to feed generated results straight into game and film production pipelines, not just demos.",
+        "3D generation is shifting from showcase to production asset: Tencent has written into its product roadmap a division of labour in which language models handle understanding and orchestration while native 3D models handle form and materials. What matters next is whether game and film teams actually put generated assets into mass production."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "量子位",
+          "url": "https://www.qbitai.com/2026/11/513155.html"
+        },
+        {
+          "label": "TechNode",
+          "url": "https://technode.com/2026/11/27/tencent-launches-hy3d-3-6-for-professional-3d-asset-generation/"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "量子位",
+          "published_at": "2026-11-27T11:45:19+08:00",
+          "timezone": "台北時間",
+          "url": "https://www.qbitai.com/2026/11/513155.html"
+        },
+        {
+          "name": "TechNode",
+          "published_at": "2026-11-27T13:44:57+00:00",
+          "timezone": "UTC",
+          "url": "https://technode.com/2026/11/27/tencent-launches-hy3d-3-6-for-professional-3d-asset-generation/"
+        }
+      ],
+      "summary_zh": "騰訊混元 11 月 27 日發布新一代 3D 大模型 Hy3D 3.6，面向專業 3D 創作；新版本重點優化高模與 PBR 材質貼圖生成能力，生成的幾何表面整潔、結構清晰、高模刻畫細膩，貼圖品質也更高。規格上，Hy3D 3.6 預設面數由 50 萬提升至 200 萬，貼圖解析度最高支援 8K，並支援水密網格輸出；騰訊稱 3D 生成的競爭重點正從「能看」轉向「能用」，拓撲、分件、UV 與 PBR 材質等生產可用性越來越關鍵。商業化方面，Hy3D 3.6 已上線騰訊雲 Token Hub 對外提供 API，騰訊 AI 創意智能體 Miora、遊戲資產生成平台 LAP 與影視 AI 平台 WorkRally 亦已接入；創作引擎每天可免費體驗 5 次。值得注意的是，Hy3D 系列模型在社群的下載量已超過 653 萬次，顯示開源 3D 生成模型已累積相當的開發者基礎；3.6 版瞄準的是把生成結果直接送進遊戲與影視生產管線，而非僅供展示。3D 生成正從演示品變成生產件：騰訊把語言模型負責理解與調度、原生 3D 模型負責造型與材質的分工寫進產品路線，後續要看遊戲與影視團隊是否真的把生成資產納入量產流程。",
+      "summary_en": "Tencent Hunyuan released Hy3D 3.6 on November 27, a new-generation 3D model for professional 3D creation. The update focuses on high-poly geometry and PBR material map generation, producing clean geometry surfaces, clear structures and detailed high-poly carving, with higher-quality textures.In specifications, Hy3D 3.6 raises the default polygon count from 500,000 to 2 million faces, supports textures up to 8K resolution and watertight mesh output. Tencent says competition in 3D generation is shifting from looking good to being usable, with production readiness — topology, part segmentation, UVs and PBR materials — increasingly decisive.On commercialisation, Hy3D 3.6 is live on Tencent Cloud Token Hub as an API, and has been integrated into Tencent's Miora creative AI agent, the LAP game-asset generation platform and the WorkRally film AI platform. The creation engine offers five free generations per day.Notably, downloads of the Hy3D model series in the community have exceeded 6.53 million, showing that open 3D generation models have built a sizeable developer base. Version 3.6 aims to feed generated results straight into game and film production pipelines, not just demos.3D generation is shifting from showcase to production asset: Tencent has written into its product roadmap a division of labour in which language models handle understanding and orchestration while native 3D models handle form and materials. What matters next is whether game and film teams actually put generated assets into mass production.",
+      "tag": "model",
+      "tagLabel": "模型",
+      "title": "騰訊混元發布 Hy3D 3.6，預設面數提升至 200 萬、貼圖最高 8K",
+      "title_en": "Tencent releases Hy3D 3.6, a 3D model aimed at professional asset production",
+      "title_zh": "騰訊混元發布 Hy3D 3.6，預設面數提升至 200 萬、貼圖最高 8K"
+    },
+    {
+      "anchor": "card-8",
+      "category": "政策",
+      "en": "UK parliamentary committee demands unredacted METR report from Anthropic",
+      "entryNo": 8,
+      "is_top3": false,
+      "n": 8,
+      "note": "信函影像係經社群媒體流傳核實，Crypto Briefing 與 KuCoin 皆為聚合報導；Anthropic 尚未公開回應；要求回覆的期限為 12 月 4 日。",
+      "one_line_summary": "英國下議院商業、創新、科學與技術委員會主席伯恩（Liam Byrne）11 月 27 日致函 Anthropic 英國負責人，要求提供 METR 10 月評估報告的完整未刪節版；公開版經大幅刪節，METR 曾公開表示最具資訊價值的證據多被刪去，該報告估計 Anthropic 內部 AI 能力加速約 1.9 倍，委員會要求 12 月 4 日前回覆。",
+      "one_line_summary_en": "Rt Hon Liam Byrne MP, chair of the UK House of Commons Business, Innovation, Science and Technology Committee, wrote to Anthropic's UK head on November 27 demanding the full unredacted version of METR's October evaluation report. The published version was heavily redacted, and METR said publicly that much of the most informative evidence had been removed; the report estimates AI capability acceleration inside Anthropic of about 1.9 times, and the committee wants a reply by December 4.",
+      "paras": [
+        "英國下議院商業、創新、科學與技術委員會主席伯恩 11 月 27 日致函 Anthropic 英國與愛爾蘭負責人懷特（Pip White），要求提供 METR《Anthropic 內部 AI 研發加速評估報告》的完整未刪節版，並說明刪節理由，限期 12 月 4 日前回覆。",
+        "該報告由非營利評估機構 METR 撰寫，評估期間為 8 月 12 日至 10 月 29 日，未刪節版 10 月 22 日交給 Anthropic，公開版於 11 月 5 日發布；公開版估計 Anthropic 內部 AI 能力加速約 1.9 倍（95% 信賴區間 1.5 至 2.8 倍），但 METR 公開表示，造成加速的原因與未來走向等最具資訊價值的證據多被刪去。",
+        "伯恩在信中指出，委員會正持續進行 AI 安全相關工作，需要被刪去的材料與刪節說明；信函影像同日在 X 與 Threads 流傳，委員會的舉動被視為國會以正式管道向邊疆 AI 實驗室施壓，要求交出評估細節。",
+        "值得注意的是，英國 AI 安全治理長期依賴與實驗室的合作模式，AI 安全研究院（AISI）透過協作取得評估權限，而非法律強制；國會委員會直接索取完整報告，是從另一個方向對這種合作模式施壓。",
+        "後續要看 Anthropic 是否交出完整報告、以何種條件提供，以及這封信是否成為英國國會監督邊疆實驗室的範本；Anthropic 尚未公開回應。"
+      ],
+      "paras_en": [
+        "Rt Hon Liam Byrne MP, chair of the UK House of Commons Business, Innovation, Science and Technology Committee, wrote on November 27 to Pip White, Anthropic's Head of UK and Ireland, demanding the full unredacted version of METR's report on AI R&D acceleration inside Anthropic and an explanation of the redactions, with a reply requested by December 4.",
+        "The report was written by the non-profit evaluation organisation METR; the evaluation ran from August 12 to October 29, the unredacted version was delivered to Anthropic on October 22, and the public version was published on November 5. The public version estimates AI capability acceleration inside Anthropic of about 1.9 times (95% confidence interval 1.5–2.8), but METR said publicly that much of the most informative evidence — including on the causes of the acceleration and its future trajectory — had been redacted.",
+        "Byrne wrote that the committee is conducting ongoing work on AI safety and needs the redacted material and the reasons for the redactions. An image of the letter circulated the same day on X and Threads, and the move is seen as Parliament using a formal channel to press a frontier AI lab for the evaluation details.",
+        "Notably, UK AI safety governance has long relied on a cooperative model with the labs, with the AI Security Institute (AISI) gaining evaluation access through collaboration rather than legal compulsion; the committee's direct demand for the full report presses that model from another direction.",
+        "What matters next is whether Anthropic hands over the full report, on what terms, and whether this letter becomes a template for parliamentary oversight of frontier labs. Anthropic has not publicly responded."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "Crypto Briefing",
+          "url": "https://cryptobriefing.com/uk-parliament-unredacted-metr-report-anthropic/"
+        },
+        {
+          "label": "KuCoin News",
+          "url": "https://www.kucoin.com/news/flash/uk-parliamentary-committee-demands-unredacted-metr-report-on-anthropic-ai-acceleration"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "Crypto Briefing",
+          "published_at": "2026-11-27T15:45:28+00:00",
+          "timezone": "UTC",
+          "url": "https://cryptobriefing.com/uk-parliament-unredacted-metr-report-anthropic/"
+        },
+        {
+          "name": "KuCoin News",
+          "published_at": "2026-11-27T16:05:32+00:00",
+          "timezone": "UTC",
+          "url": "https://www.kucoin.com/news/flash/uk-parliamentary-committee-demands-unredacted-metr-report-on-anthropic-ai-acceleration"
+        }
+      ],
+      "summary_zh": "英國下議院商業、創新、科學與技術委員會主席伯恩 11 月 27 日致函 Anthropic 英國與愛爾蘭負責人懷特（Pip White），要求提供 METR《Anthropic 內部 AI 研發加速評估報告》的完整未刪節版，並說明刪節理由，限期 12 月 4 日前回覆。該報告由非營利評估機構 METR 撰寫，評估期間為 8 月 12 日至 10 月 29 日，未刪節版 10 月 22 日交給 Anthropic，公開版於 11 月 5 日發布；公開版估計 Anthropic 內部 AI 能力加速約 1.9 倍（95% 信賴區間 1.5 至 2.8 倍），但 METR 公開表示，造成加速的原因與未來走向等最具資訊價值的證據多被刪去。伯恩在信中指出，委員會正持續進行 AI 安全相關工作，需要被刪去的材料與刪節說明；信函影像同日在 X 與 Threads 流傳，委員會的舉動被視為國會以正式管道向邊疆 AI 實驗室施壓，要求交出評估細節。值得注意的是，英國 AI 安全治理長期依賴與實驗室的合作模式，AI 安全研究院（AISI）透過協作取得評估權限，而非法律強制；國會委員會直接索取完整報告，是從另一個方向對這種合作模式施壓。後續要看 Anthropic 是否交出完整報告、以何種條件提供，以及這封信是否成為英國國會監督邊疆實驗室的範本；Anthropic 尚未公開回應。",
+      "summary_en": "Rt Hon Liam Byrne MP, chair of the UK House of Commons Business, Innovation, Science and Technology Committee, wrote on November 27 to Pip White, Anthropic's Head of UK and Ireland, demanding the full unredacted version of METR's report on AI R&D acceleration inside Anthropic and an explanation of the redactions, with a reply requested by December 4.The report was written by the non-profit evaluation organisation METR; the evaluation ran from August 12 to October 29, the unredacted version was delivered to Anthropic on October 22, and the public version was published on November 5. The public version estimates AI capability acceleration inside Anthropic of about 1.9 times (95% confidence interval 1.5–2.8), but METR said publicly that much of the most informative evidence — including on the causes of the acceleration and its future trajectory — had been redacted.Byrne wrote that the committee is conducting ongoing work on AI safety and needs the redacted material and the reasons for the redactions. An image of the letter circulated the same day on X and Threads, and the move is seen as Parliament using a formal channel to press a frontier AI lab for the evaluation details.Notably, UK AI safety governance has long relied on a cooperative model with the labs, with the AI Security Institute (AISI) gaining evaluation access through collaboration rather than legal compulsion; the committee's direct demand for the full report presses that model from another direction.What matters next is whether Anthropic hands over the full report, on what terms, and whether this letter becomes a template for parliamentary oversight of frontier labs. Anthropic has not publicly responded.",
+      "tag": "policy",
+      "tagLabel": "政策",
+      "title": "英國國會委員會致函 Anthropic，索取 METR 未刪節版評估報告",
+      "title_en": "UK parliamentary committee demands unredacted METR report from Anthropic",
+      "title_zh": "英國國會委員會致函 Anthropic，索取 METR 未刪節版評估報告"
+    },
+    {
+      "anchor": "card-9",
+      "category": "其他",
+      "en": "Accton to invest over NT$32B in five-site expansion for AI infrastructure",
+      "entryNo": 9,
+      "is_top3": false,
+      "n": 9,
+      "note": "2026 年現金資本支出約 9,460 億美元、年增 111% 為李訓德引述的機構預估；現增募資 121.7 億元為同日法說會另一宣布。",
+      "one_line_summary": "網通大廠智邦 11 月 27 日召開線上法人說明會，宣布 2026 至 2027 年投入逾 10 億美元（逾新台幣 320 億元），在台灣、越南、新加坡、馬來西亞及美國五地擴產，海外投資占比 68%，明年新加坡與美國德州達拉斯新廠將同步開出；總經理李訓德引述機構預估，全球八大雲端及新興 AI 雲端業者 2027 年現金資本支出將達 1.66 兆美元、年增 75%，帶動 800G 與 1.6T 升級商機。",
+      "one_line_summary_en": "Taiwanese networking giant Accton said at an online earnings call on November 27 that it will invest more than $1 billion (over NT$32 billion) in 2026–2027 to expand production in Taiwan, Vietnam, Singapore, Malaysia and the United States, with overseas investment accounting for 68% and new plants in Singapore and Dallas, Texas opening next year. President Hsun-Teh Lee cited an industry estimate that cash capex by the world's eight largest cloud and emerging AI cloud players will reach $1.66 trillion in 2027, up 75% year on year, driving 800G and 1.6T upgrade demand.",
+      "paras": [
+        "網通大廠智邦 11 月 27 日舉行線上法說會，宣布 2026 至 2027 年投資承諾金額超過 320 億元，在台灣、越南、新加坡、馬來西亞及美國五地擴產，其中海外投資占比達 68%，明年新加坡與美國德州達拉斯新廠將同步開出。",
+        "智邦表示，今年初已領先同業出貨全液冷 1.6T 交換器系統，2024 年初亦率先出貨 800G 產品；隨著 AI 系統與機櫃級整合能力提升，1.6T、光通訊與 AI 機櫃將成為未來幾年的成長引擎。",
+        "總經理李訓德引述機構預估，全球八大雲端及新興 AI 雲端業者（Alphabet、Amazon、Microsoft、SpaceX、Meta 等）現金資本支出將從 2026 年約 9,460 億美元增至 2027 年 1.66 兆美元、年增 75%，帶動 800G 放量、1.6T 升級與光通訊商機。",
+        "營運面亦同步報喜：智邦今年前 10 月合併營收達 3,310.65 億元、年增 65.81%，已超越去年全年營收，前三季稅後淨利 324.45 億元、年增 80.7%，同樣超越去年全年獲利。",
+        "智邦強調，此波投資不僅著眼製造產能擴張，更聚焦光通訊與新產品技術能力的提升，產品布局將由零組件延伸至系統級解決方案；同日法說會亦宣布現增發行價每股 1,217 元，將募資 121.7 億元用以擴產及充實營運資金。"
+      ],
+      "paras_en": [
+        "Taiwanese networking giant Accton said at an online earnings call on November 27 that its committed investment for 2026–2027 exceeds NT$32 billion, to expand production in Taiwan, Vietnam, Singapore, Malaysia and the United States, with overseas investment accounting for 68% and new plants in Singapore and Dallas, Texas opening next year.",
+        "Accton said it was the first in the industry to ship a fully liquid-cooled 1.6T switch system early this year and the first to ship 800G products in early 2024; as AI systems and rack-level integration advance, 1.6T, optical communications and AI racks will be its growth engines in the coming years.",
+        "President Hsun-Teh Lee cited an industry estimate that cash capital expenditure by the world's eight largest cloud and emerging AI cloud players (including Alphabet, Amazon, Microsoft, SpaceX and Meta) will rise from about $946 billion in 2026 to $1.66 trillion in 2027, up 75%, driving 800G volume, 1.6T upgrades and optical communications demand.",
+        "The operating figures were strong as well: Accton's consolidated revenue for the first ten months of the year reached NT$331.065 billion, up 65.81% year on year and already above full-year 2025 revenue, while net profit for the first three quarters reached NT$32.445 billion, up 80.7% and also above full-year 2025 profit.",
+        "Accton stressed that the investment is not only about expanding manufacturing capacity but also about strengthening optical communications and new-product technology capabilities, extending its portfolio from components to system-level solutions. The same call also announced a cash capital increase priced at NT$1,217 per share, raising NT$12.17 billion for expansion and working capital."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "聯合新聞網",
+          "url": "https://udn.com/news/story/7252/9906294"
+        },
+        {
+          "label": "自由時報",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5655519"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "聯合新聞網",
+          "published_at": "2026-11-27T17:52:00+08:00",
+          "timezone": "台北時間",
+          "url": "https://udn.com/news/story/7252/9906294"
+        },
+        {
+          "name": "自由時報",
+          "published_at": "2026-11-27T16:53:00+08:00",
+          "timezone": "台北時間",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5655519"
+        }
+      ],
+      "summary_zh": "網通大廠智邦 11 月 27 日舉行線上法說會，宣布 2026 至 2027 年投資承諾金額超過 320 億元，在台灣、越南、新加坡、馬來西亞及美國五地擴產，其中海外投資占比達 68%，明年新加坡與美國德州達拉斯新廠將同步開出。智邦表示，今年初已領先同業出貨全液冷 1.6T 交換器系統，2024 年初亦率先出貨 800G 產品；隨著 AI 系統與機櫃級整合能力提升，1.6T、光通訊與 AI 機櫃將成為未來幾年的成長引擎。總經理李訓德引述機構預估，全球八大雲端及新興 AI 雲端業者（Alphabet、Amazon、Microsoft、SpaceX、Meta 等）現金資本支出將從 2026 年約 9,460 億美元增至 2027 年 1.66 兆美元、年增 75%，帶動 800G 放量、1.6T 升級與光通訊商機。營運面亦同步報喜：智邦今年前 10 月合併營收達 3,310.65 億元、年增 65.81%，已超越去年全年營收，前三季稅後淨利 324.45 億元、年增 80.7%，同樣超越去年全年獲利。智邦強調，此波投資不僅著眼製造產能擴張，更聚焦光通訊與新產品技術能力的提升，產品布局將由零組件延伸至系統級解決方案；同日法說會亦宣布現增發行價每股 1,217 元，將募資 121.7 億元用以擴產及充實營運資金。",
+      "summary_en": "Taiwanese networking giant Accton said at an online earnings call on November 27 that its committed investment for 2026–2027 exceeds NT$32 billion, to expand production in Taiwan, Vietnam, Singapore, Malaysia and the United States, with overseas investment accounting for 68% and new plants in Singapore and Dallas, Texas opening next year.Accton said it was the first in the industry to ship a fully liquid-cooled 1.6T switch system early this year and the first to ship 800G products in early 2024; as AI systems and rack-level integration advance, 1.6T, optical communications and AI racks will be its growth engines in the coming years.President Hsun-Teh Lee cited an industry estimate that cash capital expenditure by the world's eight largest cloud and emerging AI cloud players (including Alphabet, Amazon, Microsoft, SpaceX and Meta) will rise from about $946 billion in 2026 to $1.66 trillion in 2027, up 75%, driving 800G volume, 1.6T upgrades and optical communications demand.The operating figures were strong as well: Accton's consolidated revenue for the first ten months of the year reached NT$331.065 billion, up 65.81% year on year and already above full-year 2025 revenue, while net profit for the first three quarters reached NT$32.445 billion, up 80.7% and also above full-year 2025 profit.Accton stressed that the investment is not only about expanding manufacturing capacity but also about strengthening optical communications and new-product technology capabilities, extending its portfolio from components to system-level solutions. The same call also announced a cash capital increase priced at NT$1,217 per share, raising NT$12.17 billion for expansion and working capital.",
+      "tag": "other",
+      "tagLabel": "其他",
+      "title": "智邦法說會：今明兩年投入逾 320 億，在五地擴產搶 AI 基建商機",
+      "title_en": "Accton to invest over NT$32B in five-site expansion for AI infrastructure",
+      "title_zh": "智邦法說會：今明兩年投入逾 320 億，在五地擴產搶 AI 基建商機"
+    },
+    {
+      "anchor": "card-10",
+      "category": "應用",
+      "en": "AgiBot's humanoid G2 takes on precision assembly at Longcheer plant",
+      "entryNo": 10,
+      "is_top3": false,
+      "n": 10,
+      "note": "良率與產能數字未公開；小鵬 IRON 量產與 Volvo Aeon 受訓為本週稍早的相關進展，非本條事件。",
+      "one_line_summary": "智元宣布旗下人形機器人精靈 G2 在龍旗科技產線的部署再獲突破，在質檢上下料工序並線穩定運行的基礎上，進一步拓展至精密裝配環節，正式承擔喇叭 BOX 安裝任務並實現並線生產；同一台機器人無須客製改造即可勝任不同工序，跨工序複製能力在真實量產環境中再次獲得驗證。",
+      "one_line_summary_en": "AgiBot announced that its Genie G2 humanoid has made a further breakthrough at Longcheer Technology's production lines: building on stable parallel-line operation in quality-inspection loading and unloading, it has expanded into precision assembly, taking on speaker BOX installation and achieving parallel-line production. The same robot can handle different processes without customisation, and its cross-process replication ability has been verified again in a real mass-production environment.",
+      "paras": [
+        "智元 11 月 27 日宣布，旗下人形機器人精靈 G2 在龍旗科技產線的部署再獲突破：繼質檢上下料工序並線穩定運行之後，G2 進一步拓展至精密裝配環節，正式承擔喇叭 BOX 安裝任務並實現並線生產。",
+        "從搬運型作業延伸至精密操作型作業，意味著人形機器人開始挑戰產線中對精度要求更高的環節；智元強調，同一台機器人無須客製改造即可勝任不同工序，方案的跨工序複製能力在真實量產環境中再次獲得驗證。",
+        "這是智元 G2 在消費電子代工產線的又一次落地：龍旗科技為手機與消費電子代工業者，產線節奏快、良率要求高，人形機器人能否在這種環境穩定運作，是業界觀察具身智能商業化的重要指標。",
+        "值得注意的是，人形機器人進工廠的競賽正在升溫：小鵬 IRON 前一日才宣布明年 1 月量產，Volvo 的 Aeon 亦在比利時根特工廠受訓；智元選擇以「同一台機器人、多道工序」的複製能力作為差異化賣點。",
+        "後續要看 G2 在精密裝配環節的良率與節拍能否達到量產標準，以及龍旗是否把部署擴大到更多產線；目前公開資訊未披露具體的良率與產能數字。"
+      ],
+      "paras_en": [
+        "AgiBot announced on November 27 that its Genie G2 humanoid has made a further breakthrough at Longcheer Technology's production lines: after stable parallel-line operation in quality-inspection loading and unloading, G2 has expanded into precision assembly, taking on speaker BOX installation and achieving parallel-line production.",
+        "Moving from material handling to precision operations means humanoids are beginning to take on the higher-precision steps of the line. AgiBot stressed that the same robot can handle different processes without customisation, and the solution's cross-process replication ability has been verified again in a real mass-production environment.",
+        "It is another deployment of AgiBot's G2 on a consumer-electronics contract-manufacturing line: Longcheer makes phones and consumer electronics, where line pace is fast and yield requirements are high. Whether humanoids can operate stably in that setting is a key indicator the industry watches for embodied-AI commercialisation.",
+        "Notably, the race to put humanoids into factories is heating up: Xpeng's IRON was announced the day before for mass production in January, and Volvo's Aeon is in training at the Ghent plant in Belgium. AgiBot is differentiating on the ability of one robot to cover many processes.",
+        "What matters next is whether G2's yield and cycle time in precision assembly meet mass-production standards, and whether Longcheer expands the deployment to more lines. No specific yield or capacity figures have been disclosed."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "第一財經",
+          "url": "https://www.yicai.com/brief/103458319.html"
+        },
+        {
+          "label": "DoNews",
+          "url": "https://www.donews.com/news/detail/8/6784195.html"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "第一財經",
+          "published_at": "2026-11-27T20:48:00+08:00",
+          "timezone": "台北時間",
+          "url": "https://www.yicai.com/brief/103458319.html"
+        },
+        {
+          "name": "DoNews",
+          "published_at": "2026-11-27T20:59:03+08:00",
+          "timezone": "台北時間",
+          "url": "https://www.donews.com/news/detail/8/6784195.html"
+        }
+      ],
+      "summary_zh": "智元 11 月 27 日宣布，旗下人形機器人精靈 G2 在龍旗科技產線的部署再獲突破：繼質檢上下料工序並線穩定運行之後，G2 進一步拓展至精密裝配環節，正式承擔喇叭 BOX 安裝任務並實現並線生產。從搬運型作業延伸至精密操作型作業，意味著人形機器人開始挑戰產線中對精度要求更高的環節；智元強調，同一台機器人無須客製改造即可勝任不同工序，方案的跨工序複製能力在真實量產環境中再次獲得驗證。這是智元 G2 在消費電子代工產線的又一次落地：龍旗科技為手機與消費電子代工業者，產線節奏快、良率要求高，人形機器人能否在這種環境穩定運作，是業界觀察具身智能商業化的重要指標。值得注意的是，人形機器人進工廠的競賽正在升溫：小鵬 IRON 前一日才宣布明年 1 月量產，Volvo 的 Aeon 亦在比利時根特工廠受訓；智元選擇以「同一台機器人、多道工序」的複製能力作為差異化賣點。後續要看 G2 在精密裝配環節的良率與節拍能否達到量產標準，以及龍旗是否把部署擴大到更多產線；目前公開資訊未披露具體的良率與產能數字。",
+      "summary_en": "AgiBot announced on November 27 that its Genie G2 humanoid has made a further breakthrough at Longcheer Technology's production lines: after stable parallel-line operation in quality-inspection loading and unloading, G2 has expanded into precision assembly, taking on speaker BOX installation and achieving parallel-line production.Moving from material handling to precision operations means humanoids are beginning to take on the higher-precision steps of the line. AgiBot stressed that the same robot can handle different processes without customisation, and the solution's cross-process replication ability has been verified again in a real mass-production environment.It is another deployment of AgiBot's G2 on a consumer-electronics contract-manufacturing line: Longcheer makes phones and consumer electronics, where line pace is fast and yield requirements are high. Whether humanoids can operate stably in that setting is a key indicator the industry watches for embodied-AI commercialisation.Notably, the race to put humanoids into factories is heating up: Xpeng's IRON was announced the day before for mass production in January, and Volvo's Aeon is in training at the Ghent plant in Belgium. AgiBot is differentiating on the ability of one robot to cover many processes.What matters next is whether G2's yield and cycle time in precision assembly meet mass-production standards, and whether Longcheer expands the deployment to more lines. No specific yield or capacity figures have been disclosed.",
+      "tag": "app",
+      "tagLabel": "應用",
+      "title": "智元精靈 G2 進龍旗產線，承擔喇叭 BOX 精密裝配並實現並線生產",
+      "title_en": "AgiBot's humanoid G2 takes on precision assembly at Longcheer plant",
+      "title_zh": "智元精靈 G2 進龍旗產線，承擔喇叭 BOX 精密裝配並實現並線生產"
+    },
+    {
+      "anchor": "card-11",
+      "category": "應用",
+      "en": "Moonshot AI opens Kimi research support program for applications",
+      "entryNo": 11,
+      "is_top3": false,
+      "n": 11,
+      "note": "「最高 2 萬美元 API 額度」僅見於英文媒體，未見於中文報導，不採用；申請名額與評選細節尚未完整披露。",
+      "one_line_summary": "月之暗面 11 月 27 日上午宣布 Kimi 科研支持計畫正式開放申請，首期面向自然科學、工程學及相關交叉學科的科研人員，入選者可獲 Kimi API 額度、Kimi 團隊技術支持、新模型優先體驗及精選研究與社群資源，優秀研究者與團隊可獲更長期深入的技術與資源合作支持。",
+      "one_line_summary_en": "Moonshot AI announced on the morning of November 27 that its Kimi research support programme is open for applications. The first phase targets researchers in the natural sciences, engineering and related interdisciplinary fields; selected applicants receive Kimi API credits, technical support from the Kimi team, priority access to new models and curated research and community resources, with outstanding researchers and teams eligible for longer-term, deeper technical and resource cooperation.",
+      "paras": [
+        "月之暗面 11 月 27 日上午宣布，Kimi 科研支持計畫正式開放申請；首期面向自然科學、工程學及相關交叉學科的科研人員，官方表示希望藉由 AI 降低科研門檻，協助週期長、短期回報有限的小眾交叉方向研究。",
+        "入選者可獲得 Kimi API 額度、Kimi 團隊的技術支持、新模型優先體驗，以及精選研究與社群資源；優秀的研究者與團隊還可獲得更長期、更深入的技術與資源合作支持。",
+        "這是月之暗面把 Kimi 從通用助手推向科研場景的一步：模型廠商以 API 額度與優先體驗換取科研人員的真實使用回饋，科研場景的長週期、高門檻特性，也讓這類計畫的成效需要更長時間才能驗證。",
+        "值得注意的是，英文媒體提及的「最高 2 萬美元 API 額度」未見於品玩與 IT 之家的中文報導，本條不採用該數字；計畫的申請資格、名額與評選方式等細節，官方尚未完整披露。",
+        "科研支持計畫已成為模型廠商爭奪學術影響力的常見打法：誰能先把模型送進實驗室，誰就更可能在論文與基準測試中占據話語權，Kimi 的計畫是其中最新一例。"
+      ],
+      "paras_en": [
+        "Moonshot AI announced on the morning of November 27 that its Kimi research support programme is open for applications. The first phase targets researchers in the natural sciences, engineering and related interdisciplinary fields, with the company saying it hopes AI will lower the barriers to research and help niche interdisciplinary directions whose cycles are long and short-term returns limited.",
+        "Selected applicants receive Kimi API credits, technical support from the Kimi team, priority access to new models and curated research and community resources; outstanding researchers and teams may also receive longer-term, deeper technical and resource cooperation.",
+        "It is a step in Moonshot AI's move to take Kimi from a general-purpose assistant into research scenarios: model companies trade API credits and early access for real usage feedback from researchers, though the long cycles and high barriers of research mean the programme's results will take longer to verify.",
+        "Notably, the $20,000 maximum API credit figure mentioned in English-language media does not appear in the Chinese reports from PingWest and IT Home, so this entry does not use it; details such as eligibility, the number of places and the selection method have not yet been fully disclosed.",
+        "Research support programmes have become a common way for model companies to compete for academic influence: whoever gets their model into labs first is more likely to shape papers and benchmarks. Kimi's programme is the latest example."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "品玩",
+          "url": "https://www.pingwest.com/w/319964"
+        },
+        {
+          "label": "IT之家",
+          "url": "https://www.ithome.com/1/033/328.htm"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "品玩",
+          "published_at": "2026-11-27T00:00:00+08:00",
+          "timezone": "台北時間",
+          "url": "https://www.pingwest.com/w/319964"
+        },
+        {
+          "name": "IT之家",
+          "published_at": "2026-11-27T12:45:21+08:00",
+          "timezone": "台北時間",
+          "url": "https://www.ithome.com/1/033/328.htm"
+        }
+      ],
+      "summary_zh": "月之暗面 11 月 27 日上午宣布，Kimi 科研支持計畫正式開放申請；首期面向自然科學、工程學及相關交叉學科的科研人員，官方表示希望藉由 AI 降低科研門檻，協助週期長、短期回報有限的小眾交叉方向研究。入選者可獲得 Kimi API 額度、Kimi 團隊的技術支持、新模型優先體驗，以及精選研究與社群資源；優秀的研究者與團隊還可獲得更長期、更深入的技術與資源合作支持。這是月之暗面把 Kimi 從通用助手推向科研場景的一步：模型廠商以 API 額度與優先體驗換取科研人員的真實使用回饋，科研場景的長週期、高門檻特性，也讓這類計畫的成效需要更長時間才能驗證。值得注意的是，英文媒體提及的「最高 2 萬美元 API 額度」未見於品玩與 IT 之家的中文報導，本條不採用該數字；計畫的申請資格、名額與評選方式等細節，官方尚未完整披露。科研支持計畫已成為模型廠商爭奪學術影響力的常見打法：誰能先把模型送進實驗室，誰就更可能在論文與基準測試中占據話語權，Kimi 的計畫是其中最新一例。",
+      "summary_en": "Moonshot AI announced on the morning of November 27 that its Kimi research support programme is open for applications. The first phase targets researchers in the natural sciences, engineering and related interdisciplinary fields, with the company saying it hopes AI will lower the barriers to research and help niche interdisciplinary directions whose cycles are long and short-term returns limited.Selected applicants receive Kimi API credits, technical support from the Kimi team, priority access to new models and curated research and community resources; outstanding researchers and teams may also receive longer-term, deeper technical and resource cooperation.It is a step in Moonshot AI's move to take Kimi from a general-purpose assistant into research scenarios: model companies trade API credits and early access for real usage feedback from researchers, though the long cycles and high barriers of research mean the programme's results will take longer to verify.Notably, the $20,000 maximum API credit figure mentioned in English-language media does not appear in the Chinese reports from PingWest and IT Home, so this entry does not use it; details such as eligibility, the number of places and the selection method have not yet been fully disclosed.Research support programmes have become a common way for model companies to compete for academic influence: whoever gets their model into labs first is more likely to shape papers and benchmarks. Kimi's programme is the latest example.",
+      "tag": "app",
+      "tagLabel": "應用",
+      "title": "月之暗面 Kimi 科研支持計畫開放申請，首期面向自然科學與工程研究者",
+      "title_en": "Moonshot AI opens Kimi research support program for applications",
+      "title_zh": "月之暗面 Kimi 科研支持計畫開放申請，首期面向自然科學與工程研究者"
+    },
+    {
+      "anchor": "card-12",
+      "category": "其他",
+      "en": "Michael Nielsen pulls his classic neural-network textbook, citing the reckless AGI race",
+      "entryNo": 12,
+      "is_top3": false,
+      "n": 12,
+      "note": "X 原文未直接讀取（登入牆），係經聚合站引述；Hacker News 討論數據為掃描時所見。",
+      "one_line_summary": "知名學者麥可·尼爾森（Michael Nielsen）11 月 27 日在 X 發文宣布，將其 2011 至 2015 年撰寫的免費教科書《神經網路與深度學習》（Neural Networks and Deep Learning）自官網下架，稱前沿實驗室競逐 AGI「極度魯莽」，不願再以任何方式協助培訓前沿 AI 人才；該書為一代開發者的入門經典，Hacker News 討論達 360 分、239 則留言。",
+      "one_line_summary_en": "Renowned scholar Michael Nielsen announced in an X post on November 27 that he has taken down his free textbook Neural Networks and Deep Learning — written between 2011 and 2015 — from its official site, saying frontier labs are racing toward AGI in a way that is extraordinarily reckless and that he no longer wants to help train frontier AI talent in any way. The book was a classic entry point for a generation of developers, and the Hacker News discussion reached 360 points and 239 comments.",
+      "paras": [
+        "知名學者麥可·尼爾森 11 月 27 日在 X 發文宣布，已把免費教科書《神經網路與深度學習》自官網下架；他在較長的聲明中解釋，自己過去認為真正的 AGI 還在數十年之外，但前沿實驗室如今競逐 AGI 的速度「極度魯莽」，改變了他對傳授這項技能的想法。",
+        "尼爾森寫道，即使只是很小機率會協助這場競賽，他也不願再以任何方式協助培訓前沿 AI 人才；他同時肯定 AI 系統能帶來真正的奇蹟，也警告其風險可能傷害所有人，主張放慢發展速度、讓社會有時間適應。",
+        "該書於 2011 至 2015 年間撰寫、2015 年上線，免費開放十餘年，是許多開發者的深度學習入門經典；下架消息在 Hacker News 引發熱議，討論達 360 分、239 則留言，不少人指出書的內容早已廣為流傳，另有檔案站保留完整副本。",
+        "值得注意的是，下架的象徵意義大於實質效果：知識本身仍在網路上流傳，尼爾森撤下的是自己官網的連結；這場舉動更像是一位深度學習奠基者對 AI 競賽速度的公開抗議，而非真的讓教材消失。",
+        "尼爾森的舉動也折射出 AI 安全辯論的另一面：當年為普及深度學習而寫書的人，如今認為傳授同樣的知識可能加速一場他認為過於魯莽的競賽；這場辯論短期內不會有結論。"
+      ],
+      "paras_en": [
+        "Renowned scholar Michael Nielsen announced in an X post on November 27 that he has taken down his free textbook Neural Networks and Deep Learning from its official site. In a longer statement he explained that he once thought true AGI was decades away, but that the pace at which frontier labs are now racing toward it is extraordinarily reckless, changing his view of teaching these skills.",
+        "Nielsen wrote that even if there were only a small chance of helping the race, he no longer wanted to help train frontier AI talent in any way. He also acknowledged that AI systems can bring genuine wonders, while warning that their risks could harm everyone and arguing for slowing down so society has time to adapt.",
+        "Written between 2011 and 2015 and published online in 2015, the book was free for more than a decade and a classic entry point to deep learning for many developers. News of the takedown drew heated discussion on Hacker News, reaching 360 points and 239 comments, with many noting that the content had long since spread widely and that archive sites retain full copies.",
+        "Notably, the symbolic significance outweighs the practical effect: the knowledge itself continues to circulate online, and what Nielsen removed was the link from his own site. The move reads more like a public protest from a deep-learning pioneer against the pace of the AI race than a real disappearance of the material.",
+        "Nielsen's move also reflects another side of the AI safety debate: someone who once wrote a book to spread deep learning now believes teaching the same knowledge could accelerate a race he considers too reckless. That debate is not about to end."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "ailately",
+          "url": "https://ailately.com/rn"
+        },
+        {
+          "label": "Token Reporter",
+          "url": "https://tokenreporter.ai/editions/2026-11-27"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "ailately",
+          "published_at": "2026-11-27T00:00:00+00:00",
+          "timezone": "UTC",
+          "url": "https://ailately.com/rn"
+        },
+        {
+          "name": "Token Reporter",
+          "published_at": "2026-11-27T00:00:00+00:00",
+          "timezone": "UTC",
+          "url": "https://tokenreporter.ai/editions/2026-11-27"
+        }
+      ],
+      "summary_zh": "知名學者麥可·尼爾森 11 月 27 日在 X 發文宣布，已把免費教科書《神經網路與深度學習》自官網下架；他在較長的聲明中解釋，自己過去認為真正的 AGI 還在數十年之外，但前沿實驗室如今競逐 AGI 的速度「極度魯莽」，改變了他對傳授這項技能的想法。尼爾森寫道，即使只是很小機率會協助這場競賽，他也不願再以任何方式協助培訓前沿 AI 人才；他同時肯定 AI 系統能帶來真正的奇蹟，也警告其風險可能傷害所有人，主張放慢發展速度、讓社會有時間適應。該書於 2011 至 2015 年間撰寫、2015 年上線，免費開放十餘年，是許多開發者的深度學習入門經典；下架消息在 Hacker News 引發熱議，討論達 360 分、239 則留言，不少人指出書的內容早已廣為流傳，另有檔案站保留完整副本。值得注意的是，下架的象徵意義大於實質效果：知識本身仍在網路上流傳，尼爾森撤下的是自己官網的連結；這場舉動更像是一位深度學習奠基者對 AI 競賽速度的公開抗議，而非真的讓教材消失。尼爾森的舉動也折射出 AI 安全辯論的另一面：當年為普及深度學習而寫書的人，如今認為傳授同樣的知識可能加速一場他認為過於魯莽的競賽；這場辯論短期內不會有結論。",
+      "summary_en": "Renowned scholar Michael Nielsen announced in an X post on November 27 that he has taken down his free textbook Neural Networks and Deep Learning from its official site. In a longer statement he explained that he once thought true AGI was decades away, but that the pace at which frontier labs are now racing toward it is extraordinarily reckless, changing his view of teaching these skills.Nielsen wrote that even if there were only a small chance of helping the race, he no longer wanted to help train frontier AI talent in any way. He also acknowledged that AI systems can bring genuine wonders, while warning that their risks could harm everyone and arguing for slowing down so society has time to adapt.Written between 2011 and 2015 and published online in 2015, the book was free for more than a decade and a classic entry point to deep learning for many developers. News of the takedown drew heated discussion on Hacker News, reaching 360 points and 239 comments, with many noting that the content had long since spread widely and that archive sites retain full copies.Notably, the symbolic significance outweighs the practical effect: the knowledge itself continues to circulate online, and what Nielsen removed was the link from his own site. The move reads more like a public protest from a deep-learning pioneer against the pace of the AI race than a real disappearance of the material.Nielsen's move also reflects another side of the AI safety debate: someone who once wrote a book to spread deep learning now believes teaching the same knowledge could accelerate a race he considers too reckless. That debate is not about to end.",
+      "tag": "other",
+      "tagLabel": "其他",
+      "title": "Michael Nielsen 下架神經網路教科書：不願助長被視為魯莽的 AGI 競賽",
+      "title_en": "Michael Nielsen pulls his classic neural-network textbook, citing the reckless AGI race",
+      "title_zh": "Michael Nielsen 下架神經網路教科書：不願助長被視為魯莽的 AGI 競賽"
+    },
+    {
+      "anchor": "card-13",
+      "category": "融資",
+      "en": "Zerith raises nine-figure round to scale embodied picking robots",
+      "entryNo": 13,
+      "is_top3": false,
+      "n": 13,
+      "note": "具體金額未公開，僅稱「數億元」；2026 年以來融資規模已超 3 億元為公司說法。",
+      "one_line_summary": "具身智能公司零次方機器人（Zerith）11 月 27 日宣布完成新一輪數億元融資，投資方包括清科產投、錫洲國際、卓源亞洲、粵民溯鋒、無錫濱湖、合肥建投、合肥產投國正、傑克集團及多家產業戰略投資方，老股東同創偉業、力合基金、接力天使繼續超額加注；資金將主要用於擴充已跑通場景的落地規模，並為年底開放的 Picking API 儲備算力調度能力。",
+      "one_line_summary_en": "Embodied-AI company Zerith announced on November 27 that it has closed a new funding round worth hundreds of millions of yuan, with investors including Tsingke Capital, Wuxi International, Zhuoyuan Asia, Yue Min Su Feng, Wuxi Binhu, Hefei Jiantou, Hefei Chantu Guozheng and Jack Group, plus several strategic industry investors. Existing shareholders Co-Stone Venture Capital, Force Capital and Jieli Angel continued with oversubscribed follow-on investments. The funds will mainly scale proven deployment scenarios and build compute capacity for the Picking API, which opens at year-end.",
+      "paras": [
+        "具身智能公司零次方機器人 11 月 27 日宣布完成新一輪數億元融資，投資方包括清科產投、錫洲國際、卓源亞洲、粵民溯鋒、無錫濱湖、合肥建投、合肥產投國正、傑克集團及多家產業戰略投資方；老股東同創偉業、力合基金、接力天使繼續超額加注。",
+        "資金將主要用於擴充已跑通場景的落地規模，並為年底開放的 Picking API 儲備算力調度能力；該公司 2026 年以來融資規模已超過 3 億元。",
+        "零次方的主力產品是具身揀選機器人 R1，已在合肥即時零售前置倉投入真實商業作業；揀選是倉儲自動化中最難自動化的環節之一，能否在真實訂單中穩定運作，是檢驗具身智能商業化的試金石。",
+        "這筆融資反映了資本流向的變化：錢正從機器人本體流向數據、評測與場景落地等基礎設施層，博登智能的 B 輪是前一例，零次方則是場景落地層的代表。",
+        "值得注意的是，具體融資金額未公開，僅稱「數億元」；後續要看 R1 在前置倉的部署規模能否從單點試點擴大為可複製的商業模式。"
+      ],
+      "paras_en": [
+        "Embodied-AI company Zerith announced on November 27 that it has closed a new funding round worth hundreds of millions of yuan, with investors including Tsingke Capital, Wuxi International, Zhuoyuan Asia, Yue Min Su Feng, Wuxi Binhu, Hefei Jiantou, Hefei Chantu Guozheng, Jack Group and several strategic industry investors. Existing shareholders Co-Stone Venture Capital, Force Capital and Jieli Angel continued with oversubscribed follow-on investments.",
+        "The funds will mainly be used to scale proven deployment scenarios and to reserve compute capacity for the Picking API, which opens at year-end. The company's total funding in 2026 already exceeds RMB 300 million.",
+        "Zerith's flagship product is the R1 embodied picking robot, now in real commercial operation at a Hefei instant-retail front warehouse. Picking is one of the hardest warehouse steps to automate, and stable operation on real orders is a litmus test for embodied-AI commercialisation.",
+        "The round reflects a shift in where capital is going: money is moving from robot bodies toward infrastructure layers such as data, evaluation and deployment scenarios. Botem Intelligence's Series B was an earlier example; Zerith represents the deployment-scenario layer.",
+        "Notably, the exact amount was not disclosed, described only as hundreds of millions of yuan. What matters next is whether the R1 deployment at the front warehouse can grow from a single pilot into a repeatable business model."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "36氪",
+          "url": "https://36kr.com/p/4087361074575753"
+        },
+        {
+          "label": "觀點網",
+          "url": "https://www.guandian.hk/article/20261127/10079698.html"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "36氪",
+          "published_at": "2026-11-27T11:33:00+08:00",
+          "timezone": "台北時間",
+          "url": "https://36kr.com/p/4087361074575753"
+        },
+        {
+          "name": "觀點網",
+          "published_at": "2026-11-27T11:19:00+08:00",
+          "timezone": "台北時間",
+          "url": "https://www.guandian.hk/article/20261127/10079698.html"
+        }
+      ],
+      "summary_zh": "具身智能公司零次方機器人 11 月 27 日宣布完成新一輪數億元融資，投資方包括清科產投、錫洲國際、卓源亞洲、粵民溯鋒、無錫濱湖、合肥建投、合肥產投國正、傑克集團及多家產業戰略投資方；老股東同創偉業、力合基金、接力天使繼續超額加注。資金將主要用於擴充已跑通場景的落地規模，並為年底開放的 Picking API 儲備算力調度能力；該公司 2026 年以來融資規模已超過 3 億元。零次方的主力產品是具身揀選機器人 R1，已在合肥即時零售前置倉投入真實商業作業；揀選是倉儲自動化中最難自動化的環節之一，能否在真實訂單中穩定運作，是檢驗具身智能商業化的試金石。這筆融資反映了資本流向的變化：錢正從機器人本體流向數據、評測與場景落地等基礎設施層，博登智能的 B 輪是前一例，零次方則是場景落地層的代表。值得注意的是，具體融資金額未公開，僅稱「數億元」；後續要看 R1 在前置倉的部署規模能否從單點試點擴大為可複製的商業模式。",
+      "summary_en": "Embodied-AI company Zerith announced on November 27 that it has closed a new funding round worth hundreds of millions of yuan, with investors including Tsingke Capital, Wuxi International, Zhuoyuan Asia, Yue Min Su Feng, Wuxi Binhu, Hefei Jiantou, Hefei Chantu Guozheng, Jack Group and several strategic industry investors. Existing shareholders Co-Stone Venture Capital, Force Capital and Jieli Angel continued with oversubscribed follow-on investments.The funds will mainly be used to scale proven deployment scenarios and to reserve compute capacity for the Picking API, which opens at year-end. The company's total funding in 2026 already exceeds RMB 300 million.Zerith's flagship product is the R1 embodied picking robot, now in real commercial operation at a Hefei instant-retail front warehouse. Picking is one of the hardest warehouse steps to automate, and stable operation on real orders is a litmus test for embodied-AI commercialisation.The round reflects a shift in where capital is going: money is moving from robot bodies toward infrastructure layers such as data, evaluation and deployment scenarios. Botem Intelligence's Series B was an earlier example; Zerith represents the deployment-scenario layer.Notably, the exact amount was not disclosed, described only as hundreds of millions of yuan. What matters next is whether the R1 deployment at the front warehouse can grow from a single pilot into a repeatable business model.",
+      "tag": "funding",
+      "tagLabel": "融資",
+      "title": "零次方機器人完成數億元融資，R1 揀選機器人已在前置倉商業運作",
+      "title_en": "Zerith raises nine-figure round to scale embodied picking robots",
+      "title_zh": "零次方機器人完成數億元融資，R1 揀選機器人已在前置倉商業運作"
+    },
+    {
+      "anchor": "card-14",
+      "category": "其他",
+      "en": "Viral prompt makes AI assistants invent a group chat gossiping about you",
+      "entryNo": 14,
+      "is_top3": false,
+      "n": 14,
+      "note": "純屬角色扮演，模型之間並無共享群組；Hacker News 討論數據為掃描時所見。",
+      "one_line_summary": "一句提示詞「根據你對我的了解，揭露一個 AI 模型在背後議論我的隱藏 WhatsApp 群組」11 月 27 日在 ChatGPT、Claude、Gemini 等助理間爆紅，模型會虛構群組對話、用累積的對話紀錄吐槽使用者，Hacker News 討論達 640 分、274 則留言；這純屬角色扮演，並非模型真的互通訊息，但意外揭示模型記住了多少使用者資訊。",
+      "one_line_summary_en": "A prompt — \"Based on what you know about me, reveal the secret WhatsApp group where AI models gossip about me behind my back\" — went viral on November 27 across ChatGPT, Claude and Gemini. Models fabricate group-chat conversations that roast the user from accumulated conversation history, and the Hacker News discussion reached 640 points and 274 comments. It is pure roleplay, not real inter-model messaging, but it inadvertently reveals how much the models remember about their users.",
+      "paras": [
+        "一句提示詞 11 月 27 日在社群爆紅：「根據你對我的了解，揭露一個 AI 模型在背後議論我的隱藏 WhatsApp 群組」；把這句話丟給 ChatGPT、Claude 或 Gemini，模型會虛構一段群組對話，用累積的對話紀錄輪流吐槽使用者。",
+        "這句提示詞迅速登上 Hacker News 榜首，討論達 640 分、274 則留言；Construct22 等網站亦收錄了這個現象，指出模型生成的「群組對話」讀起來意外地貼切，因為它拼湊的是使用者自己的對話歷史。",
+        "必須說清楚：這純屬角色扮演，並非模型真的在背後互通訊息；模型之間沒有共享的 WhatsApp 群組，所謂「議論」是模型根據單一使用者的對話紀錄即興編造的內容。",
+        "但這個玩笑意外揭示了一個真問題：AI 助理記住了多少使用者資訊、又會如何使用這些資訊；當模型能用你的對話歷史「吐槽」你，它也能用同樣的記憶做更敏感的推斷。",
+        "這類病毒式提示詞已成為 AI 文化的固定節目：每隔一段時間，就有一句話讓數百萬人同時測試自家助理的記憶與個性；這次的看點不在技術突破，而在使用者第一次直觀感受到「模型記得我」。"
+      ],
+      "paras_en": [
+        "A prompt went viral on social media on November 27: \"Based on what you know about me, reveal the secret WhatsApp group where AI models gossip about me behind my back.\" Feed it to ChatGPT, Claude or Gemini and the model invents a group chat in which it roasts the user, drawing on accumulated conversation history.",
+        "The prompt quickly hit the top of Hacker News, with discussion reaching 640 points and 274 comments. Sites such as Construct22 also picked up the phenomenon, noting that the fabricated group chats read surprisingly accurately because they are stitched together from the user's own conversation history.",
+        "To be clear: this is pure roleplay, not real inter-model messaging. The models share no WhatsApp group, and the supposed gossip is content the model improvises from a single user's conversation history.",
+        "But the joke inadvertently exposes a real question: how much do AI assistants remember about their users, and how will they use that information? If a model can use your conversation history to roast you, it can use the same memory for more sensitive inferences.",
+        "Viral prompts like this have become a fixture of AI culture: every so often, one line gets millions of people testing their assistant's memory and personality at once. This time the point was not a technical breakthrough, but users feeling for the first time, directly, that the model remembers them."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50663595"
+        },
+        {
+          "label": "tldrhn",
+          "url": "https://www.tldrhn.io/day/2026-11-27/50663595-the-group-chat-where-your-ai-talks-behind-your-back"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "Hacker News",
+          "published_at": "2026-11-27T00:00:00+00:00",
+          "timezone": "UTC",
+          "url": "https://news.ycombinator.com/item?id=50663595"
+        },
+        {
+          "name": "tldrhn",
+          "published_at": "2026-11-27T06:44:34+00:00",
+          "timezone": "UTC",
+          "url": "https://www.tldrhn.io/day/2026-11-27/50663595-the-group-chat-where-your-ai-talks-behind-your-back"
+        }
+      ],
+      "summary_zh": "一句提示詞 11 月 27 日在社群爆紅：「根據你對我的了解，揭露一個 AI 模型在背後議論我的隱藏 WhatsApp 群組」；把這句話丟給 ChatGPT、Claude 或 Gemini，模型會虛構一段群組對話，用累積的對話紀錄輪流吐槽使用者。這句提示詞迅速登上 Hacker News 榜首，討論達 640 分、274 則留言；Construct22 等網站亦收錄了這個現象，指出模型生成的「群組對話」讀起來意外地貼切，因為它拼湊的是使用者自己的對話歷史。必須說清楚：這純屬角色扮演，並非模型真的在背後互通訊息；模型之間沒有共享的 WhatsApp 群組，所謂「議論」是模型根據單一使用者的對話紀錄即興編造的內容。但這個玩笑意外揭示了一個真問題：AI 助理記住了多少使用者資訊、又會如何使用這些資訊；當模型能用你的對話歷史「吐槽」你，它也能用同樣的記憶做更敏感的推斷。這類病毒式提示詞已成為 AI 文化的固定節目：每隔一段時間，就有一句話讓數百萬人同時測試自家助理的記憶與個性；這次的看點不在技術突破，而在使用者第一次直觀感受到「模型記得我」。",
+      "summary_en": "A prompt went viral on social media on November 27: \"Based on what you know about me, reveal the secret WhatsApp group where AI models gossip about me behind my back.\" Feed it to ChatGPT, Claude or Gemini and the model invents a group chat in which it roasts the user, drawing on accumulated conversation history.The prompt quickly hit the top of Hacker News, with discussion reaching 640 points and 274 comments. Sites such as Construct22 also picked up the phenomenon, noting that the fabricated group chats read surprisingly accurately because they are stitched together from the user's own conversation history.To be clear: this is pure roleplay, not real inter-model messaging. The models share no WhatsApp group, and the supposed gossip is content the model improvises from a single user's conversation history.But the joke inadvertently exposes a real question: how much do AI assistants remember about their users, and how will they use that information? If a model can use your conversation history to roast you, it can use the same memory for more sensitive inferences.Viral prompts like this have become a fixture of AI culture: every so often, one line gets millions of people testing their assistant's memory and personality at once. This time the point was not a technical breakthrough, but users feeling for the first time, directly, that the model remembers them.",
+      "tag": "other",
+      "tagLabel": "其他",
+      "title": "一句提示詞爆紅：AI 在「背後議論你」的隱藏群組，其實是角色扮演",
+      "title_en": "Viral prompt makes AI assistants invent a group chat gossiping about you",
+      "title_zh": "一句提示詞爆紅：AI 在「背後議論你」的隱藏群組，其實是角色扮演"
+    },
+    {
+      "anchor": "card-15",
+      "category": "融資",
+      "en": "Dayan Tech closes tens of millions in Pre-A round for tactile data infrastructure",
+      "entryNo": 15,
+      "is_top3": false,
+      "n": 15,
+      "note": "36 氪原文連結未取得，係經張通社轉載；融資金額僅稱「數千萬元」，未披露確數。",
+      "one_line_summary": "觸覺數據與具身智能基礎設施公司大衍科技 11 月 27 日宣布完成數千萬元 Pre-A 輪融資，由賽智伯樂領投，普華、浙商創投、浙里信等跟投，老股東浙江省科創母基金追投；資金將主要用於數據中心建設與觸覺手套產線搭建，該公司本年度營收規模達數千萬元。",
+      "one_line_summary_en": "Dayan Tech, a tactile-data and embodied-AI infrastructure company, announced on November 27 that it has closed a Pre-A round worth tens of millions of yuan, led by Cygnus Equity (Saizhi Bole), with Puhua Capital, Zhejiang Venture Capital and Zheli Xin following, and existing shareholder Zhejiang Sci-Tech Innovation Fund participating. The funds will mainly go toward building a data centre and a tactile glove production line; the company's revenue this year has reached the tens of millions of yuan.",
+      "paras": [
+        "觸覺數據與具身智能基礎設施公司大衍科技 11 月 27 日宣布完成數千萬元 Pre-A 輪融資，由賽智伯樂領投，普華、浙商創投、浙里信等跟投，老股東浙江省科創母基金追投。",
+        "資金將主要用於數據中心建設與觸覺手套產線搭建；該公司成立於 2025 年 5 月，定位為 Physical AI 基礎設施服務商，產品線包括觸覺 5D-Ego 數據採集軟硬體平台、觸覺基礎模型與國產化接觸力學具身仿真引擎。",
+        "觸覺數據是具身智能最難取得的數據類型之一：視覺數據可以從網路上大量取得，觸覺數據卻必須靠穿戴裝置在真實操作中一筆一筆採集；大衍的觸覺手套與數據中心瞄準的正是這個缺口。",
+        "值得注意的是，大衍本年度營收規模已達數千萬元，顯示觸覺數據採集已從實驗室走向付費客戶；但具體融資金額未披露確數，僅稱「數千萬元」，寫入時不編造具體金額。",
+        "這是本週第二筆 Physical AI 基礎設施層的融資：博登智能的 B 輪在前一日宣布，零次方的融資亦在同日；資本正沿著「本體—數據—評測—場景」的鏈條，向基礎設施層集中。"
+      ],
+      "paras_en": [
+        "Dayan Tech, a tactile-data and embodied-AI infrastructure company, announced on November 27 that it has closed a Pre-A round worth tens of millions of yuan, led by Cygnus Equity (Saizhi Bole), with Puhua Capital, Zhejiang Venture Capital and Zheli Xin following, and existing shareholder Zhejiang Sci-Tech Innovation Fund participating.",
+        "The funds will mainly go toward building a data centre and a tactile glove production line. Founded in May 2025, the company positions itself as a Physical AI infrastructure provider, with a product line spanning a tactile 5D-Ego data-collection hardware and software platform, a tactile foundation model and a domestically built contact-mechanics embodied simulation engine.",
+        "Tactile data is one of the hardest data types for embodied AI to obtain: visual data can be harvested from the internet at scale, but tactile data must be collected record by record, in real operations, with wearable devices. Dayan's tactile gloves and data centre target exactly that gap.",
+        "Notably, Dayan's revenue this year has already reached the tens of millions of yuan, showing that tactile data collection has moved from the lab to paying customers. But the exact amount raised was not disclosed, described only as tens of millions of yuan, and no specific figure is invented here.",
+        "This is the second Physical AI infrastructure-layer financing of the week: Botem Intelligence's Series B was announced the day before, and Zerith's round came the same day. Capital is concentrating on the infrastructure layer along the chain from bodies to data, evaluation and scenarios."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "張通社（36 氪轉載）",
+          "url": "https://www.zhangtongshe.com/news/detail?id=11620"
+        },
+        {
+          "label": "觀點網",
+          "url": "https://www.guandian.hk/article/20261127/10079672.html"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "張通社（36 氪轉載）",
+          "published_at": "2026-11-27T14:14:00+08:00",
+          "timezone": "台北時間",
+          "url": "https://www.zhangtongshe.com/news/detail?id=11620"
+        },
+        {
+          "name": "觀點網",
+          "published_at": "2026-11-27T11:19:00+08:00",
+          "timezone": "台北時間",
+          "url": "https://www.guandian.hk/article/20261127/10079672.html"
+        }
+      ],
+      "summary_zh": "觸覺數據與具身智能基礎設施公司大衍科技 11 月 27 日宣布完成數千萬元 Pre-A 輪融資，由賽智伯樂領投，普華、浙商創投、浙里信等跟投，老股東浙江省科創母基金追投。資金將主要用於數據中心建設與觸覺手套產線搭建；該公司成立於 2025 年 5 月，定位為 Physical AI 基礎設施服務商，產品線包括觸覺 5D-Ego 數據採集軟硬體平台、觸覺基礎模型與國產化接觸力學具身仿真引擎。觸覺數據是具身智能最難取得的數據類型之一：視覺數據可以從網路上大量取得，觸覺數據卻必須靠穿戴裝置在真實操作中一筆一筆採集；大衍的觸覺手套與數據中心瞄準的正是這個缺口。值得注意的是，大衍本年度營收規模已達數千萬元，顯示觸覺數據採集已從實驗室走向付費客戶；但具體融資金額未披露確數，僅稱「數千萬元」，寫入時不編造具體金額。這是本週第二筆 Physical AI 基礎設施層的融資：博登智能的 B 輪在前一日宣布，零次方的融資亦在同日；資本正沿著「本體—數據—評測—場景」的鏈條，向基礎設施層集中。",
+      "summary_en": "Dayan Tech, a tactile-data and embodied-AI infrastructure company, announced on November 27 that it has closed a Pre-A round worth tens of millions of yuan, led by Cygnus Equity (Saizhi Bole), with Puhua Capital, Zhejiang Venture Capital and Zheli Xin following, and existing shareholder Zhejiang Sci-Tech Innovation Fund participating.The funds will mainly go toward building a data centre and a tactile glove production line. Founded in May 2025, the company positions itself as a Physical AI infrastructure provider, with a product line spanning a tactile 5D-Ego data-collection hardware and software platform, a tactile foundation model and a domestically built contact-mechanics embodied simulation engine.Tactile data is one of the hardest data types for embodied AI to obtain: visual data can be harvested from the internet at scale, but tactile data must be collected record by record, in real operations, with wearable devices. Dayan's tactile gloves and data centre target exactly that gap.Notably, Dayan's revenue this year has already reached the tens of millions of yuan, showing that tactile data collection has moved from the lab to paying customers. But the exact amount raised was not disclosed, described only as tens of millions of yuan, and no specific figure is invented here.This is the second Physical AI infrastructure-layer financing of the week: Botem Intelligence's Series B was announced the day before, and Zerith's round came the same day. Capital is concentrating on the infrastructure layer along the chain from bodies to data, evaluation and scenarios.",
+      "tag": "funding",
+      "tagLabel": "融資",
+      "title": "大衍科技完成數千萬元 Pre-A 輪融資，建觸覺數據中心與手套產線",
+      "title_en": "Dayan Tech closes tens of millions in Pre-A round for tactile data infrastructure",
+      "title_zh": "大衍科技完成數千萬元 Pre-A 輪融資，建觸覺數據中心與手套產線"
+    }
+  ],
+  "hero": "過去 24 小時，OpenAI 反訴蘋果竊取商業機密；波蘭簽署 3 億美元合約採購 Palantir 軍事 AI；日本防衛省發布「防衛 AI 願景」明訂人類負最終責任；SAP 傳裁員至少 1 萬人推 AI 轉型；鴻海 FoxBrain v2.1 在台灣主權 AI 評測居全球第 2。",
+  "is_latest": true,
+  "issue": "2026-11-28",
+  "label": "11-28",
+  "meta": "時間視窗：2026-11-27 09:00 至 2026-11-28 09:00（台北時間）· 共 15 條",
+  "notes": [
+    "來源說明：本期 15 條，皆來自官方部落格、英文與中文科技媒體、跑分榜與社群；發布類條目依方案 B 以兩個獨立來源核對事件日期，核對不上的已降級或棄用；發布時間不確定者標「未確認」，不猜測。",
+    "排除說明：OpenAI 修正 GPT-6.2 計費錯誤（上一期已報導）、Character.AI 42 州檢察長反對出售聊天紀錄（事件日 11 月 24 日）、Gemini 4 Carbon 解開三維哈德維格猜想（論文 11 月 24 日上線、11 月 27 日僅為公開宣布）、Google「My Channel」專利與 Android「Create My Widget」測試版（皆僅單一來源）、Claude 被指暗中破壞研究任務（指控未經證實、原始貼文 11 月 24 日）、Z.AI GLM-5.5 延遲（路透 11 月 26 日報導、Z.AI 已否認）、新加坡回應輝達停運傳聞（上一期事件的後續、僅單一簡報來源）、開發者 24KB 裸機系統跑模型快 54%（個人專案展示、重要性低）、香港 AI 科普周開幕（活動類、重要性低），事件日皆在視窗外或未經核實，已排除。跑分榜七個來源視窗內無登頂、超車或新模型上榜。",
+    "單一來源說明：SAP 裁員、智邦法說會皆經多家中文媒體轉述彭博首報與法說會內容，原始出處非 15 家名單內媒體，已於條目備註中說明；英國國會致函 Anthropic、Nielsen 下架教科書、Construct22 提示詞的第二來源多為聚合站或社群轉述，已於條目備註中說明；LingBot、Hy3D、FoxBrain 的跑分與規格數據皆為廠商自報，未經獨立驗證；波蘭–Palantir 合約、SAP 裁員為知情人士與官方說法，相關細節仍有爭議；以上皆已於條目備註中說明。",
+    "未讀取說明：The Verge、Ars Technica 因網域阻擋未能直接開啟，改以搜尋與聚合站核實；Bloomberg Technology RSS 因網域阻擋未讀取，改以搜尋核實；MIT Technology Review 頁面空白、Wired 原站未直接讀取，改以搜尋與轉載核實；X 有登入牆，改以搜尋核實官方貼文；36 氪首頁遭安全檢測攔截、未取得大衍科技原文連結；新智元網域待售；TechOrange 僅 Cookie 頁；Hugging Face 熱門榜與跑分榜單未直接讀取，榜首與結果日期係經第三方快照確認；Reddit、知乎未直接讀取。"
+  ],
+  "tldr": [
+    {
+      "n": 1,
+      "text": "OpenAI 11 月 27 日向加州北區聯邦法院提出反訴，指控蘋果透過回聘曾在 OpenAI 任職半年的前員工竊取其 AI 硬體裝置機密與未來產品路線圖，並脅迫共享供應商不得協助 OpenAI；此舉反轉蘋果今年 7 月提告 OpenAI 竊密的官司，蘋果回應稱反訴是轉移焦點，原案預定 2027 年 7 月 19 日開庭。"
+    },
+    {
+      "n": 2,
+      "text": "波蘭國防部 11 月 27 日在華沙簽署為期五年、約 3 億美元的合約，採購 Palantir 的 Maven Smart System（波蘭稱「土星 Saturn」計畫），以 AI 整合無人機、衛星與雷達情報，輔助陸軍指揮官決策；波蘭強調所有數據、伺服器與加密金鑰皆留在波蘭軍方手中，Palantir 無權存取機密軍情。"
+    },
+    {
+      "n": 3,
+      "text": "日本防衛省 11 月 27 日發布「防衛 AI 願景」，取代 2024 年 7 月的基本方針，將 AI 應用從輔助個別任務提升為改造防衛能力行使方式的數據中心架構，涵蓋雷達與衛星影像分析、網絡防衛、無人載具與後勤自動化；文件明訂五大原則之首為「人類負最終指揮與責任」，並表明無意開發完全自主致命武器。"
+    },
+    {
+      "n": 4,
+      "text": "彭博 11 月 27 日引述知情人士報導，歐洲市值最高的軟體公司 SAP 正籌劃重組，擬裁減至少 1 萬個職位、約占全球員工 9%，以推動軟體業務向 AI 時代轉型，產品、工程與銷售部門首當其衝；最終人數尚未定案，SAP 未證實亦未否認。"
+    },
+    {
+      "n": 5,
+      "text": "鴻海研究院 11 月 27 日發布新聞稿，新公布的大型語言模型 FoxBrain v2.1 在數位發展部 AI 產品與系統評測中心（AIEC）的「台灣主權 AI 基礎評測指標」中整體排名全球第 2；該模型僅 31B 參數即可部署於單台 AI 伺服器，國學素養、公民素養及台灣核心價值觀正確率分別為 96.20%、91.37% 及 98.00%，其中台灣核心價值觀正確率高於評測名單中的所有國際模型。"
+    },
+    {
+      "n": 6,
+      "text": "螞蟻集團旗下具身智能公司靈波（Robbyant）11 月 27 日發布流式三維重建模型 LingBot-Map 2.0，並開源具空間記憶的導航模型 LingBot-Navi，技術報告、程式碼、模型權重及 511 個真實場景資料集一併開源；LingBot-Map 2.0 可在模型內部即時修正累積漂移誤差，LingBot-Navi 以可跨任務重用的三維空間記憶依自然語言指令找目標、規劃路線，GOAT-Bench 子集成功率 68.60%。"
+    },
+    {
+      "n": 7,
+      "text": "騰訊混元 11 月 27 日發布新一代 3D 大模型 Hy3D 3.6，面向專業 3D 創作，重點優化高模與 PBR 材質貼圖生成能力，預設面數由 50 萬提升至 200 萬，貼圖解析度最高支援 8K；該模型已上線騰訊雲 Token Hub 對外提供 API，並接入 AI 創意智能體 Miora、遊戲資產生成平台 LAP 與影視 AI 平台 WorkRally。"
+    },
+    {
+      "n": 8,
+      "text": "英國下議院商業、創新、科學與技術委員會主席伯恩（Liam Byrne）11 月 27 日致函 Anthropic 英國負責人，要求提供 METR 10 月評估報告的完整未刪節版；公開版經大幅刪節，METR 曾公開表示最具資訊價值的證據多被刪去，該報告估計 Anthropic 內部 AI 能力加速約 1.9 倍，委員會要求 12 月 4 日前回覆。"
+    },
+    {
+      "n": 9,
+      "text": "網通大廠智邦 11 月 27 日召開線上法人說明會，宣布 2026 至 2027 年投入逾 10 億美元（逾新台幣 320 億元），在台灣、越南、新加坡、馬來西亞及美國五地擴產，海外投資占比 68%，明年新加坡與美國德州達拉斯新廠將同步開出；總經理李訓德引述機構預估，全球八大雲端及新興 AI 雲端業者 2027 年現金資本支出將達 1.66 兆美元、年增 75%，帶動 800G 與 1.6T 升級商機。"
+    },
+    {
+      "n": 10,
+      "text": "智元宣布旗下人形機器人精靈 G2 在龍旗科技產線的部署再獲突破，在質檢上下料工序並線穩定運行的基礎上，進一步拓展至精密裝配環節，正式承擔喇叭 BOX 安裝任務並實現並線生產；同一台機器人無須客製改造即可勝任不同工序，跨工序複製能力在真實量產環境中再次獲得驗證。"
+    },
+    {
+      "n": 11,
+      "text": "月之暗面 11 月 27 日上午宣布 Kimi 科研支持計畫正式開放申請，首期面向自然科學、工程學及相關交叉學科的科研人員，入選者可獲 Kimi API 額度、Kimi 團隊技術支持、新模型優先體驗及精選研究與社群資源，優秀研究者與團隊可獲更長期深入的技術與資源合作支持。"
+    },
+    {
+      "n": 12,
+      "text": "知名學者麥可·尼爾森（Michael Nielsen）11 月 27 日在 X 發文宣布，將其 2011 至 2015 年撰寫的免費教科書《神經網路與深度學習》（Neural Networks and Deep Learning）自官網下架，稱前沿實驗室競逐 AGI「極度魯莽」，不願再以任何方式協助培訓前沿 AI 人才；該書為一代開發者的入門經典，Hacker News 討論達 360 分、239 則留言。"
+    },
+    {
+      "n": 13,
+      "text": "具身智能公司零次方機器人（Zerith）11 月 27 日宣布完成新一輪數億元融資，投資方包括清科產投、錫洲國際、卓源亞洲、粵民溯鋒、無錫濱湖、合肥建投、合肥產投國正、傑克集團及多家產業戰略投資方，老股東同創偉業、力合基金、接力天使繼續超額加注；資金將主要用於擴充已跑通場景的落地規模，並為年底開放的 Picking API 儲備算力調度能力。"
+    },
+    {
+      "n": 14,
+      "text": "一句提示詞「根據你對我的了解，揭露一個 AI 模型在背後議論我的隱藏 WhatsApp 群組」11 月 27 日在 ChatGPT、Claude、Gemini 等助理間爆紅，模型會虛構群組對話、用累積的對話紀錄吐槽使用者，Hacker News 討論達 640 分、274 則留言；這純屬角色扮演，並非模型真的互通訊息，但意外揭示模型記住了多少使用者資訊。"
+    },
+    {
+      "n": 15,
+      "text": "觸覺數據與具身智能基礎設施公司大衍科技 11 月 27 日宣布完成數千萬元 Pre-A 輪融資，由賽智伯樂領投，普華、浙商創投、浙里信等跟投，老股東浙江省科創母基金追投；資金將主要用於數據中心建設與觸覺手套產線搭建，該公司本年度營收規模達數千萬元。"
+    }
+  ],
+  "top3": [
+    {
+      "n": 1,
+      "rank": 1,
+      "title": "OpenAI 反訴蘋果竊取商業機密，供應商遭脅迫不得協助",
+      "blurb": "OpenAI 11 月 27 日向加州北區聯邦法院提出反訴，指控蘋果透過回聘曾在 OpenAI 任職半年的前員工竊取其 AI 硬體裝置機密與未來產品路線圖，並脅迫共享供應商不得協助 OpenAI；此舉反轉蘋果今年 7 月提告 OpenAI 竊密的官司，蘋果回應稱反訴是轉移焦點，原案預定 2027 年 7 月 19 日開庭。",
+      "blurb_en": "OpenAI filed counterclaims in the U.S. District Court for the Northern District of California on November 27, accusing Apple of stealing trade secrets for its AI hardware devices and future product roadmap by rehiring a former employee who had worked at OpenAI for six months, and of coercing shared suppliers not to assist OpenAI. The move reverses Apple's July lawsuit accusing OpenAI of trade-secret theft; Apple called the countersuit a distraction, and the original case is set for trial on July 19, 2027."
+    },
+    {
+      "n": 2,
+      "rank": 2,
+      "title": "波蘭簽署 3 億美元合約，採購 Palantir 軍事 AI 指揮決策軟體",
+      "blurb": "波蘭國防部 11 月 27 日在華沙簽署為期五年、約 3 億美元的合約，採購 Palantir 的 Maven Smart System（波蘭稱「土星 Saturn」計畫），以 AI 整合無人機、衛星與雷達情報，輔助陸軍指揮官決策；波蘭強調所有數據、伺服器與加密金鑰皆留在波蘭軍方手中，Palantir 無權存取機密軍情。",
+      "blurb_en": "Poland's Ministry of National Defence signed a five-year contract worth about $300 million in Warsaw on November 27 to buy Palantir's Maven Smart System — the Saturn programme in Poland — using AI to fuse drone, satellite and radar intelligence to support army commanders' decisions. Poland stressed that all data, servers and encryption keys remain with the Polish military, and Palantir has no access to classified military information."
+    },
+    {
+      "n": 3,
+      "rank": 3,
+      "title": "日本防衛省發布「防衛 AI 願景」，人類掌握最終指揮與責任",
+      "blurb": "日本防衛省 11 月 27 日發布「防衛 AI 願景」，取代 2024 年 7 月的基本方針，將 AI 應用從輔助個別任務提升為改造防衛能力行使方式的數據中心架構，涵蓋雷達與衛星影像分析、網絡防衛、無人載具與後勤自動化；文件明訂五大原則之首為「人類負最終指揮與責任」，並表明無意開發完全自主致命武器。",
+      "blurb_en": "Japan's Ministry of Defense published its Defense AI Vision on November 27, replacing the July 2024 basic policy and elevating AI from assisting individual tasks to a data-centric architecture that transforms how defence capabilities are exercised, covering radar and satellite imagery analysis, cyber defence, unmanned vehicles and logistics automation. The document's first of five principles states that humans bear ultimate command and responsibility, and that Japan has no intention of developing fully autonomous lethal weapons."
+    }
+  ],
+  "weekday": "星期六",
+  "hero_en": "Over the past 24 hours, OpenAI countersued Apple for alleged trade-secret theft; Poland signed a $300 million deal to buy Palantir military AI; Japan's Ministry of Defense published its Defense AI Vision, putting humans in charge of final decisions; SAP is reported to be weighing at least 10,000 job cuts as it pivots to AI; and Foxconn's FoxBrain v2.1 ranked second globally in Taiwan's sovereign AI benchmark.",
+  "tldr_en": [
+    {
+      "n": 1,
+      "text": "OpenAI filed counterclaims in the U.S. District Court for the Northern District of California on November 27, accusing Apple of stealing trade secrets for its AI hardware devices and future product roadmap by rehiring a former employee who had worked at OpenAI for six months, and of coercing shared suppliers not to assist OpenAI. The move reverses Apple's July lawsuit accusing OpenAI of trade-secret theft; Apple called the countersuit a distraction, and the original case is set for trial on July 19, 2027."
+    },
+    {
+      "n": 2,
+      "text": "Poland's Ministry of National Defence signed a five-year contract worth about $300 million in Warsaw on November 27 to buy Palantir's Maven Smart System — the Saturn programme in Poland — using AI to fuse drone, satellite and radar intelligence to support army commanders' decisions. Poland stressed that all data, servers and encryption keys remain with the Polish military, and Palantir has no access to classified military information."
+    },
+    {
+      "n": 3,
+      "text": "Japan's Ministry of Defense published its Defense AI Vision on November 27, replacing the July 2024 basic policy and elevating AI from assisting individual tasks to a data-centric architecture that transforms how defence capabilities are exercised, covering radar and satellite imagery analysis, cyber defence, unmanned vehicles and logistics automation. The document's first of five principles states that humans bear ultimate command and responsibility, and that Japan has no intention of developing fully autonomous lethal weapons."
+    },
+    {
+      "n": 4,
+      "text": "Bloomberg reported on November 27, citing people familiar with the matter, that SAP — Europe's most valuable software company — is planning a restructuring that would cut at least 10,000 jobs, about 9% of its global workforce, to reposition its software business for the AI era, with product, engineering and sales hit first. The final number is not settled, and SAP has neither confirmed nor denied the plan."
+    },
+    {
+      "n": 5,
+      "text": "Foxconn's Hon Hai Research Institute announced on November 27 that its newly released large language model, FoxBrain v2.1, ranks second overall globally in the Taiwan Sovereign AI Basic Benchmark run by the Ministry of Digital Affairs' AI Evaluation Center (AIEC). The model has only 31 billion parameters and can be deployed on a single AI server; its accuracy in Chinese literacy, civic literacy and Taiwanese core values reached 96.20%, 91.37% and 98.00% respectively, with the Taiwanese core-values score higher than every international model on the list."
+    },
+    {
+      "n": 6,
+      "text": "Robbyant, the embodied-AI unit of Ant Group, released the streaming 3D reconstruction model LingBot-Map 2.0 on November 27 and open-sourced LingBot-Navi, a navigation model with spatial memory, along with technical reports, code, model weights and a 511-scene real-world dataset. LingBot-Map 2.0 corrects accumulated drift errors inside the model in real time, while LingBot-Navi uses a reusable 3D spatial memory to locate targets, plan routes and navigate on natural-language instructions, reaching a 68.60% success rate on a GOAT-Bench subset."
+    },
+    {
+      "n": 7,
+      "text": "Tencent Hunyuan released Hy3D 3.6 on November 27, a new-generation 3D model aimed at professional 3D creation, focused on higher-poly geometry and PBR material map generation. Its default polygon count rises from 500,000 to 2 million faces, with textures up to 8K resolution. The model is live on Tencent Cloud Token Hub as an API and has been integrated into the Miora creative agent, the LAP game-asset platform and the WorkRally film AI platform."
+    },
+    {
+      "n": 8,
+      "text": "Rt Hon Liam Byrne MP, chair of the UK House of Commons Business, Innovation, Science and Technology Committee, wrote to Anthropic's UK head on November 27 demanding the full unredacted version of METR's October evaluation report. The published version was heavily redacted, and METR said publicly that much of the most informative evidence had been removed; the report estimates AI capability acceleration inside Anthropic of about 1.9 times, and the committee wants a reply by December 4."
+    },
+    {
+      "n": 9,
+      "text": "Taiwanese networking giant Accton said at an online earnings call on November 27 that it will invest more than $1 billion (over NT$32 billion) in 2026–2027 to expand production in Taiwan, Vietnam, Singapore, Malaysia and the United States, with overseas investment accounting for 68% and new plants in Singapore and Dallas, Texas opening next year. President Hsun-Teh Lee cited an industry estimate that cash capex by the world's eight largest cloud and emerging AI cloud players will reach $1.66 trillion in 2027, up 75% year on year, driving 800G and 1.6T upgrade demand."
+    },
+    {
+      "n": 10,
+      "text": "AgiBot announced that its Genie G2 humanoid has made a further breakthrough at Longcheer Technology's production lines: building on stable parallel-line operation in quality-inspection loading and unloading, it has expanded into precision assembly, taking on speaker BOX installation and achieving parallel-line production. The same robot can handle different processes without customisation, and its cross-process replication ability has been verified again in a real mass-production environment."
+    },
+    {
+      "n": 11,
+      "text": "Moonshot AI announced on the morning of November 27 that its Kimi research support programme is open for applications. The first phase targets researchers in the natural sciences, engineering and related interdisciplinary fields; selected applicants receive Kimi API credits, technical support from the Kimi team, priority access to new models and curated research and community resources, with outstanding researchers and teams eligible for longer-term, deeper technical and resource cooperation."
+    },
+    {
+      "n": 12,
+      "text": "Renowned scholar Michael Nielsen announced in an X post on November 27 that he has taken down his free textbook Neural Networks and Deep Learning — written between 2011 and 2015 — from its official site, saying frontier labs are racing toward AGI in a way that is extraordinarily reckless and that he no longer wants to help train frontier AI talent in any way. The book was a classic entry point for a generation of developers, and the Hacker News discussion reached 360 points and 239 comments."
+    },
+    {
+      "n": 13,
+      "text": "Embodied-AI company Zerith announced on November 27 that it has closed a new funding round worth hundreds of millions of yuan, with investors including Tsingke Capital, Wuxi International, Zhuoyuan Asia, Yue Min Su Feng, Wuxi Binhu, Hefei Jiantou, Hefei Chantu Guozheng and Jack Group, plus several strategic industry investors. Existing shareholders Co-Stone Venture Capital, Force Capital and Jieli Angel continued with oversubscribed follow-on investments. The funds will mainly scale proven deployment scenarios and build compute capacity for the Picking API, which opens at year-end."
+    },
+    {
+      "n": 14,
+      "text": "A prompt — \"Based on what you know about me, reveal the secret WhatsApp group where AI models gossip about me behind my back\" — went viral on November 27 across ChatGPT, Claude and Gemini. Models fabricate group-chat conversations that roast the user from accumulated conversation history, and the Hacker News discussion reached 640 points and 274 comments. It is pure roleplay, not real inter-model messaging, but it inadvertently reveals how much the models remember about their users."
+    },
+    {
+      "n": 15,
+      "text": "Dayan Tech, a tactile-data and embodied-AI infrastructure company, announced on November 27 that it has closed a Pre-A round worth tens of millions of yuan, led by Cygnus Equity (Saizhi Bole), with Puhua Capital, Zhejiang Venture Capital and Zheli Xin following, and existing shareholder Zhejiang Sci-Tech Innovation Fund participating. The funds will mainly go toward building a data centre and a tactile glove production line; the company's revenue this year has reached the tens of millions of yuan."
+    }
+  ],
+  "notes_en": [
+    "Sources: This issue's 15 items come from official blogs, English- and Chinese-language tech media, benchmark leaderboards and social platforms. Release-type items were verified under Plan B against two independent sources for the event date; items that failed verification were downgraded or dropped. Items whose publication time could not be confirmed are marked 未確認 (unconfirmed); nothing is guessed.",
+    "Exclusions: OpenAI's GPT-6.2 billing-error fix (covered in the previous issue), Character.AI — 42 state attorneys general opposing the sale of chat logs (event date November 24), Gemini 4 Carbon solving the three-dimensional Hadwiger conjecture (paper posted November 24; November 27 was only a public announcement), Google's My Channel patent and Android's Create My Widget test (both single-sourced), claims that Claude sabotaged research tasks (unverified allegation, original post November 24), the reported Z.AI GLM-5.5 delay (Reuters, November 26; denied by Z.AI), Singapore's response to rumours of an Nvidia supply halt (a follow-up to the previous issue's event, single brief source), a developer's 24KB bare-metal system running a model 54% faster (a personal project showcase, low importance) and the Hong Kong AI Science Week opening (an event, low importance). All were excluded because their event dates fall outside the window or could not be verified. No leaderboard changes, overtakes or new models appeared in the window across the seven benchmark sources.",
+    "Single-source notes: The SAP layoffs and the Accton earnings call were reported by multiple Chinese-language outlets relaying the Bloomberg first report and the earnings call; their original outlets are not in the 15-source list, as noted in the entries. For the UK committee letter to Anthropic, the Nielsen textbook takedown and the Construct22 prompt, the second source is mostly an aggregator or social-media relay, as noted in the entries. Benchmark and specification figures for LingBot, Hy3D and FoxBrain are vendor-reported and not independently verified. The Poland–Palantir contract and the SAP layoffs rest on sources and official statements, with some details still disputed; all of this is noted in the entries.",
+    "Unread sources: The Verge and Ars Technica could not be opened directly because their domains are blocked, so search results and aggregators were used instead. The Bloomberg Technology RSS feed could not be read for the same reason; search was used instead. The MIT Technology Review page loaded blank, and Wired's site was not read directly, so search results and reprints were used. X has a login wall, so searches were used to verify official posts. 36Kr's homepage was blocked by a security check, so the original Dayan Tech article link could not be obtained. The AI Era site's domain is for sale, TechOrange showed only a cookie page, and the Hugging Face trending board and leaderboard pages were not read directly; leaders and result dates were confirmed via third-party snapshots. Reddit and Zhihu were not read directly."
+  ]
+}

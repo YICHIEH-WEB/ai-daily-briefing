@@ -1,0 +1,628 @@
+{
+  "_說明": "AI 每日早報 2026-11-30 第二十一期真實資料。時間視窗：2026-11-29 09:00 至 2026-11-30 09:00（台北時間）。本期 9 條；發布類條目依方案 B 以兩個獨立來源核對事件日期。",
+  "dateline": "2026 年 11 月 30 日 · 星期一",
+  "dayLine": "MONDAY · 台北時間",
+  "entries": [
+    {
+      "anchor": "card-1",
+      "category": "政策",
+      "en": "Huang heads to Congress: closed-door House interviews Tuesday, public Senate hearing Thursday; White House defends reinstatement",
+      "entryNo": 1,
+      "is_top3": true,
+      "n": 1,
+      "note": "白宮表態與作證行程皆為 11 月 29 日報導；復職為 11 月 23 日事件，聽證會將於 12 月 1 至 3 日舉行，尚未發生。",
+      "one_line_summary": "復職後的輝達執行長黃仁勳本週赴國會作證，12 月 1 日接受眾院三個委員會閉門訪談，12 月 3 日在參院銀行委員會「守護美國 AI 優勢：監督美國出口管制」聽證會公開作證，焦點為晶片走私與對中出口管制；白宮國家經濟委員會主任哈塞特 11 月 29 日在 CNN 節目上為董事會復職決定辯護。",
+      "one_line_summary_en": "Nvidia CEO Jensen Huang, reinstated last week, heads to Congress this week: closed-door interviews with three House committees on December 1, followed by public testimony at the Senate Banking Committee hearing 'Protecting America's AI Advantage: Oversight of U.S. Export Controls' on December 3, focused on chip smuggling and export controls on China. White House National Economic Council director Kevin Hassett defended the board's reinstatement decision on CNN on November 29.",
+      "paras": [
+        "復職不到一週，輝達執行長黃仁勳本週就要面對國會：12 月 1 日接受眾院情報、外交與中國特別委員會的閉門訪談，12 月 2 日由輝達法務長泰特（Tim Teter）接續接受同一批委員會問話，12 月 3 日黃仁勳再出席參院銀行委員會公開聽證會，黃仁勳是該場聽證會目前唯一的證人。",
+        "聽證會主題為「守護美國 AI 優勢：監督美國出口管制」，議員要追問的是輝達 AI 晶片是否經第三地流入中國，以及董事會先解職、11 天後又復職黃仁勳的決策過程；參院銀行委員會已公布黃仁勳為該場聽證會目前唯一的證人。",
+        "白宮 11 月 29 日出面為復職決定辯護：國家經濟委員會主任哈塞特在 CNN 節目上表示，董事會的決定有其理由，川普政府並不認為復職構成國安風險；黃仁勳本人稍早亦否認是川普出面讓他復職。",
+        "背景是輝達 11 月經歷劇烈動盪：董事會 11 月 12 日解除黃仁勳職務，11 月 23 日又宣布他回任總裁、執行長與董事；期間輝達股價一度重挫，11 月 27 日感恩節假期後，輝達股價盤前反彈逾 4%。",
+        "本週的作證將是觀察指標：閉門訪談不對外公開，12 月 3 日的參院公開聽證會將全程直播，議員現場如何質疑出口管制漏洞與公司治理，將直接影響市場對輝達政策風險的定價。"
+      ],
+      "paras_en": [
+        "Less than a week after his reinstatement, Nvidia CEO Jensen Huang faces Congress this week: closed-door interviews with the House Intelligence, Foreign Affairs and Select Committee on China on December 1, followed by Nvidia general counsel Tim Teter before the same committees on December 2, and a public Senate Banking Committee hearing with Huang on December 3, where he is currently the only listed witness.",
+        "The hearing is titled 'Protecting America's AI Advantage: Oversight of U.S. Export Controls.' Lawmakers are expected to press Huang on whether Nvidia AI chips are reaching China through third countries, and on the board's decision to dismiss him and then reinstate him 11 days later.",
+        "The White House defended the reinstatement on November 29: National Economic Council director Kevin Hassett said on CNN that the board had its reasons and that the Trump administration does not see the reinstatement as a national security risk. Huang himself has denied that Trump intervened to bring him back.",
+        "The backdrop is a turbulent November for Nvidia: the board removed Huang on November 12, then announced on November 23 that he would return as president, CEO and board member. The stock fell sharply during the turmoil, then rebounded more than 4% in premarket trading after the Thanksgiving holiday on November 27.",
+        "This week's appearances are the key event to watch: the closed-door interviews will not be public, but the December 3 Senate hearing will be livestreamed. How lawmakers challenge export-control loopholes and corporate governance on the record will directly shape how the market prices Nvidia's policy risk."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-29/huang-s-nvidia-comeback-tour-takes-him-to-a-hostile-congress"
+        },
+        {
+          "label": "The National",
+          "url": "https://www.thenationalnews.com/news/us/2026/11/29/jensen-huang-nvidia-kevin-hassett/?title=White+House+official+defends+Jensen+Huang's+reinstatement+as+Nvidia+CEO&mini=true&utm_source=linkedin&utm_medium=socialsharebtn"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "Bloomberg",
+          "published_at": "2026-11-29T18:00:00+00:00",
+          "timezone": "UTC",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-29/huang-s-nvidia-comeback-tour-takes-him-to-a-hostile-congress"
+        },
+        {
+          "name": "The National",
+          "published_at": "2026-11-29T18:39:00+00:00",
+          "timezone": "UTC",
+          "url": "https://www.thenationalnews.com/news/us/2026/11/29/jensen-huang-nvidia-kevin-hassett/?title=White+House+official+defends+Jensen+Huang's+reinstatement+as+Nvidia+CEO&mini=true&utm_source=linkedin&utm_medium=socialsharebtn"
+        }
+      ],
+      "summary_zh": "復職不到一週，輝達執行長黃仁勳本週就要面對國會：12 月 1 日接受眾院情報、外交與中國特別委員會的閉門訪談，12 月 2 日由輝達法務長泰特（Tim Teter）接續接受同一批委員會問話，12 月 3 日黃仁勳再出席參院銀行委員會公開聽證會，黃仁勳是該場聽證會目前唯一的證人。聽證會主題為「守護美國 AI 優勢：監督美國出口管制」，議員要追問的是輝達 AI 晶片是否經第三地流入中國，以及董事會先解職、11 天後又復職黃仁勳的決策過程；參院銀行委員會已公布黃仁勳為該場聽證會目前唯一的證人。白宮 11 月 29 日出面為復職決定辯護：國家經濟委員會主任哈塞特在 CNN 節目上表示，董事會的決定有其理由，川普政府並不認為復職構成國安風險；黃仁勳本人稍早亦否認是川普出面讓他復職。背景是輝達 11 月經歷劇烈動盪：董事會 11 月 12 日解除黃仁勳職務，11 月 23 日又宣布他回任總裁、執行長與董事；期間輝達股價一度重挫，11 月 27 日感恩節假期後，輝達股價盤前反彈逾 4%。本週的作證將是觀察指標：閉門訪談不對外公開，12 月 3 日的參院公開聽證會將全程直播，議員現場如何質疑出口管制漏洞與公司治理，將直接影響市場對輝達政策風險的定價。",
+      "summary_en": "Less than a week after his reinstatement, Nvidia CEO Jensen Huang faces Congress this week: closed-door interviews with the House Intelligence, Foreign Affairs and Select Committee on China on December 1, followed by Nvidia general counsel Tim Teter before the same committees on December 2, and a public Senate Banking Committee hearing with Huang on December 3, where he is currently the only listed witness.The hearing is titled 'Protecting America's AI Advantage: Oversight of U.S. Export Controls.' Lawmakers are expected to press Huang on whether Nvidia AI chips are reaching China through third countries, and on the board's decision to dismiss him and then reinstate him 11 days later.The White House defended the reinstatement on November 29: National Economic Council director Kevin Hassett said on CNN that the board had its reasons and that the Trump administration does not see the reinstatement as a national security risk. Huang himself has denied that Trump intervened to bring him back.The backdrop is a turbulent November for Nvidia: the board removed Huang on November 12, then announced on November 23 that he would return as president, CEO and board member. The stock fell sharply during the turmoil, then rebounded more than 4% in premarket trading after the Thanksgiving holiday on November 27.This week's appearances are the key event to watch: the closed-door interviews will not be public, but the December 3 Senate hearing will be livestreamed. How lawmakers challenge export-control loopholes and corporate governance on the record will directly shape how the market prices Nvidia's policy risk.",
+      "tag": "policy",
+      "tagLabel": "政策",
+      "title": "黃仁勳本週赴國會作證：週二眾院閉門訪談、週四參院公開聽證，白宮出面辯護復職",
+      "title_en": "Huang heads to Congress: closed-door House interviews Tuesday, public Senate hearing Thursday; White House defends reinstatement",
+      "title_zh": "黃仁勳本週赴國會作證：週二眾院閉門訪談、週四參院公開聽證，白宮出面辯護復職"
+    },
+    {
+      "anchor": "card-2",
+      "category": "政策",
+      "en": "Google halts Belgian AI data centre construction after permit order",
+      "entryNo": 2,
+      "is_top3": true,
+      "n": 2,
+      "note": "停工令本身為 11 月 27 日下達，Google 首次向法新社證實為 11 月 28 日；本條以 11 月 29 日向 POLITICO 證實與多家同日報導為事件日。",
+      "one_line_summary": "Google 11 月 29 日向 POLITICO 證實，已依瓦隆尼亞地方當局指示，暫停比利時法爾西耶訥 AI 資料中心施工；當局 11 月 27 日下令停工，指一棟近完工的三公頃建築缺乏有效許可，爭議核心是冷卻系統改用水冷；Google 已向比利時最高行政法院提出上訴，聽證會排定 2027 年 1 月 7 日。",
+      "one_line_summary_en": "Google confirmed to POLITICO on November 29 that it has suspended construction of its AI data centre in Farciennes, Belgium, following instructions from Walloon regional authorities. The authorities ordered the halt on November 27, saying a nearly finished three-hectare building lacked a valid permit; the dispute centres on a switch to water cooling. Google has appealed to Belgium's Council of State, with a hearing set for January 7, 2027.",
+      "paras": [
+        "Google 11 月 29 日向 POLITICO 證實，已暫停比利時法爾西耶訥 AI 資料中心的施工：「我們已依地方當局的指示停工，等候進一步指引。」這是 Google 首次向媒體證實停工事實，法新社等通訊社同日跟進報導。",
+        "停工令由瓦隆尼亞地方當局於 11 月 27 日下達：稽查員 11 月 26 日到場，發現一棟約三公頃、結構已近完工的建築物缺乏有效許可，當場要求約 300 名工人停工；當局發言人稱這是「重大違規」，並已將案件移送檢方。",
+        "爭議核心是冷卻方式：Google 2024 年取得的許可原為三座氣冷式資料中心，2026 年 4 月修訂申請改為引桑布爾河河水冷卻獲准，但同年 8 月瓦隆尼亞部長以缺水為由撤銷修訂許可；Google 不服提出上訴，期間仍繼續施工。",
+        "檢舉來自環保團體綠色和平：該組織公布無人機拍攝的施工畫面，指控 Google 在許可遭撤銷後仍持續施工，促使當局稽查；Google 則表示在比利時營運逾 15 年，將遵守當地法律。",
+        "後續看 2027 年 1 月 7 日比利時最高行政法院的聽證會，將決定 Google 能否保住法爾西耶訥的許可，或必須更改冷卻方案；此案是歐洲 AI 資料中心擴張遭遇用水與許可審查的最新一例，科技巨頭為支撐 AI 熱潮大舉建廠，正與地方環保法規正面碰撞。"
+      ],
+      "paras_en": [
+        "Google confirmed to POLITICO on November 29 that it has suspended construction of its AI data centre in Farciennes, Belgium: 'We have halted works consistent with the direction from local authorities and pending additional guidance.' It was Google's first confirmation of the halt to the press, and wire agencies including AFP followed up the same day.",
+        "The stop-work order was issued by Walloon regional authorities on November 27. Inspectors visited the site on November 26 and found a building of about three hectares, its structure nearly complete, without a valid permit; they ordered about 300 workers to stop. A regional spokesperson called it a 'major offence' and said the case had been referred to prosecutors.",
+        "The dispute centres on cooling: Google's 2024 permit covered three air-cooled data centres. An amended application to draw cooling water from the nearby River Sambre was approved in April 2026, but the Walloon minister revoked the amendment in August, citing water scarcity. Google appealed, and kept building in the meantime.",
+        "The tip came from Greenpeace, which published drone footage of the works and accused Google of carrying on construction after the permit was revoked, prompting the inspection. Google said it has operated in Belgium for more than 15 years and remains committed to complying with local laws.",
+        "What matters next is the January 7, 2027 hearing at Belgium's Council of State, which will decide whether Google can save the Farciennes permit or must change its cooling plan. The case is the latest example of Europe's AI data centre build-out colliding with water-use and planning rules, as tech giants race to build capacity for the AI boom."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "TechXplore",
+          "url": "https://techxplore.com/news/2026-11-google-halts-belgian-center-authorities.html"
+        },
+        {
+          "label": "Hürriyet Daily News",
+          "url": "https://www.hurriyetdailynews.com/amp/google-halts-construction-of-data-center-in-belgian-city-229948"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "TechXplore",
+          "published_at": "2026-11-29T00:00:00+00:00",
+          "timezone": "UTC",
+          "url": "https://techxplore.com/news/2026-11-google-halts-belgian-center-authorities.html"
+        },
+        {
+          "name": "Hürriyet Daily News",
+          "published_at": "2026-11-29T10:05:06+03:00",
+          "timezone": "UTC+3",
+          "url": "https://www.hurriyetdailynews.com/amp/google-halts-construction-of-data-center-in-belgian-city-229948"
+        }
+      ],
+      "summary_zh": "Google 11 月 29 日向 POLITICO 證實，已暫停比利時法爾西耶訥 AI 資料中心的施工：「我們已依地方當局的指示停工，等候進一步指引。」這是 Google 首次向媒體證實停工事實，法新社等通訊社同日跟進報導。停工令由瓦隆尼亞地方當局於 11 月 27 日下達：稽查員 11 月 26 日到場，發現一棟約三公頃、結構已近完工的建築物缺乏有效許可，當場要求約 300 名工人停工；當局發言人稱這是「重大違規」，並已將案件移送檢方。爭議核心是冷卻方式：Google 2024 年取得的許可原為三座氣冷式資料中心，2026 年 4 月修訂申請改為引桑布爾河河水冷卻獲准，但同年 8 月瓦隆尼亞部長以缺水為由撤銷修訂許可；Google 不服提出上訴，期間仍繼續施工。檢舉來自環保團體綠色和平：該組織公布無人機拍攝的施工畫面，指控 Google 在許可遭撤銷後仍持續施工，促使當局稽查；Google 則表示在比利時營運逾 15 年，將遵守當地法律。後續看 2027 年 1 月 7 日比利時最高行政法院的聽證會，將決定 Google 能否保住法爾西耶訥的許可，或必須更改冷卻方案；此案是歐洲 AI 資料中心擴張遭遇用水與許可審查的最新一例，科技巨頭為支撐 AI 熱潮大舉建廠，正與地方環保法規正面碰撞。",
+      "summary_en": "Google confirmed to POLITICO on November 29 that it has suspended construction of its AI data centre in Farciennes, Belgium: 'We have halted works consistent with the direction from local authorities and pending additional guidance.' It was Google's first confirmation of the halt to the press, and wire agencies including AFP followed up the same day.The stop-work order was issued by Walloon regional authorities on November 27. Inspectors visited the site on November 26 and found a building of about three hectares, its structure nearly complete, without a valid permit; they ordered about 300 workers to stop. A regional spokesperson called it a 'major offence' and said the case had been referred to prosecutors.The dispute centres on cooling: Google's 2024 permit covered three air-cooled data centres. An amended application to draw cooling water from the nearby River Sambre was approved in April 2026, but the Walloon minister revoked the amendment in August, citing water scarcity. Google appealed, and kept building in the meantime.The tip came from Greenpeace, which published drone footage of the works and accused Google of carrying on construction after the permit was revoked, prompting the inspection. Google said it has operated in Belgium for more than 15 years and remains committed to complying with local laws.What matters next is the January 7, 2027 hearing at Belgium's Council of State, which will decide whether Google can save the Farciennes permit or must change its cooling plan. The case is the latest example of Europe's AI data centre build-out colliding with water-use and planning rules, as tech giants race to build capacity for the AI boom.",
+      "tag": "policy",
+      "tagLabel": "政策",
+      "title": "Google 比利時法爾西耶訥 AI 資料中心遭令停工，許可爭議延燒",
+      "title_en": "Google halts Belgian AI data centre construction after permit order",
+      "title_zh": "Google 比利時法爾西耶訥 AI 資料中心遭令停工，許可爭議延燒"
+    },
+    {
+      "anchor": "card-3",
+      "category": "研究",
+      "en": "DeepMind chief credits recursive self-improvement for faster Gemini 4 releases",
+      "entryNo": 3,
+      "is_top3": true,
+      "n": 3,
+      "note": "原始專訪刊於《金融時報》，為付費牆內容，本條經兩家二手來源交叉核實日期與內容；Neon 使用紀錄一說未見於可核實來源，不列入。",
+      "one_line_summary": "Google DeepMind 資深副總裁卡武庫奧盧（Koray Kavukcuoglu）11 月 29 日接受《金融時報》專訪表示，遞迴自我改進——讓 AI 參與設計、訓練與改進下一代 AI——是實驗室近期能力躍升與四款 Gemini 4 密集推出的主因；他同時強調不會放棄人類對研究自動化的監督。",
+      "one_line_summary_en": "Google DeepMind senior vice president Koray Kavukcuoglu said in a Financial Times interview published on November 29 that recursive self-improvement — AI helping to design, train and improve the next generation of AI — is the main driver behind the lab's recent capability leaps and the rapid-fire release of four Gemini 4 models. He stressed that human oversight of research automation will not be abandoned.",
+      "paras": [
+        "Google DeepMind 資深副總裁卡武庫奧盧 11 月 29 日接受《金融時報》專訪表示，遞迴自我改進是實驗室近期能力躍升的主因：AI 系統已開始協助科學家設計、訓練、除錯並改進下一代 AI，形成自我加速的循環。",
+        "專訪指出，這種做法直接反映在產品節奏上：Google 在 10 月 13 日至 11 月 18 日之間密集推出四款 Gemini 4 模型；Alphabet 今年計畫在基礎設施投入近 2,050 億美元，為這波擴張提供算力後盾。",
+        "最新公布的 Gemini 4 Argon 安全報告長達 217 頁，揭露 AI 已寫出實驗室逾 75% 的生產程式碼；程式碼變更中 AI 參與度近 75% 的佔比，更從 4 月的約 44% 攀升至 9 月的 91%。",
+        "但卡武庫奧盧也劃出界線：約 88% 的程式碼變更仍需人類反覆指導與參與，實驗室會維持人類監督，以降低能力越來越強的 AI 系統帶來的風險；他稱通用人工智慧（AGI）仍是長期目標，但其精確定義尚未有定論。",
+        "這場專訪等於 DeepMind 首次公開把「AI 寫 AI」列為 Gemini 4 連發的關鍵推力；隨著自我改進的循環加速，外界對模型能力評估、透明度與人類監督機制的要求只會更高。"
+      ],
+      "paras_en": [
+        "Google DeepMind senior vice president Koray Kavukcuoglu said in a Financial Times interview published on November 29 that recursive self-improvement is the main driver behind the lab's recent capability gains: AI systems are now helping scientists design, train, debug and improve the next generation of AI, creating a self-accelerating loop.",
+        "The interview ties that directly to product pace: Google released four Gemini 4 models between October 13 and November 18, while Alphabet plans to spend nearly $205 billion on infrastructure this year to back the expansion with compute.",
+        "The newly published 217-page Gemini 4 Argon safety report reveals that AI now writes more than 75% of the lab's production code. The share of code changes with nearly 75% AI involvement rose from about 44% in April to 91% in September.",
+        "But Kavukcuoglu also drew a line: about 88% of code changes still need repeated human guidance and contributions, and the lab will maintain human oversight to limit the risks of increasingly capable AI systems. He called artificial general intelligence (AGI) the long-term goal, though its precise definition remains unsettled.",
+        "The interview amounts to DeepMind's first public statement crediting 'AI writing AI' as the key push behind the Gemini 4 release streak. As the self-improvement loop accelerates, demands for capability evaluation, transparency and human oversight will only grow."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "The News",
+          "url": "https://www.thenews.com.pk/latest/1425674-google-deepmind-chief-credits-ai-self-improvement-for-faster-gemini-releases"
+        },
+        {
+          "label": "ExplainX",
+          "url": "https://explainx.ai/blog/google-deepmind-kavukcuoglu-rsi-gemini-ft-interview-november-2026"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "The News",
+          "published_at": "2026-11-29T21:22:00+05:00",
+          "timezone": "巴基斯坦時間",
+          "url": "https://www.thenews.com.pk/latest/1425674-google-deepmind-chief-credits-ai-self-improvement-for-faster-gemini-releases"
+        },
+        {
+          "name": "ExplainX",
+          "published_at": "2026-11-29T00:00:00+00:00",
+          "timezone": "UTC",
+          "url": "https://explainx.ai/blog/google-deepmind-kavukcuoglu-rsi-gemini-ft-interview-november-2026"
+        }
+      ],
+      "summary_zh": "Google DeepMind 資深副總裁卡武庫奧盧 11 月 29 日接受《金融時報》專訪表示，遞迴自我改進是實驗室近期能力躍升的主因：AI 系統已開始協助科學家設計、訓練、除錯並改進下一代 AI，形成自我加速的循環。專訪指出，這種做法直接反映在產品節奏上：Google 在 10 月 13 日至 11 月 18 日之間密集推出四款 Gemini 4 模型；Alphabet 今年計畫在基礎設施投入近 2,050 億美元，為這波擴張提供算力後盾。最新公布的 Gemini 4 Argon 安全報告長達 217 頁，揭露 AI 已寫出實驗室逾 75% 的生產程式碼；程式碼變更中 AI 參與度近 75% 的佔比，更從 4 月的約 44% 攀升至 9 月的 91%。但卡武庫奧盧也劃出界線：約 88% 的程式碼變更仍需人類反覆指導與參與，實驗室會維持人類監督，以降低能力越來越強的 AI 系統帶來的風險；他稱通用人工智慧（AGI）仍是長期目標，但其精確定義尚未有定論。這場專訪等於 DeepMind 首次公開把「AI 寫 AI」列為 Gemini 4 連發的關鍵推力；隨著自我改進的循環加速，外界對模型能力評估、透明度與人類監督機制的要求只會更高。",
+      "summary_en": "Google DeepMind senior vice president Koray Kavukcuoglu said in a Financial Times interview published on November 29 that recursive self-improvement is the main driver behind the lab's recent capability gains: AI systems are now helping scientists design, train, debug and improve the next generation of AI, creating a self-accelerating loop.The interview ties that directly to product pace: Google released four Gemini 4 models between October 13 and November 18, while Alphabet plans to spend nearly $205 billion on infrastructure this year to back the expansion with compute.The newly published 217-page Gemini 4 Argon safety report reveals that AI now writes more than 75% of the lab's production code. The share of code changes with nearly 75% AI involvement rose from about 44% in April to 91% in September.But Kavukcuoglu also drew a line: about 88% of code changes still need repeated human guidance and contributions, and the lab will maintain human oversight to limit the risks of increasingly capable AI systems. He called artificial general intelligence (AGI) the long-term goal, though its precise definition remains unsettled.The interview amounts to DeepMind's first public statement crediting 'AI writing AI' as the key push behind the Gemini 4 release streak. As the self-improvement loop accelerates, demands for capability evaluation, transparency and human oversight will only grow.",
+      "tag": "research",
+      "tagLabel": "研究",
+      "title": "DeepMind 主管：遞迴自我改進加速 Gemini 4 連發，AI 已寫逾七成生產程式碼",
+      "title_en": "DeepMind chief credits recursive self-improvement for faster Gemini 4 releases",
+      "title_zh": "DeepMind 主管：遞迴自我改進加速 Gemini 4 連發，AI 已寫逾七成生產程式碼"
+    },
+    {
+      "anchor": "card-4",
+      "category": "政策",
+      "en": "Gigabyte says GB300 shipments were legal after Bloomberg traces chips to China",
+      "entryNo": 4,
+      "is_top3": false,
+      "n": 4,
+      "note": "彭博調查本身為近日發布，事件日以技嘉 11 月 29 日澄清計；序號比對為彭博說法，技嘉稱樣本機出貨至馬來西亞客戶，雙方說法尚待進一步核實。",
+      "one_line_summary": "彭博調查發現上海兩家企業以輝達 GB300 與 GB200 機櫃作貸款抵押品，序號比對指向技嘉製造；技嘉 11 月 29 日晚間發布重大訊息澄清，該序號產品為 2025 年底出貨至馬來西亞客戶的樣本機器，出口前已申請並取得出口許可證，流程合法合規，並稱東南亞四國管制新規對庫存與業績無影響。",
+      "one_line_summary_en": "A Bloomberg investigation found two Shanghai companies using Nvidia GB300 and GB200 racks as loan collateral, with serial numbers pointing to Gigabyte-built units. Gigabyte clarified in a stock-exchange filing on the evening of November 29 that the serial-numbered products were sample machines shipped to a Malaysian customer at the end of 2025, that an export licence had been applied for and obtained before shipment, and that the process was legal and compliant. It added that the new control rules for four Southeast Asian countries have no impact on its inventory or results.",
+      "paras": [
+        "彭博近日調查發現，上海兩家企業以輝達 GB300 與 GB200 機櫃作為貸款抵押品，序號比對指向由技嘉製造；由於美國對中出口管制禁止先進 AI 晶片流入中國，這批機櫃的流向引發關注。",
+        "技嘉 11 月 29 日晚間發布重大訊息澄清：該序號產品為 2025 年底出貨至馬來西亞客戶的樣本機器，出口前已申請並取得出口許可證，流程合法合規；公司並稱相關報導與事實不符。",
+        "技嘉同時表示，東南亞四國（馬來西亞、新加坡、泰國、印尼）伺服器出貨管制新規，對公司庫存與業績沒有影響；輝達稍早已要求製造夥伴暫停向這四國出貨伺服器，以防堵晶片轉運至中國。",
+        "此事正值美國加強追查 AI 晶片走私：美國檢方自 2025 年 11 月以來已在四起案件中起訴 11 人，追查近 10 億美元輝達晶片流向中國，黃仁勳本週亦將赴國會作證，出口管制漏洞已成為華府與產業的共同焦點。",
+        "雙方說法仍有待進一步核實：彭博的序號比對與技嘉的出貨說明指向不同結論，後續要看美國商務部或相關單位是否公布調查結果，以及馬來西亞客戶的實際用途。"
+      ],
+      "paras_en": [
+        "A Bloomberg investigation found that two Shanghai companies used Nvidia GB300 and GB200 racks as collateral for loans, with serial numbers pointing to units built by Gigabyte. Because U.S. export controls bar advanced AI chips from reaching China, where the racks came from drew attention.",
+        "Gigabyte clarified in a stock-exchange filing on the evening of November 29 that the serial-numbered products were sample machines shipped to a Malaysian customer at the end of 2025, that an export licence had been applied for and obtained before shipment, and that the process was legal and compliant. The company said the reporting did not match the facts.",
+        "Gigabyte added that the new server-shipment control rules for four Southeast Asian countries — Malaysia, Singapore, Thailand and Indonesia — have no impact on its inventory or results. Nvidia had earlier asked manufacturing partners to pause server shipments to those four countries to stop chips being rerouted to China.",
+        "The case comes as the U.S. steps up its pursuit of AI chip smuggling: prosecutors have charged 11 people in four cases since November 2025, tracing nearly $1 billion of Nvidia chips bound for China, and Jensen Huang is due before Congress this week. Export-control loopholes have become a shared focus for Washington and the industry.",
+        "The two accounts still need further verification: Bloomberg's serial-number matching and Gigabyte's shipment explanation point in different directions. What matters next is whether the U.S. Commerce Department or other authorities publish findings, and what the Malaysian customer actually did with the machines."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "自由時報",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5657722"
+        },
+        {
+          "label": "中央社",
+          "url": "https://news.cts.com.tw/cna/money/202611/202611293106624.html"
+        },
+        {
+          "label": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6674944"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "自由時報",
+          "published_at": "2026-11-29T19:35:00+08:00",
+          "timezone": "台北時間",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5657722"
+        },
+        {
+          "name": "中央社",
+          "published_at": "2026-11-29T20:56:00+08:00",
+          "timezone": "台北時間",
+          "url": "https://news.cts.com.tw/cna/money/202611/202611293106624.html"
+        },
+        {
+          "name": "鉅亨網",
+          "published_at": "2026-11-29T23:16:00+08:00",
+          "timezone": "台北時間",
+          "url": "https://news.cnyes.com/news/id/6674944"
+        }
+      ],
+      "summary_zh": "彭博近日調查發現，上海兩家企業以輝達 GB300 與 GB200 機櫃作為貸款抵押品，序號比對指向由技嘉製造；由於美國對中出口管制禁止先進 AI 晶片流入中國，這批機櫃的流向引發關注。技嘉 11 月 29 日晚間發布重大訊息澄清：該序號產品為 2025 年底出貨至馬來西亞客戶的樣本機器，出口前已申請並取得出口許可證，流程合法合規；公司並稱相關報導與事實不符。技嘉同時表示，東南亞四國（馬來西亞、新加坡、泰國、印尼）伺服器出貨管制新規，對公司庫存與業績沒有影響；輝達稍早已要求製造夥伴暫停向這四國出貨伺服器，以防堵晶片轉運至中國。此事正值美國加強追查 AI 晶片走私：美國檢方自 2025 年 11 月以來已在四起案件中起訴 11 人，追查近 10 億美元輝達晶片流向中國，黃仁勳本週亦將赴國會作證，出口管制漏洞已成為華府與產業的共同焦點。雙方說法仍有待進一步核實：彭博的序號比對與技嘉的出貨說明指向不同結論，後續要看美國商務部或相關單位是否公布調查結果，以及馬來西亞客戶的實際用途。",
+      "summary_en": "A Bloomberg investigation found that two Shanghai companies used Nvidia GB300 and GB200 racks as collateral for loans, with serial numbers pointing to units built by Gigabyte. Because U.S. export controls bar advanced AI chips from reaching China, where the racks came from drew attention.Gigabyte clarified in a stock-exchange filing on the evening of November 29 that the serial-numbered products were sample machines shipped to a Malaysian customer at the end of 2025, that an export licence had been applied for and obtained before shipment, and that the process was legal and compliant. The company said the reporting did not match the facts.Gigabyte added that the new server-shipment control rules for four Southeast Asian countries — Malaysia, Singapore, Thailand and Indonesia — have no impact on its inventory or results. Nvidia had earlier asked manufacturing partners to pause server shipments to those four countries to stop chips being rerouted to China.The case comes as the U.S. steps up its pursuit of AI chip smuggling: prosecutors have charged 11 people in four cases since November 2025, tracing nearly $1 billion of Nvidia chips bound for China, and Jensen Huang is due before Congress this week. Export-control loopholes have become a shared focus for Washington and the industry.The two accounts still need further verification: Bloomberg's serial-number matching and Gigabyte's shipment explanation point in different directions. What matters next is whether the U.S. Commerce Department or other authorities publish findings, and what the Malaysian customer actually did with the machines.",
+      "tag": "policy",
+      "tagLabel": "政策",
+      "title": "彭博追查 GB300 流入中國，技嘉澄清流程合法合規",
+      "title_en": "Gigabyte says GB300 shipments were legal after Bloomberg traces chips to China",
+      "title_zh": "彭博追查 GB300 流入中國，技嘉澄清流程合法合規"
+    },
+    {
+      "anchor": "card-5",
+      "category": "其他",
+      "en": "Amazon prepares to sell its AI chips to outside customers, challenging Nvidia",
+      "entryNo": 5,
+      "is_top3": false,
+      "n": 5,
+      "note": "本條僅彭博一家來源，為特稿刊出日計；Decart 交易為 11 月 23 日宣布，SemiAnalysis 基準測試為 11 月 25 日，皆為背景。",
+      "one_line_summary": "彭博 11 月 29 日特稿指出，亞馬遜正準備把自研 AI 晶片賣給外部客戶，從只供 AWS 自用轉向與輝達正面競爭；關鍵在於說服客戶其晶片效能足夠，而 11 月 23 日宣布收購的 Decart 優化軟體，是讓非輝達晶片跑得夠快的拼圖。",
+      "one_line_summary_en": "A Bloomberg feature published on November 29 reports that Amazon is preparing to sell its in-house AI chips to outside customers, moving from AWS-only use to head-on competition with Nvidia. The key is convincing customers that its chips are fast enough, and the Decart optimisation software — whose acquisition Amazon announced on November 23 — is the piece that makes non-Nvidia chips run fast enough.",
+      "paras": [
+        "彭博 11 月 29 日特稿指出，亞馬遜正準備把自研 AI 晶片對外銷售，從過去只供 AWS 自用，轉向與輝達正面競爭；這將是雲端巨頭第一次把自研 AI 晶片當成獨立產品賣給外部客戶。",
+        "挑戰在於說服客戶：企業採購 AI 晶片時最在意效能與軟體生態，輝達憑 CUDA 構築的護城河至今無人能破；亞馬遜必須證明 Trainium 在真實工作負載上夠快、夠穩定，才有機會搶下訂單。",
+        "關鍵拼圖是 Decart：亞馬遜 11 月 23 日宣布收購 Decart 的優化技術，Decart 的軟體能讓模型在非輝達晶片上跑得更快；彭博認為，這筆交易正是亞馬遜對外賣晶片的前提。",
+        "背景數據對亞馬遜有利：SemiAnalysis 11 月 25 日的基準測試稱，Trainium3 在代理推論的每美元效能勝過輝達 GB300；若成本優勢屬實，價格敏感的推論客戶可能率先轉向。",
+        "亞馬遜尚未公布對外銷售的時程與定價，後續要看 AWS re:Invent 是否釋出具體方案；一旦成真，AI 晶片市場將從輝達一家獨大，走向雲端巨頭各自販售自研晶片的新局。"
+      ],
+      "paras_en": [
+        "A Bloomberg feature published on November 29 reports that Amazon is preparing to sell its in-house AI chips to outside customers, moving from AWS-only use to head-on competition with Nvidia. It would be the first time a cloud giant sells its own AI chips as a standalone product to external buyers.",
+        "The challenge is convincing customers: when companies buy AI chips, performance and the software ecosystem matter most, and Nvidia's CUDA moat remains unbroken. Amazon must prove that Trainium is fast and stable enough on real workloads to win orders.",
+        "The key piece is Decart: Amazon announced on November 23 that it would acquire Decart's optimisation technology, whose software makes models run faster on non-Nvidia chips. Bloomberg sees the deal as the precondition for Amazon selling chips externally.",
+        "The background numbers favour Amazon: a SemiAnalysis benchmark published on November 25 found that Trainium3 beats Nvidia's GB300 on performance per dollar for agentic inference. If the cost advantage holds, price-sensitive inference customers could switch first.",
+        "Amazon has not announced a timeline or pricing for external sales; the next signal to watch is whether AWS re:Invent brings a concrete offering. If it happens, the AI chip market would shift from Nvidia dominance toward cloud giants each selling their own silicon."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/features/2026-11-29/amazon-s-ai-chip-ambitions-set-it-on-a-course-to-compete-with-nvidia"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "Bloomberg",
+          "published_at": "2026-11-29T22:00:00+00:00",
+          "timezone": "UTC",
+          "url": "https://www.bloomberg.com/news/features/2026-11-29/amazon-s-ai-chip-ambitions-set-it-on-a-course-to-compete-with-nvidia"
+        }
+      ],
+      "summary_zh": "彭博 11 月 29 日特稿指出，亞馬遜正準備把自研 AI 晶片對外銷售，從過去只供 AWS 自用，轉向與輝達正面競爭；這將是雲端巨頭第一次把自研 AI 晶片當成獨立產品賣給外部客戶。挑戰在於說服客戶：企業採購 AI 晶片時最在意效能與軟體生態，輝達憑 CUDA 構築的護城河至今無人能破；亞馬遜必須證明 Trainium 在真實工作負載上夠快、夠穩定，才有機會搶下訂單。關鍵拼圖是 Decart：亞馬遜 11 月 23 日宣布收購 Decart 的優化技術，Decart 的軟體能讓模型在非輝達晶片上跑得更快；彭博認為，這筆交易正是亞馬遜對外賣晶片的前提。背景數據對亞馬遜有利：SemiAnalysis 11 月 25 日的基準測試稱，Trainium3 在代理推論的每美元效能勝過輝達 GB300；若成本優勢屬實，價格敏感的推論客戶可能率先轉向。亞馬遜尚未公布對外銷售的時程與定價，後續要看 AWS re:Invent 是否釋出具體方案；一旦成真，AI 晶片市場將從輝達一家獨大，走向雲端巨頭各自販售自研晶片的新局。",
+      "summary_en": "A Bloomberg feature published on November 29 reports that Amazon is preparing to sell its in-house AI chips to outside customers, moving from AWS-only use to head-on competition with Nvidia. It would be the first time a cloud giant sells its own AI chips as a standalone product to external buyers.The challenge is convincing customers: when companies buy AI chips, performance and the software ecosystem matter most, and Nvidia's CUDA moat remains unbroken. Amazon must prove that Trainium is fast and stable enough on real workloads to win orders.The key piece is Decart: Amazon announced on November 23 that it would acquire Decart's optimisation technology, whose software makes models run faster on non-Nvidia chips. Bloomberg sees the deal as the precondition for Amazon selling chips externally.The background numbers favour Amazon: a SemiAnalysis benchmark published on November 25 found that Trainium3 beats Nvidia's GB300 on performance per dollar for agentic inference. If the cost advantage holds, price-sensitive inference customers could switch first.Amazon has not announced a timeline or pricing for external sales; the next signal to watch is whether AWS re:Invent brings a concrete offering. If it happens, the AI chip market would shift from Nvidia dominance toward cloud giants each selling their own silicon.",
+      "tag": "other",
+      "tagLabel": "其他",
+      "title": "亞馬遜準備對外銷售自研 AI 晶片，以 Trainium 正面挑戰輝達",
+      "title_en": "Amazon prepares to sell its AI chips to outside customers, challenging Nvidia",
+      "title_zh": "亞馬遜準備對外銷售自研 AI 晶片，以 Trainium 正面挑戰輝達"
+    },
+    {
+      "anchor": "card-6",
+      "category": "融資",
+      "en": "Indian vibe-coding startup Rocket shuts down after funding round collapses",
+      "entryNo": 6,
+      "is_top3": false,
+      "n": 6,
+      "note": "盡職調查發現數據出入一說為 Moneycontrol 報導，Rocket 已否認，相關數字未經獨立核實；公司網站稱逾 150 萬人使用過平台，與種子輪時公布的 40 萬用戶口徑不同。",
+      "one_line_summary": "印度 AI 程式工具新創 Rocket 11 月 29 日通知用戶，將於 12 月 31 日關閉服務並停止接受新訂閱；公司稱投資人在共同創辦人暨執行長維拉尼（Vishal Virani）9 月底心臟重病後，取消了原定 4,000 萬至 5,000 萬美元的融資，僅剩數月資金，不得不結束營運。",
+      "one_line_summary_en": "Indian AI coding startup Rocket told users on November 29 that it will shut down on December 31 and has stopped accepting new subscriptions. The company said investors cancelled a planned $40–50 million funding round after co-founder and CEO Vishal Virani suffered a serious heart condition in late September, leaving it with only a few months of cash and no choice but to wind down.",
+      "paras": [
+        "印度 AI 程式工具新創 Rocket 11 月 29 日通知用戶，將於 12 月 31 日關閉服務，並已停止接受新訂閱、要求用戶在年底前下載程式碼與資料；公司網站亦已顯示關閉日期。",
+        "關閉的直接原因是融資告吹：共同創辦人暨執行長維拉尼 9 月底心臟重病、險些喪命，投資人隨後取消原定 4,000 萬至 5,000 萬美元、估值約 5 億美元的融資，公司僅剩數月資金。",
+        "Rocket 成立於 2021 年，原名 DhiWise，去年轉型 vibe-coding 並於 6 月推出測試版，三個月後完成由 Salesforce Ventures 領投、Accel 參投的 1,500 萬美元種子輪；當時公司稱用戶逾 40 萬、年經常性收入 450 萬美元。",
+        "融資破局的原因雙方說法不一：Moneycontrol 上週報導，盡職調查發現營收數字、行銷支出與供應商付款有出入；Rocket 否認，稱安永負責財務盡職調查、律師事務所完成法律盡職調查且無不利發現，調查因維拉尼健康問題而未完成。",
+        "Rocket 已委任外部機構監督有序結束營運，核查負債、確認剩餘資金、保存紀錄並協助投資人退出與公司清算，剩餘資金將分給員工；這是 vibe-coding 熱潮退潮的最新一例，Lovable 與 Replit 的競爭對手少了一個。"
+      ],
+      "paras_en": [
+        "Indian AI coding startup Rocket told users on November 29 that it will shut down on December 31, has stopped accepting new subscriptions, and is asking users to download their code and data before the end of the year. Its website now shows the shutdown date.",
+        "The direct cause is a collapsed funding round: co-founder and CEO Vishal Virani suffered a near-fatal heart condition in late September, after which investors cancelled a planned $40–50 million round at a valuation of about $500 million, leaving the company with only a few months of runway.",
+        "Rocket was founded in 2021 as DhiWise, pivoted to vibe coding last year and launched its platform in beta in June. Three months later it closed a $15 million seed round led by Salesforce Ventures with Accel participating; at the time the company said it had more than 400,000 users and $4.5 million in annual recurring revenue.",
+        "The two sides disagree on why the round collapsed: Moneycontrol reported last week that due diligence had found discrepancies in revenue figures, marketing spending and vendor payments. Rocket denied this, saying EY handled the financial due diligence and a law firm completed legal due diligence with no adverse findings, and that the process was left incomplete because of Virani's health.",
+        "Rocket has appointed an external agency to oversee an orderly wind-down, verify liabilities, confirm remaining funds, preserve records and facilitate investor exits and liquidation, with leftover funds to be distributed to employees. It is the latest sign of the vibe-coding boom cooling off — one fewer rival for Lovable and Replit."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+        },
+        {
+          "label": "Dataist",
+          "url": "https://www.dataist.ai/news/indias-rocket-a-lovable-and-replit-rival-is-shutting-down/"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "TechCrunch",
+          "published_at": "2026-11-29T15:36:00+00:00",
+          "timezone": "UTC",
+          "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+        },
+        {
+          "name": "Dataist",
+          "published_at": "2026-11-29T00:00:00+00:00",
+          "timezone": "UTC",
+          "url": "https://www.dataist.ai/news/indias-rocket-a-lovable-and-replit-rival-is-shutting-down/"
+        }
+      ],
+      "summary_zh": "印度 AI 程式工具新創 Rocket 11 月 29 日通知用戶，將於 12 月 31 日關閉服務，並已停止接受新訂閱、要求用戶在年底前下載程式碼與資料；公司網站亦已顯示關閉日期。關閉的直接原因是融資告吹：共同創辦人暨執行長維拉尼 9 月底心臟重病、險些喪命，投資人隨後取消原定 4,000 萬至 5,000 萬美元、估值約 5 億美元的融資，公司僅剩數月資金。Rocket 成立於 2021 年，原名 DhiWise，去年轉型 vibe-coding 並於 6 月推出測試版，三個月後完成由 Salesforce Ventures 領投、Accel 參投的 1,500 萬美元種子輪；當時公司稱用戶逾 40 萬、年經常性收入 450 萬美元。融資破局的原因雙方說法不一：Moneycontrol 上週報導，盡職調查發現營收數字、行銷支出與供應商付款有出入；Rocket 否認，稱安永負責財務盡職調查、律師事務所完成法律盡職調查且無不利發現，調查因維拉尼健康問題而未完成。Rocket 已委任外部機構監督有序結束營運，核查負債、確認剩餘資金、保存紀錄並協助投資人退出與公司清算，剩餘資金將分給員工；這是 vibe-coding 熱潮退潮的最新一例，Lovable 與 Replit 的競爭對手少了一個。",
+      "summary_en": "Indian AI coding startup Rocket told users on November 29 that it will shut down on December 31, has stopped accepting new subscriptions, and is asking users to download their code and data before the end of the year. Its website now shows the shutdown date.The direct cause is a collapsed funding round: co-founder and CEO Vishal Virani suffered a near-fatal heart condition in late September, after which investors cancelled a planned $40–50 million round at a valuation of about $500 million, leaving the company with only a few months of runway.Rocket was founded in 2021 as DhiWise, pivoted to vibe coding last year and launched its platform in beta in June. Three months later it closed a $15 million seed round led by Salesforce Ventures with Accel participating; at the time the company said it had more than 400,000 users and $4.5 million in annual recurring revenue.The two sides disagree on why the round collapsed: Moneycontrol reported last week that due diligence had found discrepancies in revenue figures, marketing spending and vendor payments. Rocket denied this, saying EY handled the financial due diligence and a law firm completed legal due diligence with no adverse findings, and that the process was left incomplete because of Virani's health.Rocket has appointed an external agency to oversee an orderly wind-down, verify liabilities, confirm remaining funds, preserve records and facilitate investor exits and liquidation, with leftover funds to be distributed to employees. It is the latest sign of the vibe-coding boom cooling off — one fewer rival for Lovable and Replit.",
+      "tag": "funding",
+      "tagLabel": "融資",
+      "title": "印度 vibe-coding 新創 Rocket 撐不下去，12 月 31 日關閉",
+      "title_en": "Indian vibe-coding startup Rocket shuts down after funding round collapses",
+      "title_zh": "印度 vibe-coding 新創 Rocket 撐不下去，12 月 31 日關閉"
+    },
+    {
+      "anchor": "card-7",
+      "category": "應用",
+      "en": "Tencent to launch AI-native voice assistant Chatterfly on November 30",
+      "entryNo": 7,
+      "is_top3": false,
+      "n": 7,
+      "note": "正式發布為 11 月 30 日 10 時，在本期視窗截止之後 1 小時；本條以 11 月 29 日的宣布為事件日，發布本身留待下期核實。",
+      "one_line_summary": "騰訊 11 月 29 日宣布，將於 11 月 30 日上午 10 時發布 AI 原生語音助手 Chatterfly，號稱「能動口絕不動手」；該助手基於騰訊混元大模型多模態技術，不只能把語音轉成文字，還能理解上下文、辨識意圖，協助寫週報、做策劃、寫郵件與用 AI 編程。",
+      "one_line_summary_en": "Tencent announced on November 29 that it will launch Chatterfly, an AI-native voice assistant, at 10:00 on November 30, pitching it as 'speak instead of type.' Built on the multimodal technology of Tencent's Hunyuan large model, the assistant does more than transcribe speech: it understands context, recognises intent, and helps with weekly reports, planning, emails and AI-assisted coding.",
+      "paras": [
+        "騰訊 11 月 29 日宣布，將於 11 月 30 日上午 10 時發布 AI 原生語音助手 Chatterfly，號稱「能動口絕不動手」；9 月已開啟內測，支援 macOS、Windows 與安卓，iOS 版尚未推出。",
+        "Chatterfly 基於騰訊混元大模型的多模態技術，不只能把語音轉成文字，還能理解上下文、辨識意圖，並協助完成寫週報、做策劃、寫郵件、用 AI 編程等任務，定位是「會做事」的語音助手，而非單純的聽寫工具。",
+        "這是騰訊混元在語音場景的最新落子：混元今年已陸續推出 3D 生成、圖像生成等模型，Chatterfly 把多模態能力收斂到「說話就能辦事」的日常入口，瞄準辦公與個人效率市場。",
+        "語音助手賽道競爭正在升溫：豆包、Kimi 等對手同樣押注語音互動，Chatterfly 能否靠混元的模型能力與騰訊的生態系突圍，要看正式發布後的實際體驗與留存。",
+        "值得注意的是，正式發布定於 11 月 30 日上午 10 時，在本期視窗截止之後 1 小時；本條以 11 月 29 日的宣布為事件日，發布本身與實測表現留待下期核實。"
+      ],
+      "paras_en": [
+        "Tencent announced on November 29 that it will launch Chatterfly, an AI-native voice assistant, at 10:00 on November 30, pitching it as 'speak instead of type.' Internal testing began in September; it supports macOS, Windows and Android, with no iOS version yet.",
+        "Chatterfly is built on the multimodal technology of Tencent's Hunyuan large model. It does more than transcribe speech: it understands context, recognises intent, and helps with weekly reports, planning, emails and AI-assisted coding — positioned as an assistant that gets things done, not just a dictation tool.",
+        "It is Hunyuan's latest move into voice: the model family has already expanded into 3D and image generation this year, and Chatterfly concentrates that multimodal capability into an everyday 'speak and it gets done' entry point, aimed at office and personal productivity.",
+        "Competition in voice assistants is heating up: rivals such as Doubao and Kimi are also betting on voice interaction. Whether Chatterfly can break through on Hunyuan's model strength and Tencent's ecosystem will depend on the real experience and retention after launch.",
+        "Note the timing: the formal launch is set for 10:00 on November 30, one hour after this issue's window closes. This item counts the November 29 announcement as the event; the launch itself and hands-on performance will be verified in the next issue."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "IT之家",
+          "url": "https://www.ithome.com/1/034/109.htm"
+        },
+        {
+          "label": "快科技（網易轉載）",
+          "url": "https://www.163.com/dy/article/LCTRBQ9R0511CPVM.html"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "IT之家",
+          "published_at": "2026-11-29T00:00:00+08:00",
+          "timezone": "台北時間",
+          "url": "https://www.ithome.com/1/034/109.htm"
+        },
+        {
+          "name": "快科技（網易轉載）",
+          "published_at": "2026-11-29T00:00:00+08:00",
+          "timezone": "台北時間",
+          "url": "https://www.163.com/dy/article/LCTRBQ9R0511CPVM.html"
+        }
+      ],
+      "summary_zh": "騰訊 11 月 29 日宣布，將於 11 月 30 日上午 10 時發布 AI 原生語音助手 Chatterfly，號稱「能動口絕不動手」；9 月已開啟內測，支援 macOS、Windows 與安卓，iOS 版尚未推出。Chatterfly 基於騰訊混元大模型的多模態技術，不只能把語音轉成文字，還能理解上下文、辨識意圖，並協助完成寫週報、做策劃、寫郵件、用 AI 編程等任務，定位是「會做事」的語音助手，而非單純的聽寫工具。這是騰訊混元在語音場景的最新落子：混元今年已陸續推出 3D 生成、圖像生成等模型，Chatterfly 把多模態能力收斂到「說話就能辦事」的日常入口，瞄準辦公與個人效率市場。語音助手賽道競爭正在升溫：豆包、Kimi 等對手同樣押注語音互動，Chatterfly 能否靠混元的模型能力與騰訊的生態系突圍，要看正式發布後的實際體驗與留存。值得注意的是，正式發布定於 11 月 30 日上午 10 時，在本期視窗截止之後 1 小時；本條以 11 月 29 日的宣布為事件日，發布本身與實測表現留待下期核實。",
+      "summary_en": "Tencent announced on November 29 that it will launch Chatterfly, an AI-native voice assistant, at 10:00 on November 30, pitching it as 'speak instead of type.' Internal testing began in September; it supports macOS, Windows and Android, with no iOS version yet.Chatterfly is built on the multimodal technology of Tencent's Hunyuan large model. It does more than transcribe speech: it understands context, recognises intent, and helps with weekly reports, planning, emails and AI-assisted coding — positioned as an assistant that gets things done, not just a dictation tool.It is Hunyuan's latest move into voice: the model family has already expanded into 3D and image generation this year, and Chatterfly concentrates that multimodal capability into an everyday 'speak and it gets done' entry point, aimed at office and personal productivity.Competition in voice assistants is heating up: rivals such as Doubao and Kimi are also betting on voice interaction. Whether Chatterfly can break through on Hunyuan's model strength and Tencent's ecosystem will depend on the real experience and retention after launch.Note the timing: the formal launch is set for 10:00 on November 30, one hour after this issue's window closes. This item counts the November 29 announcement as the event; the launch itself and hands-on performance will be verified in the next issue.",
+      "tag": "app",
+      "tagLabel": "應用",
+      "title": "騰訊宣布 11 月 30 日發布 AI 原生語音助手 Chatterfly",
+      "title_en": "Tencent to launch AI-native voice assistant Chatterfly on November 30",
+      "title_zh": "騰訊宣布 11 月 30 日發布 AI 原生語音助手 Chatterfly"
+    },
+    {
+      "anchor": "card-8",
+      "category": "應用",
+      "en": "Google account restored after Gemini scare; Google says ban was unrelated to Antigravity",
+      "entryNo": 8,
+      "is_top3": false,
+      "n": 8,
+      "note": "帳號停用本身發生於 11 月 28 日，本條以 11 月 29 日帳號恢復與 Google 澄清為事件日；12 月 2 日的改動細節尚未公布。",
+      "one_line_summary": "開發者 Noah 11 月 28 日在 X 貼出整個 Google 帳號遭停用的截圖，引發「用 Gemini 訂閱會連 Gmail、Drive 一起被停」的恐慌，討論串登上 Hacker News 前頁；11 月 29 日當事人更新帳號已恢復，Google DeepMind 的 Antigravity 負責人澄清，停權是久未使用的帳號啟用贈送試用觸發詐欺風控，與使用 Antigravity 無關。",
+      "one_line_summary_en": "Developer Noah posted a screenshot on X on November 28 showing his entire Google account disabled, sparking fears that a Gemini subscription could cost users their Gmail and Drive as well; the thread reached the Hacker News front page. On November 29 he updated that the account had been restored, and Google DeepMind's Antigravity lead clarified that the ban was triggered by fraud controls when a long-unused account activated a gifted trial — not by Antigravity use.",
+      "paras": [
+        "開發者 Noah 11 月 28 日在 X 貼出截圖，顯示整個 Google 帳號遭停用，理由是帳號疑似與多個帳號一同建立或使用、違反政策，系統並稱帳號將自 2027 年 10 月 24 日起考慮刪除；貼文迅速在開發者社群擴散。",
+        "恐慌在於連帶範圍：被停的不只是某個 AI 工具，而是綁定 Gmail、Drive、照片與多年登入紀錄的整個 Google 帳號；相關討論串 11 月 29 日登上 Hacker News 前頁，獲 543 分、345 則留言，不少開發者表示不敢再用主帳號訂閱 Gemini。",
+        "11 月 29 日當事人更新：帳號已恢復，停權與 Antigravity 無關；該帳號久未使用，啟用贈送試用期後觸發了 Google 的自動詐欺風控。Google DeepMind 的 Antigravity 負責人莫漢（Varun Mohan）同日在 X 轉發澄清，稱停權與帳號閒置及試用啟用有關，並非 Antigravity 用量所致。",
+        "Google 方面亦承諾改善：負責 Gemini 的羅根·基爾派翠克（Logan Kilpatrick）11 月 29 日在 X 回覆稱「不用怕，我們會修好，我向你保證」，並留下個人信箱供遇到問題的開發者聯繫；他稍早已預告 12 月 2 日將邁出改善的第一步。",
+        "風波未完全平息：Google 的 Antigravity 條款明訂不得用第三方軟體接取服務，違規可暫停 Antigravity 或 Gemini CLI 帳號；開發者真正的擔憂是自動風控誤判的連帶代價，12 月 2 日的改動能否消除疑慮，仍待觀察。"
+      ],
+      "paras_en": [
+        "Developer Noah posted a screenshot on X on November 28 showing his entire Google account disabled, on the grounds that it appeared to have been created or used together with multiple other accounts in violation of policy; the notice said the account would be considered for deletion from October 24, 2027. The post spread quickly through the developer community.",
+        "The fear was the blast radius: it was not one AI tool being cut off, but the whole Google account tied to Gmail, Drive, photos and years of logins. The discussion reached the Hacker News front page on November 29 with 543 points and 345 comments, with many developers saying they no longer dared subscribe to Gemini with their main account.",
+        "On November 29 Noah updated that the account had been restored and that the ban had nothing to do with Antigravity: the account had been unused for a long time, and activating a gifted trial period tripped Google's automated fraud controls. Varun Mohan, who builds Antigravity at Google DeepMind, confirmed the same day on X that the ban was about account inactivity and trial activation, not Antigravity usage.",
+        "Google also promised fixes: Logan Kilpatrick, who works on Gemini, replied on X on November 29, 'don't be, we will fix, you have my word,' and left his personal email for developers who run into problems. He had earlier said December 2 would bring the first step toward improvement.",
+        "The storm has not fully passed: Google's Antigravity terms explicitly bar third-party software from accessing the service, with violations risking suspension of Antigravity or Gemini CLI accounts. Developers' real worry is the collateral cost of an automated fraud misfire, and whether the December 2 changes will ease it remains to be seen."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "FlavioCopes",
+          "url": "https://flaviocopes.com/google-ai-account-bans/"
+        },
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50684745"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "FlavioCopes",
+          "published_at": "2026-11-29T00:00:00+00:00",
+          "timezone": "UTC",
+          "url": "https://flaviocopes.com/google-ai-account-bans/"
+        },
+        {
+          "name": "Hacker News",
+          "published_at": "2026-11-29T00:00:00+00:00",
+          "timezone": "UTC",
+          "url": "https://news.ycombinator.com/item?id=50684745"
+        }
+      ],
+      "summary_zh": "開發者 Noah 11 月 28 日在 X 貼出截圖，顯示整個 Google 帳號遭停用，理由是帳號疑似與多個帳號一同建立或使用、違反政策，系統並稱帳號將自 2027 年 10 月 24 日起考慮刪除；貼文迅速在開發者社群擴散。恐慌在於連帶範圍：被停的不只是某個 AI 工具，而是綁定 Gmail、Drive、照片與多年登入紀錄的整個 Google 帳號；相關討論串 11 月 29 日登上 Hacker News 前頁，獲 543 分、345 則留言，不少開發者表示不敢再用主帳號訂閱 Gemini。11 月 29 日當事人更新：帳號已恢復，停權與 Antigravity 無關；該帳號久未使用，啟用贈送試用期後觸發了 Google 的自動詐欺風控。Google DeepMind 的 Antigravity 負責人莫漢（Varun Mohan）同日在 X 轉發澄清，稱停權與帳號閒置及試用啟用有關，並非 Antigravity 用量所致。Google 方面亦承諾改善：負責 Gemini 的羅根·基爾派翠克（Logan Kilpatrick）11 月 29 日在 X 回覆稱「不用怕，我們會修好，我向你保證」，並留下個人信箱供遇到問題的開發者聯繫；他稍早已預告 12 月 2 日將邁出改善的第一步。風波未完全平息：Google 的 Antigravity 條款明訂不得用第三方軟體接取服務，違規可暫停 Antigravity 或 Gemini CLI 帳號；開發者真正的擔憂是自動風控誤判的連帶代價，12 月 2 日的改動能否消除疑慮，仍待觀察。",
+      "summary_en": "Developer Noah posted a screenshot on X on November 28 showing his entire Google account disabled, on the grounds that it appeared to have been created or used together with multiple other accounts in violation of policy; the notice said the account would be considered for deletion from October 24, 2027. The post spread quickly through the developer community.The fear was the blast radius: it was not one AI tool being cut off, but the whole Google account tied to Gmail, Drive, photos and years of logins. The discussion reached the Hacker News front page on November 29 with 543 points and 345 comments, with many developers saying they no longer dared subscribe to Gemini with their main account.On November 29 Noah updated that the account had been restored and that the ban had nothing to do with Antigravity: the account had been unused for a long time, and activating a gifted trial period tripped Google's automated fraud controls. Varun Mohan, who builds Antigravity at Google DeepMind, confirmed the same day on X that the ban was about account inactivity and trial activation, not Antigravity usage.Google also promised fixes: Logan Kilpatrick, who works on Gemini, replied on X on November 29, 'don't be, we will fix, you have my word,' and left his personal email for developers who run into problems. He had earlier said December 2 would bring the first step toward improvement.The storm has not fully passed: Google's Antigravity terms explicitly bar third-party software from accessing the service, with violations risking suspension of Antigravity or Gemini CLI accounts. Developers' real worry is the collateral cost of an automated fraud misfire, and whether the December 2 changes will ease it remains to be seen.",
+      "tag": "app",
+      "tagLabel": "應用",
+      "title": "用 Gemini 害 Google 帳號被停？當事人帳號恢復，Google 澄清與 Antigravity 無關",
+      "title_en": "Google account restored after Gemini scare; Google says ban was unrelated to Antigravity",
+      "title_zh": "用 Gemini 害 Google 帳號被停？當事人帳號恢復，Google 澄清與 Antigravity 無關"
+    },
+    {
+      "anchor": "card-9",
+      "category": "應用",
+      "en": "Cut AI agent costs by reserving frontier models for tasks that need judgment",
+      "entryNo": 9,
+      "is_top3": false,
+      "n": 9,
+      "note": "本條為單一來源分析文章，非新聞事件；分流策略未附實測數據。",
+      "one_line_summary": "VentureBeat 11 月 29 日分析指出，生產環境 AI 代理的成本大頭不在做決策，而在每一步迴圈重送系統提示、工具定義與對話紀錄所花的閱讀成本；文章主張按任務分流，只把需要判斷的步驟交給前沿模型，其餘用較便宜的模型處理。",
+      "one_line_summary_en": "A VentureBeat analysis published on November 29 argues that the bulk of a production AI agent's cost is not decision-making, but reading: every loop step re-sends the system prompt, tool definitions and conversation history. The piece argues for routing by task — reserving frontier models for the steps that actually require judgment, and using cheaper models for the rest.",
+      "paras": [
+        "VentureBeat 11 月 29 日分析指出，生產環境 AI 代理的帳單大頭不在做決策，而在「閱讀」：代理每走一步迴圈，都要重送系統提示、工具定義、至今的對話紀錄與上一步工具的回傳結果，真正做決定的那一步只佔成本的一小部分。",
+        "換句話說，代理越「勤奮」，重送的上下文就越長、帳單就越高；長任務與多步驟工作流程的成本膨脹速度，往往超出團隊最初的預估，這也是不少企業導入代理後第一個撞上的財務現實。",
+        "文章主張的解法是按任務分流：只把真正需要判斷的步驟交給前沿模型，其餘步驟交給較便宜、較小的模型處理；把昂貴的推理能力留在刀口上，而不是讓它為每一輪迴圈的例行閱讀買單。",
+        "這與近期代理架構的演進方向一致：從單一模型包辦一切，走向多模型協作、快取重用與工具呼叫精簡；成本控制正從事後檢討，變成代理設計一開始就要回答的問題。",
+        "值得注意的是，這是一篇分析文章而非新聞事件，提出的分流策略未附實測數據；團隊採用前仍需以自身工作負載驗證，確認便宜模型在非關鍵步驟的表現足以支撐整體品質。"
+      ],
+      "paras_en": [
+        "A VentureBeat analysis published on November 29 argues that the bulk of a production AI agent's bill is not decision-making, but reading: each step of an agent loop re-sends the system prompt, tool definitions, the conversation so far and whatever the last tool returned, while the decision that step exists to make is only a small part of the cost.",
+        "In other words, the harder an agent works, the longer the context it re-sends and the higher the bill. Cost inflation on long tasks and multi-step workflows often outruns teams' original estimates — the first financial reality many companies hit when they adopt agents.",
+        "The proposed fix is routing by task: reserve frontier models for the steps that genuinely require judgment, and hand the rest to cheaper, smaller models. Keep expensive reasoning where it matters, instead of paying for it to read routine context on every loop.",
+        "That matches where agent architecture is heading: from one model doing everything toward multi-model collaboration, cache reuse and leaner tool calls. Cost control is shifting from an afterthought into a question agent design must answer from the start.",
+        "Note that this is an analysis piece, not a news event, and the routing strategy comes with no measured data. Teams should validate it against their own workloads before adopting it, to confirm that cheaper models on non-critical steps can sustain overall quality."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "VentureBeat",
+          "url": "https://venturebeat.com/orchestration/how-to-cut-the-cost-of-running-ai-agents-by-reserving-frontier-models-for-tasks-that-require-judgment"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "VentureBeat",
+          "published_at": "2026-11-29T22:00:00+00:00",
+          "timezone": "UTC",
+          "url": "https://venturebeat.com/orchestration/how-to-cut-the-cost-of-running-ai-agents-by-reserving-frontier-models-for-tasks-that-require-judgment"
+        }
+      ],
+      "summary_zh": "VentureBeat 11 月 29 日分析指出，生產環境 AI 代理的帳單大頭不在做決策，而在「閱讀」：代理每走一步迴圈，都要重送系統提示、工具定義、至今的對話紀錄與上一步工具的回傳結果，真正做決定的那一步只佔成本的一小部分。換句話說，代理越「勤奮」，重送的上下文就越長、帳單就越高；長任務與多步驟工作流程的成本膨脹速度，往往超出團隊最初的預估，這也是不少企業導入代理後第一個撞上的財務現實。文章主張的解法是按任務分流：只把真正需要判斷的步驟交給前沿模型，其餘步驟交給較便宜、較小的模型處理；把昂貴的推理能力留在刀口上，而不是讓它為每一輪迴圈的例行閱讀買單。這與近期代理架構的演進方向一致：從單一模型包辦一切，走向多模型協作、快取重用與工具呼叫精簡；成本控制正從事後檢討，變成代理設計一開始就要回答的問題。值得注意的是，這是一篇分析文章而非新聞事件，提出的分流策略未附實測數據；團隊採用前仍需以自身工作負載驗證，確認便宜模型在非關鍵步驟的表現足以支撐整體品質。",
+      "summary_en": "A VentureBeat analysis published on November 29 argues that the bulk of a production AI agent's bill is not decision-making, but reading: each step of an agent loop re-sends the system prompt, tool definitions, the conversation so far and whatever the last tool returned, while the decision that step exists to make is only a small part of the cost.In other words, the harder an agent works, the longer the context it re-sends and the higher the bill. Cost inflation on long tasks and multi-step workflows often outruns teams' original estimates — the first financial reality many companies hit when they adopt agents.The proposed fix is routing by task: reserve frontier models for the steps that genuinely require judgment, and hand the rest to cheaper, smaller models. Keep expensive reasoning where it matters, instead of paying for it to read routine context on every loop.That matches where agent architecture is heading: from one model doing everything toward multi-model collaboration, cache reuse and leaner tool calls. Cost control is shifting from an afterthought into a question agent design must answer from the start.Note that this is an analysis piece, not a news event, and the routing strategy comes with no measured data. Teams should validate it against their own workloads before adopting it, to confirm that cheaper models on non-critical steps can sustain overall quality.",
+      "tag": "app",
+      "tagLabel": "應用",
+      "title": "想省 AI 代理成本？把前沿模型留給真正需要判斷的步驟",
+      "title_en": "Cut AI agent costs by reserving frontier models for tasks that need judgment",
+      "title_zh": "想省 AI 代理成本？把前沿模型留給真正需要判斷的步驟"
+    }
+  ],
+  "hero": "過去 24 小時，黃仁勳本週赴國會作證、白宮出面辯護復職；Google 比利時 AI 資料中心遭令停工；DeepMind 主管稱遞迴自我改進加速 Gemini 4 連發；技嘉回應 GB300 晶片流向調查；亞馬遜準備對外銷售自研 AI 晶片。",
+  "hero_en": "Over the past 24 hours, Jensen Huang heads to Congress this week as the White House defends his reinstatement; Google's Belgian AI data centre has been ordered to halt construction; a DeepMind chief credits recursive self-improvement for the rapid Gemini 4 releases; Gigabyte responded to a GB300 chip-tracing investigation; and Amazon is preparing to sell its own AI chips to outside customers.",
+  "is_latest": true,
+  "issue": "2026-11-30",
+  "label": "11-30",
+  "meta": "時間視窗：2026-11-29 09:00 至 2026-11-30 09:00（台北時間）· 共 9 條",
+  "notes": [
+    "來源說明：本期 9 條，皆來自官方部落格、英文與中文科技媒體、跑分榜與社群；發布類條目依方案 B 以兩個獨立來源核對事件日期，核對不上的已降級或棄用；發布時間不確定者標「未確認」，不猜測。週末新聞較少，經五層來源完整掃描與方案 B 核驗後，窗口內可核實的 AI 新聞不足 15 條，未以無關內容填充。",
+    "排除說明：Anthropic 否認 Claude 破壞工作（事件日 11 月 28 日，TechCrunch 刊出為台北時間 11 月 29 日 04:45，早於視窗起點；上一期已報導）、OpenAI 反訴蘋果（11 月 27 日，上一期已報導）、馬斯克稱 Google 有意租用 SpaceX 算力（11 月 28 日，上一期已報導）、OpenAI 強多項式演算法手稿（11 月 24 日發布）、Maple 530 萬美元種子輪（11 月 24 日宣布）、眾擎開發者大會（11 月 25 日，11 月 29 日英文通稿僅為延後匯總）、中國電信 Xing4.1-Preview（11 月 28 日）、黎曼猜想驗證後續（11 月 26 日）、LocalAI 5.1.0（台北時間 11 月 29 日 08:23，早於視窗起點 37 分鐘）、Antigravity 配額 4 倍傳聞（單一用戶回報、未經官方證實）、Sonnet 4.5 API 退役（時刻未確認）、Sakana AI Sawara（11 月 28 日）、三星 Recompose 測試（11 月 28 日），事件日皆在視窗外或未經核實，已排除。跑分榜七個來源視窗內無登頂、超車或新模型上榜。",
+    "單一來源說明：亞馬遜 AI 晶片僅彭博一家；VentureBeat 代理成本分析僅一家；DeepMind 專訪原始為《金融時報》付費牆內容，經兩家二手來源交叉核實；Chatterfly 正式發布在視窗外，本條以 11 月 29 日宣布計；Google 帳號停權後續以 11 月 29 日恢復與澄清計；以上皆已於條目備註中說明。",
+    "未讀取說明：The Verge、Ars Technica 因網域阻擋未能直接開啟，改以搜尋核實；MIT Technology Review 頁面空白、Wired 原站未直接讀取，改以搜尋與轉載核實；X 有登入牆，改以搜尋核實；36氪首頁遭安全檢測攔截、新智元網域待售、TechOrange 僅 Cookie 頁；Hugging Face 熱門榜與跑分榜單未直接讀取，榜首與結果日期係經第三方快照確認；Reddit、知乎未直接讀取。"
+  ],
+  "notes_en": [
+    "Sources: This issue's 9 items come from official blogs, English- and Chinese-language tech media, benchmark leaderboards and social platforms. Release-type items were verified under Plan B against two independent sources for the event date; items that failed verification were downgraded or dropped. Items whose publication time could not be confirmed are marked 未確認 (unconfirmed); nothing is guessed. Weekend news was thin: after a full five-layer scan and Plan B verification, fewer than 15 verifiable AI stories fell inside the window, and no unrelated content was used to fill the gap.",
+    "Exclusions: Anthropic's denial that Claude sabotages work (event date November 28; the TechCrunch piece was published at 04:45 Taipei time on November 29, before the window opened; covered in the previous issue), OpenAI's countersuit against Apple (November 27, covered in the previous issue), Musk's claim that Google wants more SpaceX compute (November 28, covered in the previous issue), OpenAI's strongly polynomial algorithm manuscript (published November 24), Maple's $5.3 million seed round (announced November 24), the EngineAI developer conference (November 25; the November 29 English release was only a delayed summary), China Telecom's Xing4.1-Preview (November 28), follow-ups on the Riemann hypothesis verification (November 26), LocalAI 5.1.0 (08:23 Taipei time on November 29, 37 minutes before the window opened), the Antigravity 4x quota rumour (a single user report, unconfirmed by officials), the Sonnet 4.5 API retirement (exact time unconfirmed), Sakana AI's Sawara (November 28) and Samsung's Recompose test (November 28). All were excluded because their event dates fall outside the window or could not be verified. No leaderboard changes, overtakes or new models appeared in the window across the seven benchmark sources.",
+    "Single-source notes: The Amazon AI chip story rests on Bloomberg alone; the VentureBeat agent-cost analysis is a single-source piece; the DeepMind interview sits behind the Financial Times paywall and was cross-checked against two secondary sources; Chatterfly's formal launch falls outside the window, so this issue counts its November 29 announcement; the Google account-ban item counts the November 29 restoration and clarification. All of this is noted in the entries.",
+    "Unread sources: The Verge and Ars Technica could not be opened directly because their domains are blocked, so search results were used instead. The MIT Technology Review page loaded blank, and Wired's site was not read directly, so search results and reprints were used. X has a login wall, so searches were used to verify official posts. 36Kr's homepage was blocked by a security check, the AI Era site's domain is for sale, and TechOrange showed only a cookie page. The Hugging Face trending board and leaderboard pages were not read directly; leaders and result dates were confirmed via third-party snapshots. Reddit and Zhihu were not read directly."
+  ],
+  "tldr": [
+    {
+      "n": 1,
+      "text": "復職後的輝達執行長黃仁勳本週赴國會作證，12 月 1 日接受眾院三個委員會閉門訪談，12 月 3 日在參院銀行委員會「守護美國 AI 優勢：監督美國出口管制」聽證會公開作證，焦點為晶片走私與對中出口管制；白宮國家經濟委員會主任哈塞特 11 月 29 日在 CNN 節目上為董事會復職決定辯護。"
+    },
+    {
+      "n": 2,
+      "text": "Google 11 月 29 日向 POLITICO 證實，已依瓦隆尼亞地方當局指示，暫停比利時法爾西耶訥 AI 資料中心施工；當局 11 月 27 日下令停工，指一棟近完工的三公頃建築缺乏有效許可，爭議核心是冷卻系統改用水冷；Google 已向比利時最高行政法院提出上訴，聽證會排定 2027 年 1 月 7 日。"
+    },
+    {
+      "n": 3,
+      "text": "Google DeepMind 資深副總裁卡武庫奧盧（Koray Kavukcuoglu）11 月 29 日接受《金融時報》專訪表示，遞迴自我改進——讓 AI 參與設計、訓練與改進下一代 AI——是實驗室近期能力躍升與四款 Gemini 4 密集推出的主因；他同時強調不會放棄人類對研究自動化的監督。"
+    },
+    {
+      "n": 4,
+      "text": "彭博調查發現上海兩家企業以輝達 GB300 與 GB200 機櫃作貸款抵押品，序號比對指向技嘉製造；技嘉 11 月 29 日晚間發布重大訊息澄清，該序號產品為 2025 年底出貨至馬來西亞客戶的樣本機器，出口前已申請並取得出口許可證，流程合法合規，並稱東南亞四國管制新規對庫存與業績無影響。"
+    },
+    {
+      "n": 5,
+      "text": "彭博 11 月 29 日特稿指出，亞馬遜正準備把自研 AI 晶片賣給外部客戶，從只供 AWS 自用轉向與輝達正面競爭；關鍵在於說服客戶其晶片效能足夠，而 11 月 23 日宣布收購的 Decart 優化軟體，是讓非輝達晶片跑得夠快的拼圖。"
+    },
+    {
+      "n": 6,
+      "text": "印度 AI 程式工具新創 Rocket 11 月 29 日通知用戶，將於 12 月 31 日關閉服務並停止接受新訂閱；公司稱投資人在共同創辦人暨執行長維拉尼（Vishal Virani）9 月底心臟重病後，取消了原定 4,000 萬至 5,000 萬美元的融資，僅剩數月資金，不得不結束營運。"
+    },
+    {
+      "n": 7,
+      "text": "騰訊 11 月 29 日宣布，將於 11 月 30 日上午 10 時發布 AI 原生語音助手 Chatterfly，號稱「能動口絕不動手」；該助手基於騰訊混元大模型多模態技術，不只能把語音轉成文字，還能理解上下文、辨識意圖，協助寫週報、做策劃、寫郵件與用 AI 編程。"
+    },
+    {
+      "n": 8,
+      "text": "開發者 Noah 11 月 28 日在 X 貼出整個 Google 帳號遭停用的截圖，引發「用 Gemini 訂閱會連 Gmail、Drive 一起被停」的恐慌，討論串登上 Hacker News 前頁；11 月 29 日當事人更新帳號已恢復，Google DeepMind 的 Antigravity 負責人澄清，停權是久未使用的帳號啟用贈送試用觸發詐欺風控，與使用 Antigravity 無關。"
+    },
+    {
+      "n": 9,
+      "text": "VentureBeat 11 月 29 日分析指出，生產環境 AI 代理的成本大頭不在做決策，而在每一步迴圈重送系統提示、工具定義與對話紀錄所花的閱讀成本；文章主張按任務分流，只把需要判斷的步驟交給前沿模型，其餘用較便宜的模型處理。"
+    }
+  ],
+  "tldr_en": [
+    {
+      "n": 1,
+      "text": "Nvidia CEO Jensen Huang, reinstated last week, heads to Congress this week: closed-door interviews with three House committees on December 1, followed by public testimony at the Senate Banking Committee hearing 'Protecting America's AI Advantage: Oversight of U.S. Export Controls' on December 3, focused on chip smuggling and export controls on China. White House National Economic Council director Kevin Hassett defended the board's reinstatement decision on CNN on November 29."
+    },
+    {
+      "n": 2,
+      "text": "Google confirmed to POLITICO on November 29 that it has suspended construction of its AI data centre in Farciennes, Belgium, following instructions from Walloon regional authorities. The authorities ordered the halt on November 27, saying a nearly finished three-hectare building lacked a valid permit; the dispute centres on a switch to water cooling. Google has appealed to Belgium's Council of State, with a hearing set for January 7, 2027."
+    },
+    {
+      "n": 3,
+      "text": "Google DeepMind senior vice president Koray Kavukcuoglu said in a Financial Times interview published on November 29 that recursive self-improvement — AI helping to design, train and improve the next generation of AI — is the main driver behind the lab's recent capability leaps and the rapid-fire release of four Gemini 4 models. He stressed that human oversight of research automation will not be abandoned."
+    },
+    {
+      "n": 4,
+      "text": "A Bloomberg investigation found two Shanghai companies using Nvidia GB300 and GB200 racks as loan collateral, with serial numbers pointing to Gigabyte-built units. Gigabyte clarified in a stock-exchange filing on the evening of November 29 that the serial-numbered products were sample machines shipped to a Malaysian customer at the end of 2025, that an export licence had been applied for and obtained before shipment, and that the process was legal and compliant. It added that the new control rules for four Southeast Asian countries have no impact on its inventory or results."
+    },
+    {
+      "n": 5,
+      "text": "A Bloomberg feature published on November 29 reports that Amazon is preparing to sell its in-house AI chips to outside customers, moving from AWS-only use to head-on competition with Nvidia. The key is convincing customers that its chips are fast enough, and the Decart optimisation software — whose acquisition Amazon announced on November 23 — is the piece that makes non-Nvidia chips run fast enough."
+    },
+    {
+      "n": 6,
+      "text": "Indian AI coding startup Rocket told users on November 29 that it will shut down on December 31 and has stopped accepting new subscriptions. The company said investors cancelled a planned $40–50 million funding round after co-founder and CEO Vishal Virani suffered a serious heart condition in late September, leaving it with only a few months of cash and no choice but to wind down."
+    },
+    {
+      "n": 7,
+      "text": "Tencent announced on November 29 that it will launch Chatterfly, an AI-native voice assistant, at 10:00 on November 30, pitching it as 'speak instead of type.' Built on the multimodal technology of Tencent's Hunyuan large model, the assistant does more than transcribe speech: it understands context, recognises intent, and helps with weekly reports, planning, emails and AI-assisted coding."
+    },
+    {
+      "n": 8,
+      "text": "Developer Noah posted a screenshot on X on November 28 showing his entire Google account disabled, sparking fears that a Gemini subscription could cost users their Gmail and Drive as well; the thread reached the Hacker News front page. On November 29 he updated that the account had been restored, and Google DeepMind's Antigravity lead clarified that the ban was triggered by fraud controls when a long-unused account activated a gifted trial — not by Antigravity use."
+    },
+    {
+      "n": 9,
+      "text": "A VentureBeat analysis published on November 29 argues that the bulk of a production AI agent's cost is not decision-making, but reading: every loop step re-sends the system prompt, tool definitions and conversation history. The piece argues for routing by task — reserving frontier models for the steps that actually require judgment, and using cheaper models for the rest."
+    }
+  ],
+  "top3": [
+    {
+      "n": 1,
+      "rank": 1,
+      "title": "黃仁勳本週赴國會作證：週二眾院閉門訪談、週四參院公開聽證，白宮出面辯護復職",
+      "blurb": "復職後的輝達執行長黃仁勳本週赴國會作證，12 月 1 日接受眾院三個委員會閉門訪談，12 月 3 日在參院銀行委員會「守護美國 AI 優勢：監督美國出口管制」聽證會公開作證，焦點為晶片走私與對中出口管制；白宮國家經濟委員會主任哈塞特 11 月 29 日在 CNN 節目上為董事會復職決定辯護。",
+      "blurb_en": "Nvidia CEO Jensen Huang, reinstated last week, heads to Congress this week: closed-door interviews with three House committees on December 1, followed by public testimony at the Senate Banking Committee hearing 'Protecting America's AI Advantage: Oversight of U.S. Export Controls' on December 3, focused on chip smuggling and export controls on China. White House National Economic Council director Kevin Hassett defended the board's reinstatement decision on CNN on November 29."
+    },
+    {
+      "n": 2,
+      "rank": 2,
+      "title": "Google 比利時法爾西耶訥 AI 資料中心遭令停工，許可爭議延燒",
+      "blurb": "Google 11 月 29 日向 POLITICO 證實，已依瓦隆尼亞地方當局指示，暫停比利時法爾西耶訥 AI 資料中心施工；當局 11 月 27 日下令停工，指一棟近完工的三公頃建築缺乏有效許可，爭議核心是冷卻系統改用水冷；Google 已向比利時最高行政法院提出上訴，聽證會排定 2027 年 1 月 7 日。",
+      "blurb_en": "Google confirmed to POLITICO on November 29 that it has suspended construction of its AI data centre in Farciennes, Belgium, following instructions from Walloon regional authorities. The authorities ordered the halt on November 27, saying a nearly finished three-hectare building lacked a valid permit; the dispute centres on a switch to water cooling. Google has appealed to Belgium's Council of State, with a hearing set for January 7, 2027."
+    },
+    {
+      "n": 3,
+      "rank": 3,
+      "title": "DeepMind 主管：遞迴自我改進加速 Gemini 4 連發，AI 已寫逾七成生產程式碼",
+      "blurb": "Google DeepMind 資深副總裁卡武庫奧盧（Koray Kavukcuoglu）11 月 29 日接受《金融時報》專訪表示，遞迴自我改進——讓 AI 參與設計、訓練與改進下一代 AI——是實驗室近期能力躍升與四款 Gemini 4 密集推出的主因；他同時強調不會放棄人類對研究自動化的監督。",
+      "blurb_en": "Google DeepMind senior vice president Koray Kavukcuoglu said in a Financial Times interview published on November 29 that recursive self-improvement — AI helping to design, train and improve the next generation of AI — is the main driver behind the lab's recent capability leaps and the rapid-fire release of four Gemini 4 models. He stressed that human oversight of research automation will not be abandoned."
+    }
+  ],
+  "weekday": "星期一"
+}
