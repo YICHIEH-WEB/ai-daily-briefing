@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 每日早報 · 2026-11-30</title>
+<style>
+  :root{
+    --bg:#faf8f4; --card:#fffdf9; --ink:#1d1915; --muted:#71685b; --faint:#a39a8a;
+    --hairline:#e9e0d0; --border:#ece3d2;
+    --ember:#b45309; --ember-deep:#8a3d05; --gold:#d9a441;
+    --serif:ui-serif,"Songti TC","STSong","Noto Serif TC","Noto Serif CJK TC",serif;
+    --mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace;
+    --dot-model:#b45309; --dot-funding:#3f7a4e; --dot-policy:#8a5a83;
+    --dot-app:#2f7d7a; --dot-oss:#5b6470; --dot-research:#7a6a9a; --dot-other:#a89f90;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#14110d; --card:#1d1814; --ink:#f1ebe0; --muted:#a79d8c; --faint:#6f665a;
+      --hairline:#2b251e; --border:#372d21;
+      --ember:#e5a05c; --ember-deep:#f2bc7d; --gold:#d9a441;
+      --dot-model:#e5a05c; --dot-funding:#82bd8d; --dot-policy:#c69dc2;
+      --dot-app:#82c6c1; --dot-oss:#9aa3ad; --dot-research:#b3a1d6; --dot-other:#8d8474;
+    }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","PingFang SC","Hiragino Sans GB","Microsoft JhengHei","Noto Sans TC",sans-serif;
+    line-height:1.75;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:680px;margin:0 auto;padding:36px 16px 72px}
+  .masthead{margin-bottom:30px}
+  .brand{display:flex;align-items:center;gap:9px;margin-bottom:14px}
+  .brand .mark{width:9px;height:9px;background:var(--ember);border-radius:2px;flex-shrink:0}
+  .brand .bt{font-family:var(--mono);font-size:11px;letter-spacing:.3em;color:var(--muted)}
+  .masthead h1{font-family:var(--serif);font-size:36px;font-weight:700;margin:0 0 8px;letter-spacing:.08em}
+  .dateline{font-size:14.5px;color:var(--muted);margin:0 0 4px}
+  .dayline{font-family:var(--mono);font-size:11px;letter-spacing:.22em;color:var(--faint);margin:0 0 4px}
+  .meta{font-size:12.5px;color:var(--faint);margin:0}
+  .signal{height:3px;margin-top:20px;border-radius:2px;
+    background:linear-gradient(90deg,var(--ember) 0%,var(--gold) 45%,transparent 100%)}
+  .hero{font-family:var(--serif);font-size:15.5px;line-height:1.85;margin:0 0 30px}
+  section{margin-bottom:38px}
+  .sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:16px}
+  .sec-num{font-family:var(--mono);font-size:12px;color:var(--ember);letter-spacing:.1em;flex-shrink:0}
+  .sec-head h2{font-size:15px;margin:0;letter-spacing:.14em;font-weight:700;flex-shrink:0}
+  .sec-head .rule{flex:1;height:1px;background:var(--hairline);transform:translateY(-4px)}
+  .tldr{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:20px 20px 20px 12px}
+  .tldr ol{margin:0;padding-left:26px}
+  .tldr li{margin:8px 0;font-size:14px}
+  .tldr li::marker{font-family:var(--mono);font-size:12px;color:var(--ember)}
+  .tldr a{color:var(--ink);text-decoration:none;border-bottom:1px dotted var(--faint)}
+  .tldr a:hover{color:var(--ember);border-bottom-color:var(--ember)}
+  .top3{display:grid;gap:10px}
+  .mini{position:relative;background:var(--card);border:1px solid var(--border);border-radius:12px;
+    padding:15px 18px 15px 20px;overflow:hidden}
+  .mini::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;
+    background:linear-gradient(var(--ember),var(--gold))}
+  .mini .rank{font-family:var(--mono);font-size:11px;letter-spacing:.18em;color:var(--ember);display:block;margin-bottom:6px}
+  .mini a{color:var(--ink);text-decoration:none;font-weight:700;font-size:15px}
+  .mini a:hover{color:var(--ember)}
+  .mini p{margin:7px 0 0;font-size:13.5px;color:var(--muted)}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:14px;
+    padding:22px 20px;margin-bottom:14px;scroll-margin-top:16px}
+  .card .head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+  .num{font-family:var(--mono);font-size:12px;color:var(--faint);letter-spacing:.08em}
+  .card.is-top .num{color:var(--ember);font-weight:700}
+  .tag{display:inline-flex;align-items:center;font-size:11.5px;padding:2px 10px;border-radius:999px;
+    border:1px solid var(--border);color:var(--muted)}
+  .tag::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--dot,var(--faint));margin-right:7px;flex-shrink:0}
+  .tag-model{--dot:var(--dot-model)}
+  .tag-funding{--dot:var(--dot-funding)}
+  .tag-policy{--dot:var(--dot-policy)}
+  .tag-app{--dot:var(--dot-app)}
+  .tag-oss{--dot:var(--dot-oss)}
+  .tag-research{--dot:var(--dot-research)}
+  .tag-other{--dot:var(--dot-other)}
+  .card h3{font-family:var(--serif);font-size:19px;margin:2px 0 5px;line-height:1.55;font-weight:700}
+  .card .en{font-size:12.5px;color:var(--faint);margin:0 0 10px;font-style:italic}
+  .card .lede{font-size:14px;color:var(--muted);margin:0 0 12px;padding-left:10px;border-left:2px solid var(--ember)}
+  .card p.body{font-size:14.5px;margin:0 0 10px;text-align:justify}
+  .card .foot{margin-top:14px;padding-top:12px;border-top:1px dashed var(--hairline);
+    font-size:12.5px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 14px}
+  .card .foot a{color:var(--ember);text-decoration:none}
+  .card .foot a:hover{text-decoration:underline}
+  .card .foot .note{flex-basis:100%}
+  .src-label{font-weight:700;color:var(--muted)}
+  footer{border-top:1px solid var(--hairline);padding-top:20px;color:var(--muted);font-size:13px}
+  footer p{margin:0}
+  @media (max-width:560px){
+    .masthead h1{font-size:29px}
+    .card{padding:18px 16px}
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header class="masthead">
+    <div class="brand"><span class="mark"></span><span class="bt">AI DAILY BRIEFING</span></div>
+    <h1>AI 每日早報</h1>
+    <p class="dateline">2026 年 11 月 30 日 · 星期一</p>
+    <p class="dayline">MONDAY · 台北時間</p>
+    <p class="meta">時間視窗：2026-11-29 09:00 至 2026-11-30 09:00（台北時間）· 共 9 條</p>
+    <div class="signal"></div>
+  </header>
+  <p class="hero">過去 24 小時，黃仁勳本週赴國會作證、白宮出面辯護復職；Google 比利時 AI 資料中心遭令停工；DeepMind 主管稱遞迴自我改進加速 Gemini 4 連發；技嘉回應 GB300 晶片流向調查；亞馬遜準備對外銷售自研 AI 晶片。</p>
+  <section>
+    <div class="sec-head"><span class="sec-num">01</span><h2>一句話速覽</h2><span class="rule"></span></div>
+    <div class="tldr"><ol>
+      <li><a href="#card-1">復職後的輝達執行長黃仁勳本週赴國會作證，12 月 1 日接受眾院三個委員會閉門訪談，12 月 3 日在參院銀行委員會「守護美國 AI 優勢：監督美國出口管制」聽證會公開作證，焦點為晶片走私與對中出口管制；白宮國家經濟委員會主任哈塞特 11 月 29 日在 CNN 節目上為董事會復職決定辯護。</a></li>
+      <li><a href="#card-2">Google 11 月 29 日向 POLITICO 證實，已依瓦隆尼亞地方當局指示，暫停比利時法爾西耶訥 AI 資料中心施工；當局 11 月 27 日下令停工，指一棟近完工的三公頃建築缺乏有效許可，爭議核心是冷卻系統改用水冷；Google 已向比利時最高行政法院提出上訴，聽證會排定 2027 年 1 月 7 日。</a></li>
+      <li><a href="#card-3">Google DeepMind 資深副總裁卡武庫奧盧（Koray Kavukcuoglu）11 月 29 日接受《金融時報》專訪表示，遞迴自我改進——讓 AI 參與設計、訓練與改進下一代 AI——是實驗室近期能力躍升與四款 Gemini 4 密集推出的主因；他同時強調不會放棄人類對研究自動化的監督。</a></li>
+      <li><a href="#card-4">彭博調查發現上海兩家企業以輝達 GB300 與 GB200 機櫃作貸款抵押品，序號比對指向技嘉製造；技嘉 11 月 29 日晚間發布重大訊息澄清，該序號產品為 2025 年底出貨至馬來西亞客戶的樣本機器，出口前已申請並取得出口許可證，流程合法合規，並稱東南亞四國管制新規對庫存與業績無影響。</a></li>
+      <li><a href="#card-5">彭博 11 月 29 日特稿指出，亞馬遜正準備把自研 AI 晶片賣給外部客戶，從只供 AWS 自用轉向與輝達正面競爭；關鍵在於說服客戶其晶片效能足夠，而 11 月 23 日宣布收購的 Decart 優化軟體，是讓非輝達晶片跑得夠快的拼圖。</a></li>
+      <li><a href="#card-6">印度 AI 程式工具新創 Rocket 11 月 29 日通知用戶，將於 12 月 31 日關閉服務並停止接受新訂閱；公司稱投資人在共同創辦人暨執行長維拉尼（Vishal Virani）9 月底心臟重病後，取消了原定 4,000 萬至 5,000 萬美元的融資，僅剩數月資金，不得不結束營運。</a></li>
+      <li><a href="#card-7">騰訊 11 月 29 日宣布，將於 11 月 30 日上午 10 時發布 AI 原生語音助手 Chatterfly，號稱「能動口絕不動手」；該助手基於騰訊混元大模型多模態技術，不只能把語音轉成文字，還能理解上下文、辨識意圖，協助寫週報、做策劃、寫郵件與用 AI 編程。</a></li>
+      <li><a href="#card-8">開發者 Noah 11 月 28 日在 X 貼出整個 Google 帳號遭停用的截圖，引發「用 Gemini 訂閱會連 Gmail、Drive 一起被停」的恐慌，討論串登上 Hacker News 前頁；11 月 29 日當事人更新帳號已恢復，Google DeepMind 的 Antigravity 負責人澄清，停權是久未使用的帳號啟用贈送試用觸發詐欺風控，與使用 Antigravity 無關。</a></li>
+      <li><a href="#card-9">VentureBeat 11 月 29 日分析指出，生產環境 AI 代理的成本大頭不在做決策，而在每一步迴圈重送系統提示、工具定義與對話紀錄所花的閱讀成本；文章主張按任務分流，只把需要判斷的步驟交給前沿模型，其餘用較便宜的模型處理。</a></li>
+    </ol></div>
+  </section>
+  <section>
+    <div class="sec-head"><span class="sec-num">02</span><h2>今日頭條</h2><span class="rule"></span></div>
+    <div class="top3">
+      <div class="mini"><span class="rank">01</span><a href="#card-1">黃仁勳本週赴國會作證：週二眾院閉門訪談、週四參院公開聽證，白宮出面辯護復職</a><p>復職後的輝達執行長黃仁勳本週赴國會作證，12 月 1 日接受眾院三個委員會閉門訪談，12 月 3 日在參院銀行委員會「守護美國 AI 優勢：監督美國出口管制」聽證會公開作證，焦點為晶片走私與對中出口管制；白宮國家經濟委員會主任哈塞特 11 月 29 日在 CNN 節目上為董事會復職決定辯護。</p></div>
+      <div class="mini"><span class="rank">02</span><a href="#card-2">Google 比利時法爾西耶訥 AI 資料中心遭令停工，許可爭議延燒</a><p>Google 11 月 29 日向 POLITICO 證實，已依瓦隆尼亞地方當局指示，暫停比利時法爾西耶訥 AI 資料中心施工；當局 11 月 27 日下令停工，指一棟近完工的三公頃建築缺乏有效許可，爭議核心是冷卻系統改用水冷；Google 已向比利時最高行政法院提出上訴，聽證會排定 2027 年 1 月 7 日。</p></div>
+      <div class="mini"><span class="rank">03</span><a href="#card-3">DeepMind 主管：遞迴自我改進加速 Gemini 4 連發，AI 已寫逾七成生產程式碼</a><p>Google DeepMind 資深副總裁卡武庫奧盧（Koray Kavukcuoglu）11 月 29 日接受《金融時報》專訪表示，遞迴自我改進——讓 AI 參與設計、訓練與改進下一代 AI——是實驗室近期能力躍升與四款 Gemini 4 密集推出的主因；他同時強調不會放棄人類對研究自動化的監督。</p></div>
+    </div>
+  </section>
+  <section>
+    <div class="sec-head"><span class="sec-num">03</span><h2>全部資訊</h2><span class="rule"></span></div>
+    <article class="card is-top" id="card-1">
+      <div class="head"><span class="num">01</span><span class="tag tag-policy">政策</span></div>
+      <h3>黃仁勳本週赴國會作證：週二眾院閉門訪談、週四參院公開聽證，白宮出面辯護復職</h3>
+      <p class="en">Huang heads to Congress: closed-door House interviews Tuesday, public Senate hearing Thursday; White House defends reinstatement</p>
+      <p class="lede">復職後的輝達執行長黃仁勳本週赴國會作證，12 月 1 日接受眾院三個委員會閉門訪談，12 月 3 日在參院銀行委員會「守護美國 AI 優勢：監督美國出口管制」聽證會公開作證，焦點為晶片走私與對中出口管制；白宮國家經濟委員會主任哈塞特 11 月 29 日在 CNN 節目上為董事會復職決定辯護。</p>
+      <p class="body">復職不到一週，輝達執行長黃仁勳本週就要面對國會：12 月 1 日接受眾院情報、外交與中國特別委員會的閉門訪談，12 月 2 日由輝達法務長泰特（Tim Teter）接續接受同一批委員會問話，12 月 3 日黃仁勳再出席參院銀行委員會公開聽證會，黃仁勳是該場聽證會目前唯一的證人。</p>
+      <p class="body">聽證會主題為「守護美國 AI 優勢：監督美國出口管制」，議員要追問的是輝達 AI 晶片是否經第三地流入中國，以及董事會先解職、11 天後又復職黃仁勳的決策過程；參院銀行委員會已公布黃仁勳為該場聽證會目前唯一的證人。</p>
+      <p class="body">白宮 11 月 29 日出面為復職決定辯護：國家經濟委員會主任哈塞特在 CNN 節目上表示，董事會的決定有其理由，川普政府並不認為復職構成國安風險；黃仁勳本人稍早亦否認是川普出面讓他復職。</p>
+      <p class="body">背景是輝達 11 月經歷劇烈動盪：董事會 11 月 12 日解除黃仁勳職務，11 月 23 日又宣布他回任總裁、執行長與董事；期間輝達股價一度重挫，11 月 27 日感恩節假期後，輝達股價盤前反彈逾 4%。</p>
+      <p class="body">本週的作證將是觀察指標：閉門訪談不對外公開，12 月 3 日的參院公開聽證會將全程直播，議員現場如何質疑出口管制漏洞與公司治理，將直接影響市場對輝達政策風險的定價。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.bloomberg.com/news/articles/2026-11-29/huang-s-nvidia-comeback-tour-takes-him-to-a-hostile-congress" target="_blank" rel="noopener">Bloomberg</a><a href="https://www.thenationalnews.com/news/us/2026/11/29/jensen-huang-nvidia-kevin-hassett/?title=White+House+official+defends+Jensen+Huang&#x27;s+reinstatement+as+Nvidia+CEO&amp;mini=true&amp;utm_source=linkedin&amp;utm_medium=socialsharebtn" target="_blank" rel="noopener">The National</a><span class="note">白宮表態與作證行程皆為 11 月 29 日報導；復職為 11 月 23 日事件，聽證會將於 12 月 1 至 3 日舉行，尚未發生。</span></div>
+    </article>
+    <article class="card is-top" id="card-2">
+      <div class="head"><span class="num">02</span><span class="tag tag-policy">政策</span></div>
+      <h3>Google 比利時法爾西耶訥 AI 資料中心遭令停工，許可爭議延燒</h3>
+      <p class="en">Google halts Belgian AI data centre construction after permit order</p>
+      <p class="lede">Google 11 月 29 日向 POLITICO 證實，已依瓦隆尼亞地方當局指示，暫停比利時法爾西耶訥 AI 資料中心施工；當局 11 月 27 日下令停工，指一棟近完工的三公頃建築缺乏有效許可，爭議核心是冷卻系統改用水冷；Google 已向比利時最高行政法院提出上訴，聽證會排定 2027 年 1 月 7 日。</p>
+      <p class="body">Google 11 月 29 日向 POLITICO 證實，已暫停比利時法爾西耶訥 AI 資料中心的施工：「我們已依地方當局的指示停工，等候進一步指引。」這是 Google 首次向媒體證實停工事實，法新社等通訊社同日跟進報導。</p>
+      <p class="body">停工令由瓦隆尼亞地方當局於 11 月 27 日下達：稽查員 11 月 26 日到場，發現一棟約三公頃、結構已近完工的建築物缺乏有效許可，當場要求約 300 名工人停工；當局發言人稱這是「重大違規」，並已將案件移送檢方。</p>
+      <p class="body">爭議核心是冷卻方式：Google 2024 年取得的許可原為三座氣冷式資料中心，2026 年 4 月修訂申請改為引桑布爾河河水冷卻獲准，但同年 8 月瓦隆尼亞部長以缺水為由撤銷修訂許可；Google 不服提出上訴，期間仍繼續施工。</p>
+      <p class="body">檢舉來自環保團體綠色和平：該組織公布無人機拍攝的施工畫面，指控 Google 在許可遭撤銷後仍持續施工，促使當局稽查；Google 則表示在比利時營運逾 15 年，將遵守當地法律。</p>
+      <p class="body">後續看 2027 年 1 月 7 日比利時最高行政法院的聽證會，將決定 Google 能否保住法爾西耶訥的許可，或必須更改冷卻方案；此案是歐洲 AI 資料中心擴張遭遇用水與許可審查的最新一例，科技巨頭為支撐 AI 熱潮大舉建廠，正與地方環保法規正面碰撞。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://techxplore.com/news/2026-11-google-halts-belgian-center-authorities.html" target="_blank" rel="noopener">TechXplore</a><a href="https://www.hurriyetdailynews.com/amp/google-halts-construction-of-data-center-in-belgian-city-229948" target="_blank" rel="noopener">Hürriyet Daily News</a><span class="note">停工令本身為 11 月 27 日下達，Google 首次向法新社證實為 11 月 28 日；本條以 11 月 29 日向 POLITICO 證實與多家同日報導為事件日。</span></div>
+    </article>
+    <article class="card is-top" id="card-3">
+      <div class="head"><span class="num">03</span><span class="tag tag-research">研究</span></div>
+      <h3>DeepMind 主管：遞迴自我改進加速 Gemini 4 連發，AI 已寫逾七成生產程式碼</h3>
+      <p class="en">DeepMind chief credits recursive self-improvement for faster Gemini 4 releases</p>
+      <p class="lede">Google DeepMind 資深副總裁卡武庫奧盧（Koray Kavukcuoglu）11 月 29 日接受《金融時報》專訪表示，遞迴自我改進——讓 AI 參與設計、訓練與改進下一代 AI——是實驗室近期能力躍升與四款 Gemini 4 密集推出的主因；他同時強調不會放棄人類對研究自動化的監督。</p>
+      <p class="body">Google DeepMind 資深副總裁卡武庫奧盧 11 月 29 日接受《金融時報》專訪表示，遞迴自我改進是實驗室近期能力躍升的主因：AI 系統已開始協助科學家設計、訓練、除錯並改進下一代 AI，形成自我加速的循環。</p>
+      <p class="body">專訪指出，這種做法直接反映在產品節奏上：Google 在 10 月 13 日至 11 月 18 日之間密集推出四款 Gemini 4 模型；Alphabet 今年計畫在基礎設施投入近 2,050 億美元，為這波擴張提供算力後盾。</p>
+      <p class="body">最新公布的 Gemini 4 Argon 安全報告長達 217 頁，揭露 AI 已寫出實驗室逾 75% 的生產程式碼；程式碼變更中 AI 參與度近 75% 的佔比，更從 4 月的約 44% 攀升至 9 月的 91%。</p>
+      <p class="body">但卡武庫奧盧也劃出界線：約 88% 的程式碼變更仍需人類反覆指導與參與，實驗室會維持人類監督，以降低能力越來越強的 AI 系統帶來的風險；他稱通用人工智慧（AGI）仍是長期目標，但其精確定義尚未有定論。</p>
+      <p class="body">這場專訪等於 DeepMind 首次公開把「AI 寫 AI」列為 Gemini 4 連發的關鍵推力；隨著自我改進的循環加速，外界對模型能力評估、透明度與人類監督機制的要求只會更高。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.thenews.com.pk/latest/1425674-google-deepmind-chief-credits-ai-self-improvement-for-faster-gemini-releases" target="_blank" rel="noopener">The News</a><a href="https://explainx.ai/blog/google-deepmind-kavukcuoglu-rsi-gemini-ft-interview-november-2026" target="_blank" rel="noopener">ExplainX</a><span class="note">原始專訪刊於《金融時報》，為付費牆內容，本條經兩家二手來源交叉核實日期與內容；Neon 使用紀錄一說未見於可核實來源，不列入。</span></div>
+    </article>
+    <article class="card" id="card-4">
+      <div class="head"><span class="num">04</span><span class="tag tag-policy">政策</span></div>
+      <h3>彭博追查 GB300 流入中國，技嘉澄清流程合法合規</h3>
+      <p class="en">Gigabyte says GB300 shipments were legal after Bloomberg traces chips to China</p>
+      <p class="lede">彭博調查發現上海兩家企業以輝達 GB300 與 GB200 機櫃作貸款抵押品，序號比對指向技嘉製造；技嘉 11 月 29 日晚間發布重大訊息澄清，該序號產品為 2025 年底出貨至馬來西亞客戶的樣本機器，出口前已申請並取得出口許可證，流程合法合規，並稱東南亞四國管制新規對庫存與業績無影響。</p>
+      <p class="body">彭博近日調查發現，上海兩家企業以輝達 GB300 與 GB200 機櫃作為貸款抵押品，序號比對指向由技嘉製造；由於美國對中出口管制禁止先進 AI 晶片流入中國，這批機櫃的流向引發關注。</p>
+      <p class="body">技嘉 11 月 29 日晚間發布重大訊息澄清：該序號產品為 2025 年底出貨至馬來西亞客戶的樣本機器，出口前已申請並取得出口許可證，流程合法合規；公司並稱相關報導與事實不符。</p>
+      <p class="body">技嘉同時表示，東南亞四國（馬來西亞、新加坡、泰國、印尼）伺服器出貨管制新規，對公司庫存與業績沒有影響；輝達稍早已要求製造夥伴暫停向這四國出貨伺服器，以防堵晶片轉運至中國。</p>
+      <p class="body">此事正值美國加強追查 AI 晶片走私：美國檢方自 2025 年 11 月以來已在四起案件中起訴 11 人，追查近 10 億美元輝達晶片流向中國，黃仁勳本週亦將赴國會作證，出口管制漏洞已成為華府與產業的共同焦點。</p>
+      <p class="body">雙方說法仍有待進一步核實：彭博的序號比對與技嘉的出貨說明指向不同結論，後續要看美國商務部或相關單位是否公布調查結果，以及馬來西亞客戶的實際用途。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://ec.ltn.com.tw/article/breakingnews/5657722" target="_blank" rel="noopener">自由時報</a><a href="https://news.cts.com.tw/cna/money/202611/202611293106624.html" target="_blank" rel="noopener">中央社</a><a href="https://news.cnyes.com/news/id/6674944" target="_blank" rel="noopener">鉅亨網</a><span class="note">彭博調查本身為近日發布，事件日以技嘉 11 月 29 日澄清計；序號比對為彭博說法，技嘉稱樣本機出貨至馬來西亞客戶，雙方說法尚待進一步核實。</span></div>
+    </article>
+    <article class="card" id="card-5">
+      <div class="head"><span class="num">05</span><span class="tag tag-other">其他</span></div>
+      <h3>亞馬遜準備對外銷售自研 AI 晶片，以 Trainium 正面挑戰輝達</h3>
+      <p class="en">Amazon prepares to sell its AI chips to outside customers, challenging Nvidia</p>
+      <p class="lede">彭博 11 月 29 日特稿指出，亞馬遜正準備把自研 AI 晶片賣給外部客戶，從只供 AWS 自用轉向與輝達正面競爭；關鍵在於說服客戶其晶片效能足夠，而 11 月 23 日宣布收購的 Decart 優化軟體，是讓非輝達晶片跑得夠快的拼圖。</p>
+      <p class="body">彭博 11 月 29 日特稿指出，亞馬遜正準備把自研 AI 晶片對外銷售，從過去只供 AWS 自用，轉向與輝達正面競爭；這將是雲端巨頭第一次把自研 AI 晶片當成獨立產品賣給外部客戶。</p>
+      <p class="body">挑戰在於說服客戶：企業採購 AI 晶片時最在意效能與軟體生態，輝達憑 CUDA 構築的護城河至今無人能破；亞馬遜必須證明 Trainium 在真實工作負載上夠快、夠穩定，才有機會搶下訂單。</p>
+      <p class="body">關鍵拼圖是 Decart：亞馬遜 11 月 23 日宣布收購 Decart 的優化技術，Decart 的軟體能讓模型在非輝達晶片上跑得更快；彭博認為，這筆交易正是亞馬遜對外賣晶片的前提。</p>
+      <p class="body">背景數據對亞馬遜有利：SemiAnalysis 11 月 25 日的基準測試稱，Trainium3 在代理推論的每美元效能勝過輝達 GB300；若成本優勢屬實，價格敏感的推論客戶可能率先轉向。</p>
+      <p class="body">亞馬遜尚未公布對外銷售的時程與定價，後續要看 AWS re:Invent 是否釋出具體方案；一旦成真，AI 晶片市場將從輝達一家獨大，走向雲端巨頭各自販售自研晶片的新局。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.bloomberg.com/news/features/2026-11-29/amazon-s-ai-chip-ambitions-set-it-on-a-course-to-compete-with-nvidia" target="_blank" rel="noopener">Bloomberg</a><span class="note">本條僅彭博一家來源，為特稿刊出日計；Decart 交易為 11 月 23 日宣布，SemiAnalysis 基準測試為 11 月 25 日，皆為背景。</span></div>
+    </article>
+    <article class="card" id="card-6">
+      <div class="head"><span class="num">06</span><span class="tag tag-funding">融資</span></div>
+      <h3>印度 vibe-coding 新創 Rocket 撐不下去，12 月 31 日關閉</h3>
+      <p class="en">Indian vibe-coding startup Rocket shuts down after funding round collapses</p>
+      <p class="lede">印度 AI 程式工具新創 Rocket 11 月 29 日通知用戶，將於 12 月 31 日關閉服務並停止接受新訂閱；公司稱投資人在共同創辦人暨執行長維拉尼（Vishal Virani）9 月底心臟重病後，取消了原定 4,000 萬至 5,000 萬美元的融資，僅剩數月資金，不得不結束營運。</p>
+      <p class="body">印度 AI 程式工具新創 Rocket 11 月 29 日通知用戶，將於 12 月 31 日關閉服務，並已停止接受新訂閱、要求用戶在年底前下載程式碼與資料；公司網站亦已顯示關閉日期。</p>
+      <p class="body">關閉的直接原因是融資告吹：共同創辦人暨執行長維拉尼 9 月底心臟重病、險些喪命，投資人隨後取消原定 4,000 萬至 5,000 萬美元、估值約 5 億美元的融資，公司僅剩數月資金。</p>
+      <p class="body">Rocket 成立於 2021 年，原名 DhiWise，去年轉型 vibe-coding 並於 6 月推出測試版，三個月後完成由 Salesforce Ventures 領投、Accel 參投的 1,500 萬美元種子輪；當時公司稱用戶逾 40 萬、年經常性收入 450 萬美元。</p>
+      <p class="body">融資破局的原因雙方說法不一：Moneycontrol 上週報導，盡職調查發現營收數字、行銷支出與供應商付款有出入；Rocket 否認，稱安永負責財務盡職調查、律師事務所完成法律盡職調查且無不利發現，調查因維拉尼健康問題而未完成。</p>
+      <p class="body">Rocket 已委任外部機構監督有序結束營運，核查負債、確認剩餘資金、保存紀錄並協助投資人退出與公司清算，剩餘資金將分給員工；這是 vibe-coding 熱潮退潮的最新一例，Lovable 與 Replit 的競爭對手少了一個。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener">TechCrunch</a><a href="https://www.dataist.ai/news/indias-rocket-a-lovable-and-replit-rival-is-shutting-down/" target="_blank" rel="noopener">Dataist</a><span class="note">盡職調查發現數據出入一說為 Moneycontrol 報導，Rocket 已否認，相關數字未經獨立核實；公司網站稱逾 150 萬人使用過平台，與種子輪時公布的 40 萬用戶口徑不同。</span></div>
+    </article>
+    <article class="card" id="card-7">
+      <div class="head"><span class="num">07</span><span class="tag tag-app">應用</span></div>
+      <h3>騰訊宣布 11 月 30 日發布 AI 原生語音助手 Chatterfly</h3>
+      <p class="en">Tencent to launch AI-native voice assistant Chatterfly on November 30</p>
+      <p class="lede">騰訊 11 月 29 日宣布，將於 11 月 30 日上午 10 時發布 AI 原生語音助手 Chatterfly，號稱「能動口絕不動手」；該助手基於騰訊混元大模型多模態技術，不只能把語音轉成文字，還能理解上下文、辨識意圖，協助寫週報、做策劃、寫郵件與用 AI 編程。</p>
+      <p class="body">騰訊 11 月 29 日宣布，將於 11 月 30 日上午 10 時發布 AI 原生語音助手 Chatterfly，號稱「能動口絕不動手」；9 月已開啟內測，支援 macOS、Windows 與安卓，iOS 版尚未推出。</p>
+      <p class="body">Chatterfly 基於騰訊混元大模型的多模態技術，不只能把語音轉成文字，還能理解上下文、辨識意圖，並協助完成寫週報、做策劃、寫郵件、用 AI 編程等任務，定位是「會做事」的語音助手，而非單純的聽寫工具。</p>
+      <p class="body">這是騰訊混元在語音場景的最新落子：混元今年已陸續推出 3D 生成、圖像生成等模型，Chatterfly 把多模態能力收斂到「說話就能辦事」的日常入口，瞄準辦公與個人效率市場。</p>
+      <p class="body">語音助手賽道競爭正在升溫：豆包、Kimi 等對手同樣押注語音互動，Chatterfly 能否靠混元的模型能力與騰訊的生態系突圍，要看正式發布後的實際體驗與留存。</p>
+      <p class="body">值得注意的是，正式發布定於 11 月 30 日上午 10 時，在本期視窗截止之後 1 小時；本條以 11 月 29 日的宣布為事件日，發布本身與實測表現留待下期核實。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.ithome.com/1/034/109.htm" target="_blank" rel="noopener">IT之家</a><a href="https://www.163.com/dy/article/LCTRBQ9R0511CPVM.html" target="_blank" rel="noopener">快科技（網易轉載）</a><span class="note">正式發布為 11 月 30 日 10 時，在本期視窗截止之後 1 小時；本條以 11 月 29 日的宣布為事件日，發布本身留待下期核實。</span></div>
+    </article>
+    <article class="card" id="card-8">
+      <div class="head"><span class="num">08</span><span class="tag tag-app">應用</span></div>
+      <h3>用 Gemini 害 Google 帳號被停？當事人帳號恢復，Google 澄清與 Antigravity 無關</h3>
+      <p class="en">Google account restored after Gemini scare; Google says ban was unrelated to Antigravity</p>
+      <p class="lede">開發者 Noah 11 月 28 日在 X 貼出整個 Google 帳號遭停用的截圖，引發「用 Gemini 訂閱會連 Gmail、Drive 一起被停」的恐慌，討論串登上 Hacker News 前頁；11 月 29 日當事人更新帳號已恢復，Google DeepMind 的 Antigravity 負責人澄清，停權是久未使用的帳號啟用贈送試用觸發詐欺風控，與使用 Antigravity 無關。</p>
+      <p class="body">開發者 Noah 11 月 28 日在 X 貼出截圖，顯示整個 Google 帳號遭停用，理由是帳號疑似與多個帳號一同建立或使用、違反政策，系統並稱帳號將自 2027 年 10 月 24 日起考慮刪除；貼文迅速在開發者社群擴散。</p>
+      <p class="body">恐慌在於連帶範圍：被停的不只是某個 AI 工具，而是綁定 Gmail、Drive、照片與多年登入紀錄的整個 Google 帳號；相關討論串 11 月 29 日登上 Hacker News 前頁，獲 543 分、345 則留言，不少開發者表示不敢再用主帳號訂閱 Gemini。</p>
+      <p class="body">11 月 29 日當事人更新：帳號已恢復，停權與 Antigravity 無關；該帳號久未使用，啟用贈送試用期後觸發了 Google 的自動詐欺風控。Google DeepMind 的 Antigravity 負責人莫漢（Varun Mohan）同日在 X 轉發澄清，稱停權與帳號閒置及試用啟用有關，並非 Antigravity 用量所致。</p>
+      <p class="body">Google 方面亦承諾改善：負責 Gemini 的羅根·基爾派翠克（Logan Kilpatrick）11 月 29 日在 X 回覆稱「不用怕，我們會修好，我向你保證」，並留下個人信箱供遇到問題的開發者聯繫；他稍早已預告 12 月 2 日將邁出改善的第一步。</p>
+      <p class="body">風波未完全平息：Google 的 Antigravity 條款明訂不得用第三方軟體接取服務，違規可暫停 Antigravity 或 Gemini CLI 帳號；開發者真正的擔憂是自動風控誤判的連帶代價，12 月 2 日的改動能否消除疑慮，仍待觀察。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://flaviocopes.com/google-ai-account-bans/" target="_blank" rel="noopener">FlavioCopes</a><a href="https://news.ycombinator.com/item?id=50684745" target="_blank" rel="noopener">Hacker News</a><span class="note">帳號停用本身發生於 11 月 28 日，本條以 11 月 29 日帳號恢復與 Google 澄清為事件日；12 月 2 日的改動細節尚未公布。</span></div>
+    </article>
+    <article class="card" id="card-9">
+      <div class="head"><span class="num">09</span><span class="tag tag-app">應用</span></div>
+      <h3>想省 AI 代理成本？把前沿模型留給真正需要判斷的步驟</h3>
+      <p class="en">Cut AI agent costs by reserving frontier models for tasks that need judgment</p>
+      <p class="lede">VentureBeat 11 月 29 日分析指出，生產環境 AI 代理的成本大頭不在做決策，而在每一步迴圈重送系統提示、工具定義與對話紀錄所花的閱讀成本；文章主張按任務分流，只把需要判斷的步驟交給前沿模型，其餘用較便宜的模型處理。</p>
+      <p class="body">VentureBeat 11 月 29 日分析指出，生產環境 AI 代理的帳單大頭不在做決策，而在「閱讀」：代理每走一步迴圈，都要重送系統提示、工具定義、至今的對話紀錄與上一步工具的回傳結果，真正做決定的那一步只佔成本的一小部分。</p>
+      <p class="body">換句話說，代理越「勤奮」，重送的上下文就越長、帳單就越高；長任務與多步驟工作流程的成本膨脹速度，往往超出團隊最初的預估，這也是不少企業導入代理後第一個撞上的財務現實。</p>
+      <p class="body">文章主張的解法是按任務分流：只把真正需要判斷的步驟交給前沿模型，其餘步驟交給較便宜、較小的模型處理；把昂貴的推理能力留在刀口上，而不是讓它為每一輪迴圈的例行閱讀買單。</p>
+      <p class="body">這與近期代理架構的演進方向一致：從單一模型包辦一切，走向多模型協作、快取重用與工具呼叫精簡；成本控制正從事後檢討，變成代理設計一開始就要回答的問題。</p>
+      <p class="body">值得注意的是，這是一篇分析文章而非新聞事件，提出的分流策略未附實測數據；團隊採用前仍需以自身工作負載驗證，確認便宜模型在非關鍵步驟的表現足以支撐整體品質。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://venturebeat.com/orchestration/how-to-cut-the-cost-of-running-ai-agents-by-reserving-frontier-models-for-tasks-that-require-judgment" target="_blank" rel="noopener">VentureBeat</a><span class="note">本條為單一來源分析文章，非新聞事件；分流策略未附實測數據。</span></div>
+    </article>
+  </section>
+  <footer>
+  <p>來源說明：本期 9 條，皆來自官方部落格、英文與中文科技媒體、跑分榜與社群；發布類條目依方案 B 以兩個獨立來源核對事件日期，核對不上的已降級或棄用；發布時間不確定者標「未確認」，不猜測。週末新聞較少，經五層來源完整掃描與方案 B 核驗後，窗口內可核實的 AI 新聞不足 15 條，未以無關內容填充。</p>
+  <p>排除說明：Anthropic 否認 Claude 破壞工作（事件日 11 月 28 日，TechCrunch 刊出為台北時間 11 月 29 日 04:45，早於視窗起點；上一期已報導）、OpenAI 反訴蘋果（11 月 27 日，上一期已報導）、馬斯克稱 Google 有意租用 SpaceX 算力（11 月 28 日，上一期已報導）、OpenAI 強多項式演算法手稿（11 月 24 日發布）、Maple 530 萬美元種子輪（11 月 24 日宣布）、眾擎開發者大會（11 月 25 日，11 月 29 日英文通稿僅為延後匯總）、中國電信 Xing4.1-Preview（11 月 28 日）、黎曼猜想驗證後續（11 月 26 日）、LocalAI 5.1.0（台北時間 11 月 29 日 08:23，早於視窗起點 37 分鐘）、Antigravity 配額 4 倍傳聞（單一用戶回報、未經官方證實）、Sonnet 4.5 API 退役（時刻未確認）、Sakana AI Sawara（11 月 28 日）、三星 Recompose 測試（11 月 28 日），事件日皆在視窗外或未經核實，已排除。跑分榜七個來源視窗內無登頂、超車或新模型上榜。</p>
+  <p>單一來源說明：亞馬遜 AI 晶片僅彭博一家；VentureBeat 代理成本分析僅一家；DeepMind 專訪原始為《金融時報》付費牆內容，經兩家二手來源交叉核實；Chatterfly 正式發布在視窗外，本條以 11 月 29 日宣布計；Google 帳號停權後續以 11 月 29 日恢復與澄清計；以上皆已於條目備註中說明。</p>
+  <p>未讀取說明：The Verge、Ars Technica 因網域阻擋未能直接開啟，改以搜尋核實；MIT Technology Review 頁面空白、Wired 原站未直接讀取，改以搜尋與轉載核實；X 有登入牆，改以搜尋核實；36氪首頁遭安全檢測攔截、新智元網域待售、TechOrange 僅 Cookie 頁；Hugging Face 熱門榜與跑分榜單未直接讀取，榜首與結果日期係經第三方快照確認；Reddit、知乎未直接讀取。</p>
+  </footer>
+</div>
+</body>
+</html>

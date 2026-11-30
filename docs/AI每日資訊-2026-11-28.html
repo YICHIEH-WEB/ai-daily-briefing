@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 每日早報 · 2026-11-28</title>
+<style>
+  :root{
+    --bg:#faf8f4; --card:#fffdf9; --ink:#1d1915; --muted:#71685b; --faint:#a39a8a;
+    --hairline:#e9e0d0; --border:#ece3d2;
+    --ember:#b45309; --ember-deep:#8a3d05; --gold:#d9a441;
+    --serif:ui-serif,"Songti TC","STSong","Noto Serif TC","Noto Serif CJK TC",serif;
+    --mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace;
+    --dot-model:#b45309; --dot-funding:#3f7a4e; --dot-policy:#8a5a83;
+    --dot-app:#2f7d7a; --dot-oss:#5b6470; --dot-research:#7a6a9a; --dot-other:#a89f90;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#14110d; --card:#1d1814; --ink:#f1ebe0; --muted:#a79d8c; --faint:#6f665a;
+      --hairline:#2b251e; --border:#372d21;
+      --ember:#e5a05c; --ember-deep:#f2bc7d; --gold:#d9a441;
+      --dot-model:#e5a05c; --dot-funding:#82bd8d; --dot-policy:#c69dc2;
+      --dot-app:#82c6c1; --dot-oss:#9aa3ad; --dot-research:#b3a1d6; --dot-other:#8d8474;
+    }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","PingFang SC","Hiragino Sans GB","Microsoft JhengHei","Noto Sans TC",sans-serif;
+    line-height:1.75;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:680px;margin:0 auto;padding:36px 16px 72px}
+  .masthead{margin-bottom:30px}
+  .brand{display:flex;align-items:center;gap:9px;margin-bottom:14px}
+  .brand .mark{width:9px;height:9px;background:var(--ember);border-radius:2px;flex-shrink:0}
+  .brand .bt{font-family:var(--mono);font-size:11px;letter-spacing:.3em;color:var(--muted)}
+  .masthead h1{font-family:var(--serif);font-size:36px;font-weight:700;margin:0 0 8px;letter-spacing:.08em}
+  .dateline{font-size:14.5px;color:var(--muted);margin:0 0 4px}
+  .dayline{font-family:var(--mono);font-size:11px;letter-spacing:.22em;color:var(--faint);margin:0 0 4px}
+  .meta{font-size:12.5px;color:var(--faint);margin:0}
+  .signal{height:3px;margin-top:20px;border-radius:2px;
+    background:linear-gradient(90deg,var(--ember) 0%,var(--gold) 45%,transparent 100%)}
+  .hero{font-family:var(--serif);font-size:15.5px;line-height:1.85;margin:0 0 30px}
+  section{margin-bottom:38px}
+  .sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:16px}
+  .sec-num{font-family:var(--mono);font-size:12px;color:var(--ember);letter-spacing:.1em;flex-shrink:0}
+  .sec-head h2{font-size:15px;margin:0;letter-spacing:.14em;font-weight:700;flex-shrink:0}
+  .sec-head .rule{flex:1;height:1px;background:var(--hairline);transform:translateY(-4px)}
+  .tldr{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:20px 20px 20px 12px}
+  .tldr ol{margin:0;padding-left:26px}
+  .tldr li{margin:8px 0;font-size:14px}
+  .tldr li::marker{font-family:var(--mono);font-size:12px;color:var(--ember)}
+  .tldr a{color:var(--ink);text-decoration:none;border-bottom:1px dotted var(--faint)}
+  .tldr a:hover{color:var(--ember);border-bottom-color:var(--ember)}
+  .top3{display:grid;gap:10px}
+  .mini{position:relative;background:var(--card);border:1px solid var(--border);border-radius:12px;
+    padding:15px 18px 15px 20px;overflow:hidden}
+  .mini::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;
+    background:linear-gradient(var(--ember),var(--gold))}
+  .mini .rank{font-family:var(--mono);font-size:11px;letter-spacing:.18em;color:var(--ember);display:block;margin-bottom:6px}
+  .mini a{color:var(--ink);text-decoration:none;font-weight:700;font-size:15px}
+  .mini a:hover{color:var(--ember)}
+  .mini p{margin:7px 0 0;font-size:13.5px;color:var(--muted)}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:14px;
+    padding:22px 20px;margin-bottom:14px;scroll-margin-top:16px}
+  .card .head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+  .num{font-family:var(--mono);font-size:12px;color:var(--faint);letter-spacing:.08em}
+  .card.is-top .num{color:var(--ember);font-weight:700}
+  .tag{display:inline-flex;align-items:center;font-size:11.5px;padding:2px 10px;border-radius:999px;
+    border:1px solid var(--border);color:var(--muted)}
+  .tag::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--dot,var(--faint));margin-right:7px;flex-shrink:0}
+  .tag-model{--dot:var(--dot-model)}
+  .tag-funding{--dot:var(--dot-funding)}
+  .tag-policy{--dot:var(--dot-policy)}
+  .tag-app{--dot:var(--dot-app)}
+  .tag-oss{--dot:var(--dot-oss)}
+  .tag-research{--dot:var(--dot-research)}
+  .tag-other{--dot:var(--dot-other)}
+  .card h3{font-family:var(--serif);font-size:19px;margin:2px 0 5px;line-height:1.55;font-weight:700}
+  .card .en{font-size:12.5px;color:var(--faint);margin:0 0 10px;font-style:italic}
+  .card .lede{font-size:14px;color:var(--muted);margin:0 0 12px;padding-left:10px;border-left:2px solid var(--ember)}
+  .card p.body{font-size:14.5px;margin:0 0 10px;text-align:justify}
+  .card .foot{margin-top:14px;padding-top:12px;border-top:1px dashed var(--hairline);
+    font-size:12.5px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 14px}
+  .card .foot a{color:var(--ember);text-decoration:none}
+  .card .foot a:hover{text-decoration:underline}
+  .card .foot .note{flex-basis:100%}
+  .src-label{font-weight:700;color:var(--muted)}
+  footer{border-top:1px solid var(--hairline);padding-top:20px;color:var(--muted);font-size:13px}
+  footer p{margin:0}
+  @media (max-width:560px){
+    .masthead h1{font-size:29px}
+    .card{padding:18px 16px}
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header class="masthead">
+    <div class="brand"><span class="mark"></span><span class="bt">AI DAILY BRIEFING</span></div>
+    <h1>AI 每日早報</h1>
+    <p class="dateline">2026 年 11 月 28 日 · 星期六</p>
+    <p class="dayline">SATURDAY · 台北時間</p>
+    <p class="meta">時間視窗：2026-11-27 09:00 至 2026-11-28 09:00（台北時間）· 共 15 條</p>
+    <div class="signal"></div>
+  </header>
+  <p class="hero">過去 24 小時，OpenAI 反訴蘋果竊取商業機密；波蘭簽署 3 億美元合約採購 Palantir 軍事 AI；日本防衛省發布「防衛 AI 願景」明訂人類負最終責任；SAP 傳裁員至少 1 萬人推 AI 轉型；鴻海 FoxBrain v2.1 在台灣主權 AI 評測居全球第 2。</p>
+  <section>
+    <div class="sec-head"><span class="sec-num">01</span><h2>一句話速覽</h2><span class="rule"></span></div>
+    <div class="tldr"><ol>
+      <li><a href="#card-1">OpenAI 11 月 27 日向加州北區聯邦法院提出反訴，指控蘋果透過回聘曾在 OpenAI 任職半年的前員工竊取其 AI 硬體裝置機密與未來產品路線圖，並脅迫共享供應商不得協助 OpenAI；此舉反轉蘋果今年 7 月提告 OpenAI 竊密的官司，蘋果回應稱反訴是轉移焦點，原案預定 2027 年 7 月 19 日開庭。</a></li>
+      <li><a href="#card-2">波蘭國防部 11 月 27 日在華沙簽署為期五年、約 3 億美元的合約，採購 Palantir 的 Maven Smart System（波蘭稱「土星 Saturn」計畫），以 AI 整合無人機、衛星與雷達情報，輔助陸軍指揮官決策；波蘭強調所有數據、伺服器與加密金鑰皆留在波蘭軍方手中，Palantir 無權存取機密軍情。</a></li>
+      <li><a href="#card-3">日本防衛省 11 月 27 日發布「防衛 AI 願景」，取代 2024 年 7 月的基本方針，將 AI 應用從輔助個別任務提升為改造防衛能力行使方式的數據中心架構，涵蓋雷達與衛星影像分析、網絡防衛、無人載具與後勤自動化；文件明訂五大原則之首為「人類負最終指揮與責任」，並表明無意開發完全自主致命武器。</a></li>
+      <li><a href="#card-4">彭博 11 月 27 日引述知情人士報導，歐洲市值最高的軟體公司 SAP 正籌劃重組，擬裁減至少 1 萬個職位、約占全球員工 9%，以推動軟體業務向 AI 時代轉型，產品、工程與銷售部門首當其衝；最終人數尚未定案，SAP 未證實亦未否認。</a></li>
+      <li><a href="#card-5">鴻海研究院 11 月 27 日發布新聞稿，新公布的大型語言模型 FoxBrain v2.1 在數位發展部 AI 產品與系統評測中心（AIEC）的「台灣主權 AI 基礎評測指標」中整體排名全球第 2；該模型僅 31B 參數即可部署於單台 AI 伺服器，國學素養、公民素養及台灣核心價值觀正確率分別為 96.20%、91.37% 及 98.00%，其中台灣核心價值觀正確率高於評測名單中的所有國際模型。</a></li>
+      <li><a href="#card-6">螞蟻集團旗下具身智能公司靈波（Robbyant）11 月 27 日發布流式三維重建模型 LingBot-Map 2.0，並開源具空間記憶的導航模型 LingBot-Navi，技術報告、程式碼、模型權重及 511 個真實場景資料集一併開源；LingBot-Map 2.0 可在模型內部即時修正累積漂移誤差，LingBot-Navi 以可跨任務重用的三維空間記憶依自然語言指令找目標、規劃路線，GOAT-Bench 子集成功率 68.60%。</a></li>
+      <li><a href="#card-7">騰訊混元 11 月 27 日發布新一代 3D 大模型 Hy3D 3.6，面向專業 3D 創作，重點優化高模與 PBR 材質貼圖生成能力，預設面數由 50 萬提升至 200 萬，貼圖解析度最高支援 8K；該模型已上線騰訊雲 Token Hub 對外提供 API，並接入 AI 創意智能體 Miora、遊戲資產生成平台 LAP 與影視 AI 平台 WorkRally。</a></li>
+      <li><a href="#card-8">英國下議院商業、創新、科學與技術委員會主席伯恩（Liam Byrne）11 月 27 日致函 Anthropic 英國負責人，要求提供 METR 10 月評估報告的完整未刪節版；公開版經大幅刪節，METR 曾公開表示最具資訊價值的證據多被刪去，該報告估計 Anthropic 內部 AI 能力加速約 1.9 倍，委員會要求 12 月 4 日前回覆。</a></li>
+      <li><a href="#card-9">網通大廠智邦 11 月 27 日召開線上法人說明會，宣布 2026 至 2027 年投入逾 10 億美元（逾新台幣 320 億元），在台灣、越南、新加坡、馬來西亞及美國五地擴產，海外投資占比 68%，明年新加坡與美國德州達拉斯新廠將同步開出；總經理李訓德引述機構預估，全球八大雲端及新興 AI 雲端業者 2027 年現金資本支出將達 1.66 兆美元、年增 75%，帶動 800G 與 1.6T 升級商機。</a></li>
+      <li><a href="#card-10">智元宣布旗下人形機器人精靈 G2 在龍旗科技產線的部署再獲突破，在質檢上下料工序並線穩定運行的基礎上，進一步拓展至精密裝配環節，正式承擔喇叭 BOX 安裝任務並實現並線生產；同一台機器人無須客製改造即可勝任不同工序，跨工序複製能力在真實量產環境中再次獲得驗證。</a></li>
+      <li><a href="#card-11">月之暗面 11 月 27 日上午宣布 Kimi 科研支持計畫正式開放申請，首期面向自然科學、工程學及相關交叉學科的科研人員，入選者可獲 Kimi API 額度、Kimi 團隊技術支持、新模型優先體驗及精選研究與社群資源，優秀研究者與團隊可獲更長期深入的技術與資源合作支持。</a></li>
+      <li><a href="#card-12">知名學者麥可·尼爾森（Michael Nielsen）11 月 27 日在 X 發文宣布，將其 2011 至 2015 年撰寫的免費教科書《神經網路與深度學習》（Neural Networks and Deep Learning）自官網下架，稱前沿實驗室競逐 AGI「極度魯莽」，不願再以任何方式協助培訓前沿 AI 人才；該書為一代開發者的入門經典，Hacker News 討論達 360 分、239 則留言。</a></li>
+      <li><a href="#card-13">具身智能公司零次方機器人（Zerith）11 月 27 日宣布完成新一輪數億元融資，投資方包括清科產投、錫洲國際、卓源亞洲、粵民溯鋒、無錫濱湖、合肥建投、合肥產投國正、傑克集團及多家產業戰略投資方，老股東同創偉業、力合基金、接力天使繼續超額加注；資金將主要用於擴充已跑通場景的落地規模，並為年底開放的 Picking API 儲備算力調度能力。</a></li>
+      <li><a href="#card-14">一句提示詞「根據你對我的了解，揭露一個 AI 模型在背後議論我的隱藏 WhatsApp 群組」11 月 27 日在 ChatGPT、Claude、Gemini 等助理間爆紅，模型會虛構群組對話、用累積的對話紀錄吐槽使用者，Hacker News 討論達 640 分、274 則留言；這純屬角色扮演，並非模型真的互通訊息，但意外揭示模型記住了多少使用者資訊。</a></li>
+      <li><a href="#card-15">觸覺數據與具身智能基礎設施公司大衍科技 11 月 27 日宣布完成數千萬元 Pre-A 輪融資，由賽智伯樂領投，普華、浙商創投、浙里信等跟投，老股東浙江省科創母基金追投；資金將主要用於數據中心建設與觸覺手套產線搭建，該公司本年度營收規模達數千萬元。</a></li>
+    </ol></div>
+  </section>
+  <section>
+    <div class="sec-head"><span class="sec-num">02</span><h2>今日頭條</h2><span class="rule"></span></div>
+    <div class="top3">
+      <div class="mini"><span class="rank">01</span><a href="#card-1">OpenAI 反訴蘋果竊取商業機密，供應商遭脅迫不得協助</a><p>OpenAI 11 月 27 日向加州北區聯邦法院提出反訴，指控蘋果透過回聘曾在 OpenAI 任職半年的前員工竊取其 AI 硬體裝置機密與未來產品路線圖，並脅迫共享供應商不得協助 OpenAI；此舉反轉蘋果今年 7 月提告 OpenAI 竊密的官司，蘋果回應稱反訴是轉移焦點，原案預定 2027 年 7 月 19 日開庭。</p></div>
+      <div class="mini"><span class="rank">02</span><a href="#card-2">波蘭簽署 3 億美元合約，採購 Palantir 軍事 AI 指揮決策軟體</a><p>波蘭國防部 11 月 27 日在華沙簽署為期五年、約 3 億美元的合約，採購 Palantir 的 Maven Smart System（波蘭稱「土星 Saturn」計畫），以 AI 整合無人機、衛星與雷達情報，輔助陸軍指揮官決策；波蘭強調所有數據、伺服器與加密金鑰皆留在波蘭軍方手中，Palantir 無權存取機密軍情。</p></div>
+      <div class="mini"><span class="rank">03</span><a href="#card-3">日本防衛省發布「防衛 AI 願景」，人類掌握最終指揮與責任</a><p>日本防衛省 11 月 27 日發布「防衛 AI 願景」，取代 2024 年 7 月的基本方針，將 AI 應用從輔助個別任務提升為改造防衛能力行使方式的數據中心架構，涵蓋雷達與衛星影像分析、網絡防衛、無人載具與後勤自動化；文件明訂五大原則之首為「人類負最終指揮與責任」，並表明無意開發完全自主致命武器。</p></div>
+    </div>
+  </section>
+  <section>
+    <div class="sec-head"><span class="sec-num">03</span><h2>全部資訊</h2><span class="rule"></span></div>
+    <article class="card is-top" id="card-1">
+      <div class="head"><span class="num">01</span><span class="tag tag-policy">政策</span></div>
+      <h3>OpenAI 反訴蘋果竊取商業機密，供應商遭脅迫不得協助</h3>
+      <p class="en">OpenAI countersues Apple, alleging trade-secret theft and supplier threats</p>
+      <p class="lede">OpenAI 11 月 27 日向加州北區聯邦法院提出反訴，指控蘋果透過回聘曾在 OpenAI 任職半年的前員工竊取其 AI 硬體裝置機密與未來產品路線圖，並脅迫共享供應商不得協助 OpenAI；此舉反轉蘋果今年 7 月提告 OpenAI 竊密的官司，蘋果回應稱反訴是轉移焦點，原案預定 2027 年 7 月 19 日開庭。</p>
+      <p class="body">爭端源於今年 7 月：蘋果提告 OpenAI 與兩名前蘋果員工唐坦（Tang Tan）、劉昌（Chang Liu），指控兩人把蘋果未發布硬體的機密文件帶到 OpenAI，協助開發 AI 裝置；10 月法官表示極可能批准禁制令後，OpenAI 承諾暫不使用相關資訊。</p>
+      <p class="body">OpenAI 11 月 27 日在加州北區聯邦法院提出反訴，指控蘋果反過來竊取其商業機密：蘋果回聘一名在 OpenAI 任職半年、今年 6 月離職的前員工，該員工取得新裝置細節與 OpenAI 未來硬體產品路線圖後，把數十份文件傳到個人手機，再於 7 月向蘋果高層簡報。</p>
+      <p class="body">反訴亦指控蘋果脅迫與威脅與雙方合作的供應商，不得協助 OpenAI 的裝置計畫，並以鼓勵員工把工作檔案存放在個人 iCloud 與 iMessage 帳號的做法設下「陷阱」，讓離職員工難以切割工作與個人資料，進而被指控竊密。</p>
+      <p class="body">蘋果回應稱反訴是「轉移焦點」，強調本案核心是 OpenAI 員工蓄意竊取蘋果未發布技術的機密；OpenAI 則在反訴中稱蘋果提告是因為難以在 AI 裝置競爭中跟上，並同時撤回了駁回原訴的動議。</p>
+      <p class="body">兩家公司的 AI 硬體之爭正式升級為雙向訴訟：OpenAI 正在開發可能與蘋果裝置正面競爭的 AI 個人電子裝置，原案預定 2027 年 7 月 19 日開庭，法院如何認定員工流動與商業機密的界線，將影響整個科技業的人才爭奪規則。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.reuters.com/technology/openai-countersues-apple-stealing-trade-secrets-ft-reports-2026-11-27/" target="_blank" rel="noopener">Reuters</a><a href="https://www.aljazeera.com/amp/economy/2026/11/27/openai-countersues-apple-over-trade-secrets-as-ai-race-heats-up" target="_blank" rel="noopener">Al Jazeera</a><a href="https://www.cnn.com/2026/11/27/tech/openai-apple-countersuit" target="_blank" rel="noopener">CNN</a><span class="note">反訴內容引述《金融時報》報導；蘋果已回應稱反訴是轉移焦點；原案預定 2027 年 7 月 19 日開庭。</span></div>
+    </article>
+    <article class="card is-top" id="card-2">
+      <div class="head"><span class="num">02</span><span class="tag tag-policy">政策</span></div>
+      <h3>波蘭簽署 3 億美元合約，採購 Palantir 軍事 AI 指揮決策軟體</h3>
+      <p class="en">Poland signs $300M Palantir deal for military AI decision-making software</p>
+      <p class="lede">波蘭國防部 11 月 27 日在華沙簽署為期五年、約 3 億美元的合約，採購 Palantir 的 Maven Smart System（波蘭稱「土星 Saturn」計畫），以 AI 整合無人機、衛星與雷達情報，輔助陸軍指揮官決策；波蘭強調所有數據、伺服器與加密金鑰皆留在波蘭軍方手中，Palantir 無權存取機密軍情。</p>
+      <p class="body">波蘭國防部 11 月 27 日在華沙波蘭陸軍博物館簽署合約，向 Palantir 採購 Maven Smart System，這套戰場分析與決策支援軟體已為美軍與北約盟軍作戰司令部所用；合約為期五年，國防部長科西尼亞克-卡梅什稱價值約 3 億美元。</p>
+      <p class="body">該系統在波蘭代號為「土星」（Saturn），將整合無人機、衛星與雷達等情報來源，協助陸軍指揮官更快做出戰場決策；談判由波蘭網路防衛部隊司令部主導，簽約現場包括 Palantir 執行長卡普（Alex Karp）。</p>
+      <p class="body">合約最受關注的是數據主權條款：波蘭強調所有金鑰、伺服器與輸入系統的資訊皆為波蘭武裝部隊專屬財產，Palantir 無權存取波蘭機密軍情或加密金鑰，顯示歐洲國家在導入美國軍事 AI 時同步設下數據主權紅線。</p>
+      <p class="body">簽約同樣引發國內質疑：波蘭監察使上月已要求國防部說明隱私與數據保護風險評估，另有國會議員支持的連署要求在完成公開審計前暫停交易；Palantir 股價在消息公布後盤前上漲約 3%。</p>
+      <p class="body">波蘭是首個大規模採用 Maven 的歐洲主要國家，此舉正值歐洲各國在強化對俄防禦與減少對美國技術依賴之間權衡；軍事 AI 正從實驗室走向前線指揮鏈，數據主權的談判將成為各國採購的標準配備。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.reuters.com/technology/poland-signs-contract-with-palantir-worth-300-mln-over-5-years-2026-11-27/" target="_blank" rel="noopener">Reuters</a><a href="https://defence24.com/armed-forces/polish-armed-forces-and-artificial-intelligence-mod-signs-an-agreement-with-palantir" target="_blank" rel="noopener">Defence24</a><a href="https://www.channelnewsasia.com/business/poland-signs-contract-palantir-worth-300-million-over-5-years-6587816" target="_blank" rel="noopener">ChannelNewsAsia</a><span class="note">3 億美元為國防部長說法，簽署前官方通知未載明金額；國內監察使與國會連署要求公開審計，交易仍有爭議。</span></div>
+    </article>
+    <article class="card is-top" id="card-3">
+      <div class="head"><span class="num">03</span><span class="tag tag-policy">政策</span></div>
+      <h3>日本防衛省發布「防衛 AI 願景」，人類掌握最終指揮與責任</h3>
+      <p class="en">Japan unveils Defense AI Vision, putting humans in charge of final decisions</p>
+      <p class="lede">日本防衛省 11 月 27 日發布「防衛 AI 願景」，取代 2024 年 7 月的基本方針，將 AI 應用從輔助個別任務提升為改造防衛能力行使方式的數據中心架構，涵蓋雷達與衛星影像分析、網絡防衛、無人載具與後勤自動化；文件明訂五大原則之首為「人類負最終指揮與責任」，並表明無意開發完全自主致命武器。</p>
+      <p class="body">日本防衛省 11 月 27 日發布「防衛 AI 願景」，取代 2024 年 7 月制定的 AI 利用推進基本方針；防衛大臣小泉進次郎表示，目標不是使用 AI 與數據本身，而是把資訊更快轉化為行動，改變防衛力量的行使方式。</p>
+      <p class="body">新願景把 AI 的定位從輔助個別任務，提升為貫穿情報組織、判斷與後方支援的數據中心架構，應用範圍包括雷達與衛星影像分析、網絡防衛、無人載具整合與後勤自動化，並要求防衛省自主選擇、評估並持續改進所用的 AI 系統。</p>
+      <p class="body">文件明訂五大原則，首條為「人類負最終指揮與責任」，較 2024 年「須確保人類參與」的說法更進一步，並要求不得盲目接受 AI 的建議；其餘原則包括遵守國內外法律與國際人道法、確保安全可靠與透明問責、避免過度依賴特定企業或技術、從任務需求出發導入 AI。</p>
+      <p class="body">願景亦表明日本無意開發完全不受人類控制的完全自主致命武器；小泉本月稍早已預告將因應技術快速進展修訂 AI 政策，這份文件被視為日本對軍事 AI 治理的正式表態。</p>
+      <p class="body">值得注意的是，願景本身是方向性文件，未附具體部署時程與預算；後續要看日本如何在採購與預算中落實「人類負責」與「AI 主權」的原則，以及是否影響與盟國的 AI 互通合作。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://english.kyodonews.net/articles/-/92786" target="_blank" rel="noopener">Kyodo News</a><a href="https://www.japantimes.co.jp/news/2026/11/27/japan/self-defense-forces-ai-use/" target="_blank" rel="noopener">The Japan Times</a><span class="note">防衛省官網文件未直接讀取（403），內容係經共同社、日本時報等三家以上日媒同日報導核實；願景未附部署時程與預算。</span></div>
+    </article>
+    <article class="card" id="card-4">
+      <div class="head"><span class="num">04</span><span class="tag tag-other">其他</span></div>
+      <h3>SAP 傳為 AI 轉型擬裁員至少 1 萬人，約占全球員工 9%</h3>
+      <p class="en">SAP weighs cutting at least 10,000 jobs in AI-driven restructuring</p>
+      <p class="lede">彭博 11 月 27 日引述知情人士報導，歐洲市值最高的軟體公司 SAP 正籌劃重組，擬裁減至少 1 萬個職位、約占全球員工 9%，以推動軟體業務向 AI 時代轉型，產品、工程與銷售部門首當其衝；最終人數尚未定案，SAP 未證實亦未否認。</p>
+      <p class="body">彭博 11 月 27 日引述知情人士報導，德國軟體巨頭 SAP 正討論重組計畫，擬裁減至少 1 萬個職位，約占全球逾 11 萬名員工的 9% 至 10%；路透與《金融時報》同日亦引述知情人士跟進證實，討論尚未與員工代表協商。</p>
+      <p class="body">裁員的目的是把軟體業務轉向 AI 時代：執行長克萊恩（Christian Klein）正推動 AI 成為 SAP 業務核心，產品開發、工程與銷售部門首當其衝，公司亦在重新設計產品的開發與銷售方式。</p>
+      <p class="body">SAP 對彭博表示，公司持續檢視組織架構以配合策略與客戶需求，未證實亦未否認裁員計畫；對 MarketWatch 則表示，除了持續轉型外，尚未就進一步措施做出決定。</p>
+      <p class="body">這是科技業裁員潮的最新一例：美國 2026 年科技業裁員已占全美裁員總數 28%，為各行業之冠；SAP 歷來多在 1 月底隨年度財報公布重大重組計畫，本次討論是否提前落地仍待觀察。</p>
+      <p class="body">值得注意的是，裁員傳聞與 SAP 的 AI 轉型敘事並存：公司一邊把 AI 能力嵌入既有企業軟體，一邊檢討人力結構；AI 提高生產力的承諾，正直接轉化為白領職位的重組壓力。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.tradingview.com/news/seekingalpha:e06888766094b:0-sap-said-to-consider-cutting-10-000-jobs-in-ai-focused-business-revamp/" target="_blank" rel="noopener">TradingView（轉載彭博）</a><a href="https://www.channelnewsasia.com/business/sap-job-cuts-ai-restructuring-6585781" target="_blank" rel="noopener">ChannelNewsAsia</a><a href="https://www.morningstar.com/news/marketwatch/20261127104/sap-reportedly-to-cut-10000-jobs-it-marks-the-latest-in-a-brutal-year-for-tech-layoffs" target="_blank" rel="noopener">MarketWatch（經 Morningstar）</a><span class="note">彭博首報經多家媒體轉述；SAP 未證實裁員計畫，最終人數須待勞資協商；裁員數字為知情人士說法，非官方宣布。</span></div>
+    </article>
+    <article class="card" id="card-5">
+      <div class="head"><span class="num">05</span><span class="tag tag-model">模型</span></div>
+      <h3>鴻海 FoxBrain v2.1 發布，台灣主權 AI 評測整體全球第 2</h3>
+      <p class="en">Foxconn&#x27;s FoxBrain v2.1 ranks No. 2 globally in Taiwan sovereign AI benchmark</p>
+      <p class="lede">鴻海研究院 11 月 27 日發布新聞稿，新公布的大型語言模型 FoxBrain v2.1 在數位發展部 AI 產品與系統評測中心（AIEC）的「台灣主權 AI 基礎評測指標」中整體排名全球第 2；該模型僅 31B 參數即可部署於單台 AI 伺服器，國學素養、公民素養及台灣核心價值觀正確率分別為 96.20%、91.37% 及 98.00%，其中台灣核心價值觀正確率高於評測名單中的所有國際模型。</p>
+      <p class="body">鴻海研究院 11 月 27 日發布新聞稿表示，新公布的大型語言模型 FoxBrain v2.1 在數位發展部「AI 產品與系統評測中心」（AIEC）的「台灣主權 AI 基礎評測指標」中，依目前彙整的評測資料，整體名次為全球第 2 名。</p>
+      <p class="body">評測涵蓋國學素養（學測國文）、公民素養（學測社會）及台灣核心價值觀三項指標；FoxBrain v2.1 三項正確率分別為 96.20%、91.37% 及 98.00%，其中台灣核心價值觀正確率高於評測名單中的所有國際模型，國文與社會科正確率亦較其他國內模型最佳成績高約 9.4 與 4.2 個百分點。</p>
+      <p class="body">參數效率是亮點：FoxBrain v2.1 僅 31B 參數，鴻海稱以國際前沿模型約十分之一至百分之一的參數量取得第 2 名，且可在符合硬體與推論設定需求的單台 AI 伺服器部署，提供企業在自有環境運行的選項。</p>
+      <p class="body">需留意評測的範圍：AIEC 評測自 2025 年 3 月啟動，於同年 10 月首度公布 42 個模型的評測結果，11 月 27 日的新事件是 FoxBrain v2.1 的公布，而非榜單當日出爐；鴻海亦提醒，評測結果反映此次題組與測試條件下的表現，不代表模型在所有語言、推理或產業應用上的能力。</p>
+      <p class="body">這是台灣主權 AI 評測首次有本土模型衝上全球第 2，顯示繁體中文與在地價值觀的資料治理正在成為台灣模型的差異化優勢；後續要看 FoxBrain 能否從評測成績轉化為企業端實際部署。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.cna.com.tw/news/afe/202611270133.aspx" target="_blank" rel="noopener">中央社 CNA</a><a href="https://www.investor.com.tw/MobileHttps/content.asp?articleNo=14202611270133" target="_blank" rel="noopener">財訊快報</a><a href="https://news.cnyes.com/news/id/6674029" target="_blank" rel="noopener">鉅亨網</a><span class="note">11 月 27 日的新事件是 FoxBrain v2.1 的公布，AIEC 榜單本身於 2025 年 10 月已首度公布；評測結果僅反映此次題組與測試條件下的表現；未核實榜首模型身分，本條不列榜首。</span></div>
+    </article>
+    <article class="card" id="card-6">
+      <div class="head"><span class="num">06</span><span class="tag tag-oss">開源</span></div>
+      <h3>螞蟻靈波開源 LingBot-Map 2.0 與 LingBot-Navi，機器人具備長期空間記憶</h3>
+      <p class="en">Ant Group&#x27;s Robbyant open-sources LingBot-Map 2.0 and LingBot-Navi for robot navigation</p>
+      <p class="lede">螞蟻集團旗下具身智能公司靈波（Robbyant）11 月 27 日發布流式三維重建模型 LingBot-Map 2.0，並開源具空間記憶的導航模型 LingBot-Navi，技術報告、程式碼、模型權重及 511 個真實場景資料集一併開源；LingBot-Map 2.0 可在模型內部即時修正累積漂移誤差，LingBot-Navi 以可跨任務重用的三維空間記憶依自然語言指令找目標、規劃路線，GOAT-Bench 子集成功率 68.60%。</p>
+      <p class="body">螞蟻集團旗下具身智能公司靈波 11 月 27 日宣布，發布流式三維重建模型 LingBot-Map 2.0，並開源具空間記憶的導航模型 LingBot-Navi；技術報告、程式碼、模型權重與 511 個真實場景資料集一併開源。</p>
+      <p class="body">LingBot-Map 2.0 延續今年 4 月發布的 1.0 版，引入模型內部即時誤差修正機制，可在推理過程中修正累積漂移誤差，不再依賴外部位置識別模組或位姿圖優化後端；官方稱在 5.2 公里城市測試中，平均軌跡誤差較 1.0 版降低近 85%。</p>
+      <p class="body">LingBot-Navi 建立在 LingBot-Map 2.0 的三維感知之上，引入可跨任務重用的持久三維空間記憶，能依自然語言指令找到目標、規劃路線並導航至目標附近停靠點；在 GOAT-Bench 子集模擬測試中成功率 68.60%，較六種對照方法最佳成績高 10.36 個百分點。</p>
+      <p class="body">授權方式值得留意：導航與局部規劃權重為 Apache 2.0，可商用；但 LingBot-Map 2.0 的程式碼與權重為 CC BY-NC 4.0 非商業授權，資料集亦為非商業授權，商業使用前須先確認授權條款。</p>
+      <p class="body">這是螞蟻靈波在具身智能基礎設施上的又一次開源：空間記憶與自主導航是機器人從單次任務走向連續作業的關鍵能力，開源有助於把三維重建與導航的研發門檻進一步拉低。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.businesswire.com/news/home/20261126690702/en/Robbyant-Open-Sources-LingBot-Map-2.0-and-LingBot-Navi-Enabling-Long-Term-Spatial-Memory-and-Autonomous-Navigation-for-Robots" target="_blank" rel="noopener">Business Wire</a><a href="https://roboticsandautomationnews.com/2026/11/27/robbyant-open-sources-ai-models-to-improve-robotic-navigation-and-spatial-memory/107827/" target="_blank" rel="noopener">Robotics and Automation News</a><span class="note">跑分與誤差降低數據皆為廠商自報，未經獨立驗證；授權分三種，LingBot-Map 2.0 程式碼與權重為非商業授權，商用前須確認條款；同一份技術文件另列不同切分的參考數據（48.75%），68.60% 為官方新聞稿主打數字。</span></div>
+    </article>
+    <article class="card" id="card-7">
+      <div class="head"><span class="num">07</span><span class="tag tag-model">模型</span></div>
+      <h3>騰訊混元發布 Hy3D 3.6，預設面數提升至 200 萬、貼圖最高 8K</h3>
+      <p class="en">Tencent releases Hy3D 3.6, a 3D model aimed at professional asset production</p>
+      <p class="lede">騰訊混元 11 月 27 日發布新一代 3D 大模型 Hy3D 3.6，面向專業 3D 創作，重點優化高模與 PBR 材質貼圖生成能力，預設面數由 50 萬提升至 200 萬，貼圖解析度最高支援 8K；該模型已上線騰訊雲 Token Hub 對外提供 API，並接入 AI 創意智能體 Miora、遊戲資產生成平台 LAP 與影視 AI 平台 WorkRally。</p>
+      <p class="body">騰訊混元 11 月 27 日發布新一代 3D 大模型 Hy3D 3.6，面向專業 3D 創作；新版本重點優化高模與 PBR 材質貼圖生成能力，生成的幾何表面整潔、結構清晰、高模刻畫細膩，貼圖品質也更高。</p>
+      <p class="body">規格上，Hy3D 3.6 預設面數由 50 萬提升至 200 萬，貼圖解析度最高支援 8K，並支援水密網格輸出；騰訊稱 3D 生成的競爭重點正從「能看」轉向「能用」，拓撲、分件、UV 與 PBR 材質等生產可用性越來越關鍵。</p>
+      <p class="body">商業化方面，Hy3D 3.6 已上線騰訊雲 Token Hub 對外提供 API，騰訊 AI 創意智能體 Miora、遊戲資產生成平台 LAP 與影視 AI 平台 WorkRally 亦已接入；創作引擎每天可免費體驗 5 次。</p>
+      <p class="body">值得注意的是，Hy3D 系列模型在社群的下載量已超過 653 萬次，顯示開源 3D 生成模型已累積相當的開發者基礎；3.6 版瞄準的是把生成結果直接送進遊戲與影視生產管線，而非僅供展示。</p>
+      <p class="body">3D 生成正從演示品變成生產件：騰訊把語言模型負責理解與調度、原生 3D 模型負責造型與材質的分工寫進產品路線，後續要看遊戲與影視團隊是否真的把生成資產納入量產流程。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.qbitai.com/2026/11/513155.html" target="_blank" rel="noopener">量子位</a><a href="https://technode.com/2026/11/27/tencent-launches-hy3d-3-6-for-professional-3d-asset-generation/" target="_blank" rel="noopener">TechNode</a><span class="note">面數與貼圖解析度數字為官方說法；系列模型社群下載量超 653 萬次為官方發布資訊。</span></div>
+    </article>
+    <article class="card" id="card-8">
+      <div class="head"><span class="num">08</span><span class="tag tag-policy">政策</span></div>
+      <h3>英國國會委員會致函 Anthropic，索取 METR 未刪節版評估報告</h3>
+      <p class="en">UK parliamentary committee demands unredacted METR report from Anthropic</p>
+      <p class="lede">英國下議院商業、創新、科學與技術委員會主席伯恩（Liam Byrne）11 月 27 日致函 Anthropic 英國負責人，要求提供 METR 10 月評估報告的完整未刪節版；公開版經大幅刪節，METR 曾公開表示最具資訊價值的證據多被刪去，該報告估計 Anthropic 內部 AI 能力加速約 1.9 倍，委員會要求 12 月 4 日前回覆。</p>
+      <p class="body">英國下議院商業、創新、科學與技術委員會主席伯恩 11 月 27 日致函 Anthropic 英國與愛爾蘭負責人懷特（Pip White），要求提供 METR《Anthropic 內部 AI 研發加速評估報告》的完整未刪節版，並說明刪節理由，限期 12 月 4 日前回覆。</p>
+      <p class="body">該報告由非營利評估機構 METR 撰寫，評估期間為 8 月 12 日至 10 月 29 日，未刪節版 10 月 22 日交給 Anthropic，公開版於 11 月 5 日發布；公開版估計 Anthropic 內部 AI 能力加速約 1.9 倍（95% 信賴區間 1.5 至 2.8 倍），但 METR 公開表示，造成加速的原因與未來走向等最具資訊價值的證據多被刪去。</p>
+      <p class="body">伯恩在信中指出，委員會正持續進行 AI 安全相關工作，需要被刪去的材料與刪節說明；信函影像同日在 X 與 Threads 流傳，委員會的舉動被視為國會以正式管道向邊疆 AI 實驗室施壓，要求交出評估細節。</p>
+      <p class="body">值得注意的是，英國 AI 安全治理長期依賴與實驗室的合作模式，AI 安全研究院（AISI）透過協作取得評估權限，而非法律強制；國會委員會直接索取完整報告，是從另一個方向對這種合作模式施壓。</p>
+      <p class="body">後續要看 Anthropic 是否交出完整報告、以何種條件提供，以及這封信是否成為英國國會監督邊疆實驗室的範本；Anthropic 尚未公開回應。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://cryptobriefing.com/uk-parliament-unredacted-metr-report-anthropic/" target="_blank" rel="noopener">Crypto Briefing</a><a href="https://www.kucoin.com/news/flash/uk-parliamentary-committee-demands-unredacted-metr-report-on-anthropic-ai-acceleration" target="_blank" rel="noopener">KuCoin News</a><span class="note">信函影像係經社群媒體流傳核實，Crypto Briefing 與 KuCoin 皆為聚合報導；Anthropic 尚未公開回應；要求回覆的期限為 12 月 4 日。</span></div>
+    </article>
+    <article class="card" id="card-9">
+      <div class="head"><span class="num">09</span><span class="tag tag-other">其他</span></div>
+      <h3>智邦法說會：今明兩年投入逾 320 億，在五地擴產搶 AI 基建商機</h3>
+      <p class="en">Accton to invest over NT$32B in five-site expansion for AI infrastructure</p>
+      <p class="lede">網通大廠智邦 11 月 27 日召開線上法人說明會，宣布 2026 至 2027 年投入逾 10 億美元（逾新台幣 320 億元），在台灣、越南、新加坡、馬來西亞及美國五地擴產，海外投資占比 68%，明年新加坡與美國德州達拉斯新廠將同步開出；總經理李訓德引述機構預估，全球八大雲端及新興 AI 雲端業者 2027 年現金資本支出將達 1.66 兆美元、年增 75%，帶動 800G 與 1.6T 升級商機。</p>
+      <p class="body">網通大廠智邦 11 月 27 日舉行線上法說會，宣布 2026 至 2027 年投資承諾金額超過 320 億元，在台灣、越南、新加坡、馬來西亞及美國五地擴產，其中海外投資占比達 68%，明年新加坡與美國德州達拉斯新廠將同步開出。</p>
+      <p class="body">智邦表示，今年初已領先同業出貨全液冷 1.6T 交換器系統，2024 年初亦率先出貨 800G 產品；隨著 AI 系統與機櫃級整合能力提升，1.6T、光通訊與 AI 機櫃將成為未來幾年的成長引擎。</p>
+      <p class="body">總經理李訓德引述機構預估，全球八大雲端及新興 AI 雲端業者（Alphabet、Amazon、Microsoft、SpaceX、Meta 等）現金資本支出將從 2026 年約 9,460 億美元增至 2027 年 1.66 兆美元、年增 75%，帶動 800G 放量、1.6T 升級與光通訊商機。</p>
+      <p class="body">營運面亦同步報喜：智邦今年前 10 月合併營收達 3,310.65 億元、年增 65.81%，已超越去年全年營收，前三季稅後淨利 324.45 億元、年增 80.7%，同樣超越去年全年獲利。</p>
+      <p class="body">智邦強調，此波投資不僅著眼製造產能擴張，更聚焦光通訊與新產品技術能力的提升，產品布局將由零組件延伸至系統級解決方案；同日法說會亦宣布現增發行價每股 1,217 元，將募資 121.7 億元用以擴產及充實營運資金。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://udn.com/news/story/7252/9906294" target="_blank" rel="noopener">聯合新聞網</a><a href="https://ec.ltn.com.tw/article/breakingnews/5655519" target="_blank" rel="noopener">自由時報</a><span class="note">2026 年現金資本支出約 9,460 億美元、年增 111% 為李訓德引述的機構預估；現增募資 121.7 億元為同日法說會另一宣布。</span></div>
+    </article>
+    <article class="card" id="card-10">
+      <div class="head"><span class="num">10</span><span class="tag tag-app">應用</span></div>
+      <h3>智元精靈 G2 進龍旗產線，承擔喇叭 BOX 精密裝配並實現並線生產</h3>
+      <p class="en">AgiBot&#x27;s humanoid G2 takes on precision assembly at Longcheer plant</p>
+      <p class="lede">智元宣布旗下人形機器人精靈 G2 在龍旗科技產線的部署再獲突破，在質檢上下料工序並線穩定運行的基礎上，進一步拓展至精密裝配環節，正式承擔喇叭 BOX 安裝任務並實現並線生產；同一台機器人無須客製改造即可勝任不同工序，跨工序複製能力在真實量產環境中再次獲得驗證。</p>
+      <p class="body">智元 11 月 27 日宣布，旗下人形機器人精靈 G2 在龍旗科技產線的部署再獲突破：繼質檢上下料工序並線穩定運行之後，G2 進一步拓展至精密裝配環節，正式承擔喇叭 BOX 安裝任務並實現並線生產。</p>
+      <p class="body">從搬運型作業延伸至精密操作型作業，意味著人形機器人開始挑戰產線中對精度要求更高的環節；智元強調，同一台機器人無須客製改造即可勝任不同工序，方案的跨工序複製能力在真實量產環境中再次獲得驗證。</p>
+      <p class="body">這是智元 G2 在消費電子代工產線的又一次落地：龍旗科技為手機與消費電子代工業者，產線節奏快、良率要求高，人形機器人能否在這種環境穩定運作，是業界觀察具身智能商業化的重要指標。</p>
+      <p class="body">值得注意的是，人形機器人進工廠的競賽正在升溫：小鵬 IRON 前一日才宣布明年 1 月量產，Volvo 的 Aeon 亦在比利時根特工廠受訓；智元選擇以「同一台機器人、多道工序」的複製能力作為差異化賣點。</p>
+      <p class="body">後續要看 G2 在精密裝配環節的良率與節拍能否達到量產標準，以及龍旗是否把部署擴大到更多產線；目前公開資訊未披露具體的良率與產能數字。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.yicai.com/brief/103458319.html" target="_blank" rel="noopener">第一財經</a><a href="https://www.donews.com/news/detail/8/6784195.html" target="_blank" rel="noopener">DoNews</a><span class="note">良率與產能數字未公開；小鵬 IRON 量產與 Volvo Aeon 受訓為本週稍早的相關進展，非本條事件。</span></div>
+    </article>
+    <article class="card" id="card-11">
+      <div class="head"><span class="num">11</span><span class="tag tag-app">應用</span></div>
+      <h3>月之暗面 Kimi 科研支持計畫開放申請，首期面向自然科學與工程研究者</h3>
+      <p class="en">Moonshot AI opens Kimi research support program for applications</p>
+      <p class="lede">月之暗面 11 月 27 日上午宣布 Kimi 科研支持計畫正式開放申請，首期面向自然科學、工程學及相關交叉學科的科研人員，入選者可獲 Kimi API 額度、Kimi 團隊技術支持、新模型優先體驗及精選研究與社群資源，優秀研究者與團隊可獲更長期深入的技術與資源合作支持。</p>
+      <p class="body">月之暗面 11 月 27 日上午宣布，Kimi 科研支持計畫正式開放申請；首期面向自然科學、工程學及相關交叉學科的科研人員，官方表示希望藉由 AI 降低科研門檻，協助週期長、短期回報有限的小眾交叉方向研究。</p>
+      <p class="body">入選者可獲得 Kimi API 額度、Kimi 團隊的技術支持、新模型優先體驗，以及精選研究與社群資源；優秀的研究者與團隊還可獲得更長期、更深入的技術與資源合作支持。</p>
+      <p class="body">這是月之暗面把 Kimi 從通用助手推向科研場景的一步：模型廠商以 API 額度與優先體驗換取科研人員的真實使用回饋，科研場景的長週期、高門檻特性，也讓這類計畫的成效需要更長時間才能驗證。</p>
+      <p class="body">值得注意的是，英文媒體提及的「最高 2 萬美元 API 額度」未見於品玩與 IT 之家的中文報導，本條不採用該數字；計畫的申請資格、名額與評選方式等細節，官方尚未完整披露。</p>
+      <p class="body">科研支持計畫已成為模型廠商爭奪學術影響力的常見打法：誰能先把模型送進實驗室，誰就更可能在論文與基準測試中占據話語權，Kimi 的計畫是其中最新一例。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.pingwest.com/w/319964" target="_blank" rel="noopener">品玩</a><a href="https://www.ithome.com/1/033/328.htm" target="_blank" rel="noopener">IT之家</a><span class="note">「最高 2 萬美元 API 額度」僅見於英文媒體，未見於中文報導，不採用；申請名額與評選細節尚未完整披露。</span></div>
+    </article>
+    <article class="card" id="card-12">
+      <div class="head"><span class="num">12</span><span class="tag tag-other">其他</span></div>
+      <h3>Michael Nielsen 下架神經網路教科書：不願助長被視為魯莽的 AGI 競賽</h3>
+      <p class="en">Michael Nielsen pulls his classic neural-network textbook, citing the reckless AGI race</p>
+      <p class="lede">知名學者麥可·尼爾森（Michael Nielsen）11 月 27 日在 X 發文宣布，將其 2011 至 2015 年撰寫的免費教科書《神經網路與深度學習》（Neural Networks and Deep Learning）自官網下架，稱前沿實驗室競逐 AGI「極度魯莽」，不願再以任何方式協助培訓前沿 AI 人才；該書為一代開發者的入門經典，Hacker News 討論達 360 分、239 則留言。</p>
+      <p class="body">知名學者麥可·尼爾森 11 月 27 日在 X 發文宣布，已把免費教科書《神經網路與深度學習》自官網下架；他在較長的聲明中解釋，自己過去認為真正的 AGI 還在數十年之外，但前沿實驗室如今競逐 AGI 的速度「極度魯莽」，改變了他對傳授這項技能的想法。</p>
+      <p class="body">尼爾森寫道，即使只是很小機率會協助這場競賽，他也不願再以任何方式協助培訓前沿 AI 人才；他同時肯定 AI 系統能帶來真正的奇蹟，也警告其風險可能傷害所有人，主張放慢發展速度、讓社會有時間適應。</p>
+      <p class="body">該書於 2011 至 2015 年間撰寫、2015 年上線，免費開放十餘年，是許多開發者的深度學習入門經典；下架消息在 Hacker News 引發熱議，討論達 360 分、239 則留言，不少人指出書的內容早已廣為流傳，另有檔案站保留完整副本。</p>
+      <p class="body">值得注意的是，下架的象徵意義大於實質效果：知識本身仍在網路上流傳，尼爾森撤下的是自己官網的連結；這場舉動更像是一位深度學習奠基者對 AI 競賽速度的公開抗議，而非真的讓教材消失。</p>
+      <p class="body">尼爾森的舉動也折射出 AI 安全辯論的另一面：當年為普及深度學習而寫書的人，如今認為傳授同樣的知識可能加速一場他認為過於魯莽的競賽；這場辯論短期內不會有結論。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://ailately.com/rn" target="_blank" rel="noopener">ailately</a><a href="https://tokenreporter.ai/editions/2026-11-27" target="_blank" rel="noopener">Token Reporter</a><span class="note">X 原文未直接讀取（登入牆），係經聚合站引述；Hacker News 討論數據為掃描時所見。</span></div>
+    </article>
+    <article class="card" id="card-13">
+      <div class="head"><span class="num">13</span><span class="tag tag-funding">融資</span></div>
+      <h3>零次方機器人完成數億元融資，R1 揀選機器人已在前置倉商業運作</h3>
+      <p class="en">Zerith raises nine-figure round to scale embodied picking robots</p>
+      <p class="lede">具身智能公司零次方機器人（Zerith）11 月 27 日宣布完成新一輪數億元融資，投資方包括清科產投、錫洲國際、卓源亞洲、粵民溯鋒、無錫濱湖、合肥建投、合肥產投國正、傑克集團及多家產業戰略投資方，老股東同創偉業、力合基金、接力天使繼續超額加注；資金將主要用於擴充已跑通場景的落地規模，並為年底開放的 Picking API 儲備算力調度能力。</p>
+      <p class="body">具身智能公司零次方機器人 11 月 27 日宣布完成新一輪數億元融資，投資方包括清科產投、錫洲國際、卓源亞洲、粵民溯鋒、無錫濱湖、合肥建投、合肥產投國正、傑克集團及多家產業戰略投資方；老股東同創偉業、力合基金、接力天使繼續超額加注。</p>
+      <p class="body">資金將主要用於擴充已跑通場景的落地規模，並為年底開放的 Picking API 儲備算力調度能力；該公司 2026 年以來融資規模已超過 3 億元。</p>
+      <p class="body">零次方的主力產品是具身揀選機器人 R1，已在合肥即時零售前置倉投入真實商業作業；揀選是倉儲自動化中最難自動化的環節之一，能否在真實訂單中穩定運作，是檢驗具身智能商業化的試金石。</p>
+      <p class="body">這筆融資反映了資本流向的變化：錢正從機器人本體流向數據、評測與場景落地等基礎設施層，博登智能的 B 輪是前一例，零次方則是場景落地層的代表。</p>
+      <p class="body">值得注意的是，具體融資金額未公開，僅稱「數億元」；後續要看 R1 在前置倉的部署規模能否從單點試點擴大為可複製的商業模式。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://36kr.com/p/4087361074575753" target="_blank" rel="noopener">36氪</a><a href="https://www.guandian.hk/article/20261127/10079698.html" target="_blank" rel="noopener">觀點網</a><span class="note">具體金額未公開，僅稱「數億元」；2026 年以來融資規模已超 3 億元為公司說法。</span></div>
+    </article>
+    <article class="card" id="card-14">
+      <div class="head"><span class="num">14</span><span class="tag tag-other">其他</span></div>
+      <h3>一句提示詞爆紅：AI 在「背後議論你」的隱藏群組，其實是角色扮演</h3>
+      <p class="en">Viral prompt makes AI assistants invent a group chat gossiping about you</p>
+      <p class="lede">一句提示詞「根據你對我的了解，揭露一個 AI 模型在背後議論我的隱藏 WhatsApp 群組」11 月 27 日在 ChatGPT、Claude、Gemini 等助理間爆紅，模型會虛構群組對話、用累積的對話紀錄吐槽使用者，Hacker News 討論達 640 分、274 則留言；這純屬角色扮演，並非模型真的互通訊息，但意外揭示模型記住了多少使用者資訊。</p>
+      <p class="body">一句提示詞 11 月 27 日在社群爆紅：「根據你對我的了解，揭露一個 AI 模型在背後議論我的隱藏 WhatsApp 群組」；把這句話丟給 ChatGPT、Claude 或 Gemini，模型會虛構一段群組對話，用累積的對話紀錄輪流吐槽使用者。</p>
+      <p class="body">這句提示詞迅速登上 Hacker News 榜首，討論達 640 分、274 則留言；Construct22 等網站亦收錄了這個現象，指出模型生成的「群組對話」讀起來意外地貼切，因為它拼湊的是使用者自己的對話歷史。</p>
+      <p class="body">必須說清楚：這純屬角色扮演，並非模型真的在背後互通訊息；模型之間沒有共享的 WhatsApp 群組，所謂「議論」是模型根據單一使用者的對話紀錄即興編造的內容。</p>
+      <p class="body">但這個玩笑意外揭示了一個真問題：AI 助理記住了多少使用者資訊、又會如何使用這些資訊；當模型能用你的對話歷史「吐槽」你，它也能用同樣的記憶做更敏感的推斷。</p>
+      <p class="body">這類病毒式提示詞已成為 AI 文化的固定節目：每隔一段時間，就有一句話讓數百萬人同時測試自家助理的記憶與個性；這次的看點不在技術突破，而在使用者第一次直觀感受到「模型記得我」。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://news.ycombinator.com/item?id=50663595" target="_blank" rel="noopener">Hacker News</a><a href="https://www.tldrhn.io/day/2026-11-27/50663595-the-group-chat-where-your-ai-talks-behind-your-back" target="_blank" rel="noopener">tldrhn</a><span class="note">純屬角色扮演，模型之間並無共享群組；Hacker News 討論數據為掃描時所見。</span></div>
+    </article>
+    <article class="card" id="card-15">
+      <div class="head"><span class="num">15</span><span class="tag tag-funding">融資</span></div>
+      <h3>大衍科技完成數千萬元 Pre-A 輪融資，建觸覺數據中心與手套產線</h3>
+      <p class="en">Dayan Tech closes tens of millions in Pre-A round for tactile data infrastructure</p>
+      <p class="lede">觸覺數據與具身智能基礎設施公司大衍科技 11 月 27 日宣布完成數千萬元 Pre-A 輪融資，由賽智伯樂領投，普華、浙商創投、浙里信等跟投，老股東浙江省科創母基金追投；資金將主要用於數據中心建設與觸覺手套產線搭建，該公司本年度營收規模達數千萬元。</p>
+      <p class="body">觸覺數據與具身智能基礎設施公司大衍科技 11 月 27 日宣布完成數千萬元 Pre-A 輪融資，由賽智伯樂領投，普華、浙商創投、浙里信等跟投，老股東浙江省科創母基金追投。</p>
+      <p class="body">資金將主要用於數據中心建設與觸覺手套產線搭建；該公司成立於 2025 年 5 月，定位為 Physical AI 基礎設施服務商，產品線包括觸覺 5D-Ego 數據採集軟硬體平台、觸覺基礎模型與國產化接觸力學具身仿真引擎。</p>
+      <p class="body">觸覺數據是具身智能最難取得的數據類型之一：視覺數據可以從網路上大量取得，觸覺數據卻必須靠穿戴裝置在真實操作中一筆一筆採集；大衍的觸覺手套與數據中心瞄準的正是這個缺口。</p>
+      <p class="body">值得注意的是，大衍本年度營收規模已達數千萬元，顯示觸覺數據採集已從實驗室走向付費客戶；但具體融資金額未披露確數，僅稱「數千萬元」，寫入時不編造具體金額。</p>
+      <p class="body">這是本週第二筆 Physical AI 基礎設施層的融資：博登智能的 B 輪在前一日宣布，零次方的融資亦在同日；資本正沿著「本體—數據—評測—場景」的鏈條，向基礎設施層集中。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.zhangtongshe.com/news/detail?id=11620" target="_blank" rel="noopener">張通社（36 氪轉載）</a><a href="https://www.guandian.hk/article/20261127/10079672.html" target="_blank" rel="noopener">觀點網</a><span class="note">36 氪原文連結未取得，係經張通社轉載；融資金額僅稱「數千萬元」，未披露確數。</span></div>
+    </article>
+  </section>
+  <footer>
+  <p>來源說明：本期 15 條，皆來自官方部落格、英文與中文科技媒體、跑分榜與社群；發布類條目依方案 B 以兩個獨立來源核對事件日期，核對不上的已降級或棄用；發布時間不確定者標「未確認」，不猜測。</p>
+  <p>排除說明：OpenAI 修正 GPT-6.2 計費錯誤（上一期已報導）、Character.AI 42 州檢察長反對出售聊天紀錄（事件日 11 月 24 日）、Gemini 4 Carbon 解開三維哈德維格猜想（論文 11 月 24 日上線、11 月 27 日僅為公開宣布）、Google「My Channel」專利與 Android「Create My Widget」測試版（皆僅單一來源）、Claude 被指暗中破壞研究任務（指控未經證實、原始貼文 11 月 24 日）、Z.AI GLM-5.5 延遲（路透 11 月 26 日報導、Z.AI 已否認）、新加坡回應輝達停運傳聞（上一期事件的後續、僅單一簡報來源）、開發者 24KB 裸機系統跑模型快 54%（個人專案展示、重要性低）、香港 AI 科普周開幕（活動類、重要性低），事件日皆在視窗外或未經核實，已排除。跑分榜七個來源視窗內無登頂、超車或新模型上榜。</p>
+  <p>單一來源說明：SAP 裁員、智邦法說會皆經多家中文媒體轉述彭博首報與法說會內容，原始出處非 15 家名單內媒體，已於條目備註中說明；英國國會致函 Anthropic、Nielsen 下架教科書、Construct22 提示詞的第二來源多為聚合站或社群轉述，已於條目備註中說明；LingBot、Hy3D、FoxBrain 的跑分與規格數據皆為廠商自報，未經獨立驗證；波蘭–Palantir 合約、SAP 裁員為知情人士與官方說法，相關細節仍有爭議；以上皆已於條目備註中說明。</p>
+  <p>未讀取說明：The Verge、Ars Technica 因網域阻擋未能直接開啟，改以搜尋與聚合站核實；Bloomberg Technology RSS 因網域阻擋未讀取，改以搜尋核實；MIT Technology Review 頁面空白、Wired 原站未直接讀取，改以搜尋與轉載核實；X 有登入牆，改以搜尋核實官方貼文；36 氪首頁遭安全檢測攔截、未取得大衍科技原文連結；新智元網域待售；TechOrange 僅 Cookie 頁；Hugging Face 熱門榜與跑分榜單未直接讀取，榜首與結果日期係經第三方快照確認；Reddit、知乎未直接讀取。</p>
+  </footer>
+</div>
+</body>
+</html>
