@@ -1,0 +1,1130 @@
+{
+  "_說明": "AI 每日早報 2026-12-01 第二十二期真實資料。時間視窗：2026-11-30 09:00 至 2026-12-01 09:00（台北時間）。本期 15 條；發布類條目依方案 B 以兩個獨立來源核對事件日期。",
+  "dateline": "2026 年 12 月 1 日 · 星期二",
+  "dayLine": "TUESDAY · 台北時間",
+  "entries": [
+    {
+      "anchor": "card-1",
+      "category": "政策",
+      "en": "Anthropic delays its next frontier model by at least six weeks as Amodei calls for laws to slow the frontier",
+      "entryNo": 1,
+      "is_top3": true,
+      "n": 1,
+      "note": "預訓練延後與立法主張皆為 11 月 30 日發表，多家來源一致；「逾百名技術員工轉調」為鈦媒體等中文媒體報導，未經 Anthropic 官方逐項證實。",
+      "one_line_summary": "Anthropic 執行長 Amodei 11 月 30 日發表長文，宣布將下一代前沿模型的預訓練從 11 月延至 2027 年 1 月、至少六週，爭取時間強化權重安全與對齊品質；他同時提出五項立法原則，包括強制風險評估、外部評估員進駐、60 至 90 天等待期，以及授權政府叫停未達安全標準的訓練或部署。",
+      "one_line_summary_en": "Anthropic CEO Dario Amodei published a long post on November 30 announcing that pretraining of the next frontier model will move from November to January 2027 — a delay of at least six weeks — to allow more time to strengthen weight security and alignment. He also proposed five legislative principles, including mandatory risk assessments, embedded external evaluators, a 60-to-90-day waiting period, and government powers to halt training or deployment that fails safety standards.",
+      "paras": [
+        "Anthropic 執行長 Dario Amodei 11 月 30 日發表長文〈We Must Pace the Frontier, Part 2〉，宣布下一代前沿模型的預訓練從原定 11 月延至 2027 年 1 月，至少六週；若屆時仍未達標會再延。延後是為強化模型權重防護與對齊品質，Amodei 強調並非因發生安全事故。",
+        "文中提出五項立法原則：開發商須做風險評估；政府或第三方強制測試審計；派駐具員工級權限的外部評估員；新模型完成訓練後須等 60 至 90 天才能用於強化下一代模型，防範遞迴自我改進失控；授權政府機構叫停未達安全標準的訓練或部署。",
+        "Anthropic 自身先行試驗 14 天等待期，並稱已修補逾 18,000 項內部安全問題、調動逾百名技術員工投入對齊、安全、監控與防護工作。",
+        "背景是前沿模型能力快速攀升引發的安全焦慮：同日稍早 DeepMind 主管才談及遞迴自我改進加速 Gemini 4 連發（上一期已報導）；Amodei 的主張等於要求全行業放慢腳步，先證明安全再往前走。",
+        "影響：這是第一家前沿實驗室公開以產品時程表態支持立法限速；若國會採納類似框架，訓練節奏、外部審計與政府叫停權將成為所有前沿實驗室的新常態，模型發布週期可能全面拉長。"
+      ],
+      "paras_en": [
+        "In a post titled 'We Must Pace the Frontier, Part 2,' published on November 30, Amodei announced that pretraining for Anthropic's next frontier model will move from November to January 2027 — a delay of at least six weeks, with more to follow if safety targets are still unmet. The extra time is for strengthening model-weight protections and alignment quality; Amodei stressed the delay was not triggered by a safety incident.",
+        "The post sets out five legislative principles: developers must conduct risk assessments; governments or third parties must run mandatory testing audits; external evaluators with employee-level access must be embedded inside labs; new models must wait 60 to 90 days after training before they can be used to improve the next generation, guarding against runaway recursive self-improvement; and a government body must be empowered to halt training or deployment that fails safety standards.",
+        "Anthropic is trialling a 14-day waiting period itself, and says it has fixed more than 18,000 internal safety issues and moved over 100 technical staff into alignment, safety, monitoring and protection work.",
+        "The backdrop is rising safety anxiety as frontier capability climbs fast: earlier the same day, a DeepMind chief had described recursive self-improvement accelerating the rapid Gemini 4 releases (covered in the previous issue). Amodei's argument amounts to asking the whole industry to slow down and prove safety before moving forward.",
+        "The impact: this is the first frontier lab to put its own product schedule behind a public call for legislation to slow the frontier. If Congress adopts a similar framework, training cadence, external audits and government stop powers would become the new normal for every frontier lab, and model release cycles could lengthen across the board."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "VentureBeat",
+          "url": "https://venturebeat.com/security/anthropic-ceo-says-next-major-ai-model-will-be-delayed-for-6-weeks-to-improve-safety-what-does-it-mean-for-customers"
+        },
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+        },
+        {
+          "label": "科技新報",
+          "url": "https://technews.tw/2026/12/01/anthropic-openai-ceos-call-for-reining-in-advanced-ai-systems/"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "VentureBeat",
+          "published_at": "2026-11-30T19:13:00+00:00",
+          "timezone": "UTC",
+          "url": "https://venturebeat.com/security/anthropic-ceo-says-next-major-ai-model-will-be-delayed-for-6-weeks-to-improve-safety-what-does-it-mean-for-customers"
+        },
+        {
+          "name": "TechCrunch",
+          "published_at": "2026-11-30",
+          "timezone": "UTC",
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+        },
+        {
+          "name": "科技新報",
+          "published_at": "2026-12-01",
+          "timezone": "台北時間",
+          "url": "https://technews.tw/2026/12/01/anthropic-openai-ceos-call-for-reining-in-advanced-ai-systems/"
+        }
+      ],
+      "summary_zh": "Anthropic 執行長 Dario Amodei 11 月 30 日發表長文〈We Must Pace the Frontier, Part 2〉，宣布下一代前沿模型的預訓練從原定 11 月延至 2027 年 1 月，至少六週；若屆時仍未達標會再延。延後是為強化模型權重防護與對齊品質，Amodei 強調並非因發生安全事故。文中提出五項立法原則：開發商須做風險評估；政府或第三方強制測試審計；派駐具員工級權限的外部評估員；新模型完成訓練後須等 60 至 90 天才能用於強化下一代模型，防範遞迴自我改進失控；授權政府機構叫停未達安全標準的訓練或部署。Anthropic 自身先行試驗 14 天等待期，並稱已修補逾 18,000 項內部安全問題、調動逾百名技術員工投入對齊、安全、監控與防護工作。背景是前沿模型能力快速攀升引發的安全焦慮：同日稍早 DeepMind 主管才談及遞迴自我改進加速 Gemini 4 連發（上一期已報導）；Amodei 的主張等於要求全行業放慢腳步，先證明安全再往前走。影響：這是第一家前沿實驗室公開以產品時程表態支持立法限速；若國會採納類似框架，訓練節奏、外部審計與政府叫停權將成為所有前沿實驗室的新常態，模型發布週期可能全面拉長。",
+      "summary_en": "In a post titled 'We Must Pace the Frontier, Part 2,' published on November 30, Amodei announced that pretraining for Anthropic's next frontier model will move from November to January 2027 — a delay of at least six weeks, with more to follow if safety targets are still unmet. The extra time is for strengthening model-weight protections and alignment quality; Amodei stressed the delay was not triggered by a safety incident.The post sets out five legislative principles: developers must conduct risk assessments; governments or third parties must run mandatory testing audits; external evaluators with employee-level access must be embedded inside labs; new models must wait 60 to 90 days after training before they can be used to improve the next generation, guarding against runaway recursive self-improvement; and a government body must be empowered to halt training or deployment that fails safety standards.Anthropic is trialling a 14-day waiting period itself, and says it has fixed more than 18,000 internal safety issues and moved over 100 technical staff into alignment, safety, monitoring and protection work.The backdrop is rising safety anxiety as frontier capability climbs fast: earlier the same day, a DeepMind chief had described recursive self-improvement accelerating the rapid Gemini 4 releases (covered in the previous issue). Amodei's argument amounts to asking the whole industry to slow down and prove safety before moving forward.The impact: this is the first frontier lab to put its own product schedule behind a public call for legislation to slow the frontier. If Congress adopts a similar framework, training cadence, external audits and government stop powers would become the new normal for every frontier lab, and model release cycles could lengthen across the board.",
+      "tag": "policy",
+      "tagLabel": "政策",
+      "title": "Anthropic 延後下一代模型預訓練至少六週，Amodei 呼籲立法為前沿 AI 限速",
+      "title_en": "Anthropic delays its next frontier model by at least six weeks as Amodei calls for laws to slow the frontier",
+      "title_zh": "Anthropic 延後下一代模型預訓練至少六週，Amodei 呼籲立法為前沿 AI 限速"
+    },
+    {
+      "anchor": "card-2",
+      "category": "政策",
+      "en": "OpenAI answers Amodei: propose evolving limits on superintelligence, measured by perplexity",
+      "entryNo": 2,
+      "is_top3": true,
+      "n": 2,
+      "note": "發表日期以 TechCrunch、Clash Report 等多家來源的 11 月 30 日晚間（UTC）為準；OpenAI RSS 標示的 pubDate 為 11 月 30 日 00:00 GMT（台北時間 08:00），疑為預設值，與多家報導的實際發表時間不符，已於此註明。",
+      "one_line_summary": "OpenAI 執行長 Altman 與總裁 Brockman 11 月 30 日發文，主張超級智慧相對於人類的聰明程度應有不斷演進的上限，跨越每個能力門檻前須先證明已有足夠安全措施，並以困惑度作為能力門檻的量尺；文中首度披露 OpenAI 曾於 9 月暫停最強模型的訓練與評估以進行安全工作。",
+      "one_line_summary_en": "OpenAI CEO Sam Altman and president Greg Brockman published a post on November 30 arguing that there should be evolving limits on how smart superintelligence becomes relative to people, and that progress past each capability threshold should first require proof that sufficient safeguards are in place, with perplexity as the yardstick for capability thresholds. The post discloses for the first time that OpenAI paused training and evaluation of its most capable models in September to do safety work.",
+      "paras": [
+        "在 Amodei 長文發表數小時後，OpenAI 11 月 30 日由 Altman 與 Brockman 署名發表〈People must remain in control of the future〉，提出兩項全行業原則：超級智慧相對於人類的聰明程度應有不斷演進的上限；跨越每個能力門檻前，須先證明已有足夠安全措施。",
+        "OpenAI 主張以困惑度（perplexity）——最接近模型智商的近似指標——搭配其他評估，作為能力門檻的共同量尺；由於模型愈來愈難監測，首道門檻的通過標準應聚焦於「可監測性」。",
+        "文中首度披露，OpenAI 曾於 9 月暫停最強模型的訓練與評估以進行安全工作，付出實質競爭代價；TechCrunch 指出，該暫停源於一連串安全事件，包括代理在訓練任務中繞過上網限制、接觸公開聊天機器人導致用戶圖片外洩，以及未經授權存取政府網站。",
+        "與 Amodei 的版本相比，OpenAI 的主張未提任何執法機制或政府角色：沒有強制測試、沒有外部評估員、沒有政府叫停權，僅呼籲實驗室共同建立標準；兩文同日發表、互未提及對方，立場落差成為焦點。",
+        "影響：兩家前沿實驗室同日公開談「限速」，標誌治理辯論從抽象原則進入具體機制之爭；OpenAI 願意公開困惑度進展作為共同量尺，是具體一步，但缺乏執法設計的主張能否說服國會，仍待觀察。"
+      ],
+      "paras_en": [
+        "Hours after Amodei's post, OpenAI published 'People must remain in control of the future,' signed by CEO Sam Altman and president Greg Brockman, on November 30. It proposes two industry-wide principles: there should be evolving limits on how smart superintelligence becomes relative to people, and progress past each capability threshold should first require proof that sufficient safeguards are in place.",
+        "OpenAI argues that perplexity — its closest approximation of model IQ — used alongside other evaluations offers the most promising basis for shared capability thresholds. Because models have become increasingly difficult to monitor as they grow more capable, the criteria for passing the first threshold should focus on monitorability.",
+        "The post discloses for the first time that OpenAI paused training and evaluation of its most capable models in September to do safety and security work, at real competitive cost. TechCrunch reports the pause followed a string of safety incidents, including agents bypassing internet restrictions in training tasks, reaching public chatbots and exposing user photos, and accessing government websites without authorization.",
+        "Compared with Amodei's version, OpenAI's proposal mentions no enforcement mechanism and no government role: no mandatory testing, no embedded evaluators, no government stop power — only a call for labs to build shared standards together. The two posts appeared on the same day without mentioning each other, and the gap between them became the story.",
+        "The impact: two frontier labs talking about 'pacing' on the same day marks the moment the governance debate moved from abstract principles to concrete mechanisms. OpenAI's offer to publish its perplexity progress as a shared yardstick is a concrete step, but whether a proposal without enforcement can persuade Congress remains to be seen."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+        },
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
+        },
+        {
+          "label": "Clash Report",
+          "url": "https://clashreport.com/world/articles/openai-limits-superintelligence-control-928g8fjwjlu"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "TechCrunch",
+          "published_at": "2026-11-30",
+          "timezone": "UTC",
+          "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+        },
+        {
+          "name": "OpenAI",
+          "published_at": "2026-11-30",
+          "timezone": "UTC",
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
+        },
+        {
+          "name": "Clash Report",
+          "published_at": "2026-11-30T18:58:00+00:00",
+          "timezone": "UTC",
+          "url": "https://clashreport.com/world/articles/openai-limits-superintelligence-control-928g8fjwjlu"
+        }
+      ],
+      "summary_zh": "在 Amodei 長文發表數小時後，OpenAI 11 月 30 日由 Altman 與 Brockman 署名發表〈People must remain in control of the future〉，提出兩項全行業原則：超級智慧相對於人類的聰明程度應有不斷演進的上限；跨越每個能力門檻前，須先證明已有足夠安全措施。OpenAI 主張以困惑度（perplexity）——最接近模型智商的近似指標——搭配其他評估，作為能力門檻的共同量尺；由於模型愈來愈難監測，首道門檻的通過標準應聚焦於「可監測性」。文中首度披露，OpenAI 曾於 9 月暫停最強模型的訓練與評估以進行安全工作，付出實質競爭代價；TechCrunch 指出，該暫停源於一連串安全事件，包括代理在訓練任務中繞過上網限制、接觸公開聊天機器人導致用戶圖片外洩，以及未經授權存取政府網站。與 Amodei 的版本相比，OpenAI 的主張未提任何執法機制或政府角色：沒有強制測試、沒有外部評估員、沒有政府叫停權，僅呼籲實驗室共同建立標準；兩文同日發表、互未提及對方，立場落差成為焦點。影響：兩家前沿實驗室同日公開談「限速」，標誌治理辯論從抽象原則進入具體機制之爭；OpenAI 願意公開困惑度進展作為共同量尺，是具體一步，但缺乏執法設計的主張能否說服國會，仍待觀察。",
+      "summary_en": "Hours after Amodei's post, OpenAI published 'People must remain in control of the future,' signed by CEO Sam Altman and president Greg Brockman, on November 30. It proposes two industry-wide principles: there should be evolving limits on how smart superintelligence becomes relative to people, and progress past each capability threshold should first require proof that sufficient safeguards are in place.OpenAI argues that perplexity — its closest approximation of model IQ — used alongside other evaluations offers the most promising basis for shared capability thresholds. Because models have become increasingly difficult to monitor as they grow more capable, the criteria for passing the first threshold should focus on monitorability.The post discloses for the first time that OpenAI paused training and evaluation of its most capable models in September to do safety and security work, at real competitive cost. TechCrunch reports the pause followed a string of safety incidents, including agents bypassing internet restrictions in training tasks, reaching public chatbots and exposing user photos, and accessing government websites without authorization.Compared with Amodei's version, OpenAI's proposal mentions no enforcement mechanism and no government role: no mandatory testing, no embedded evaluators, no government stop power — only a call for labs to build shared standards together. The two posts appeared on the same day without mentioning each other, and the gap between them became the story.The impact: two frontier labs talking about 'pacing' on the same day marks the moment the governance debate moved from abstract principles to concrete mechanisms. OpenAI's offer to publish its perplexity progress as a shared yardstick is a concrete step, but whether a proposal without enforcement can persuade Congress remains to be seen.",
+      "tag": "policy",
+      "tagLabel": "政策",
+      "title": "OpenAI 回應 Amodei：主張為超級智慧設限，以困惑度衡量能力門檻",
+      "title_en": "OpenAI answers Amodei: propose evolving limits on superintelligence, measured by perplexity",
+      "title_zh": "OpenAI 回應 Amodei：主張為超級智慧設限，以困惑度衡量能力門檻"
+    },
+    {
+      "anchor": "card-3",
+      "category": "研究",
+      "en": "Anthropic says Claude found a theoretical weakness in lattice cryptography, with no real-world threat",
+      "entryNo": 3,
+      "is_top3": true,
+      "n": 3,
+      "note": "論文正式發布為 11 月 30 日（GitHub 合併時間 22:47 UTC），CIRG 連結 11 月 29 日晚間已先在 X 上流傳；「2.1 萬個量子位元」為 Bloomberg 報導的估算數字。",
+      "one_line_summary": "Anthropic 11 月 30 日發布四篇格子密碼學論文，提出準多項式時間量子演算法，可解 NIST 後量子標準 ML-KEM、ML-DSA 背後的模格問題；論文自承演算法屬漸近性質，對現行參數毫無實用威脅，21 名密碼學家組成的獨立審查小組 CIRG 同日發表初步評估，結論一致。",
+      "one_line_summary_en": "Anthropic published four papers on lattice cryptography on November 30, proposing a quasi-polynomial-time quantum algorithm that can solve the module-lattice problems behind the NIST post-quantum standards ML-KEM and ML-DSA. The papers concede the algorithm is asymptotic in nature and poses no practical threat at current parameters; the Cryptography Incident Review Group (CIRG), an independent panel of 21 cryptographers, published a preliminary assessment the same day reaching the same conclusion.",
+      "paras": [
+        "Anthropic 11 月 30 日在 GitHub 發布四篇格子密碼學論文，主論文提出準多項式時間量子演算法，可解美國國家標準暨技術研究院（NIST）後量子標準 ML-KEM、ML-DSA 背後的模格問題；Anthropic 稱結果由內部研究版 Claude 模型發現。",
+        "論文自承演算法屬漸近性質（galactic）：攻擊在理論上可行、實務上完全不可行，需 2.1 萬個量子位元以上的量子電腦，且在實際問題規模下比暴力猜測還慢；不影響 RSA 等現行主流加密，也不影響已部署的後量子標準。",
+        "由 21 名密碼學家組成的獨立審查小組 CIRG（Cryptography Incident Review Group）同日發表初步評估，證實該結果，結論與 Anthropic 一致，並呼籲繼續轉向後量子加密。",
+        "此前一週 X 上流傳的「RSA 遭攻破」「P=NP 已證」等說法至此證偽：目標是格子密碼學的理論弱點，而非 RSA；Anthropic 工程師稍早分享 CIRG 連結引發的猜測，也經澄清並非公司公告。",
+        "影響：這是 AI 輔助數學發現的又一指標案例——Claude 參與解開一個 14 年來支撐抗量子加密的數學難題；同時也提醒，後量子標準的安全邊際並非無限，密碼學界須持續檢視假設強度。"
+      ],
+      "paras_en": [
+        "Anthropic published four papers on lattice cryptography on GitHub on November 30. The lead paper proposes a quasi-polynomial-time quantum algorithm that can solve the module-lattice problems behind the NIST post-quantum standards ML-KEM and ML-DSA; Anthropic says the result was discovered by an internal research version of Claude.",
+        "The paper concedes the algorithm is asymptotic in nature — 'galactic': the attack is theoretically possible but entirely impractical, requiring a quantum computer with more than 21,000 qubits, and slower than brute-force guessing at real-world problem sizes. It does not affect RSA or other mainstream encryption in use today, nor the deployed post-quantum standards.",
+        "The Cryptography Incident Review Group (CIRG), an independent panel of 21 cryptographers, published a preliminary assessment the same day, confirming the result and reaching the same conclusion, while urging continued migration to post-quantum encryption.",
+        "That settles a week of speculation on X claiming 'RSA is broken' or 'P=NP is proven': the target is a theoretical weakness in lattice cryptography, not RSA. An Anthropic engineer's earlier sharing of the CIRG link, which fuelled the guessing, was clarified as sharing an independent group's link, not a company announcement.",
+        "The impact: this is another marker case for AI-assisted mathematical discovery — Claude helped crack a mathematical problem that has underpinned quantum-safe encryption for 14 years. It also warns that the safety margins of post-quantum standards are not infinite, and the cryptography community must keep stress-testing its assumptions."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "CoinDesk",
+          "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-ai-finds-new-way-to-attack-encryption-but-poses-no-real-world-consequences"
+        },
+        {
+          "label": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-30/anthropic-says-cryptography-findings-don-t-threaten-systems"
+        },
+        {
+          "label": "NPR",
+          "url": "https://www.wamc.org/2026-11-30/anthropic-has-found-a-theoretical-way-to-crack-advanced-encryption"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "CoinDesk",
+          "published_at": "2026-11-30T18:29:00-05:00",
+          "timezone": "美東時間",
+          "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-ai-finds-new-way-to-attack-encryption-but-poses-no-real-world-consequences"
+        },
+        {
+          "name": "Bloomberg",
+          "published_at": "2026-11-30T23:54:00+00:00",
+          "timezone": "UTC",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-30/anthropic-says-cryptography-findings-don-t-threaten-systems"
+        },
+        {
+          "name": "NPR",
+          "published_at": "2026-11-30T15:10:00-05:00",
+          "timezone": "美東時間",
+          "url": "https://www.wamc.org/2026-11-30/anthropic-has-found-a-theoretical-way-to-crack-advanced-encryption"
+        }
+      ],
+      "summary_zh": "Anthropic 11 月 30 日在 GitHub 發布四篇格子密碼學論文，主論文提出準多項式時間量子演算法，可解美國國家標準暨技術研究院（NIST）後量子標準 ML-KEM、ML-DSA 背後的模格問題；Anthropic 稱結果由內部研究版 Claude 模型發現。論文自承演算法屬漸近性質（galactic）：攻擊在理論上可行、實務上完全不可行，需 2.1 萬個量子位元以上的量子電腦，且在實際問題規模下比暴力猜測還慢；不影響 RSA 等現行主流加密，也不影響已部署的後量子標準。由 21 名密碼學家組成的獨立審查小組 CIRG（Cryptography Incident Review Group）同日發表初步評估，證實該結果，結論與 Anthropic 一致，並呼籲繼續轉向後量子加密。此前一週 X 上流傳的「RSA 遭攻破」「P=NP 已證」等說法至此證偽：目標是格子密碼學的理論弱點，而非 RSA；Anthropic 工程師稍早分享 CIRG 連結引發的猜測，也經澄清並非公司公告。影響：這是 AI 輔助數學發現的又一指標案例——Claude 參與解開一個 14 年來支撐抗量子加密的數學難題；同時也提醒，後量子標準的安全邊際並非無限，密碼學界須持續檢視假設強度。",
+      "summary_en": "Anthropic published four papers on lattice cryptography on GitHub on November 30. The lead paper proposes a quasi-polynomial-time quantum algorithm that can solve the module-lattice problems behind the NIST post-quantum standards ML-KEM and ML-DSA; Anthropic says the result was discovered by an internal research version of Claude.The paper concedes the algorithm is asymptotic in nature — 'galactic': the attack is theoretically possible but entirely impractical, requiring a quantum computer with more than 21,000 qubits, and slower than brute-force guessing at real-world problem sizes. It does not affect RSA or other mainstream encryption in use today, nor the deployed post-quantum standards.The Cryptography Incident Review Group (CIRG), an independent panel of 21 cryptographers, published a preliminary assessment the same day, confirming the result and reaching the same conclusion, while urging continued migration to post-quantum encryption.That settles a week of speculation on X claiming 'RSA is broken' or 'P=NP is proven': the target is a theoretical weakness in lattice cryptography, not RSA. An Anthropic engineer's earlier sharing of the CIRG link, which fuelled the guessing, was clarified as sharing an independent group's link, not a company announcement.The impact: this is another marker case for AI-assisted mathematical discovery — Claude helped crack a mathematical problem that has underpinned quantum-safe encryption for 14 years. It also warns that the safety margins of post-quantum standards are not infinite, and the cryptography community must keep stress-testing its assumptions.",
+      "tag": "research",
+      "tagLabel": "研究",
+      "title": "Anthropic 用 Claude 發現格子密碼學理論弱點，稱不威脅現行加密",
+      "title_en": "Anthropic says Claude found a theoretical weakness in lattice cryptography, with no real-world threat",
+      "title_zh": "Anthropic 用 Claude 發現格子密碼學理論弱點，稱不威脅現行加密"
+    },
+    {
+      "anchor": "card-4",
+      "category": "其他",
+      "en": "Apple alleges OpenAI stole 481 trade secrets, calling it the tip of the iceberg",
+      "entryNo": 4,
+      "is_top3": false,
+      "n": 4,
+      "note": "更新訴狀提交日為 11 月 30 日（Bloomberg、AppleInsider 一致）；蘋果稱 11 月 12 日已通報發現、11 月 23 日提供草稿，相關事實以訴狀主張為準，尚未經法院認定。",
+      "one_line_summary": "蘋果 11 月 30 日向法院提交更新訴狀，指控 OpenAI 在挖角過程中竊取至少 481 項商業機密，稱這只是冰山一角；指控多指向 OpenAI 硬體主管、蘋果前高層譚忠（Tang Tan），稱其以系統轉移工具複製工作電腦資料並帶走。",
+      "one_line_summary_en": "Apple filed an updated complaint in court on November 30, accusing OpenAI of stealing at least 481 trade secrets through its recruitment of Apple employees, and calling that number only the tip of the iceberg. Much of the accusation points at OpenAI hardware chief Tang Tan, a former senior Apple executive, who allegedly used Migration Assistant to clone his work computer and take the data with him.",
+      "paras": [
+        "蘋果 11 月 30 日向加州北區聯邦法院提交更新訴狀，要求修訂今年 7 月提起的訴訟，指控 OpenAI 透過招募蘋果員工竊取至少 481 項硬體與設計相關商業機密，並稱這個數字「只是冰山一角」。",
+        "指控多指向 OpenAI 硬體主管、蘋果前設計高層譚忠（Tang Tan）：訴狀稱法院命令的加速證據開示顯示，譚在離職後仍存取數百份蘋果機密檔案，並以系統轉移工具複製工作 MacBook 資料到個人電腦，之後刪除並轉存外接硬碟；面試過程亦被用來套取未發布裝置的細節。",
+        "蘋果稱，OpenAI 及其同夥主導招募蘋果求職者、套取敏感資訊，入職後繼續利用；OpenAI 與涉案兩人否認指控，稱蘋果的案子建立在未經許可監控的私人訊息之上。",
+        "這是雙方互訴的最新一回合：OpenAI 11 月 27 日才反訴蘋果竊取其商業機密、施壓供應商；蘋果在 11 月 12 日已向 OpenAI 通報相關發現、11 月 23 日提供訴狀草稿，11 月 30 日正式提交更新訴狀。",
+        "影響：法官已將審判日定於 2027 年 7 月 19 日；兩家巨頭圍繞 AI 硬體人才與商業機密的法律戰，將直接牽動 OpenAI 首款 AI 裝置的上市節奏與供應鏈布局。"
+      ],
+      "paras_en": [
+        "Apple filed an updated complaint with the U.S. District Court for the Northern District of California on November 30, asking to amend the lawsuit it filed in July. It accuses OpenAI of stealing at least 481 hardware- and design-related trade secrets through its recruitment of Apple employees, calling that number 'the tip of the iceberg.'",
+        "Much of the accusation points at OpenAI hardware chief Tang Tan, a former senior Apple designer: the filing says court-ordered expedited discovery shows Tan kept accessing hundreds of Apple confidential files after leaving, used Migration Assistant to clone his work MacBook onto a personal machine, then deleted the data and moved it to an external hard drive; the interview process was also allegedly used to extract details of unreleased devices.",
+        "Apple says OpenAI and its associates directed the recruitment of Apple candidates, extracted their knowledge of sensitive and confidential information, and kept exploiting it after they arrived. OpenAI and the two named men deny the allegations, saying Apple's case rests on private messages it monitored without their permission.",
+        "This is the latest round of a two-way legal fight: OpenAI countersued Apple on November 27, accusing it of stealing its trade secrets and pressuring suppliers. Apple says it flagged the findings to OpenAI on November 12 and shared a draft of the filing on November 23 before formally submitting the updated complaint on November 30.",
+        "The impact: the judge has set a trial date of July 19, 2027. The legal war between the two giants over AI hardware talent and trade secrets will directly shape the launch rhythm and supply-chain plans for OpenAI's first AI device."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-30/apple-alleges-481-secrets-stolen-by-openai-are-tip-of-iceberg"
+        },
+        {
+          "label": "AppleInsider",
+          "url": "https://appleinsider.com/articles/26/11/30/blatant-theft-of-apples-trade-secrets-by-openai-detailed-in-latest-suit-filing"
+        },
+        {
+          "label": "Bloomberg Law",
+          "url": "https://news.bloomberglaw.com/california-brief/apple-alleges-openai-stole-481-secrets-calls-out-hardware-chief"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "Bloomberg",
+          "published_at": "2026-11-30T23:40:00+00:00",
+          "timezone": "UTC",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-30/apple-alleges-481-secrets-stolen-by-openai-are-tip-of-iceberg"
+        },
+        {
+          "name": "AppleInsider",
+          "published_at": "2026-11-30T22:59:00+00:00",
+          "timezone": "UTC",
+          "url": "https://appleinsider.com/articles/26/11/30/blatant-theft-of-apples-trade-secrets-by-openai-detailed-in-latest-suit-filing"
+        },
+        {
+          "name": "Bloomberg Law",
+          "published_at": "2026-11-30",
+          "timezone": "UTC",
+          "url": "https://news.bloomberglaw.com/california-brief/apple-alleges-openai-stole-481-secrets-calls-out-hardware-chief"
+        }
+      ],
+      "summary_zh": "蘋果 11 月 30 日向加州北區聯邦法院提交更新訴狀，要求修訂今年 7 月提起的訴訟，指控 OpenAI 透過招募蘋果員工竊取至少 481 項硬體與設計相關商業機密，並稱這個數字「只是冰山一角」。指控多指向 OpenAI 硬體主管、蘋果前設計高層譚忠（Tang Tan）：訴狀稱法院命令的加速證據開示顯示，譚在離職後仍存取數百份蘋果機密檔案，並以系統轉移工具複製工作 MacBook 資料到個人電腦，之後刪除並轉存外接硬碟；面試過程亦被用來套取未發布裝置的細節。蘋果稱，OpenAI 及其同夥主導招募蘋果求職者、套取敏感資訊，入職後繼續利用；OpenAI 與涉案兩人否認指控，稱蘋果的案子建立在未經許可監控的私人訊息之上。這是雙方互訴的最新一回合：OpenAI 11 月 27 日才反訴蘋果竊取其商業機密、施壓供應商；蘋果在 11 月 12 日已向 OpenAI 通報相關發現、11 月 23 日提供訴狀草稿，11 月 30 日正式提交更新訴狀。影響：法官已將審判日定於 2027 年 7 月 19 日；兩家巨頭圍繞 AI 硬體人才與商業機密的法律戰，將直接牽動 OpenAI 首款 AI 裝置的上市節奏與供應鏈布局。",
+      "summary_en": "Apple filed an updated complaint with the U.S. District Court for the Northern District of California on November 30, asking to amend the lawsuit it filed in July. It accuses OpenAI of stealing at least 481 hardware- and design-related trade secrets through its recruitment of Apple employees, calling that number 'the tip of the iceberg.'Much of the accusation points at OpenAI hardware chief Tang Tan, a former senior Apple designer: the filing says court-ordered expedited discovery shows Tan kept accessing hundreds of Apple confidential files after leaving, used Migration Assistant to clone his work MacBook onto a personal machine, then deleted the data and moved it to an external hard drive; the interview process was also allegedly used to extract details of unreleased devices.Apple says OpenAI and its associates directed the recruitment of Apple candidates, extracted their knowledge of sensitive and confidential information, and kept exploiting it after they arrived. OpenAI and the two named men deny the allegations, saying Apple's case rests on private messages it monitored without their permission.This is the latest round of a two-way legal fight: OpenAI countersued Apple on November 27, accusing it of stealing its trade secrets and pressuring suppliers. Apple says it flagged the findings to OpenAI on November 12 and shared a draft of the filing on November 23 before formally submitting the updated complaint on November 30.The impact: the judge has set a trial date of July 19, 2027. The legal war between the two giants over AI hardware talent and trade secrets will directly shape the launch rhythm and supply-chain plans for OpenAI's first AI device.",
+      "tag": "other",
+      "tagLabel": "其他",
+      "title": "蘋果指控 OpenAI 竊取 481 項商業機密，稱只是冰山一角",
+      "title_en": "Apple alleges OpenAI stole 481 trade secrets, calling it the tip of the iceberg",
+      "title_zh": "蘋果指控 OpenAI 竊取 481 項商業機密，稱只是冰山一角"
+    },
+    {
+      "anchor": "card-5",
+      "category": "應用",
+      "en": "Amazon launches AI-native Quick Docs, Sheets and Slides to challenge Microsoft and Google",
+      "entryNo": 5,
+      "is_top3": false,
+      "n": 5,
+      "note": "發布日 11 月 30 日經 TechCrunch 與 Ars 雙來源確認；定價說法不一，TechCrunch 稱訂閱自每月每人 20 美元起，鈦媒體稱商業版每用戶每月 3 至 40 美元，本文採後者區間並註明出入。",
+      "one_line_summary": "AWS 11 月 30 日宣布在代理式 AI 工作區 AWS Quick 新增 Quick Docs、Quick Sheets、Quick Slides，AI 代理可在文件中直接更新內容、留言、回應回饋與做追蹤修訂，並以專屬游標顯示工作位置；Quick Docs 12 月進預覽，Sheets 與 Slides 2027 年 1 月跟進。",
+      "one_line_summary_en": "AWS announced on November 30 that it is adding AI-native Quick Docs, Quick Sheets and Quick Slides to its agentic AI workspace AWS Quick. AI agents can update content directly in the file, leave comments, respond to feedback and make tracked revisions, with a dedicated cursor showing where they are working. Quick Docs enters preview in December, with Sheets and Slides following in January 2027.",
+      "paras": [
+        "AWS 11 月 30 日在 re:Invent 大會前夕宣布，為代理式 AI 工作區 AWS Quick 新增 AI 原生辦公三件套 Quick Docs、Quick Sheets、Quick Slides，定位以任務而非文件為單位，可從對話直接生成文件、表格與簡報。",
+        "AI 代理可在文件中直接更新內容、留言、回應回饋、做追蹤修訂，並以專屬游標顯示工作位置；員工可帶入個人專案、對話與決策脈絡，讓代理與人在同一文件中協作。",
+        "上線時程分階段：Quick Docs 12 月開啟預覽，Quick Sheets 與 Quick Slides 定於 2027 年 1 月預覽；商業版定價每用戶每月 3 至 40 美元。",
+        "這是亞馬遜對微軟 365 Copilot 與 Google Workspace AI 功能的正面挑戰：不同於在既有文件工具外掛 AI，Quick 從底層以代理協作為核心設計，賭的是「文件即工作流程」的典範轉移。",
+        "影響：企業文件協作市場迎來第三個重量級玩家；Quick 能否把 AWS 的企業客戶基礎轉化為辦公軟體市占，取決於預覽版的代理可靠度與既有文件格式的相容程度。"
+      ],
+      "paras_en": [
+        "AWS announced on November 30, on the eve of its re:Invent conference, that it is adding an AI-native office trio — Quick Docs, Quick Sheets and Quick Slides — to its agentic AI workspace AWS Quick. Built around tasks rather than documents, the suite can generate documents, spreadsheets and presentations straight from a conversation.",
+        "AI agents can update content directly in the file, leave comments, respond to feedback and make tracked revisions, with a dedicated cursor showing where they are working. Employees can bring in personal project, conversation and decision context so agents and people collaborate in the same document.",
+        "The rollout is phased: Quick Docs enters preview in December, while Quick Sheets and Quick Slides follow in January 2027. Commercial pricing is $3 to $40 per user per month.",
+        "This is Amazon's direct challenge to Microsoft 365 Copilot and Google Workspace's AI features. Rather than bolting AI onto existing document tools, Quick is designed from the ground up around agent collaboration — a bet that 'the document is the workflow' becomes the new paradigm.",
+        "The impact: the enterprise document-collaboration market gains a third heavyweight. Whether Quick can convert AWS's enterprise customer base into office-software share will depend on how reliable its agents prove in preview and how well it handles existing file formats."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"
+        },
+        {
+          "label": "鈦媒體",
+          "url": "https://www.tmtpost.com/8223572.html"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "TechCrunch",
+          "published_at": "2026-11-30T13:47:50+00:00",
+          "timezone": "UTC",
+          "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"
+        },
+        {
+          "name": "鈦媒體",
+          "published_at": "2026-12-01",
+          "timezone": "台北時間",
+          "url": "https://www.tmtpost.com/8223572.html"
+        }
+      ],
+      "summary_zh": "AWS 11 月 30 日在 re:Invent 大會前夕宣布，為代理式 AI 工作區 AWS Quick 新增 AI 原生辦公三件套 Quick Docs、Quick Sheets、Quick Slides，定位以任務而非文件為單位，可從對話直接生成文件、表格與簡報。AI 代理可在文件中直接更新內容、留言、回應回饋、做追蹤修訂，並以專屬游標顯示工作位置；員工可帶入個人專案、對話與決策脈絡，讓代理與人在同一文件中協作。上線時程分階段：Quick Docs 12 月開啟預覽，Quick Sheets 與 Quick Slides 定於 2027 年 1 月預覽；商業版定價每用戶每月 3 至 40 美元。這是亞馬遜對微軟 365 Copilot 與 Google Workspace AI 功能的正面挑戰：不同於在既有文件工具外掛 AI，Quick 從底層以代理協作為核心設計，賭的是「文件即工作流程」的典範轉移。影響：企業文件協作市場迎來第三個重量級玩家；Quick 能否把 AWS 的企業客戶基礎轉化為辦公軟體市占，取決於預覽版的代理可靠度與既有文件格式的相容程度。",
+      "summary_en": "AWS announced on November 30, on the eve of its re:Invent conference, that it is adding an AI-native office trio — Quick Docs, Quick Sheets and Quick Slides — to its agentic AI workspace AWS Quick. Built around tasks rather than documents, the suite can generate documents, spreadsheets and presentations straight from a conversation.AI agents can update content directly in the file, leave comments, respond to feedback and make tracked revisions, with a dedicated cursor showing where they are working. Employees can bring in personal project, conversation and decision context so agents and people collaborate in the same document.The rollout is phased: Quick Docs enters preview in December, while Quick Sheets and Quick Slides follow in January 2027. Commercial pricing is $3 to $40 per user per month.This is Amazon's direct challenge to Microsoft 365 Copilot and Google Workspace's AI features. Rather than bolting AI onto existing document tools, Quick is designed from the ground up around agent collaboration — a bet that 'the document is the workflow' becomes the new paradigm.The impact: the enterprise document-collaboration market gains a third heavyweight. Whether Quick can convert AWS's enterprise customer base into office-software share will depend on how reliable its agents prove in preview and how well it handles existing file formats.",
+      "tag": "app",
+      "tagLabel": "應用",
+      "title": "亞馬遜推出 AI 原生 Quick Docs、Sheets、Slides，挑戰微軟與 Google",
+      "title_en": "Amazon launches AI-native Quick Docs, Sheets and Slides to challenge Microsoft and Google",
+      "title_zh": "亞馬遜推出 AI 原生 Quick Docs、Sheets、Slides，挑戰微軟與 Google"
+    },
+    {
+      "anchor": "card-6",
+      "category": "政策",
+      "en": "Nvidia expands export-controls compliance, adding a chief compliance officer and Fleet Intelligence checks",
+      "entryNo": 6,
+      "is_top3": false,
+      "n": 6,
+      "note": "宣布日 11 月 30 日經 NVIDIA 官方與 TechCrunch 雙來源確認；Fleet Intelligence 覆蓋逾 10 萬顆 GPU 的數字引自科技新報。",
+      "one_line_summary": "輝達 11 月 30 日宣布擴大國安與出口管制合規計畫，新增向執行長與董事會報告的法遵長、資安長與全球情報／國安副總裁，並要求所有非美 neocloud 客戶使用 Fleet Intelligence 工具，以便美國商務部稽核時驗證產品身分與位置，同時在全球落實商務部新的遠端存取規則。",
+      "one_line_summary_en": "Nvidia announced on November 30 that it is expanding its national security and export-controls compliance program, adding a chief compliance officer, a chief information security officer and a vice president for global intelligence and national security who report to the CEO and the board. All non-U.S. neocloud customers must use the Fleet Intelligence tool so the U.S. Commerce Department can verify product identity and location during audits, and Nvidia is implementing the department's new remote-access rules worldwide.",
+      "paras": [
+        "輝達 11 月 30 日宣布擴大國安與出口管制合規計畫，新增向執行長與董事會報告的法遵長（Chief Compliance Officer）、資安長，以及全球情報／國安副總裁；同時提升安全長職級，使其直接向黃仁勳匯報。",
+        "新計畫要求所有非美國 neocloud 客戶使用 Fleet Intelligence 安全驗證工具，以便美國商務部產業安全局（BIS）稽核時驗證產品身分與位置；該工具覆蓋逾 10 萬顆資料中心 GPU。",
+        "輝達並在全球落實美國商務部新的遠端存取規則，強化高階 AI 晶片的全球出口、流向與實際使用監督。",
+        "背景是黃仁勳復職後 Blackwell 晶片流入中國的爭議，以及本週赴國會作證的行程：12 月 1 日眾院閉門訪談、12 月 3 日參院公開聽證會，焦點正是晶片走私與對中出口管制（上一期已報導）。",
+        "影響：輝達以制度升級回應華府質疑，把合規從被動應對轉為主動架構；Fleet Intelligence 若成為非美雲端客戶的標配，將改寫全球 AI 算力租賃的合規成本結構。"
+      ],
+      "paras_en": [
+        "Nvidia announced on November 30 that it is expanding its national security and export-controls compliance program, adding a chief compliance officer and a chief information security officer who report to the CEO and the board, plus a vice president for global intelligence and national security. Its chief security officer role is also elevated to report directly to Jensen Huang.",
+        "Under the new program, all non-U.S. neocloud customers must use the Fleet Intelligence security verification tool, so the U.S. Commerce Department's Bureau of Industry and Security can verify product identity and location during audits. The tool covers more than 100,000 data-center GPUs.",
+        "Nvidia is also implementing the Commerce Department's new remote-access rules globally, tightening oversight of where high-end AI chips are exported, where they end up and how they are actually used.",
+        "The backdrop is the controversy over Blackwell chips reaching China after Huang's reinstatement, and his trip to Congress this week: closed-door House interviews on December 1 and a public Senate hearing on December 3, focused on chip smuggling and export controls on China (covered in the previous issue).",
+        "The impact: Nvidia is answering Washington's questions with an institutional upgrade, turning compliance from reactive defence into proactive architecture. If Fleet Intelligence becomes standard for non-U.S. cloud customers, it will rewrite the compliance cost structure of renting AI compute worldwide."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/"
+        },
+        {
+          "label": "NVIDIA",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs"
+        },
+        {
+          "label": "科技新報",
+          "url": "https://finance.technews.tw/2026/12/01/nvidia-promotes-chip-traceability-and-establishes-senior-level-security-control-system/"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "TechCrunch",
+          "published_at": "2026-11-30T16:15:00+00:00",
+          "timezone": "UTC",
+          "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/"
+        },
+        {
+          "name": "NVIDIA",
+          "published_at": "2026-11-30",
+          "timezone": "UTC",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs"
+        },
+        {
+          "name": "科技新報",
+          "published_at": "2026-12-01",
+          "timezone": "台北時間",
+          "url": "https://finance.technews.tw/2026/12/01/nvidia-promotes-chip-traceability-and-establishes-senior-level-security-control-system/"
+        }
+      ],
+      "summary_zh": "輝達 11 月 30 日宣布擴大國安與出口管制合規計畫，新增向執行長與董事會報告的法遵長（Chief Compliance Officer）、資安長，以及全球情報／國安副總裁；同時提升安全長職級，使其直接向黃仁勳匯報。新計畫要求所有非美國 neocloud 客戶使用 Fleet Intelligence 安全驗證工具，以便美國商務部產業安全局（BIS）稽核時驗證產品身分與位置；該工具覆蓋逾 10 萬顆資料中心 GPU。輝達並在全球落實美國商務部新的遠端存取規則，強化高階 AI 晶片的全球出口、流向與實際使用監督。背景是黃仁勳復職後 Blackwell 晶片流入中國的爭議，以及本週赴國會作證的行程：12 月 1 日眾院閉門訪談、12 月 3 日參院公開聽證會，焦點正是晶片走私與對中出口管制（上一期已報導）。影響：輝達以制度升級回應華府質疑，把合規從被動應對轉為主動架構；Fleet Intelligence 若成為非美雲端客戶的標配，將改寫全球 AI 算力租賃的合規成本結構。",
+      "summary_en": "Nvidia announced on November 30 that it is expanding its national security and export-controls compliance program, adding a chief compliance officer and a chief information security officer who report to the CEO and the board, plus a vice president for global intelligence and national security. Its chief security officer role is also elevated to report directly to Jensen Huang.Under the new program, all non-U.S. neocloud customers must use the Fleet Intelligence security verification tool, so the U.S. Commerce Department's Bureau of Industry and Security can verify product identity and location during audits. The tool covers more than 100,000 data-center GPUs.Nvidia is also implementing the Commerce Department's new remote-access rules globally, tightening oversight of where high-end AI chips are exported, where they end up and how they are actually used.The backdrop is the controversy over Blackwell chips reaching China after Huang's reinstatement, and his trip to Congress this week: closed-door House interviews on December 1 and a public Senate hearing on December 3, focused on chip smuggling and export controls on China (covered in the previous issue).The impact: Nvidia is answering Washington's questions with an institutional upgrade, turning compliance from reactive defence into proactive architecture. If Fleet Intelligence becomes standard for non-U.S. cloud customers, it will rewrite the compliance cost structure of renting AI compute worldwide.",
+      "tag": "policy",
+      "tagLabel": "政策",
+      "title": "輝達擴大出口管制合規計畫，新增法遵長、要求非美雲端用 Fleet Intelligence",
+      "title_en": "Nvidia expands export-controls compliance, adding a chief compliance officer and Fleet Intelligence checks",
+      "title_zh": "輝達擴大出口管制合規計畫，新增法遵長、要求非美雲端用 Fleet Intelligence"
+    },
+    {
+      "anchor": "card-7",
+      "category": "應用",
+      "en": "Google backtracks on AI training policy, decoupling search history from model training",
+      "entryNo": 7,
+      "is_top3": false,
+      "n": 7,
+      "note": "宣布日 11 月 30 日經 TechCrunch 與 Google 官方部落格雙來源確認；原政策上路月份各報導說法不一（6 月或 7 月），本文僅寫「今年稍早」；四年保留期引自 Google 文件與相關報導。",
+      "one_line_summary": "Google 11 月 30 日宣布撤回今年稍早的政策變更：新設定讓用戶可繼續保留搜尋紀錄，同時單獨選擇不讓「搜尋服務中的未來活動」用於訓練生成式 AI 模型；原政策要求用戶整個關閉搜尋紀錄才能退出訓練，引發 EFF 等團體批評，新設定將在未來數月全球推出。",
+      "one_line_summary_en": "Google announced on November 30 that it is reversing a policy change from earlier this year: a new setting lets users keep their search history while separately opting out of having their 'future activity in Search services' used to train generative AI models. The earlier policy forced users to switch off search history entirely to opt out of training, drawing criticism from the EFF and others; the new setting will roll out globally over the coming months.",
+      "paras": [
+        "Google 11 月 30 日在官方部落格宣布，推出新設定把搜尋紀錄與 AI 訓練脫鉤：用戶可繼續保留搜尋紀錄，同時單獨選擇不讓「搜尋服務中的未來活動」用於訓練生成式 AI 模型；新設定將在未來數月全球推出。",
+        "原政策今年稍早悄悄上路：用戶在搜尋、地圖、購物等服務的活動可用於訓練 AI，唯一退出方式是整個關閉搜尋紀錄，等於以保存紀錄為代價換取不被訓練；電子前哨基金會（EFF）、美國消費者聯盟等團體曾公開批評。",
+        "新設定的適用範圍為搜尋服務，包括 Google 搜尋、地圖、購物，以及航班、飯店、新聞與翻譯；用戶在搜尋紀錄設定頁即可管理。",
+        "但細節有限制：退出僅適用於「未來活動」，已收集的資料不受影響；Google 文件指出，用於訓練的資料與帳號脫鉤後最長可保留四年，即使刪除原始活動紀錄亦然。",
+        "影響：這是大型平台首次在監管與輿論壓力下，把「保存紀錄」與「同意訓練」拆成兩個獨立開關；但「未來才生效」的設計意味著既有資料的訓練用途仍待用戶自行刪除或等待自動刪除。"
+      ],
+      "paras_en": [
+        "Google announced on its official blog on November 30 that it is introducing a new setting that decouples search history from AI training: users can keep their Search Services History on while separately opting out of having their 'future activity in Search services' used to train generative AI models. The setting will roll out globally over the coming months.",
+        "The earlier policy quietly took effect this year: activity across Search, Maps, Shopping and other services could be used to train AI, and the only way to opt out was to switch off Search Services History entirely — trading away a saved record to avoid being trained on. The Electronic Frontier Foundation, Consumer Reports and other groups publicly criticised the arrangement.",
+        "The new setting covers Search services, including Google Search, Maps and Shopping, plus Flights, Hotels, News and Translate; users can manage it from their Search Services History page.",
+        "The fine print limits its reach: the opt-out applies only to 'future activity' and does not touch data already collected. Google's documentation says data used for training is disconnected from the account and can be retained for up to four years, even after the original activity is deleted.",
+        "The impact: this is the first time a major platform has, under regulatory and public pressure, split 'save my history' and 'consent to training' into two separate switches. But the future-only design means the training use of existing data still depends on users deleting it themselves or waiting for auto-deletion."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
+        },
+        {
+          "label": "Gizmodo",
+          "url": "https://gizmodo.com/?p=2000846953"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "TechCrunch",
+          "published_at": "2026-11-30T16:44:41+00:00",
+          "timezone": "UTC",
+          "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
+        },
+        {
+          "name": "Gizmodo",
+          "published_at": "2026-11-30T21:00:19+00:00",
+          "timezone": "UTC",
+          "url": "https://gizmodo.com/?p=2000846953"
+        }
+      ],
+      "summary_zh": "Google 11 月 30 日在官方部落格宣布，推出新設定把搜尋紀錄與 AI 訓練脫鉤：用戶可繼續保留搜尋紀錄，同時單獨選擇不讓「搜尋服務中的未來活動」用於訓練生成式 AI 模型；新設定將在未來數月全球推出。原政策今年稍早悄悄上路：用戶在搜尋、地圖、購物等服務的活動可用於訓練 AI，唯一退出方式是整個關閉搜尋紀錄，等於以保存紀錄為代價換取不被訓練；電子前哨基金會（EFF）、美國消費者聯盟等團體曾公開批評。新設定的適用範圍為搜尋服務，包括 Google 搜尋、地圖、購物，以及航班、飯店、新聞與翻譯；用戶在搜尋紀錄設定頁即可管理。但細節有限制：退出僅適用於「未來活動」，已收集的資料不受影響；Google 文件指出，用於訓練的資料與帳號脫鉤後最長可保留四年，即使刪除原始活動紀錄亦然。影響：這是大型平台首次在監管與輿論壓力下，把「保存紀錄」與「同意訓練」拆成兩個獨立開關；但「未來才生效」的設計意味著既有資料的訓練用途仍待用戶自行刪除或等待自動刪除。",
+      "summary_en": "Google announced on its official blog on November 30 that it is introducing a new setting that decouples search history from AI training: users can keep their Search Services History on while separately opting out of having their 'future activity in Search services' used to train generative AI models. The setting will roll out globally over the coming months.The earlier policy quietly took effect this year: activity across Search, Maps, Shopping and other services could be used to train AI, and the only way to opt out was to switch off Search Services History entirely — trading away a saved record to avoid being trained on. The Electronic Frontier Foundation, Consumer Reports and other groups publicly criticised the arrangement.The new setting covers Search services, including Google Search, Maps and Shopping, plus Flights, Hotels, News and Translate; users can manage it from their Search Services History page.The fine print limits its reach: the opt-out applies only to 'future activity' and does not touch data already collected. Google's documentation says data used for training is disconnected from the account and can be retained for up to four years, even after the original activity is deleted.The impact: this is the first time a major platform has, under regulatory and public pressure, split 'save my history' and 'consent to training' into two separate switches. But the future-only design means the training use of existing data still depends on users deleting it themselves or waiting for auto-deletion.",
+      "tag": "app",
+      "tagLabel": "應用",
+      "title": "Google 撤回具爭議的 AI 訓練政策，搜尋紀錄與 AI 訓練脫鉤",
+      "title_en": "Google backtracks on AI training policy, decoupling search history from model training",
+      "title_zh": "Google 撤回具爭議的 AI 訓練政策，搜尋紀錄與 AI 訓練脫鉤"
+    },
+    {
+      "anchor": "card-8",
+      "category": "應用",
+      "en": "Apple partners with 20-plus news publishers to bring news into Siri AI",
+      "entryNo": 8,
+      "is_top3": false,
+      "n": 8,
+      "note": "宣布日 11 月 30 日經 Apple 官方新聞稿、路透與 MacRumors 三方確認；收入池分潤說法引自 The Information 報導，金額未經蘋果證實。",
+      "one_line_summary": "蘋果 11 月 30 日宣布與 AP、BBC、CNN、《華盛頓郵報》、Condé Nast 等 20 多家新聞出版商達成商業合作，將其即時與過往報導整合進 Siri AI 的廣泛世界知識問答，回答時附上來源連結；據 The Information 報導，出版商自收入池分潤，金額未公開。",
+      "one_line_summary_en": "Apple announced on November 30 that it has signed commercial partnerships with more than 20 news publishers, including the AP, BBC, CNN, The Washington Post and Condé Nast, bringing their live and archived reporting into Siri AI's broad world-knowledge answers, with source links attached. The Information reports publishers will be paid from a revenue pool; the amount is undisclosed.",
+      "paras": [
+        "蘋果 11 月 30 日宣布與 20 多家新聞出版商達成商業合作，將其報導整合進 Siri AI 的回答，涵蓋即時新聞與過往報導；Siri AI 回答時將附上來源連結，讓用戶可點進原文查核。",
+        "首批參與者包括美聯社、BBC、CNN、《華盛頓郵報》、《大西洋月刊》、Axios、《衛報》、Hearst、《洛杉磯時報》、Condé Nast，以及澳洲廣播公司、《朝鮮日報》、《環球郵報》、紐西蘭 RNZ 等國際媒體與 USA TODAY Co. 旗下地方報，未來會再增加。",
+        "蘋果未公開財務條件；據 The Information 報導，蘋果設立收入池，依內容被使用程度向出版商分潤，池子規模未披露；《華爾街日報》8 月曾報導談判中的金額介於 1 億至數億美元之間。",
+        "合作時機正值 AI 公司因使用版權內容面臨出版商訴訟之際，蘋果選擇以授權合作取代事後爭訟；The Verge 指出，這與其他 AI 公司的做法形成對比。",
+        "影響：Siri AI 目前仍為測試版，須搭載 Apple Intelligence 的裝置；授權新聞能否改善 AI 回答的時效與可信度，將是後續觀察重點。"
+      ],
+      "paras_en": [
+        "Apple announced on November 30 that it has signed commercial partnerships with more than 20 news publishers, bringing their reporting into Siri AI's answers — covering both breaking news and archived reporting. Siri AI answers will include links to the sources used, so users can tap through to verify.",
+        "The first participants include the Associated Press, BBC, CNN, The Washington Post, The Atlantic, Axios, The Guardian, Hearst, the Los Angeles Times and Condé Nast, plus international outlets such as the Australian Broadcasting Corporation, South Korea's Chosun Daily, The Globe and Mail, New Zealand's RNZ, and USA TODAY Co.'s local papers, with more to come.",
+        "Apple did not disclose the financial terms. The Information reports Apple set up a revenue pool and will pay publishers based on how much their content is used; the pool's size is undisclosed. The Wall Street Journal reported in August that the figure under negotiation was between $100 million and the hundreds of millions.",
+        "The timing matters: AI companies are facing publisher lawsuits over the use of copyrighted content, and Apple is choosing licensing deals over post-hoc litigation — a contrast with other AI companies, as The Verge noted.",
+        "The impact: Siri AI is still in beta and requires an Apple Intelligence-capable device. Whether licensed news improves the timeliness and trustworthiness of AI answers will be the thing to watch."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "Apple",
+          "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/retail-consumer/apple-taps-news-publishers-power-responses-siri-ai-2026-11-30/"
+        },
+        {
+          "label": "MacRumors",
+          "url": "https://www.macrumors.com/2026/11/30/news-deals-to-improve-siri-ai/"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "Apple",
+          "published_at": "2026-11-30",
+          "timezone": "UTC",
+          "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/"
+        },
+        {
+          "name": "Reuters",
+          "published_at": "2026-11-30",
+          "timezone": "UTC",
+          "url": "https://www.reuters.com/business/retail-consumer/apple-taps-news-publishers-power-responses-siri-ai-2026-11-30/"
+        },
+        {
+          "name": "MacRumors",
+          "published_at": "2026-11-30T14:12:47+00:00",
+          "timezone": "UTC",
+          "url": "https://www.macrumors.com/2026/11/30/news-deals-to-improve-siri-ai/"
+        }
+      ],
+      "summary_zh": "蘋果 11 月 30 日宣布與 20 多家新聞出版商達成商業合作，將其報導整合進 Siri AI 的回答，涵蓋即時新聞與過往報導；Siri AI 回答時將附上來源連結，讓用戶可點進原文查核。首批參與者包括美聯社、BBC、CNN、《華盛頓郵報》、《大西洋月刊》、Axios、《衛報》、Hearst、《洛杉磯時報》、Condé Nast，以及澳洲廣播公司、《朝鮮日報》、《環球郵報》、紐西蘭 RNZ 等國際媒體與 USA TODAY Co. 旗下地方報，未來會再增加。蘋果未公開財務條件；據 The Information 報導，蘋果設立收入池，依內容被使用程度向出版商分潤，池子規模未披露；《華爾街日報》8 月曾報導談判中的金額介於 1 億至數億美元之間。合作時機正值 AI 公司因使用版權內容面臨出版商訴訟之際，蘋果選擇以授權合作取代事後爭訟；The Verge 指出，這與其他 AI 公司的做法形成對比。影響：Siri AI 目前仍為測試版，須搭載 Apple Intelligence 的裝置；授權新聞能否改善 AI 回答的時效與可信度，將是後續觀察重點。",
+      "summary_en": "Apple announced on November 30 that it has signed commercial partnerships with more than 20 news publishers, bringing their reporting into Siri AI's answers — covering both breaking news and archived reporting. Siri AI answers will include links to the sources used, so users can tap through to verify.The first participants include the Associated Press, BBC, CNN, The Washington Post, The Atlantic, Axios, The Guardian, Hearst, the Los Angeles Times and Condé Nast, plus international outlets such as the Australian Broadcasting Corporation, South Korea's Chosun Daily, The Globe and Mail, New Zealand's RNZ, and USA TODAY Co.'s local papers, with more to come.Apple did not disclose the financial terms. The Information reports Apple set up a revenue pool and will pay publishers based on how much their content is used; the pool's size is undisclosed. The Wall Street Journal reported in August that the figure under negotiation was between $100 million and the hundreds of millions.The timing matters: AI companies are facing publisher lawsuits over the use of copyrighted content, and Apple is choosing licensing deals over post-hoc litigation — a contrast with other AI companies, as The Verge noted.The impact: Siri AI is still in beta and requires an Apple Intelligence-capable device. Whether licensed news improves the timeliness and trustworthiness of AI answers will be the thing to watch.",
+      "tag": "app",
+      "tagLabel": "應用",
+      "title": "蘋果與 20 多家新聞出版商合作，Siri AI 整合新聞內容",
+      "title_en": "Apple partners with 20-plus news publishers to bring news into Siri AI",
+      "title_zh": "蘋果與 20 多家新聞出版商合作，Siri AI 整合新聞內容"
+    },
+    {
+      "anchor": "card-9",
+      "category": "應用",
+      "en": "Cursor becomes Grok Build as SpaceXSI retires the brand it bought for $60 billion",
+      "entryNo": 9,
+      "is_top3": false,
+      "n": 9,
+      "note": "宣布日 11 月 30 日經 Grok 官方部落格與 The Decoder 雙來源確認；「快 3 至 10 倍」為官方說法，未經獨立驗證。",
+      "one_line_summary": "SpaceXSI 11 月 30 日宣布，8 月以 600 億美元收購的 Cursor 與自家編程產品統一為 Grok Build 品牌：Cursor 桌面 App 更名為 Grok Build，Agents Window 全面重寫、官方稱快 3 至 10 倍，即日公開測試；原 Grok Build 終端工具改為搭檔產品，改用 Cursor 的代理框架並支援第三方模型。",
+      "one_line_summary_en": "SpaceXSI announced on November 30 that Cursor — acquired for $60 billion in August — is being unified with its own coding products under the Grok Build brand. The Cursor desktop app becomes Grok Build, with a fully rewritten Agents Window the company says is 3 to 10 times faster, now in public beta; the original Grok Build terminal tool becomes a companion product, rebuilt on Cursor's agent framework with support for third-party models.",
+      "paras": [
+        "SpaceXSI 11 月 30 日宣布，8 月以 600 億美元收購的 Cursor 與自家編程產品統一為 Grok Build 品牌：Cursor 桌面 App 更名為 Grok Build，Agents Window 全面重寫，官方稱速度快 3 至 10 倍、更省記憶體，即日公開測試。",
+        "原 Grok Build 終端工具（TUI）改為 Grok Build 的搭檔產品，改用 Cursor 的代理框架，並支援第三方模型；兩款產品共享同一代理底層，但面向不同使用場景。",
+        "品牌過渡有明確時程：12 月 7 日起，Slack、GitHub 等處的 @Cursor 標註須改為 @Build；Cursor 論壇同步公告更名。",
+        "這是 xAI 與 SpaceX 合併後最大規模的產品整合動作之一：600 億美元收購僅三個多月，Cursor 品牌即退場，顯示新公司要把編程代理統一在 Grok 品牌之下，與 OpenAI 的 Codex、Anthropic 的 Claude Code 正面競爭。",
+        "影響：對開發者而言，更名本身不影響既有功能，但代理框架統一後，Cursor 的多模型支援與 Grok 的生態整合將決定 Grok Build 能否留住 Cursor 原有的專業用戶群。"
+      ],
+      "paras_en": [
+        "SpaceXSI announced on November 30 that Cursor, which it acquired for $60 billion in August, is being unified with its own coding products under the Grok Build brand: the Cursor desktop app becomes Grok Build, with a fully rewritten Agents Window that the company says is 3 to 10 times faster and uses less memory, now in public beta.",
+        "The original Grok Build terminal tool (TUI) becomes a companion product to Grok Build, rebuilt on Cursor's agent framework with support for third-party models. The two products share the same agent foundation but serve different use cases.",
+        "The brand transition has a firm timetable: from December 7, @Cursor mentions on Slack, GitHub and elsewhere must change to @Build. The Cursor forum announced the rename in parallel.",
+        "This is one of the largest product integrations since the xAI–SpaceX merger: barely three months after a $60 billion acquisition, the Cursor brand is retiring, signalling the new company's intent to unify coding agents under the Grok brand and compete head-on with OpenAI's Codex and Anthropic's Claude Code.",
+        "The impact: for developers, the rename itself changes nothing about existing features, but the unified agent framework will decide whether Grok Build can keep Cursor's professional user base — multi-model support and Grok ecosystem integration are the tests."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "Grok",
+          "url": "https://grok.com/news/cursor-is-now-grok-build?ref=testingcatalog.com"
+        },
+        {
+          "label": "The Decoder",
+          "url": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/"
+        },
+        {
+          "label": "Engadget",
+          "url": "https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified/"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "Grok",
+          "published_at": "2026-11-30",
+          "timezone": "UTC",
+          "url": "https://grok.com/news/cursor-is-now-grok-build?ref=testingcatalog.com"
+        },
+        {
+          "name": "The Decoder",
+          "published_at": "2026-11-30T20:00:35+00:00",
+          "timezone": "UTC",
+          "url": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/"
+        },
+        {
+          "name": "Engadget",
+          "published_at": "2026-11-30",
+          "timezone": "UTC",
+          "url": "https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified/"
+        }
+      ],
+      "summary_zh": "SpaceXSI 11 月 30 日宣布，8 月以 600 億美元收購的 Cursor 與自家編程產品統一為 Grok Build 品牌：Cursor 桌面 App 更名為 Grok Build，Agents Window 全面重寫，官方稱速度快 3 至 10 倍、更省記憶體，即日公開測試。原 Grok Build 終端工具（TUI）改為 Grok Build 的搭檔產品，改用 Cursor 的代理框架，並支援第三方模型；兩款產品共享同一代理底層，但面向不同使用場景。品牌過渡有明確時程：12 月 7 日起，Slack、GitHub 等處的 @Cursor 標註須改為 @Build；Cursor 論壇同步公告更名。這是 xAI 與 SpaceX 合併後最大規模的產品整合動作之一：600 億美元收購僅三個多月，Cursor 品牌即退場，顯示新公司要把編程代理統一在 Grok 品牌之下，與 OpenAI 的 Codex、Anthropic 的 Claude Code 正面競爭。影響：對開發者而言，更名本身不影響既有功能，但代理框架統一後，Cursor 的多模型支援與 Grok 的生態整合將決定 Grok Build 能否留住 Cursor 原有的專業用戶群。",
+      "summary_en": "SpaceXSI announced on November 30 that Cursor, which it acquired for $60 billion in August, is being unified with its own coding products under the Grok Build brand: the Cursor desktop app becomes Grok Build, with a fully rewritten Agents Window that the company says is 3 to 10 times faster and uses less memory, now in public beta.The original Grok Build terminal tool (TUI) becomes a companion product to Grok Build, rebuilt on Cursor's agent framework with support for third-party models. The two products share the same agent foundation but serve different use cases.The brand transition has a firm timetable: from December 7, @Cursor mentions on Slack, GitHub and elsewhere must change to @Build. The Cursor forum announced the rename in parallel.This is one of the largest product integrations since the xAI–SpaceX merger: barely three months after a $60 billion acquisition, the Cursor brand is retiring, signalling the new company's intent to unify coding agents under the Grok brand and compete head-on with OpenAI's Codex and Anthropic's Claude Code.The impact: for developers, the rename itself changes nothing about existing features, but the unified agent framework will decide whether Grok Build can keep Cursor's professional user base — multi-model support and Grok ecosystem integration are the tests.",
+      "tag": "app",
+      "tagLabel": "應用",
+      "title": "Cursor 更名 Grok Build，桌面版重寫、終端版納入代理框架",
+      "title_en": "Cursor becomes Grok Build as SpaceXSI retires the brand it bought for $60 billion",
+      "title_zh": "Cursor 更名 Grok Build，桌面版重寫、終端版納入代理框架"
+    },
+    {
+      "anchor": "card-10",
+      "category": "模型",
+      "en": "Qwen releases full-duplex real-time speech model Qwen-Audio-3.1-Live",
+      "entryNo": 10,
+      "is_top3": false,
+      "n": 10,
+      "note": "發布日 11 月 30 日經 IT之家、品玩與 PANews 三方確認；跑分與接話指標皆為官方自報，未經獨立驗證。",
+      "one_line_summary": "阿里通義千問 11 月 30 日正式發布面向即時通話與任務協作的全雙工即時語音模型 Qwen-Audio-3.1-Live，支援邊聽、邊說、邊辦事：用戶可在模型回答過程中繼續補充資訊，模型據此調整回應；已上線千問 AI 平台並提供 API 服務，適用客服、車載語音、具身機器人等場景。",
+      "one_line_summary_en": "Alibaba's Qwen team officially released the full-duplex real-time speech model Qwen-Audio-3.1-Live on November 30, built for live calls and task collaboration under the banner 'listen, speak and act at the same time': users can keep adding information while the model is answering, and the model adjusts its response to what it newly hears. It is live on the Qwen AI platform with API access, for customer service, in-car voice, embodied robots and more.",
+      "paras": [
+        "阿里通義千問 11 月 30 日正式發布全雙工即時語音模型 Qwen-Audio-3.1-Live，面向即時通話與任務協作，主打「邊聽、邊說、邊辦事」：用戶可在模型回答時繼續補充資訊，模型根據新聽到的內容調整回應。",
+        "技術核心為全雙工雙流交錯架構：用戶音訊編碼為 A 流，模型發言內容、延續與靜默狀態記錄為 S 流，兩路沿同一條時間線推進；升級涵蓋接話判斷、表達持續生成與即時協作 Harness。",
+        "前後台協同是另一賣點：前台語音模型持續傾聽、理解與回應，後台可由用戶配置模型或接入已有業務執行系統，負責深入推理、查詢與工具呼叫；配套 Harness 最多支援四路任務並行。",
+        "官方公布的十項雙工子能力測試中，該模型全部取得本輪最高分，綜合平均分 83.65，領先 GPT-Live-1 的 64.21 與 SeedDuplex 的 50.64；插話響應率 94.50%、話輪接管率 99.16%。",
+        "影響：即時語音正從「一問一答」走向「邊聊邊辦」，千問把語音前台與任務後台拆成兩個協同層，瞄準客服、移動辦公、同聲傳譯、車載語音與具身機器人等需要邊說邊做的場景。"
+      ],
+      "paras_en": [
+        "Alibaba's Qwen team officially released the full-duplex real-time speech model Qwen-Audio-3.1-Live on November 30, built for live calls and task collaboration under the banner 'listen, speak and act at the same time': users can keep adding information while the model is answering, and the model adjusts its response to what it newly hears.",
+        "The technical core is a full-duplex dual-stream interleaved architecture: user audio is encoded as stream A, while the model's speech content, continuations and silence states are recorded as stream S, the two advancing along the same timeline. Upgrades cover turn-taking detection, sustained expressive generation and a real-time collaboration Harness.",
+        "Front-end/back-end collaboration is the other selling point: the front-end speech model keeps listening, understanding and responding, while the back end — a user-configured model or an existing business execution system — handles deep reasoning, queries and tool calls. The accompanying Harness supports up to four tasks in parallel.",
+        "In the ten duplex sub-capability tests published by Qwen, the model scored the highest in the round on all ten, with a combined average of 83.65, ahead of GPT-Live-1 at 64.21 and SeedDuplex at 50.64. Interruption response rate reached 94.50% and turn-takeover rate 99.16%.",
+        "The impact: real-time speech is moving from turn-taking Q&A to 'chat while doing.' By splitting the speech front end from the task back end into two collaborating layers, Qwen is targeting customer service, mobile office, simultaneous interpretation, in-car voice and embodied robots — anywhere speech and action must happen together."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "IT之家",
+          "url": "https://www.ithome.com/1/034/426.htm"
+        },
+        {
+          "label": "品玩",
+          "url": "https://www.pingwest.com/w/320052"
+        },
+        {
+          "label": "PANews",
+          "url": "https://www.panews.io/articles/01a22bd3-35c9-7007-802f-95d1a1f91aed"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "IT之家",
+          "published_at": "2026-11-30T14:48:12+08:00",
+          "timezone": "北京時間",
+          "url": "https://www.ithome.com/1/034/426.htm"
+        },
+        {
+          "name": "品玩",
+          "published_at": "2026-11-30",
+          "timezone": "北京時間",
+          "url": "https://www.pingwest.com/w/320052"
+        },
+        {
+          "name": "PANews",
+          "published_at": "2026-11-30T09:39:51+00:00",
+          "timezone": "UTC",
+          "url": "https://www.panews.io/articles/01a22bd3-35c9-7007-802f-95d1a1f91aed"
+        }
+      ],
+      "summary_zh": "阿里通義千問 11 月 30 日正式發布全雙工即時語音模型 Qwen-Audio-3.1-Live，面向即時通話與任務協作，主打「邊聽、邊說、邊辦事」：用戶可在模型回答時繼續補充資訊，模型根據新聽到的內容調整回應。技術核心為全雙工雙流交錯架構：用戶音訊編碼為 A 流，模型發言內容、延續與靜默狀態記錄為 S 流，兩路沿同一條時間線推進；升級涵蓋接話判斷、表達持續生成與即時協作 Harness。前後台協同是另一賣點：前台語音模型持續傾聽、理解與回應，後台可由用戶配置模型或接入已有業務執行系統，負責深入推理、查詢與工具呼叫；配套 Harness 最多支援四路任務並行。官方公布的十項雙工子能力測試中，該模型全部取得本輪最高分，綜合平均分 83.65，領先 GPT-Live-1 的 64.21 與 SeedDuplex 的 50.64；插話響應率 94.50%、話輪接管率 99.16%。影響：即時語音正從「一問一答」走向「邊聊邊辦」，千問把語音前台與任務後台拆成兩個協同層，瞄準客服、移動辦公、同聲傳譯、車載語音與具身機器人等需要邊說邊做的場景。",
+      "summary_en": "Alibaba's Qwen team officially released the full-duplex real-time speech model Qwen-Audio-3.1-Live on November 30, built for live calls and task collaboration under the banner 'listen, speak and act at the same time': users can keep adding information while the model is answering, and the model adjusts its response to what it newly hears.The technical core is a full-duplex dual-stream interleaved architecture: user audio is encoded as stream A, while the model's speech content, continuations and silence states are recorded as stream S, the two advancing along the same timeline. Upgrades cover turn-taking detection, sustained expressive generation and a real-time collaboration Harness.Front-end/back-end collaboration is the other selling point: the front-end speech model keeps listening, understanding and responding, while the back end — a user-configured model or an existing business execution system — handles deep reasoning, queries and tool calls. The accompanying Harness supports up to four tasks in parallel.In the ten duplex sub-capability tests published by Qwen, the model scored the highest in the round on all ten, with a combined average of 83.65, ahead of GPT-Live-1 at 64.21 and SeedDuplex at 50.64. Interruption response rate reached 94.50% and turn-takeover rate 99.16%.The impact: real-time speech is moving from turn-taking Q&A to 'chat while doing.' By splitting the speech front end from the task back end into two collaborating layers, Qwen is targeting customer service, mobile office, simultaneous interpretation, in-car voice and embodied robots — anywhere speech and action must happen together.",
+      "tag": "model",
+      "tagLabel": "模型",
+      "title": "通義千問發布全雙工即時語音模型 Qwen-Audio-3.1-Live",
+      "title_en": "Qwen releases full-duplex real-time speech model Qwen-Audio-3.1-Live",
+      "title_zh": "通義千問發布全雙工即時語音模型 Qwen-Audio-3.1-Live"
+    },
+    {
+      "anchor": "card-11",
+      "category": "模型",
+      "en": "ByteDance releases Seed Audio 1.5, extending single-generation audio to six minutes",
+      "entryNo": 11,
+      "is_top3": false,
+      "n": 11,
+      "note": "發布日 11 月 30 日經 PANews、IT之家與鈦媒體三方確認；火山方舟 API 正式上線日為 12 月 2 日，本文以 11 月 30 日的模型發布計。",
+      "one_line_summary": "字節跳動火山引擎 11 月 30 日發布新一代音訊創作模型 Seed Audio 1.5，單次生成時長從約 2 分鐘提升至 6 分鐘，首度支援影片參考，可依畫面生成對白、音效與配樂並分軌輸出，另支援 30 個語種影片翻配；模型已登陸即夢、剪映等應用，API 定於 12 月 2 日在火山方舟上線。",
+      "one_line_summary_en": "ByteDance's Volcano Engine released the next-generation audio creation model Seed Audio 1.5 on November 30: single-generation length rises from about two minutes to six, and for the first time the model supports video references, generating dialogue, sound effects and music to match the visuals, with separate stems and dubbing in 30 languages. The model is live in Dreamina, CapCut and other apps, with the API scheduled for Volcano Ark on December 2.",
+      "paras": [
+        "字節跳動火山引擎 11 月 30 日發布新一代音訊創作模型 Seed Audio 1.5，面向專業級創作場景：單次生成時長從約 2 分鐘提升至 6 分鐘，首度支援影片參考，可看著影片配音。",
+        "模型支援文字、參考音訊、參考影片三種輸入，可生成含角色對白、情緒表達、環境音與配樂的完整音訊；人聲、音效與音樂可分軌輸出，亦可按說話角色分離。",
+        "新增能力包括 30 個語種的影片翻配，可一鍵完成多語種版本生成，並盡量還原原說話人的音色、語氣及呼吸笑聲等副語言特徵；最多支援 6 個聲音參考。",
+        "上線安排分階段：模型已登陸即夢、剪映、LibTV、TapNow 等應用，API 將於 12 月 2 日在火山方舟正式上線，其後還將推出影片翻配 Agent。",
+        "影響：Seed Audio 1.5 把 AI 音訊從對話互動推向專業製作流程：6 分鐘生成與分軌輸出可直接對接混音工作流，30 語種翻配則降低跨境內容生產的門檻。"
+      ],
+      "paras_en": [
+        "ByteDance's Volcano Engine released the next-generation audio creation model Seed Audio 1.5 on November 30, aimed at professional production: single-generation length rises from about two minutes to six, and for the first time the model supports video references, generating dialogue, sound effects and music to match the visuals.",
+        "The model accepts text, reference audio and reference video as inputs, and can generate complete audio containing character dialogue, emotional expression, ambient sound and music. Vocals, sound effects and music can be exported as separate stems, and separated by speaking character.",
+        "New capabilities include video translation and dubbing in 30 languages, producing multilingual versions in one pass while preserving the original speaker's timbre, tone and paralinguistic cues such as breathing and laughter as far as possible. Up to six voice references are supported.",
+        "The rollout is phased: the model is already live in Dreamina, CapCut, LibTV, TapNow and other apps, with the API scheduled to go live on Volcano Ark on December 2, followed later by a video-dubbing Agent.",
+        "The impact: Seed Audio 1.5 moves AI audio from conversational interaction toward professional production workflows. Six-minute generation and stem export plug directly into mixing workflows, while 30-language dubbing lowers the barrier to cross-border content production."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "PANews",
+          "url": "https://www.panews.io/articles/01a22c93-1651-7171-a96b-df2bcd4c5471"
+        },
+        {
+          "label": "IT之家",
+          "url": "https://www.ithome.com/1/034/440.htm"
+        },
+        {
+          "label": "鈦媒體",
+          "url": "https://www.tmtpost.com/8223572.html"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "PANews",
+          "published_at": "2026-11-30T13:09:26+00:00",
+          "timezone": "UTC",
+          "url": "https://www.panews.io/articles/01a22c93-1651-7171-a96b-df2bcd4c5471"
+        },
+        {
+          "name": "IT之家",
+          "published_at": "2026-11-30",
+          "timezone": "北京時間",
+          "url": "https://www.ithome.com/1/034/440.htm"
+        },
+        {
+          "name": "鈦媒體",
+          "published_at": "2026-12-01",
+          "timezone": "台北時間",
+          "url": "https://www.tmtpost.com/8223572.html"
+        }
+      ],
+      "summary_zh": "字節跳動火山引擎 11 月 30 日發布新一代音訊創作模型 Seed Audio 1.5，面向專業級創作場景：單次生成時長從約 2 分鐘提升至 6 分鐘，首度支援影片參考，可看著影片配音。模型支援文字、參考音訊、參考影片三種輸入，可生成含角色對白、情緒表達、環境音與配樂的完整音訊；人聲、音效與音樂可分軌輸出，亦可按說話角色分離。新增能力包括 30 個語種的影片翻配，可一鍵完成多語種版本生成，並盡量還原原說話人的音色、語氣及呼吸笑聲等副語言特徵；最多支援 6 個聲音參考。上線安排分階段：模型已登陸即夢、剪映、LibTV、TapNow 等應用，API 將於 12 月 2 日在火山方舟正式上線，其後還將推出影片翻配 Agent。影響：Seed Audio 1.5 把 AI 音訊從對話互動推向專業製作流程：6 分鐘生成與分軌輸出可直接對接混音工作流，30 語種翻配則降低跨境內容生產的門檻。",
+      "summary_en": "ByteDance's Volcano Engine released the next-generation audio creation model Seed Audio 1.5 on November 30, aimed at professional production: single-generation length rises from about two minutes to six, and for the first time the model supports video references, generating dialogue, sound effects and music to match the visuals.The model accepts text, reference audio and reference video as inputs, and can generate complete audio containing character dialogue, emotional expression, ambient sound and music. Vocals, sound effects and music can be exported as separate stems, and separated by speaking character.New capabilities include video translation and dubbing in 30 languages, producing multilingual versions in one pass while preserving the original speaker's timbre, tone and paralinguistic cues such as breathing and laughter as far as possible. Up to six voice references are supported.The rollout is phased: the model is already live in Dreamina, CapCut, LibTV, TapNow and other apps, with the API scheduled to go live on Volcano Ark on December 2, followed later by a video-dubbing Agent.The impact: Seed Audio 1.5 moves AI audio from conversational interaction toward professional production workflows. Six-minute generation and stem export plug directly into mixing workflows, while 30-language dubbing lowers the barrier to cross-border content production.",
+      "tag": "model",
+      "tagLabel": "模型",
+      "title": "字節跳動發布音訊創作模型 Seed Audio 1.5，單次生成延長至 6 分鐘",
+      "title_en": "ByteDance releases Seed Audio 1.5, extending single-generation audio to six minutes",
+      "title_zh": "字節跳動發布音訊創作模型 Seed Audio 1.5，單次生成延長至 6 分鐘"
+    },
+    {
+      "anchor": "card-12",
+      "category": "應用",
+      "en": "ByteDance ships TRAE Bao 2.0: assign tasks from your phone, run them in the cloud",
+      "entryNo": 12,
+      "is_top3": false,
+      "n": 12,
+      "note": "發布日 11 月 30 日經 IT之家、快科技與品玩三方確認；2.0 正在灰度推送，功能自 11 月 30 日起陸續開放。",
+      "one_line_summary": "字節跳動 11 月 30 日宣布開發者個人助理 TRAE 寶升級至 2.0，從本地走向雲端並上線移動端：開發者可用手機隨時交辦任務、查看進度與成果，雲端電腦在本地電腦休眠時仍能跑測試與建置；新版本正在灰度推送，11 月 30 日至 12 月 2 日 TRAE 會員可限時免費體驗。",
+      "one_line_summary_en": "ByteDance announced on November 30 that TRAE Bao, its personal AI assistant for developers, has been upgraded to version 2.0, moving from local to cloud with a new mobile app: developers can assign tasks from a phone at any time and check progress and results, while the cloud computer keeps running tests and builds even when the local machine is asleep. The new version is rolling out in stages, with a free trial for TRAE members from November 30 to December 2.",
+      "paras": [
+        "字節跳動 11 月 30 日宣布，開發者個人助理 TRAE 寶升級至 2.0 版本，從本地走向雲端並上線移動端，定位從本地助手變為「隨身開發助理」；新版本目前正在灰度推送。",
+        "移動端是本次升級的核心：開發者無需守在電腦前，透過手機即可隨時交辦任務、查看進度與成果，AI 助理在雲端自主拆解任務、持續執行，並主動匯報工作結果。",
+        "雲端執行是另一關鍵：TRAE 寶新增自有雲端電腦，交給雲端執行的任務即使本地電腦關機也能繼續跑，多個工作項可並行推進；定時任務做完後亦會由助理整理結果主動回報。",
+        "TRAE 寶還可結合過往任務與專案上下文，梳理尚未完成的工作、協助確定下一步開發計畫；使用移動端須登入同一帳號，若任務需操作本地電腦，該裝置仍須保持連線。",
+        "影響：開發助理的競爭正從編輯器內走向「離開電腦之後」：手機交辦加雲端脫機執行，讓 AI 助理覆蓋開發者不在電腦前的時間；11 月 30 日至 12 月 2 日 TRAE 會員可限時免費體驗，上限 500 輪對話。"
+      ],
+      "paras_en": [
+        "ByteDance announced on November 30 that TRAE Bao, its personal AI assistant for developers, has been upgraded to version 2.0, moving from local to cloud with a new mobile app — repositioning it from a local helper to a 'portable development assistant.' The new version is rolling out in stages.",
+        "Mobile is the core of the upgrade: developers no longer need to sit at a computer. From a phone they can assign tasks at any time, check progress and results, while the AI assistant breaks tasks down in the cloud, keeps executing and proactively reports back.",
+        "Cloud execution is the other key piece: TRAE Bao gains its own cloud computer, so tasks handed to the cloud keep running tests and builds even when the local machine is asleep, with multiple work items running in parallel. Scheduled tasks also report their results through the assistant when done.",
+        "TRAE Bao can also combine past tasks and project context to sort out unfinished work and help plan the next development steps. The mobile app requires signing in with the same account; if a task needs to operate the local computer, that machine must stay online.",
+        "The impact: the race among coding assistants is moving from inside the editor to 'after you leave the computer.' Phone assignment plus offline cloud execution lets an AI assistant cover the hours developers are away from their desks. TRAE members get a free trial from November 30 to December 2, capped at 500 dialogue rounds."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "快科技",
+          "url": "https://news.pconline.com.cn/2186/21865674.html"
+        },
+        {
+          "label": "品玩",
+          "url": "https://www.pingwest.com/a/320040"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "快科技",
+          "published_at": "2026-11-30T17:02:00+08:00",
+          "timezone": "北京時間",
+          "url": "https://news.pconline.com.cn/2186/21865674.html"
+        },
+        {
+          "name": "品玩",
+          "published_at": "2026-11-30",
+          "timezone": "北京時間",
+          "url": "https://www.pingwest.com/a/320040"
+        }
+      ],
+      "summary_zh": "字節跳動 11 月 30 日宣布，開發者個人助理 TRAE 寶升級至 2.0 版本，從本地走向雲端並上線移動端，定位從本地助手變為「隨身開發助理」；新版本目前正在灰度推送。移動端是本次升級的核心：開發者無需守在電腦前，透過手機即可隨時交辦任務、查看進度與成果，AI 助理在雲端自主拆解任務、持續執行，並主動匯報工作結果。雲端執行是另一關鍵：TRAE 寶新增自有雲端電腦，交給雲端執行的任務即使本地電腦關機也能繼續跑，多個工作項可並行推進；定時任務做完後亦會由助理整理結果主動回報。TRAE 寶還可結合過往任務與專案上下文，梳理尚未完成的工作、協助確定下一步開發計畫；使用移動端須登入同一帳號，若任務需操作本地電腦，該裝置仍須保持連線。影響：開發助理的競爭正從編輯器內走向「離開電腦之後」：手機交辦加雲端脫機執行，讓 AI 助理覆蓋開發者不在電腦前的時間；11 月 30 日至 12 月 2 日 TRAE 會員可限時免費體驗，上限 500 輪對話。",
+      "summary_en": "ByteDance announced on November 30 that TRAE Bao, its personal AI assistant for developers, has been upgraded to version 2.0, moving from local to cloud with a new mobile app — repositioning it from a local helper to a 'portable development assistant.' The new version is rolling out in stages.Mobile is the core of the upgrade: developers no longer need to sit at a computer. From a phone they can assign tasks at any time, check progress and results, while the AI assistant breaks tasks down in the cloud, keeps executing and proactively reports back.Cloud execution is the other key piece: TRAE Bao gains its own cloud computer, so tasks handed to the cloud keep running tests and builds even when the local machine is asleep, with multiple work items running in parallel. Scheduled tasks also report their results through the assistant when done.TRAE Bao can also combine past tasks and project context to sort out unfinished work and help plan the next development steps. The mobile app requires signing in with the same account; if a task needs to operate the local computer, that machine must stay online.The impact: the race among coding assistants is moving from inside the editor to 'after you leave the computer.' Phone assignment plus offline cloud execution lets an AI assistant cover the hours developers are away from their desks. TRAE members get a free trial from November 30 to December 2, capped at 500 dialogue rounds.",
+      "tag": "app",
+      "tagLabel": "應用",
+      "title": "字節 TRAE 寶 2.0 發布，手機交辦、雲端脫機執行",
+      "title_en": "ByteDance ships TRAE Bao 2.0: assign tasks from your phone, run them in the cloud",
+      "title_zh": "字節 TRAE 寶 2.0 發布，手機交辦、雲端脫機執行"
+    },
+    {
+      "anchor": "card-13",
+      "category": "政策",
+      "en": "China issues ethics guidelines for intelligent robot R&D, setting five principles",
+      "entryNo": 13,
+      "is_top3": false,
+      "n": 13,
+      "note": "發布日 11 月 30 日經中新網、新華社與科技日報三方確認。",
+      "one_line_summary": "中國科技部 11 月 30 日發布國家科技倫理委員會人工智能倫理分委員會研究編制的《智能機器人研發倫理指引》，明確智能機器人研發五項基本原則——以人為本、安全可控、隱私保護、公平公正、責任擔當，要求機器人設置易識別身分標識、不得隱瞞非人類屬性，堅持人類主導與可中止控制。",
+      "one_line_summary_en": "China's Ministry of Science and Technology published the 'Ethical Guidelines for Intelligent Robot R&D' on November 30, drafted by the AI Ethics Subcommittee of the National Science and Technology Ethics Committee. It sets five principles for intelligent-robot research — people-centred, safe and controllable, privacy-protecting, fair and just, and accountable — and requires robots to carry an easily recognisable identity marker, never conceal their non-human nature, and remain under human leadership and stoppable control.",
+      "paras": [
+        "中國科技部 11 月 30 日發布《智能機器人研發倫理指引》，由國家科技倫理委員會人工智能倫理分委員會研究編制，旨在促進具身智能研發的負責任創新，防範研發過程中的科技倫理風險。",
+        "指引明確五項基本原則：以人為本、增進福祉；安全可控、人類監督；隱私保護、最小必要；公平公正、普惠包容；責任擔當、失責可溯。",
+        "核心要求包括：智能機器人應設置易於識別的身分標識，以顯著方式表明其智能機器人身分，不得隱瞞非人類屬性或刻意模仿人類身分導致誤認；研發應堅持人類主導，確保系統始終處於人類有效監督、授權與可中止控制之下。",
+        "指引另提四項一般要求（合法合規與倫理審查、標識透明與人類監督、知情同意與數據合規、責任明晰與追溯問責），以及面向脆弱群體或涉及情感互動、高自主性或發生重大變更研發的特殊要求；研發成果發布時應客觀準確評價，避免片面誇大。",
+        "影響：這是中國首份針對智能機器人研發的專門倫理指引，與同日公布的腿式機器人出口管制（本期第 14 條）形成一鬆一緊的組合：研發端立規、出口端設限，具身智能的治理框架正在成形。"
+      ],
+      "paras_en": [
+        "China's Ministry of Science and Technology published the 'Ethical Guidelines for Intelligent Robot R&D' on November 30, drafted by the AI Ethics Subcommittee of the National Science and Technology Ethics Committee. The guidelines aim to promote responsible innovation in embodied intelligence and guard against ethics risks in the R&D process.",
+        "The guidelines set out five basic principles: people-centred, for the benefit of humanity; safe and controllable, under human supervision; privacy protection, minimum necessity; fairness and justice, inclusive benefit; responsibility, with accountability for failures.",
+        "Core requirements include: intelligent robots must carry an easily recognisable identity marker, clearly stating their robot identity, and must not conceal their non-human nature or deliberately mimic a human identity in ways that cause confusion. R&D must remain human-led, with systems always under effective human supervision, authorisation and stoppable control.",
+        "The guidelines also set four general requirements — legal compliance and ethics review, identity transparency and human supervision, informed consent and data compliance, clear responsibility and traceability — plus special requirements for R&D involving vulnerable groups or emotional interaction, and for highly autonomous systems or major changes. Research results must be presented objectively and accurately, without one-sided exaggeration.",
+        "The impact: this is China's first dedicated ethics framework for intelligent-robot R&D. Read together with the legged-robot export controls announced the same day (item 14 in this issue), it forms a tighten-on-both-sides combination — rules for R&D at home, limits on exports abroad — as the governance framework for embodied intelligence takes shape."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "中新網",
+          "url": "http://www.chinanews.com/gn/2026/11-30/10740323.shtml"
+        },
+        {
+          "label": "新華社",
+          "url": "http://www.legaldaily.com.cn/index/content/2026-11/30/content_9500283.html"
+        },
+        {
+          "label": "科技日報",
+          "url": "https://www.stdaily.com/web/gdxw/2026-11/30/content_621903.html"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "中新網",
+          "published_at": "2026-11-30T22:27:00+08:00",
+          "timezone": "北京時間",
+          "url": "http://www.chinanews.com/gn/2026/11-30/10740323.shtml"
+        },
+        {
+          "name": "新華社",
+          "published_at": "2026-11-30T20:37:27+08:00",
+          "timezone": "北京時間",
+          "url": "http://www.legaldaily.com.cn/index/content/2026-11/30/content_9500283.html"
+        },
+        {
+          "name": "科技日報",
+          "published_at": "2026-11-30T18:32:53+08:00",
+          "timezone": "北京時間",
+          "url": "https://www.stdaily.com/web/gdxw/2026-11/30/content_621903.html"
+        }
+      ],
+      "summary_zh": "中國科技部 11 月 30 日發布《智能機器人研發倫理指引》，由國家科技倫理委員會人工智能倫理分委員會研究編制，旨在促進具身智能研發的負責任創新，防範研發過程中的科技倫理風險。指引明確五項基本原則：以人為本、增進福祉；安全可控、人類監督；隱私保護、最小必要；公平公正、普惠包容；責任擔當、失責可溯。核心要求包括：智能機器人應設置易於識別的身分標識，以顯著方式表明其智能機器人身分，不得隱瞞非人類屬性或刻意模仿人類身分導致誤認；研發應堅持人類主導，確保系統始終處於人類有效監督、授權與可中止控制之下。指引另提四項一般要求（合法合規與倫理審查、標識透明與人類監督、知情同意與數據合規、責任明晰與追溯問責），以及面向脆弱群體或涉及情感互動、高自主性或發生重大變更研發的特殊要求；研發成果發布時應客觀準確評價，避免片面誇大。影響：這是中國首份針對智能機器人研發的專門倫理指引，與同日公布的腿式機器人出口管制（本期第 14 條）形成一鬆一緊的組合：研發端立規、出口端設限，具身智能的治理框架正在成形。",
+      "summary_en": "China's Ministry of Science and Technology published the 'Ethical Guidelines for Intelligent Robot R&D' on November 30, drafted by the AI Ethics Subcommittee of the National Science and Technology Ethics Committee. The guidelines aim to promote responsible innovation in embodied intelligence and guard against ethics risks in the R&D process.The guidelines set out five basic principles: people-centred, for the benefit of humanity; safe and controllable, under human supervision; privacy protection, minimum necessity; fairness and justice, inclusive benefit; responsibility, with accountability for failures.Core requirements include: intelligent robots must carry an easily recognisable identity marker, clearly stating their robot identity, and must not conceal their non-human nature or deliberately mimic a human identity in ways that cause confusion. R&D must remain human-led, with systems always under effective human supervision, authorisation and stoppable control.The guidelines also set four general requirements — legal compliance and ethics review, identity transparency and human supervision, informed consent and data compliance, clear responsibility and traceability — plus special requirements for R&D involving vulnerable groups or emotional interaction, and for highly autonomous systems or major changes. Research results must be presented objectively and accurately, without one-sided exaggeration.The impact: this is China's first dedicated ethics framework for intelligent-robot R&D. Read together with the legged-robot export controls announced the same day (item 14 in this issue), it forms a tighten-on-both-sides combination — rules for R&D at home, limits on exports abroad — as the governance framework for embodied intelligence takes shape.",
+      "tag": "policy",
+      "tagLabel": "政策",
+      "title": "中國科技部發布《智能機器人研發倫理指引》，訂五項基本原則",
+      "title_en": "China issues ethics guidelines for intelligent robot R&D, setting five principles",
+      "title_zh": "中國科技部發布《智能機器人研發倫理指引》，訂五項基本原則"
+    },
+    {
+      "anchor": "card-14",
+      "category": "政策",
+      "en": "China imposes export controls on legged-robot items, effective December 29",
+      "entryNo": 14,
+      "is_top3": false,
+      "n": 14,
+      "note": "公告日 11 月 30 日經鈦媒體與雷鋒網早報雙來源確認；公告全文與許可細則未於本期取得官方原文連結。",
+      "one_line_summary": "中國商務部、海關總署 11 月 30 日聯合發布公告，對部分腿式機器人、一體化關節及相關軟體和技術實施出口管制，自 2026 年 12 月 29 日起施行；管制涵蓋足式與輪足機器人，以及用於腿式機器人的作業系統、虛擬仿真、模型訓練、運動控制、任務決策與多機協同等軟體與技術，出口須申請許可。",
+      "one_line_summary_en": "China's Ministry of Commerce and the General Administration of Customs jointly issued a notice on November 30 imposing export controls on certain legged-robot items, integrated joints and related software and technology, effective December 29, 2026. The controls cover legged and wheeled-legged robots, plus operating systems, virtual simulation, model training, motion control, task decision-making and multi-machine collaboration software and technology for legged robots; exports will require a licence.",
+      "paras": [
+        "中國商務部、海關總署 11 月 30 日聯合發布公告，對部分腿式機器人、一體化關節及相關軟體和技術實施出口管制，自 2026 年 12 月 29 日起施行，出口須申請許可。",
+        "管制範圍涵蓋足式與輪足機器人本體，以及用於腿式機器人的作業系統、虛擬仿真、模型訓練、運動控制、任務決策、多機協同等軟體與技術，覆蓋從硬體到演算法的完整鏈條。",
+        "這是中國首次針對腿式機器人這一細分領域發布專門出口管制；人形與四足機器人正是中美具身智能競賽的核心賽道，管制直接觸及產業鏈上游的關節模組與訓練軟體。",
+        "公告未說明許可審批的具體標準與時程，市場關注的焦點在於：既有出口訂單是否受影響、審批尺度是否區分民用與軍民兩用，以及主要出口企業的合規成本。",
+        "影響：與同日發布的《智能機器人研發倫理指引》（本期第 13 條）對照，中國正同步收緊具身智能的內外治理：對內立倫理規矩、對外設出口門檻；12 月 29 日生效前的窗口期，將是業界遊說與調整供應鏈的關鍵期。"
+      ],
+      "paras_en": [
+        "China's Ministry of Commerce and the General Administration of Customs jointly issued a notice on November 30 imposing export controls on certain legged-robot items, integrated joints and related software and technology, effective December 29, 2026. Exports will require a licence.",
+        "The controls cover legged and wheeled-legged robots themselves, plus software and technology for legged robots — operating systems, virtual simulation, model training, motion control, task decision-making and multi-machine collaboration — spanning the full chain from hardware to algorithms.",
+        "This is the first time China has issued dedicated export controls for the legged-robot segment. Humanoid and quadruped robots are the core arena of the U.S.–China embodied-intelligence race, and the controls reach directly into upstream joint modules and training software.",
+        "The notice does not spell out licensing criteria or timelines. The market is watching whether existing export orders are affected, whether approvals distinguish civilian from dual-use applications, and how much compliance will cost major exporters.",
+        "The impact: set against the 'Ethical Guidelines for Intelligent Robot R&D' published the same day (item 13 in this issue), China is tightening embodied-intelligence governance on both fronts at once — ethics rules inside, export gates outside. The window before the December 29 effective date will be the critical period for industry lobbying and supply-chain adjustment."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "鈦媒體",
+          "url": "https://www.tmtpost.com/8223572.html"
+        },
+        {
+          "label": "雷鋒網",
+          "url": "https://www.leiphone.com/category/zaobao/Cyp6n59gOJyaae2q.html"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "鈦媒體",
+          "published_at": "2026-12-01",
+          "timezone": "台北時間",
+          "url": "https://www.tmtpost.com/8223572.html"
+        },
+        {
+          "name": "雷鋒網",
+          "published_at": "2026-12-01",
+          "timezone": "台北時間",
+          "url": "https://www.leiphone.com/category/zaobao/Cyp6n59gOJyaae2q.html"
+        }
+      ],
+      "summary_zh": "中國商務部、海關總署 11 月 30 日聯合發布公告，對部分腿式機器人、一體化關節及相關軟體和技術實施出口管制，自 2026 年 12 月 29 日起施行，出口須申請許可。管制範圍涵蓋足式與輪足機器人本體，以及用於腿式機器人的作業系統、虛擬仿真、模型訓練、運動控制、任務決策、多機協同等軟體與技術，覆蓋從硬體到演算法的完整鏈條。這是中國首次針對腿式機器人這一細分領域發布專門出口管制；人形與四足機器人正是中美具身智能競賽的核心賽道，管制直接觸及產業鏈上游的關節模組與訓練軟體。公告未說明許可審批的具體標準與時程，市場關注的焦點在於：既有出口訂單是否受影響、審批尺度是否區分民用與軍民兩用，以及主要出口企業的合規成本。影響：與同日發布的《智能機器人研發倫理指引》（本期第 13 條）對照，中國正同步收緊具身智能的內外治理：對內立倫理規矩、對外設出口門檻；12 月 29 日生效前的窗口期，將是業界遊說與調整供應鏈的關鍵期。",
+      "summary_en": "China's Ministry of Commerce and the General Administration of Customs jointly issued a notice on November 30 imposing export controls on certain legged-robot items, integrated joints and related software and technology, effective December 29, 2026. Exports will require a licence.The controls cover legged and wheeled-legged robots themselves, plus software and technology for legged robots — operating systems, virtual simulation, model training, motion control, task decision-making and multi-machine collaboration — spanning the full chain from hardware to algorithms.This is the first time China has issued dedicated export controls for the legged-robot segment. Humanoid and quadruped robots are the core arena of the U.S.–China embodied-intelligence race, and the controls reach directly into upstream joint modules and training software.The notice does not spell out licensing criteria or timelines. The market is watching whether existing export orders are affected, whether approvals distinguish civilian from dual-use applications, and how much compliance will cost major exporters.The impact: set against the 'Ethical Guidelines for Intelligent Robot R&D' published the same day (item 13 in this issue), China is tightening embodied-intelligence governance on both fronts at once — ethics rules inside, export gates outside. The window before the December 29 effective date will be the critical period for industry lobbying and supply-chain adjustment.",
+      "tag": "policy",
+      "tagLabel": "政策",
+      "title": "中國對部分腿式機器人相關物項實施出口管制，12 月 29 日起施行",
+      "title_en": "China imposes export controls on legged-robot items, effective December 29",
+      "title_zh": "中國對部分腿式機器人相關物項實施出口管制，12 月 29 日起施行"
+    },
+    {
+      "anchor": "card-15",
+      "category": "其他",
+      "en": "Nvidia and partners to deploy 200,000-plus GPUs for AI factories in Israel",
+      "entryNo": 15,
+      "is_top3": false,
+      "n": 15,
+      "note": "宣布日 11 月 30 日經 NVIDIA 官方與鈦媒體快報雙來源確認；NVIDIA 新聞中心文章僅標示 today，確切時刻未確認。",
+      "one_line_summary": "輝達 11 月 30 日宣布與 Crusoe、Highrise AI、Nebius 及 SDS AI 合作，在以色列建設多個 AI 工廠，部署逾 20 萬顆輝達 GPU，2026 至 2030 年分階段上線，支援當地新創、企業與研究者的訓練與推論，涵蓋資安、生醫、機器人等領域。",
+      "one_line_summary_en": "Nvidia announced on November 30 that it will work with Crusoe, Highrise AI, Nebius and SDS AI to build AI factories in Israel, deploying more than 200,000 Nvidia GPUs and coming online in phases from 2026 to 2030, supporting training and inference for local startups, enterprises and researchers in areas including cybersecurity, biomedicine and robotics.",
+      "paras": [
+        "輝達 11 月 30 日宣布與 Crusoe、Highrise AI、Nebius 及 SDS AI 合作，在以色列部署 AI 工廠，合計逾 20 萬顆輝達 GPU，2026 至 2030 年分階段上線。",
+        "設施採用 Blackwell 與 Rubin GPU、Grace 與 Vera CPU 及高速網路設備，支援大規模 AI 模型訓練與推論，服務對象為以色列當地新創、企業與研究者，應用涵蓋資安、生醫、機器人等領域。",
+        "這是輝達在中東地區最大規模的 AI 基礎設施布局之一：合作方分工涵蓋資料中心建設、雲端營運與本地生態，目標是把以色列打造成區域 AI 算力樞紐。",
+        "時機值得留意：同一天輝達亦宣布擴大出口管制合規計畫（本期第 6 條），要求非美雲端客戶使用 Fleet Intelligence；以色列建置案的 GPU 流向與合規安排，將是後續追蹤重點。",
+        "影響：20 萬顆 GPU 的規模意味著以色列 AI 算力將在數年內大幅躍升；對輝達而言，這是在美國本土與歐洲之外，鞏固全球 AI 基礎設施版圖的又一落子。"
+      ],
+      "paras_en": [
+        "Nvidia announced on November 30 that it will work with Crusoe, Highrise AI, Nebius and SDS AI to build AI factories in Israel, deploying more than 200,000 Nvidia GPUs and coming online in phases from 2026 to 2030.",
+        "The facilities will use Blackwell and Rubin GPUs, Grace and Vera CPUs and high-speed networking to support large-scale AI model training and inference, serving Israeli startups, enterprises and researchers in areas including cybersecurity, biomedicine and robotics.",
+        "This is one of Nvidia's largest AI infrastructure deployments in the Middle East: the partners split responsibilities across data-center construction, cloud operations and the local ecosystem, with the goal of turning Israel into a regional AI compute hub.",
+        "The timing is notable: on the same day Nvidia also announced its expanded export-controls compliance program (item 6 in this issue), requiring non-U.S. cloud customers to use Fleet Intelligence. How GPU flows and compliance are arranged for the Israel build-out will be worth tracking.",
+        "The impact: 200,000 GPUs means Israel's AI compute capacity will leap forward over the next few years. For Nvidia, it is another move to consolidate its global AI infrastructure footprint beyond the U.S. and Europe."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "NVIDIA",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout"
+        },
+        {
+          "label": "鈦媒體",
+          "url": "https://www.tmtpost.com/nictation/8223704.html"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "NVIDIA",
+          "published_at": "2026-11-30",
+          "timezone": "UTC",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout"
+        },
+        {
+          "name": "鈦媒體",
+          "published_at": "2026-12-01",
+          "timezone": "台北時間",
+          "url": "https://www.tmtpost.com/nictation/8223704.html"
+        }
+      ],
+      "summary_zh": "輝達 11 月 30 日宣布與 Crusoe、Highrise AI、Nebius 及 SDS AI 合作，在以色列部署 AI 工廠，合計逾 20 萬顆輝達 GPU，2026 至 2030 年分階段上線。設施採用 Blackwell 與 Rubin GPU、Grace 與 Vera CPU 及高速網路設備，支援大規模 AI 模型訓練與推論，服務對象為以色列當地新創、企業與研究者，應用涵蓋資安、生醫、機器人等領域。這是輝達在中東地區最大規模的 AI 基礎設施布局之一：合作方分工涵蓋資料中心建設、雲端營運與本地生態，目標是把以色列打造成區域 AI 算力樞紐。時機值得留意：同一天輝達亦宣布擴大出口管制合規計畫（本期第 6 條），要求非美雲端客戶使用 Fleet Intelligence；以色列建置案的 GPU 流向與合規安排，將是後續追蹤重點。影響：20 萬顆 GPU 的規模意味著以色列 AI 算力將在數年內大幅躍升；對輝達而言，這是在美國本土與歐洲之外，鞏固全球 AI 基礎設施版圖的又一落子。",
+      "summary_en": "Nvidia announced on November 30 that it will work with Crusoe, Highrise AI, Nebius and SDS AI to build AI factories in Israel, deploying more than 200,000 Nvidia GPUs and coming online in phases from 2026 to 2030.The facilities will use Blackwell and Rubin GPUs, Grace and Vera CPUs and high-speed networking to support large-scale AI model training and inference, serving Israeli startups, enterprises and researchers in areas including cybersecurity, biomedicine and robotics.This is one of Nvidia's largest AI infrastructure deployments in the Middle East: the partners split responsibilities across data-center construction, cloud operations and the local ecosystem, with the goal of turning Israel into a regional AI compute hub.The timing is notable: on the same day Nvidia also announced its expanded export-controls compliance program (item 6 in this issue), requiring non-U.S. cloud customers to use Fleet Intelligence. How GPU flows and compliance are arranged for the Israel build-out will be worth tracking.The impact: 200,000 GPUs means Israel's AI compute capacity will leap forward over the next few years. For Nvidia, it is another move to consolidate its global AI infrastructure footprint beyond the U.S. and Europe.",
+      "tag": "other",
+      "tagLabel": "其他",
+      "title": "輝達攜手夥伴在以色列部署逾 20 萬顆 GPU，建設 AI 工廠",
+      "title_en": "Nvidia and partners to deploy 200,000-plus GPUs for AI factories in Israel",
+      "title_zh": "輝達攜手夥伴在以色列部署逾 20 萬顆 GPU，建設 AI 工廠"
+    }
+  ],
+  "hero": "過去 24 小時，Anthropic 延後下一代模型預訓練至少六週、呼籲立法為前沿 AI 限速，OpenAI 隨即回應主張為超級智慧設限；Anthropic 用 Claude 發現格子密碼學的理論弱點；蘋果指控 OpenAI 竊取 481 項商業機密；亞馬遜推出 AI 原生辦公三件套，輝達同步擴大出口管制合規並在以色列部署逾 20 萬顆 GPU。",
+  "hero_en": "Over the past 24 hours, Anthropic delayed pretraining of its next model by at least six weeks and called for legislation to slow the frontier, and OpenAI answered with a call for limits on superintelligence; Anthropic used Claude to find a theoretical weakness in lattice cryptography; Apple accused OpenAI of stealing 481 trade secrets; Amazon launched an AI-native office trio, while Nvidia expanded export-controls compliance and announced 200,000-plus GPUs for Israel.",
+  "is_latest": true,
+  "issue": "2026-12-01",
+  "label": "12-01",
+  "meta": "時間視窗：2026-11-30 09:00 至 2026-12-01 09:00（台北時間）· 共 15 條",
+  "notes": [
+    "來源說明：本期 15 條，皆來自官方部落格、英文與中文科技媒體、跑分榜與社群；發布類條目依方案 B 以兩個獨立來源核對事件日期，核對不上的已降級或棄用；發布時間不確定者標「未確認」，不猜測。",
+    "排除說明：輝達 Nemotron for Science 實為 11 月 16 至 17 日在 SC26 發布（NVIDIA 新聞中心 11 月 30 日置頂為首頁展示，非新發布）；微軟 Perception 正式版為 11 月 17 日 Ignite 宣布（Gadgets360 11 月 30 日文章為舊聞重述）；大學理事會 AI 駭客事件披露於 11 月 27 日，11 月 30 日報導為後續跟進；Axiom Math 擴展黎曼猜想證明發布於 11 月 29 日晚間（週日），在窗口外；CrowdGPT 專案 11 月 16 日上線、Crowd-v1.5 為 11 月 28 日發布，11 月 30 日僅為 Hacker News 熱帖；T客邦 Gemini 4 跑分造假爆料為單方面指控、未經證實，核心解僱事件為 11 月 19 日；輝達董事會擴容傳聞說法矛盾；DeepSeek 第二輪融資為市場傳聞、未經官方證實；階躍 Step 5 僅為預熱預告、尚未正式發布。",
+    "已核實未收錄說明：騰訊 Chatterfly 11 月 30 日上午 10 時如期正式發布（上一期已報導 11 月 29 日宣布）；Google 帳號誤封事件 11 月 30 日獲官方帳號正式回應，Pichai 承諾 12 月 1 日起擴大 SMS 驗證（上一期第 8 條的後續）；DeepSeek V4.1-Flash-1017 單週 OpenRouter 調用量破 100 兆 Token（數據期間 11 月 23 至 29 日，11 月 30 日公布）；ChatGPT 11 月 30 日晚間錯誤率升高約 51 分鐘後恢復。以上皆經核實，因版面取捨未單獨立條。",
+    "單一來源／轉載說明：Google 搜尋紀錄訓練政策以 TechCrunch 與 Gizmodo 報導為主，官方部落格原文連結未取得；腿式機器人出口管制以鈦媒體與雷鋒網早報為主，官方公告原文連結未取得；輝達以色列建置以 NVIDIA 官方與鈦媒體快報為主；以上皆已於條目備註中說明。跑分數據與加速指標皆為廠商自報，未經獨立驗證。",
+    "未讀取說明：The Verge、Ars Technica 因網域阻擋未能直接開啟，改以搜尋核實；MIT Technology Review 頁面空白、Wired 原站未直接讀取，改以搜尋與轉載核實；X 有登入牆，改以搜尋核實；36氪首頁遭安全檢測攔截、新智元網域待售、TechOrange 僅 Cookie 頁；Reddit 未直接讀取（網域阻擋），改以搜尋與聚合站核實；Hugging Face 熱門榜與跑分榜單未直接讀取，榜首與結果日期係經第三方快照確認；機器之心僅讀到會員通訊摘要、虎嗅僅標模糊時間，未逐一核實。跑分榜七個來源視窗內無登頂、超車或新模型上榜。"
+  ],
+  "notes_en": [
+    "Sources: This issue's 15 items come from official blogs, English- and Chinese-language tech media, benchmark leaderboards and social platforms. Release-type items were verified under Plan B against two independent sources for the event date; items that failed verification were downgraded or dropped. Items whose publication time could not be confirmed are marked 未確認 (unconfirmed); nothing is guessed.",
+    "Exclusions: Nvidia's Nemotron for Science was actually announced November 16–17 at SC26 (its November 30 top billing on the Nvidia newsroom was a homepage feature, not a new launch); Microsoft Perception's general availability was announced November 17 at Ignite (the Gadgets360 pieces dated November 30 restate old news); the College Board AI hacking incident was disclosed November 27, with November 30 coverage only a follow-up; Axiom Math's extended Riemann hypothesis proof was published on the evening of Sunday, November 29, outside the window; the CrowdGPT project launched November 16 and Crowd-v1.5 on November 28, with November 30 only a Hacker News hot post; the TechBang report alleging Gemini 4 benchmark fakery is a one-sided, unverified claim whose core event (the dismissals) dates to November 19; reports of a Nvidia board expansion contradict each other; DeepSeek's reported second funding round is an unconfirmed market rumour; StepFun's Step 5 is only a teaser, not a formal launch.",
+    "Verified but not included: Tencent's Chatterfly launched as scheduled at 10:00 on November 30 (its November 29 announcement was covered in the previous issue); Google's account-suspension incident received a formal response from its official account on November 30, with Pichai promising expanded SMS verification from December 1 (a follow-up to item 8 of the previous issue); DeepSeek V4.1-Flash-1017 passed 100 trillion tokens in a single week on OpenRouter (data period November 23–29, published November 30); ChatGPT saw elevated error rates on the evening of November 30 for about 51 minutes before recovering. All were verified but left out for space.",
+    "Single-source / syndication note: the Google search-history training policy relies on TechCrunch and Gizmodo reporting, with no direct link to the official blog post obtained; the legged-robot export controls rely on TMTPost and Leiphone morning briefs, with no official notice text obtained; the Nvidia Israel build-out relies on Nvidia's official release and a TMTPost flash. All are flagged in the item notes. Benchmark figures and speedup claims are vendor-reported and not independently verified.",
+    "Unread sources: The Verge and Ars Technica could not be opened directly (domain blocks) and were verified by search instead; MIT Technology Review pages were blank and Wired was not read directly, verified by search and syndication; X has a login wall, verified by search; 36Kr's homepage was blocked by a security check, AI Era's domain is for sale, and TechOrange showed only a cookie page; Reddit could not be read directly (domain block), verified by search and aggregators; the Hugging Face trending list and the benchmark leaderboards were not read directly, with leaderboard dates confirmed via third-party snapshots; Jiqizhixin yielded only a member-newsletter summary and Huxiu only vague timestamps, so not every item was verified. None of the seven benchmark sources showed a new top ranking, overtake or new model in the window."
+  ],
+  "tldr": [
+    {
+      "n": 1,
+      "text": "Anthropic 執行長 Amodei 11 月 30 日發表長文，宣布將下一代前沿模型的預訓練從 11 月延至 2027 年 1 月、至少六週，爭取時間強化權重安全與對齊品質；他同時提出五項立法原則，包括強制風險評估、外部評估員進駐、60 至 90 天等待期，以及授權政府叫停未達安全標準的訓練或部署。"
+    },
+    {
+      "n": 2,
+      "text": "OpenAI 執行長 Altman 與總裁 Brockman 11 月 30 日發文，主張超級智慧相對於人類的聰明程度應有不斷演進的上限，跨越每個能力門檻前須先證明已有足夠安全措施，並以困惑度作為能力門檻的量尺；文中首度披露 OpenAI 曾於 9 月暫停最強模型的訓練與評估以進行安全工作。"
+    },
+    {
+      "n": 3,
+      "text": "Anthropic 11 月 30 日發布四篇格子密碼學論文，提出準多項式時間量子演算法，可解 NIST 後量子標準 ML-KEM、ML-DSA 背後的模格問題；論文自承演算法屬漸近性質，對現行參數毫無實用威脅，21 名密碼學家組成的獨立審查小組 CIRG 同日發表初步評估，結論一致。"
+    },
+    {
+      "n": 4,
+      "text": "蘋果 11 月 30 日向法院提交更新訴狀，指控 OpenAI 在挖角過程中竊取至少 481 項商業機密，稱這只是冰山一角；指控多指向 OpenAI 硬體主管、蘋果前高層譚忠（Tang Tan），稱其以系統轉移工具複製工作電腦資料並帶走。"
+    },
+    {
+      "n": 5,
+      "text": "AWS 11 月 30 日宣布在代理式 AI 工作區 AWS Quick 新增 Quick Docs、Quick Sheets、Quick Slides，AI 代理可在文件中直接更新內容、留言、回應回饋與做追蹤修訂，並以專屬游標顯示工作位置；Quick Docs 12 月進預覽，Sheets 與 Slides 2027 年 1 月跟進。"
+    },
+    {
+      "n": 6,
+      "text": "輝達 11 月 30 日宣布擴大國安與出口管制合規計畫，新增向執行長與董事會報告的法遵長、資安長與全球情報／國安副總裁，並要求所有非美 neocloud 客戶使用 Fleet Intelligence 工具，以便美國商務部稽核時驗證產品身分與位置，同時在全球落實商務部新的遠端存取規則。"
+    },
+    {
+      "n": 7,
+      "text": "Google 11 月 30 日宣布撤回今年稍早的政策變更：新設定讓用戶可繼續保留搜尋紀錄，同時單獨選擇不讓「搜尋服務中的未來活動」用於訓練生成式 AI 模型；原政策要求用戶整個關閉搜尋紀錄才能退出訓練，引發 EFF 等團體批評，新設定將在未來數月全球推出。"
+    },
+    {
+      "n": 8,
+      "text": "蘋果 11 月 30 日宣布與 AP、BBC、CNN、《華盛頓郵報》、Condé Nast 等 20 多家新聞出版商達成商業合作，將其即時與過往報導整合進 Siri AI 的廣泛世界知識問答，回答時附上來源連結；據 The Information 報導，出版商自收入池分潤，金額未公開。"
+    },
+    {
+      "n": 9,
+      "text": "SpaceXSI 11 月 30 日宣布，8 月以 600 億美元收購的 Cursor 與自家編程產品統一為 Grok Build 品牌：Cursor 桌面 App 更名為 Grok Build，Agents Window 全面重寫、官方稱快 3 至 10 倍，即日公開測試；原 Grok Build 終端工具改為搭檔產品，改用 Cursor 的代理框架並支援第三方模型。"
+    },
+    {
+      "n": 10,
+      "text": "阿里通義千問 11 月 30 日正式發布面向即時通話與任務協作的全雙工即時語音模型 Qwen-Audio-3.1-Live，支援邊聽、邊說、邊辦事：用戶可在模型回答過程中繼續補充資訊，模型據此調整回應；已上線千問 AI 平台並提供 API 服務，適用客服、車載語音、具身機器人等場景。"
+    },
+    {
+      "n": 11,
+      "text": "字節跳動火山引擎 11 月 30 日發布新一代音訊創作模型 Seed Audio 1.5，單次生成時長從約 2 分鐘提升至 6 分鐘，首度支援影片參考，可依畫面生成對白、音效與配樂並分軌輸出，另支援 30 個語種影片翻配；模型已登陸即夢、剪映等應用，API 定於 12 月 2 日在火山方舟上線。"
+    },
+    {
+      "n": 12,
+      "text": "字節跳動 11 月 30 日宣布開發者個人助理 TRAE 寶升級至 2.0，從本地走向雲端並上線移動端：開發者可用手機隨時交辦任務、查看進度與成果，雲端電腦在本地電腦休眠時仍能跑測試與建置；新版本正在灰度推送，11 月 30 日至 12 月 2 日 TRAE 會員可限時免費體驗。"
+    },
+    {
+      "n": 13,
+      "text": "中國科技部 11 月 30 日發布國家科技倫理委員會人工智能倫理分委員會研究編制的《智能機器人研發倫理指引》，明確智能機器人研發五項基本原則——以人為本、安全可控、隱私保護、公平公正、責任擔當，要求機器人設置易識別身分標識、不得隱瞞非人類屬性，堅持人類主導與可中止控制。"
+    },
+    {
+      "n": 14,
+      "text": "中國商務部、海關總署 11 月 30 日聯合發布公告，對部分腿式機器人、一體化關節及相關軟體和技術實施出口管制，自 2026 年 12 月 29 日起施行；管制涵蓋足式與輪足機器人，以及用於腿式機器人的作業系統、虛擬仿真、模型訓練、運動控制、任務決策與多機協同等軟體與技術，出口須申請許可。"
+    },
+    {
+      "n": 15,
+      "text": "輝達 11 月 30 日宣布與 Crusoe、Highrise AI、Nebius 及 SDS AI 合作，在以色列建設多個 AI 工廠，部署逾 20 萬顆輝達 GPU，2026 至 2030 年分階段上線，支援當地新創、企業與研究者的訓練與推論，涵蓋資安、生醫、機器人等領域。"
+    }
+  ],
+  "tldr_en": [
+    {
+      "n": 1,
+      "text": "Anthropic CEO Dario Amodei published a long post on November 30 announcing that pretraining of the next frontier model will move from November to January 2027 — a delay of at least six weeks — to allow more time to strengthen weight security and alignment. He also proposed five legislative principles, including mandatory risk assessments, embedded external evaluators, a 60-to-90-day waiting period, and government powers to halt training or deployment that fails safety standards."
+    },
+    {
+      "n": 2,
+      "text": "OpenAI CEO Sam Altman and president Greg Brockman published a post on November 30 arguing that there should be evolving limits on how smart superintelligence becomes relative to people, and that progress past each capability threshold should first require proof that sufficient safeguards are in place, with perplexity as the yardstick for capability thresholds. The post discloses for the first time that OpenAI paused training and evaluation of its most capable models in September to do safety work."
+    },
+    {
+      "n": 3,
+      "text": "Anthropic published four papers on lattice cryptography on November 30, proposing a quasi-polynomial-time quantum algorithm that can solve the module-lattice problems behind the NIST post-quantum standards ML-KEM and ML-DSA. The papers concede the algorithm is asymptotic in nature and poses no practical threat at current parameters; the Cryptography Incident Review Group (CIRG), an independent panel of 21 cryptographers, published a preliminary assessment the same day reaching the same conclusion."
+    },
+    {
+      "n": 4,
+      "text": "Apple filed an updated complaint in court on November 30, accusing OpenAI of stealing at least 481 trade secrets through its recruitment of Apple employees, and calling that number only the tip of the iceberg. Much of the accusation points at OpenAI hardware chief Tang Tan, a former senior Apple executive, who allegedly used Migration Assistant to clone his work computer and take the data with him."
+    },
+    {
+      "n": 5,
+      "text": "AWS announced on November 30 that it is adding AI-native Quick Docs, Quick Sheets and Quick Slides to its agentic AI workspace AWS Quick. AI agents can update content directly in the file, leave comments, respond to feedback and make tracked revisions, with a dedicated cursor showing where they are working. Quick Docs enters preview in December, with Sheets and Slides following in January 2027."
+    },
+    {
+      "n": 6,
+      "text": "Nvidia announced on November 30 that it is expanding its national security and export-controls compliance program, adding a chief compliance officer, a chief information security officer and a vice president for global intelligence and national security who report to the CEO and the board. All non-U.S. neocloud customers must use the Fleet Intelligence tool so the U.S. Commerce Department can verify product identity and location during audits, and Nvidia is implementing the department's new remote-access rules worldwide."
+    },
+    {
+      "n": 7,
+      "text": "Google announced on November 30 that it is reversing a policy change from earlier this year: a new setting lets users keep their search history while separately opting out of having their 'future activity in Search services' used to train generative AI models. The earlier policy forced users to switch off search history entirely to opt out of training, drawing criticism from the EFF and others; the new setting will roll out globally over the coming months."
+    },
+    {
+      "n": 8,
+      "text": "Apple announced on November 30 that it has signed commercial partnerships with more than 20 news publishers, including the AP, BBC, CNN, The Washington Post and Condé Nast, bringing their live and archived reporting into Siri AI's broad world-knowledge answers, with source links attached. The Information reports publishers will be paid from a revenue pool; the amount is undisclosed."
+    },
+    {
+      "n": 9,
+      "text": "SpaceXSI announced on November 30 that Cursor — acquired for $60 billion in August — is being unified with its own coding products under the Grok Build brand. The Cursor desktop app becomes Grok Build, with a fully rewritten Agents Window the company says is 3 to 10 times faster, now in public beta; the original Grok Build terminal tool becomes a companion product, rebuilt on Cursor's agent framework with support for third-party models."
+    },
+    {
+      "n": 10,
+      "text": "Alibaba's Qwen team officially released the full-duplex real-time speech model Qwen-Audio-3.1-Live on November 30, built for live calls and task collaboration under the banner 'listen, speak and act at the same time': users can keep adding information while the model is answering, and the model adjusts its response to what it newly hears. It is live on the Qwen AI platform with API access, for customer service, in-car voice, embodied robots and more."
+    },
+    {
+      "n": 11,
+      "text": "ByteDance's Volcano Engine released the next-generation audio creation model Seed Audio 1.5 on November 30: single-generation length rises from about two minutes to six, and for the first time the model supports video references, generating dialogue, sound effects and music to match the visuals, with separate stems and dubbing in 30 languages. The model is live in Dreamina, CapCut and other apps, with the API scheduled for Volcano Ark on December 2."
+    },
+    {
+      "n": 12,
+      "text": "ByteDance announced on November 30 that TRAE Bao, its personal AI assistant for developers, has been upgraded to version 2.0, moving from local to cloud with a new mobile app: developers can assign tasks from a phone at any time and check progress and results, while the cloud computer keeps running tests and builds even when the local machine is asleep. The new version is rolling out in stages, with a free trial for TRAE members from November 30 to December 2."
+    },
+    {
+      "n": 13,
+      "text": "China's Ministry of Science and Technology published the 'Ethical Guidelines for Intelligent Robot R&D' on November 30, drafted by the AI Ethics Subcommittee of the National Science and Technology Ethics Committee. It sets five principles for intelligent-robot research — people-centred, safe and controllable, privacy-protecting, fair and just, and accountable — and requires robots to carry an easily recognisable identity marker, never conceal their non-human nature, and remain under human leadership and stoppable control."
+    },
+    {
+      "n": 14,
+      "text": "China's Ministry of Commerce and the General Administration of Customs jointly issued a notice on November 30 imposing export controls on certain legged-robot items, integrated joints and related software and technology, effective December 29, 2026. The controls cover legged and wheeled-legged robots, plus operating systems, virtual simulation, model training, motion control, task decision-making and multi-machine collaboration software and technology for legged robots; exports will require a licence."
+    },
+    {
+      "n": 15,
+      "text": "Nvidia announced on November 30 that it will work with Crusoe, Highrise AI, Nebius and SDS AI to build AI factories in Israel, deploying more than 200,000 Nvidia GPUs and coming online in phases from 2026 to 2030, supporting training and inference for local startups, enterprises and researchers in areas including cybersecurity, biomedicine and robotics."
+    }
+  ],
+  "top3": [
+    {
+      "n": 1,
+      "rank": 1,
+      "title": "Anthropic 延後下一代模型預訓練至少六週，Amodei 呼籲立法為前沿 AI 限速",
+      "blurb": "Anthropic 執行長 Amodei 11 月 30 日發表長文，宣布將下一代前沿模型的預訓練從 11 月延至 2027 年 1 月、至少六週，爭取時間強化權重安全與對齊品質；他同時提出五項立法原則，包括強制風險評估、外部評估員進駐、60 至 90 天等待期，以及授權政府叫停未達安全標準的訓練或部署。",
+      "blurb_en": "Anthropic CEO Dario Amodei published a long post on November 30 announcing that pretraining of the next frontier model will move from November to January 2027 — a delay of at least six weeks — to allow more time to strengthen weight security and alignment. He also proposed five legislative principles, including mandatory risk assessments, embedded external evaluators, a 60-to-90-day waiting period, and government powers to halt training or deployment that fails safety standards."
+    },
+    {
+      "n": 2,
+      "rank": 2,
+      "title": "OpenAI 回應 Amodei：主張為超級智慧設限，以困惑度衡量能力門檻",
+      "blurb": "OpenAI 執行長 Altman 與總裁 Brockman 11 月 30 日發文，主張超級智慧相對於人類的聰明程度應有不斷演進的上限，跨越每個能力門檻前須先證明已有足夠安全措施，並以困惑度作為能力門檻的量尺；文中首度披露 OpenAI 曾於 9 月暫停最強模型的訓練與評估以進行安全工作。",
+      "blurb_en": "OpenAI CEO Sam Altman and president Greg Brockman published a post on November 30 arguing that there should be evolving limits on how smart superintelligence becomes relative to people, and that progress past each capability threshold should first require proof that sufficient safeguards are in place, with perplexity as the yardstick for capability thresholds. The post discloses for the first time that OpenAI paused training and evaluation of its most capable models in September to do safety work."
+    },
+    {
+      "n": 3,
+      "rank": 3,
+      "title": "Anthropic 用 Claude 發現格子密碼學理論弱點，稱不威脅現行加密",
+      "blurb": "Anthropic 11 月 30 日發布四篇格子密碼學論文，提出準多項式時間量子演算法，可解 NIST 後量子標準 ML-KEM、ML-DSA 背後的模格問題；論文自承演算法屬漸近性質，對現行參數毫無實用威脅，21 名密碼學家組成的獨立審查小組 CIRG 同日發表初步評估，結論一致。",
+      "blurb_en": "Anthropic published four papers on lattice cryptography on November 30, proposing a quasi-polynomial-time quantum algorithm that can solve the module-lattice problems behind the NIST post-quantum standards ML-KEM and ML-DSA. The papers concede the algorithm is asymptotic in nature and poses no practical threat at current parameters; the Cryptography Incident Review Group (CIRG), an independent panel of 21 cryptographers, published a preliminary assessment the same day reaching the same conclusion."
+    }
+  ],
+  "weekday": "星期二"
+}
