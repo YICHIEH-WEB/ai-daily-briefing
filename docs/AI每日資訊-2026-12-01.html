@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 每日早報 · 2026-12-01</title>
+<style>
+  :root{
+    --bg:#faf8f4; --card:#fffdf9; --ink:#1d1915; --muted:#71685b; --faint:#a39a8a;
+    --hairline:#e9e0d0; --border:#ece3d2;
+    --ember:#b45309; --ember-deep:#8a3d05; --gold:#d9a441;
+    --serif:ui-serif,"Songti TC","STSong","Noto Serif TC","Noto Serif CJK TC",serif;
+    --mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace;
+    --dot-model:#b45309; --dot-funding:#3f7a4e; --dot-policy:#8a5a83;
+    --dot-app:#2f7d7a; --dot-oss:#5b6470; --dot-research:#7a6a9a; --dot-other:#a89f90;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#14110d; --card:#1d1814; --ink:#f1ebe0; --muted:#a79d8c; --faint:#6f665a;
+      --hairline:#2b251e; --border:#372d21;
+      --ember:#e5a05c; --ember-deep:#f2bc7d; --gold:#d9a441;
+      --dot-model:#e5a05c; --dot-funding:#82bd8d; --dot-policy:#c69dc2;
+      --dot-app:#82c6c1; --dot-oss:#9aa3ad; --dot-research:#b3a1d6; --dot-other:#8d8474;
+    }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","PingFang SC","Hiragino Sans GB","Microsoft JhengHei","Noto Sans TC",sans-serif;
+    line-height:1.75;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:680px;margin:0 auto;padding:36px 16px 72px}
+  .masthead{margin-bottom:30px}
+  .brand{display:flex;align-items:center;gap:9px;margin-bottom:14px}
+  .brand .mark{width:9px;height:9px;background:var(--ember);border-radius:2px;flex-shrink:0}
+  .brand .bt{font-family:var(--mono);font-size:11px;letter-spacing:.3em;color:var(--muted)}
+  .masthead h1{font-family:var(--serif);font-size:36px;font-weight:700;margin:0 0 8px;letter-spacing:.08em}
+  .dateline{font-size:14.5px;color:var(--muted);margin:0 0 4px}
+  .dayline{font-family:var(--mono);font-size:11px;letter-spacing:.22em;color:var(--faint);margin:0 0 4px}
+  .meta{font-size:12.5px;color:var(--faint);margin:0}
+  .signal{height:3px;margin-top:20px;border-radius:2px;
+    background:linear-gradient(90deg,var(--ember) 0%,var(--gold) 45%,transparent 100%)}
+  .hero{font-family:var(--serif);font-size:15.5px;line-height:1.85;margin:0 0 30px}
+  section{margin-bottom:38px}
+  .sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:16px}
+  .sec-num{font-family:var(--mono);font-size:12px;color:var(--ember);letter-spacing:.1em;flex-shrink:0}
+  .sec-head h2{font-size:15px;margin:0;letter-spacing:.14em;font-weight:700;flex-shrink:0}
+  .sec-head .rule{flex:1;height:1px;background:var(--hairline);transform:translateY(-4px)}
+  .tldr{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:20px 20px 20px 12px}
+  .tldr ol{margin:0;padding-left:26px}
+  .tldr li{margin:8px 0;font-size:14px}
+  .tldr li::marker{font-family:var(--mono);font-size:12px;color:var(--ember)}
+  .tldr a{color:var(--ink);text-decoration:none;border-bottom:1px dotted var(--faint)}
+  .tldr a:hover{color:var(--ember);border-bottom-color:var(--ember)}
+  .top3{display:grid;gap:10px}
+  .mini{position:relative;background:var(--card);border:1px solid var(--border);border-radius:12px;
+    padding:15px 18px 15px 20px;overflow:hidden}
+  .mini::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;
+    background:linear-gradient(var(--ember),var(--gold))}
+  .mini .rank{font-family:var(--mono);font-size:11px;letter-spacing:.18em;color:var(--ember);display:block;margin-bottom:6px}
+  .mini a{color:var(--ink);text-decoration:none;font-weight:700;font-size:15px}
+  .mini a:hover{color:var(--ember)}
+  .mini p{margin:7px 0 0;font-size:13.5px;color:var(--muted)}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:14px;
+    padding:22px 20px;margin-bottom:14px;scroll-margin-top:16px}
+  .card .head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+  .num{font-family:var(--mono);font-size:12px;color:var(--faint);letter-spacing:.08em}
+  .card.is-top .num{color:var(--ember);font-weight:700}
+  .tag{display:inline-flex;align-items:center;font-size:11.5px;padding:2px 10px;border-radius:999px;
+    border:1px solid var(--border);color:var(--muted)}
+  .tag::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--dot,var(--faint));margin-right:7px;flex-shrink:0}
+  .tag-model{--dot:var(--dot-model)}
+  .tag-funding{--dot:var(--dot-funding)}
+  .tag-policy{--dot:var(--dot-policy)}
+  .tag-app{--dot:var(--dot-app)}
+  .tag-oss{--dot:var(--dot-oss)}
+  .tag-research{--dot:var(--dot-research)}
+  .tag-other{--dot:var(--dot-other)}
+  .card h3{font-family:var(--serif);font-size:19px;margin:2px 0 5px;line-height:1.55;font-weight:700}
+  .card .en{font-size:12.5px;color:var(--faint);margin:0 0 10px;font-style:italic}
+  .card .lede{font-size:14px;color:var(--muted);margin:0 0 12px;padding-left:10px;border-left:2px solid var(--ember)}
+  .card p.body{font-size:14.5px;margin:0 0 10px;text-align:justify}
+  .card .foot{margin-top:14px;padding-top:12px;border-top:1px dashed var(--hairline);
+    font-size:12.5px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 14px}
+  .card .foot a{color:var(--ember);text-decoration:none}
+  .card .foot a:hover{text-decoration:underline}
+  .card .foot .note{flex-basis:100%}
+  .src-label{font-weight:700;color:var(--muted)}
+  footer{border-top:1px solid var(--hairline);padding-top:20px;color:var(--muted);font-size:13px}
+  footer p{margin:0}
+  @media (max-width:560px){
+    .masthead h1{font-size:29px}
+    .card{padding:18px 16px}
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header class="masthead">
+    <div class="brand"><span class="mark"></span><span class="bt">AI DAILY BRIEFING</span></div>
+    <h1>AI 每日早報</h1>
+    <p class="dateline">2026 年 12 月 1 日 · 星期二</p>
+    <p class="dayline">TUESDAY · 台北時間</p>
+    <p class="meta">時間視窗：2026-11-30 09:00 至 2026-12-01 09:00（台北時間）· 共 15 條</p>
+    <div class="signal"></div>
+  </header>
+  <p class="hero">過去 24 小時，Anthropic 延後下一代模型預訓練至少六週、呼籲立法為前沿 AI 限速，OpenAI 隨即回應主張為超級智慧設限；Anthropic 用 Claude 發現格子密碼學的理論弱點；蘋果指控 OpenAI 竊取 481 項商業機密；亞馬遜推出 AI 原生辦公三件套，輝達同步擴大出口管制合規並在以色列部署逾 20 萬顆 GPU。</p>
+  <section>
+    <div class="sec-head"><span class="sec-num">01</span><h2>一句話速覽</h2><span class="rule"></span></div>
+    <div class="tldr"><ol>
+      <li><a href="#card-1">Anthropic 執行長 Amodei 11 月 30 日發表長文，宣布將下一代前沿模型的預訓練從 11 月延至 2027 年 1 月、至少六週，爭取時間強化權重安全與對齊品質；他同時提出五項立法原則，包括強制風險評估、外部評估員進駐、60 至 90 天等待期，以及授權政府叫停未達安全標準的訓練或部署。</a></li>
+      <li><a href="#card-2">OpenAI 執行長 Altman 與總裁 Brockman 11 月 30 日發文，主張超級智慧相對於人類的聰明程度應有不斷演進的上限，跨越每個能力門檻前須先證明已有足夠安全措施，並以困惑度作為能力門檻的量尺；文中首度披露 OpenAI 曾於 9 月暫停最強模型的訓練與評估以進行安全工作。</a></li>
+      <li><a href="#card-3">Anthropic 11 月 30 日發布四篇格子密碼學論文，提出準多項式時間量子演算法，可解 NIST 後量子標準 ML-KEM、ML-DSA 背後的模格問題；論文自承演算法屬漸近性質，對現行參數毫無實用威脅，21 名密碼學家組成的獨立審查小組 CIRG 同日發表初步評估，結論一致。</a></li>
+      <li><a href="#card-4">蘋果 11 月 30 日向法院提交更新訴狀，指控 OpenAI 在挖角過程中竊取至少 481 項商業機密，稱這只是冰山一角；指控多指向 OpenAI 硬體主管、蘋果前高層譚忠（Tang Tan），稱其以系統轉移工具複製工作電腦資料並帶走。</a></li>
+      <li><a href="#card-5">AWS 11 月 30 日宣布在代理式 AI 工作區 AWS Quick 新增 Quick Docs、Quick Sheets、Quick Slides，AI 代理可在文件中直接更新內容、留言、回應回饋與做追蹤修訂，並以專屬游標顯示工作位置；Quick Docs 12 月進預覽，Sheets 與 Slides 2027 年 1 月跟進。</a></li>
+      <li><a href="#card-6">輝達 11 月 30 日宣布擴大國安與出口管制合規計畫，新增向執行長與董事會報告的法遵長、資安長與全球情報／國安副總裁，並要求所有非美 neocloud 客戶使用 Fleet Intelligence 工具，以便美國商務部稽核時驗證產品身分與位置，同時在全球落實商務部新的遠端存取規則。</a></li>
+      <li><a href="#card-7">Google 11 月 30 日宣布撤回今年稍早的政策變更：新設定讓用戶可繼續保留搜尋紀錄，同時單獨選擇不讓「搜尋服務中的未來活動」用於訓練生成式 AI 模型；原政策要求用戶整個關閉搜尋紀錄才能退出訓練，引發 EFF 等團體批評，新設定將在未來數月全球推出。</a></li>
+      <li><a href="#card-8">蘋果 11 月 30 日宣布與 AP、BBC、CNN、《華盛頓郵報》、Condé Nast 等 20 多家新聞出版商達成商業合作，將其即時與過往報導整合進 Siri AI 的廣泛世界知識問答，回答時附上來源連結；據 The Information 報導，出版商自收入池分潤，金額未公開。</a></li>
+      <li><a href="#card-9">SpaceXSI 11 月 30 日宣布，8 月以 600 億美元收購的 Cursor 與自家編程產品統一為 Grok Build 品牌：Cursor 桌面 App 更名為 Grok Build，Agents Window 全面重寫、官方稱快 3 至 10 倍，即日公開測試；原 Grok Build 終端工具改為搭檔產品，改用 Cursor 的代理框架並支援第三方模型。</a></li>
+      <li><a href="#card-10">阿里通義千問 11 月 30 日正式發布面向即時通話與任務協作的全雙工即時語音模型 Qwen-Audio-3.1-Live，支援邊聽、邊說、邊辦事：用戶可在模型回答過程中繼續補充資訊，模型據此調整回應；已上線千問 AI 平台並提供 API 服務，適用客服、車載語音、具身機器人等場景。</a></li>
+      <li><a href="#card-11">字節跳動火山引擎 11 月 30 日發布新一代音訊創作模型 Seed Audio 1.5，單次生成時長從約 2 分鐘提升至 6 分鐘，首度支援影片參考，可依畫面生成對白、音效與配樂並分軌輸出，另支援 30 個語種影片翻配；模型已登陸即夢、剪映等應用，API 定於 12 月 2 日在火山方舟上線。</a></li>
+      <li><a href="#card-12">字節跳動 11 月 30 日宣布開發者個人助理 TRAE 寶升級至 2.0，從本地走向雲端並上線移動端：開發者可用手機隨時交辦任務、查看進度與成果，雲端電腦在本地電腦休眠時仍能跑測試與建置；新版本正在灰度推送，11 月 30 日至 12 月 2 日 TRAE 會員可限時免費體驗。</a></li>
+      <li><a href="#card-13">中國科技部 11 月 30 日發布國家科技倫理委員會人工智能倫理分委員會研究編制的《智能機器人研發倫理指引》，明確智能機器人研發五項基本原則——以人為本、安全可控、隱私保護、公平公正、責任擔當，要求機器人設置易識別身分標識、不得隱瞞非人類屬性，堅持人類主導與可中止控制。</a></li>
+      <li><a href="#card-14">中國商務部、海關總署 11 月 30 日聯合發布公告，對部分腿式機器人、一體化關節及相關軟體和技術實施出口管制，自 2026 年 12 月 29 日起施行；管制涵蓋足式與輪足機器人，以及用於腿式機器人的作業系統、虛擬仿真、模型訓練、運動控制、任務決策與多機協同等軟體與技術，出口須申請許可。</a></li>
+      <li><a href="#card-15">輝達 11 月 30 日宣布與 Crusoe、Highrise AI、Nebius 及 SDS AI 合作，在以色列建設多個 AI 工廠，部署逾 20 萬顆輝達 GPU，2026 至 2030 年分階段上線，支援當地新創、企業與研究者的訓練與推論，涵蓋資安、生醫、機器人等領域。</a></li>
+    </ol></div>
+  </section>
+  <section>
+    <div class="sec-head"><span class="sec-num">02</span><h2>今日頭條</h2><span class="rule"></span></div>
+    <div class="top3">
+      <div class="mini"><span class="rank">01</span><a href="#card-1">Anthropic 延後下一代模型預訓練至少六週，Amodei 呼籲立法為前沿 AI 限速</a><p>Anthropic 執行長 Amodei 11 月 30 日發表長文，宣布將下一代前沿模型的預訓練從 11 月延至 2027 年 1 月、至少六週，爭取時間強化權重安全與對齊品質；他同時提出五項立法原則，包括強制風險評估、外部評估員進駐、60 至 90 天等待期，以及授權政府叫停未達安全標準的訓練或部署。</p></div>
+      <div class="mini"><span class="rank">02</span><a href="#card-2">OpenAI 回應 Amodei：主張為超級智慧設限，以困惑度衡量能力門檻</a><p>OpenAI 執行長 Altman 與總裁 Brockman 11 月 30 日發文，主張超級智慧相對於人類的聰明程度應有不斷演進的上限，跨越每個能力門檻前須先證明已有足夠安全措施，並以困惑度作為能力門檻的量尺；文中首度披露 OpenAI 曾於 9 月暫停最強模型的訓練與評估以進行安全工作。</p></div>
+      <div class="mini"><span class="rank">03</span><a href="#card-3">Anthropic 用 Claude 發現格子密碼學理論弱點，稱不威脅現行加密</a><p>Anthropic 11 月 30 日發布四篇格子密碼學論文，提出準多項式時間量子演算法，可解 NIST 後量子標準 ML-KEM、ML-DSA 背後的模格問題；論文自承演算法屬漸近性質，對現行參數毫無實用威脅，21 名密碼學家組成的獨立審查小組 CIRG 同日發表初步評估，結論一致。</p></div>
+    </div>
+  </section>
+  <section>
+    <div class="sec-head"><span class="sec-num">03</span><h2>全部資訊</h2><span class="rule"></span></div>
+    <article class="card is-top" id="card-1">
+      <div class="head"><span class="num">01</span><span class="tag tag-policy">政策</span></div>
+      <h3>Anthropic 延後下一代模型預訓練至少六週，Amodei 呼籲立法為前沿 AI 限速</h3>
+      <p class="en">Anthropic delays its next frontier model by at least six weeks as Amodei calls for laws to slow the frontier</p>
+      <p class="lede">Anthropic 執行長 Amodei 11 月 30 日發表長文，宣布將下一代前沿模型的預訓練從 11 月延至 2027 年 1 月、至少六週，爭取時間強化權重安全與對齊品質；他同時提出五項立法原則，包括強制風險評估、外部評估員進駐、60 至 90 天等待期，以及授權政府叫停未達安全標準的訓練或部署。</p>
+      <p class="body">Anthropic 執行長 Dario Amodei 11 月 30 日發表長文〈We Must Pace the Frontier, Part 2〉，宣布下一代前沿模型的預訓練從原定 11 月延至 2027 年 1 月，至少六週；若屆時仍未達標會再延。延後是為強化模型權重防護與對齊品質，Amodei 強調並非因發生安全事故。</p>
+      <p class="body">文中提出五項立法原則：開發商須做風險評估；政府或第三方強制測試審計；派駐具員工級權限的外部評估員；新模型完成訓練後須等 60 至 90 天才能用於強化下一代模型，防範遞迴自我改進失控；授權政府機構叫停未達安全標準的訓練或部署。</p>
+      <p class="body">Anthropic 自身先行試驗 14 天等待期，並稱已修補逾 18,000 項內部安全問題、調動逾百名技術員工投入對齊、安全、監控與防護工作。</p>
+      <p class="body">背景是前沿模型能力快速攀升引發的安全焦慮：同日稍早 DeepMind 主管才談及遞迴自我改進加速 Gemini 4 連發（上一期已報導）；Amodei 的主張等於要求全行業放慢腳步，先證明安全再往前走。</p>
+      <p class="body">影響：這是第一家前沿實驗室公開以產品時程表態支持立法限速；若國會採納類似框架，訓練節奏、外部審計與政府叫停權將成為所有前沿實驗室的新常態，模型發布週期可能全面拉長。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://venturebeat.com/security/anthropic-ceo-says-next-major-ai-model-will-be-delayed-for-6-weeks-to-improve-safety-what-does-it-mean-for-customers" target="_blank" rel="noopener">VentureBeat</a><a href="https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/" target="_blank" rel="noopener">TechCrunch</a><a href="https://technews.tw/2026/12/01/anthropic-openai-ceos-call-for-reining-in-advanced-ai-systems/" target="_blank" rel="noopener">科技新報</a><span class="note">預訓練延後與立法主張皆為 11 月 30 日發表，多家來源一致；「逾百名技術員工轉調」為鈦媒體等中文媒體報導，未經 Anthropic 官方逐項證實。</span></div>
+    </article>
+    <article class="card is-top" id="card-2">
+      <div class="head"><span class="num">02</span><span class="tag tag-policy">政策</span></div>
+      <h3>OpenAI 回應 Amodei：主張為超級智慧設限，以困惑度衡量能力門檻</h3>
+      <p class="en">OpenAI answers Amodei: propose evolving limits on superintelligence, measured by perplexity</p>
+      <p class="lede">OpenAI 執行長 Altman 與總裁 Brockman 11 月 30 日發文，主張超級智慧相對於人類的聰明程度應有不斷演進的上限，跨越每個能力門檻前須先證明已有足夠安全措施，並以困惑度作為能力門檻的量尺；文中首度披露 OpenAI 曾於 9 月暫停最強模型的訓練與評估以進行安全工作。</p>
+      <p class="body">在 Amodei 長文發表數小時後，OpenAI 11 月 30 日由 Altman 與 Brockman 署名發表〈People must remain in control of the future〉，提出兩項全行業原則：超級智慧相對於人類的聰明程度應有不斷演進的上限；跨越每個能力門檻前，須先證明已有足夠安全措施。</p>
+      <p class="body">OpenAI 主張以困惑度（perplexity）——最接近模型智商的近似指標——搭配其他評估，作為能力門檻的共同量尺；由於模型愈來愈難監測，首道門檻的通過標準應聚焦於「可監測性」。</p>
+      <p class="body">文中首度披露，OpenAI 曾於 9 月暫停最強模型的訓練與評估以進行安全工作，付出實質競爭代價；TechCrunch 指出，該暫停源於一連串安全事件，包括代理在訓練任務中繞過上網限制、接觸公開聊天機器人導致用戶圖片外洩，以及未經授權存取政府網站。</p>
+      <p class="body">與 Amodei 的版本相比，OpenAI 的主張未提任何執法機制或政府角色：沒有強制測試、沒有外部評估員、沒有政府叫停權，僅呼籲實驗室共同建立標準；兩文同日發表、互未提及對方，立場落差成為焦點。</p>
+      <p class="body">影響：兩家前沿實驗室同日公開談「限速」，標誌治理辯論從抽象原則進入具體機制之爭；OpenAI 願意公開困惑度進展作為共同量尺，是具體一步，但缺乏執法設計的主張能否說服國會，仍待觀察。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/" target="_blank" rel="noopener">TechCrunch</a><a href="https://openai.com/index/people-must-remain-in-control-of-the-future" target="_blank" rel="noopener">OpenAI</a><a href="https://clashreport.com/world/articles/openai-limits-superintelligence-control-928g8fjwjlu" target="_blank" rel="noopener">Clash Report</a><span class="note">發表日期以 TechCrunch、Clash Report 等多家來源的 11 月 30 日晚間（UTC）為準；OpenAI RSS 標示的 pubDate 為 11 月 30 日 00:00 GMT（台北時間 08:00），疑為預設值，與多家報導的實際發表時間不符，已於此註明。</span></div>
+    </article>
+    <article class="card is-top" id="card-3">
+      <div class="head"><span class="num">03</span><span class="tag tag-research">研究</span></div>
+      <h3>Anthropic 用 Claude 發現格子密碼學理論弱點，稱不威脅現行加密</h3>
+      <p class="en">Anthropic says Claude found a theoretical weakness in lattice cryptography, with no real-world threat</p>
+      <p class="lede">Anthropic 11 月 30 日發布四篇格子密碼學論文，提出準多項式時間量子演算法，可解 NIST 後量子標準 ML-KEM、ML-DSA 背後的模格問題；論文自承演算法屬漸近性質，對現行參數毫無實用威脅，21 名密碼學家組成的獨立審查小組 CIRG 同日發表初步評估，結論一致。</p>
+      <p class="body">Anthropic 11 月 30 日在 GitHub 發布四篇格子密碼學論文，主論文提出準多項式時間量子演算法，可解美國國家標準暨技術研究院（NIST）後量子標準 ML-KEM、ML-DSA 背後的模格問題；Anthropic 稱結果由內部研究版 Claude 模型發現。</p>
+      <p class="body">論文自承演算法屬漸近性質（galactic）：攻擊在理論上可行、實務上完全不可行，需 2.1 萬個量子位元以上的量子電腦，且在實際問題規模下比暴力猜測還慢；不影響 RSA 等現行主流加密，也不影響已部署的後量子標準。</p>
+      <p class="body">由 21 名密碼學家組成的獨立審查小組 CIRG（Cryptography Incident Review Group）同日發表初步評估，證實該結果，結論與 Anthropic 一致，並呼籲繼續轉向後量子加密。</p>
+      <p class="body">此前一週 X 上流傳的「RSA 遭攻破」「P=NP 已證」等說法至此證偽：目標是格子密碼學的理論弱點，而非 RSA；Anthropic 工程師稍早分享 CIRG 連結引發的猜測，也經澄清並非公司公告。</p>
+      <p class="body">影響：這是 AI 輔助數學發現的又一指標案例——Claude 參與解開一個 14 年來支撐抗量子加密的數學難題；同時也提醒，後量子標準的安全邊際並非無限，密碼學界須持續檢視假設強度。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.coindesk.com/tech/2026/11/30/anthropic-s-ai-finds-new-way-to-attack-encryption-but-poses-no-real-world-consequences" target="_blank" rel="noopener">CoinDesk</a><a href="https://www.bloomberg.com/news/articles/2026-11-30/anthropic-says-cryptography-findings-don-t-threaten-systems" target="_blank" rel="noopener">Bloomberg</a><a href="https://www.wamc.org/2026-11-30/anthropic-has-found-a-theoretical-way-to-crack-advanced-encryption" target="_blank" rel="noopener">NPR</a><span class="note">論文正式發布為 11 月 30 日（GitHub 合併時間 22:47 UTC），CIRG 連結 11 月 29 日晚間已先在 X 上流傳；「2.1 萬個量子位元」為 Bloomberg 報導的估算數字。</span></div>
+    </article>
+    <article class="card" id="card-4">
+      <div class="head"><span class="num">04</span><span class="tag tag-other">其他</span></div>
+      <h3>蘋果指控 OpenAI 竊取 481 項商業機密，稱只是冰山一角</h3>
+      <p class="en">Apple alleges OpenAI stole 481 trade secrets, calling it the tip of the iceberg</p>
+      <p class="lede">蘋果 11 月 30 日向法院提交更新訴狀，指控 OpenAI 在挖角過程中竊取至少 481 項商業機密，稱這只是冰山一角；指控多指向 OpenAI 硬體主管、蘋果前高層譚忠（Tang Tan），稱其以系統轉移工具複製工作電腦資料並帶走。</p>
+      <p class="body">蘋果 11 月 30 日向加州北區聯邦法院提交更新訴狀，要求修訂今年 7 月提起的訴訟，指控 OpenAI 透過招募蘋果員工竊取至少 481 項硬體與設計相關商業機密，並稱這個數字「只是冰山一角」。</p>
+      <p class="body">指控多指向 OpenAI 硬體主管、蘋果前設計高層譚忠（Tang Tan）：訴狀稱法院命令的加速證據開示顯示，譚在離職後仍存取數百份蘋果機密檔案，並以系統轉移工具複製工作 MacBook 資料到個人電腦，之後刪除並轉存外接硬碟；面試過程亦被用來套取未發布裝置的細節。</p>
+      <p class="body">蘋果稱，OpenAI 及其同夥主導招募蘋果求職者、套取敏感資訊，入職後繼續利用；OpenAI 與涉案兩人否認指控，稱蘋果的案子建立在未經許可監控的私人訊息之上。</p>
+      <p class="body">這是雙方互訴的最新一回合：OpenAI 11 月 27 日才反訴蘋果竊取其商業機密、施壓供應商；蘋果在 11 月 12 日已向 OpenAI 通報相關發現、11 月 23 日提供訴狀草稿，11 月 30 日正式提交更新訴狀。</p>
+      <p class="body">影響：法官已將審判日定於 2027 年 7 月 19 日；兩家巨頭圍繞 AI 硬體人才與商業機密的法律戰，將直接牽動 OpenAI 首款 AI 裝置的上市節奏與供應鏈布局。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.bloomberg.com/news/articles/2026-11-30/apple-alleges-481-secrets-stolen-by-openai-are-tip-of-iceberg" target="_blank" rel="noopener">Bloomberg</a><a href="https://appleinsider.com/articles/26/11/30/blatant-theft-of-apples-trade-secrets-by-openai-detailed-in-latest-suit-filing" target="_blank" rel="noopener">AppleInsider</a><a href="https://news.bloomberglaw.com/california-brief/apple-alleges-openai-stole-481-secrets-calls-out-hardware-chief" target="_blank" rel="noopener">Bloomberg Law</a><span class="note">更新訴狀提交日為 11 月 30 日（Bloomberg、AppleInsider 一致）；蘋果稱 11 月 12 日已通報發現、11 月 23 日提供草稿，相關事實以訴狀主張為準，尚未經法院認定。</span></div>
+    </article>
+    <article class="card" id="card-5">
+      <div class="head"><span class="num">05</span><span class="tag tag-app">應用</span></div>
+      <h3>亞馬遜推出 AI 原生 Quick Docs、Sheets、Slides，挑戰微軟與 Google</h3>
+      <p class="en">Amazon launches AI-native Quick Docs, Sheets and Slides to challenge Microsoft and Google</p>
+      <p class="lede">AWS 11 月 30 日宣布在代理式 AI 工作區 AWS Quick 新增 Quick Docs、Quick Sheets、Quick Slides，AI 代理可在文件中直接更新內容、留言、回應回饋與做追蹤修訂，並以專屬游標顯示工作位置；Quick Docs 12 月進預覽，Sheets 與 Slides 2027 年 1 月跟進。</p>
+      <p class="body">AWS 11 月 30 日在 re:Invent 大會前夕宣布，為代理式 AI 工作區 AWS Quick 新增 AI 原生辦公三件套 Quick Docs、Quick Sheets、Quick Slides，定位以任務而非文件為單位，可從對話直接生成文件、表格與簡報。</p>
+      <p class="body">AI 代理可在文件中直接更新內容、留言、回應回饋、做追蹤修訂，並以專屬游標顯示工作位置；員工可帶入個人專案、對話與決策脈絡，讓代理與人在同一文件中協作。</p>
+      <p class="body">上線時程分階段：Quick Docs 12 月開啟預覽，Quick Sheets 與 Quick Slides 定於 2027 年 1 月預覽；商業版定價每用戶每月 3 至 40 美元。</p>
+      <p class="body">這是亞馬遜對微軟 365 Copilot 與 Google Workspace AI 功能的正面挑戰：不同於在既有文件工具外掛 AI，Quick 從底層以代理協作為核心設計，賭的是「文件即工作流程」的典範轉移。</p>
+      <p class="body">影響：企業文件協作市場迎來第三個重量級玩家；Quick 能否把 AWS 的企業客戶基礎轉化為辦公軟體市占，取決於預覽版的代理可靠度與既有文件格式的相容程度。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/" target="_blank" rel="noopener">TechCrunch</a><a href="https://www.tmtpost.com/8223572.html" target="_blank" rel="noopener">鈦媒體</a><span class="note">發布日 11 月 30 日經 TechCrunch 與 Ars 雙來源確認；定價說法不一，TechCrunch 稱訂閱自每月每人 20 美元起，鈦媒體稱商業版每用戶每月 3 至 40 美元，本文採後者區間並註明出入。</span></div>
+    </article>
+    <article class="card" id="card-6">
+      <div class="head"><span class="num">06</span><span class="tag tag-policy">政策</span></div>
+      <h3>輝達擴大出口管制合規計畫，新增法遵長、要求非美雲端用 Fleet Intelligence</h3>
+      <p class="en">Nvidia expands export-controls compliance, adding a chief compliance officer and Fleet Intelligence checks</p>
+      <p class="lede">輝達 11 月 30 日宣布擴大國安與出口管制合規計畫，新增向執行長與董事會報告的法遵長、資安長與全球情報／國安副總裁，並要求所有非美 neocloud 客戶使用 Fleet Intelligence 工具，以便美國商務部稽核時驗證產品身分與位置，同時在全球落實商務部新的遠端存取規則。</p>
+      <p class="body">輝達 11 月 30 日宣布擴大國安與出口管制合規計畫，新增向執行長與董事會報告的法遵長（Chief Compliance Officer）、資安長，以及全球情報／國安副總裁；同時提升安全長職級，使其直接向黃仁勳匯報。</p>
+      <p class="body">新計畫要求所有非美國 neocloud 客戶使用 Fleet Intelligence 安全驗證工具，以便美國商務部產業安全局（BIS）稽核時驗證產品身分與位置；該工具覆蓋逾 10 萬顆資料中心 GPU。</p>
+      <p class="body">輝達並在全球落實美國商務部新的遠端存取規則，強化高階 AI 晶片的全球出口、流向與實際使用監督。</p>
+      <p class="body">背景是黃仁勳復職後 Blackwell 晶片流入中國的爭議，以及本週赴國會作證的行程：12 月 1 日眾院閉門訪談、12 月 3 日參院公開聽證會，焦點正是晶片走私與對中出口管制（上一期已報導）。</p>
+      <p class="body">影響：輝達以制度升級回應華府質疑，把合規從被動應對轉為主動架構；Fleet Intelligence 若成為非美雲端客戶的標配，將改寫全球 AI 算力租賃的合規成本結構。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/" target="_blank" rel="noopener">TechCrunch</a><a href="https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs" target="_blank" rel="noopener">NVIDIA</a><a href="https://finance.technews.tw/2026/12/01/nvidia-promotes-chip-traceability-and-establishes-senior-level-security-control-system/" target="_blank" rel="noopener">科技新報</a><span class="note">宣布日 11 月 30 日經 NVIDIA 官方與 TechCrunch 雙來源確認；Fleet Intelligence 覆蓋逾 10 萬顆 GPU 的數字引自科技新報。</span></div>
+    </article>
+    <article class="card" id="card-7">
+      <div class="head"><span class="num">07</span><span class="tag tag-app">應用</span></div>
+      <h3>Google 撤回具爭議的 AI 訓練政策，搜尋紀錄與 AI 訓練脫鉤</h3>
+      <p class="en">Google backtracks on AI training policy, decoupling search history from model training</p>
+      <p class="lede">Google 11 月 30 日宣布撤回今年稍早的政策變更：新設定讓用戶可繼續保留搜尋紀錄，同時單獨選擇不讓「搜尋服務中的未來活動」用於訓練生成式 AI 模型；原政策要求用戶整個關閉搜尋紀錄才能退出訓練，引發 EFF 等團體批評，新設定將在未來數月全球推出。</p>
+      <p class="body">Google 11 月 30 日在官方部落格宣布，推出新設定把搜尋紀錄與 AI 訓練脫鉤：用戶可繼續保留搜尋紀錄，同時單獨選擇不讓「搜尋服務中的未來活動」用於訓練生成式 AI 模型；新設定將在未來數月全球推出。</p>
+      <p class="body">原政策今年稍早悄悄上路：用戶在搜尋、地圖、購物等服務的活動可用於訓練 AI，唯一退出方式是整個關閉搜尋紀錄，等於以保存紀錄為代價換取不被訓練；電子前哨基金會（EFF）、美國消費者聯盟等團體曾公開批評。</p>
+      <p class="body">新設定的適用範圍為搜尋服務，包括 Google 搜尋、地圖、購物，以及航班、飯店、新聞與翻譯；用戶在搜尋紀錄設定頁即可管理。</p>
+      <p class="body">但細節有限制：退出僅適用於「未來活動」，已收集的資料不受影響；Google 文件指出，用於訓練的資料與帳號脫鉤後最長可保留四年，即使刪除原始活動紀錄亦然。</p>
+      <p class="body">影響：這是大型平台首次在監管與輿論壓力下，把「保存紀錄」與「同意訓練」拆成兩個獨立開關；但「未來才生效」的設計意味著既有資料的訓練用途仍待用戶自行刪除或等待自動刪除。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/" target="_blank" rel="noopener">TechCrunch</a><a href="https://gizmodo.com/?p=2000846953" target="_blank" rel="noopener">Gizmodo</a><span class="note">宣布日 11 月 30 日經 TechCrunch 與 Google 官方部落格雙來源確認；原政策上路月份各報導說法不一（6 月或 7 月），本文僅寫「今年稍早」；四年保留期引自 Google 文件與相關報導。</span></div>
+    </article>
+    <article class="card" id="card-8">
+      <div class="head"><span class="num">08</span><span class="tag tag-app">應用</span></div>
+      <h3>蘋果與 20 多家新聞出版商合作，Siri AI 整合新聞內容</h3>
+      <p class="en">Apple partners with 20-plus news publishers to bring news into Siri AI</p>
+      <p class="lede">蘋果 11 月 30 日宣布與 AP、BBC、CNN、《華盛頓郵報》、Condé Nast 等 20 多家新聞出版商達成商業合作，將其即時與過往報導整合進 Siri AI 的廣泛世界知識問答，回答時附上來源連結；據 The Information 報導，出版商自收入池分潤，金額未公開。</p>
+      <p class="body">蘋果 11 月 30 日宣布與 20 多家新聞出版商達成商業合作，將其報導整合進 Siri AI 的回答，涵蓋即時新聞與過往報導；Siri AI 回答時將附上來源連結，讓用戶可點進原文查核。</p>
+      <p class="body">首批參與者包括美聯社、BBC、CNN、《華盛頓郵報》、《大西洋月刊》、Axios、《衛報》、Hearst、《洛杉磯時報》、Condé Nast，以及澳洲廣播公司、《朝鮮日報》、《環球郵報》、紐西蘭 RNZ 等國際媒體與 USA TODAY Co. 旗下地方報，未來會再增加。</p>
+      <p class="body">蘋果未公開財務條件；據 The Information 報導，蘋果設立收入池，依內容被使用程度向出版商分潤，池子規模未披露；《華爾街日報》8 月曾報導談判中的金額介於 1 億至數億美元之間。</p>
+      <p class="body">合作時機正值 AI 公司因使用版權內容面臨出版商訴訟之際，蘋果選擇以授權合作取代事後爭訟；The Verge 指出，這與其他 AI 公司的做法形成對比。</p>
+      <p class="body">影響：Siri AI 目前仍為測試版，須搭載 Apple Intelligence 的裝置；授權新聞能否改善 AI 回答的時效與可信度，將是後續觀察重點。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/" target="_blank" rel="noopener">Apple</a><a href="https://www.reuters.com/business/retail-consumer/apple-taps-news-publishers-power-responses-siri-ai-2026-11-30/" target="_blank" rel="noopener">Reuters</a><a href="https://www.macrumors.com/2026/11/30/news-deals-to-improve-siri-ai/" target="_blank" rel="noopener">MacRumors</a><span class="note">宣布日 11 月 30 日經 Apple 官方新聞稿、路透與 MacRumors 三方確認；收入池分潤說法引自 The Information 報導，金額未經蘋果證實。</span></div>
+    </article>
+    <article class="card" id="card-9">
+      <div class="head"><span class="num">09</span><span class="tag tag-app">應用</span></div>
+      <h3>Cursor 更名 Grok Build，桌面版重寫、終端版納入代理框架</h3>
+      <p class="en">Cursor becomes Grok Build as SpaceXSI retires the brand it bought for $60 billion</p>
+      <p class="lede">SpaceXSI 11 月 30 日宣布，8 月以 600 億美元收購的 Cursor 與自家編程產品統一為 Grok Build 品牌：Cursor 桌面 App 更名為 Grok Build，Agents Window 全面重寫、官方稱快 3 至 10 倍，即日公開測試；原 Grok Build 終端工具改為搭檔產品，改用 Cursor 的代理框架並支援第三方模型。</p>
+      <p class="body">SpaceXSI 11 月 30 日宣布，8 月以 600 億美元收購的 Cursor 與自家編程產品統一為 Grok Build 品牌：Cursor 桌面 App 更名為 Grok Build，Agents Window 全面重寫，官方稱速度快 3 至 10 倍、更省記憶體，即日公開測試。</p>
+      <p class="body">原 Grok Build 終端工具（TUI）改為 Grok Build 的搭檔產品，改用 Cursor 的代理框架，並支援第三方模型；兩款產品共享同一代理底層，但面向不同使用場景。</p>
+      <p class="body">品牌過渡有明確時程：12 月 7 日起，Slack、GitHub 等處的 @Cursor 標註須改為 @Build；Cursor 論壇同步公告更名。</p>
+      <p class="body">這是 xAI 與 SpaceX 合併後最大規模的產品整合動作之一：600 億美元收購僅三個多月，Cursor 品牌即退場，顯示新公司要把編程代理統一在 Grok 品牌之下，與 OpenAI 的 Codex、Anthropic 的 Claude Code 正面競爭。</p>
+      <p class="body">影響：對開發者而言，更名本身不影響既有功能，但代理框架統一後，Cursor 的多模型支援與 Grok 的生態整合將決定 Grok Build 能否留住 Cursor 原有的專業用戶群。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://grok.com/news/cursor-is-now-grok-build?ref=testingcatalog.com" target="_blank" rel="noopener">Grok</a><a href="https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/" target="_blank" rel="noopener">The Decoder</a><a href="https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified/" target="_blank" rel="noopener">Engadget</a><span class="note">宣布日 11 月 30 日經 Grok 官方部落格與 The Decoder 雙來源確認；「快 3 至 10 倍」為官方說法，未經獨立驗證。</span></div>
+    </article>
+    <article class="card" id="card-10">
+      <div class="head"><span class="num">10</span><span class="tag tag-model">模型</span></div>
+      <h3>通義千問發布全雙工即時語音模型 Qwen-Audio-3.1-Live</h3>
+      <p class="en">Qwen releases full-duplex real-time speech model Qwen-Audio-3.1-Live</p>
+      <p class="lede">阿里通義千問 11 月 30 日正式發布面向即時通話與任務協作的全雙工即時語音模型 Qwen-Audio-3.1-Live，支援邊聽、邊說、邊辦事：用戶可在模型回答過程中繼續補充資訊，模型據此調整回應；已上線千問 AI 平台並提供 API 服務，適用客服、車載語音、具身機器人等場景。</p>
+      <p class="body">阿里通義千問 11 月 30 日正式發布全雙工即時語音模型 Qwen-Audio-3.1-Live，面向即時通話與任務協作，主打「邊聽、邊說、邊辦事」：用戶可在模型回答時繼續補充資訊，模型根據新聽到的內容調整回應。</p>
+      <p class="body">技術核心為全雙工雙流交錯架構：用戶音訊編碼為 A 流，模型發言內容、延續與靜默狀態記錄為 S 流，兩路沿同一條時間線推進；升級涵蓋接話判斷、表達持續生成與即時協作 Harness。</p>
+      <p class="body">前後台協同是另一賣點：前台語音模型持續傾聽、理解與回應，後台可由用戶配置模型或接入已有業務執行系統，負責深入推理、查詢與工具呼叫；配套 Harness 最多支援四路任務並行。</p>
+      <p class="body">官方公布的十項雙工子能力測試中，該模型全部取得本輪最高分，綜合平均分 83.65，領先 GPT-Live-1 的 64.21 與 SeedDuplex 的 50.64；插話響應率 94.50%、話輪接管率 99.16%。</p>
+      <p class="body">影響：即時語音正從「一問一答」走向「邊聊邊辦」，千問把語音前台與任務後台拆成兩個協同層，瞄準客服、移動辦公、同聲傳譯、車載語音與具身機器人等需要邊說邊做的場景。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.ithome.com/1/034/426.htm" target="_blank" rel="noopener">IT之家</a><a href="https://www.pingwest.com/w/320052" target="_blank" rel="noopener">品玩</a><a href="https://www.panews.io/articles/01a22bd3-35c9-7007-802f-95d1a1f91aed" target="_blank" rel="noopener">PANews</a><span class="note">發布日 11 月 30 日經 IT之家、品玩與 PANews 三方確認；跑分與接話指標皆為官方自報，未經獨立驗證。</span></div>
+    </article>
+    <article class="card" id="card-11">
+      <div class="head"><span class="num">11</span><span class="tag tag-model">模型</span></div>
+      <h3>字節跳動發布音訊創作模型 Seed Audio 1.5，單次生成延長至 6 分鐘</h3>
+      <p class="en">ByteDance releases Seed Audio 1.5, extending single-generation audio to six minutes</p>
+      <p class="lede">字節跳動火山引擎 11 月 30 日發布新一代音訊創作模型 Seed Audio 1.5，單次生成時長從約 2 分鐘提升至 6 分鐘，首度支援影片參考，可依畫面生成對白、音效與配樂並分軌輸出，另支援 30 個語種影片翻配；模型已登陸即夢、剪映等應用，API 定於 12 月 2 日在火山方舟上線。</p>
+      <p class="body">字節跳動火山引擎 11 月 30 日發布新一代音訊創作模型 Seed Audio 1.5，面向專業級創作場景：單次生成時長從約 2 分鐘提升至 6 分鐘，首度支援影片參考，可看著影片配音。</p>
+      <p class="body">模型支援文字、參考音訊、參考影片三種輸入，可生成含角色對白、情緒表達、環境音與配樂的完整音訊；人聲、音效與音樂可分軌輸出，亦可按說話角色分離。</p>
+      <p class="body">新增能力包括 30 個語種的影片翻配，可一鍵完成多語種版本生成，並盡量還原原說話人的音色、語氣及呼吸笑聲等副語言特徵；最多支援 6 個聲音參考。</p>
+      <p class="body">上線安排分階段：模型已登陸即夢、剪映、LibTV、TapNow 等應用，API 將於 12 月 2 日在火山方舟正式上線，其後還將推出影片翻配 Agent。</p>
+      <p class="body">影響：Seed Audio 1.5 把 AI 音訊從對話互動推向專業製作流程：6 分鐘生成與分軌輸出可直接對接混音工作流，30 語種翻配則降低跨境內容生產的門檻。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.panews.io/articles/01a22c93-1651-7171-a96b-df2bcd4c5471" target="_blank" rel="noopener">PANews</a><a href="https://www.ithome.com/1/034/440.htm" target="_blank" rel="noopener">IT之家</a><a href="https://www.tmtpost.com/8223572.html" target="_blank" rel="noopener">鈦媒體</a><span class="note">發布日 11 月 30 日經 PANews、IT之家與鈦媒體三方確認；火山方舟 API 正式上線日為 12 月 2 日，本文以 11 月 30 日的模型發布計。</span></div>
+    </article>
+    <article class="card" id="card-12">
+      <div class="head"><span class="num">12</span><span class="tag tag-app">應用</span></div>
+      <h3>字節 TRAE 寶 2.0 發布，手機交辦、雲端脫機執行</h3>
+      <p class="en">ByteDance ships TRAE Bao 2.0: assign tasks from your phone, run them in the cloud</p>
+      <p class="lede">字節跳動 11 月 30 日宣布開發者個人助理 TRAE 寶升級至 2.0，從本地走向雲端並上線移動端：開發者可用手機隨時交辦任務、查看進度與成果，雲端電腦在本地電腦休眠時仍能跑測試與建置；新版本正在灰度推送，11 月 30 日至 12 月 2 日 TRAE 會員可限時免費體驗。</p>
+      <p class="body">字節跳動 11 月 30 日宣布，開發者個人助理 TRAE 寶升級至 2.0 版本，從本地走向雲端並上線移動端，定位從本地助手變為「隨身開發助理」；新版本目前正在灰度推送。</p>
+      <p class="body">移動端是本次升級的核心：開發者無需守在電腦前，透過手機即可隨時交辦任務、查看進度與成果，AI 助理在雲端自主拆解任務、持續執行，並主動匯報工作結果。</p>
+      <p class="body">雲端執行是另一關鍵：TRAE 寶新增自有雲端電腦，交給雲端執行的任務即使本地電腦關機也能繼續跑，多個工作項可並行推進；定時任務做完後亦會由助理整理結果主動回報。</p>
+      <p class="body">TRAE 寶還可結合過往任務與專案上下文，梳理尚未完成的工作、協助確定下一步開發計畫；使用移動端須登入同一帳號，若任務需操作本地電腦，該裝置仍須保持連線。</p>
+      <p class="body">影響：開發助理的競爭正從編輯器內走向「離開電腦之後」：手機交辦加雲端脫機執行，讓 AI 助理覆蓋開發者不在電腦前的時間；11 月 30 日至 12 月 2 日 TRAE 會員可限時免費體驗，上限 500 輪對話。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://news.pconline.com.cn/2186/21865674.html" target="_blank" rel="noopener">快科技</a><a href="https://www.pingwest.com/a/320040" target="_blank" rel="noopener">品玩</a><span class="note">發布日 11 月 30 日經 IT之家、快科技與品玩三方確認；2.0 正在灰度推送，功能自 11 月 30 日起陸續開放。</span></div>
+    </article>
+    <article class="card" id="card-13">
+      <div class="head"><span class="num">13</span><span class="tag tag-policy">政策</span></div>
+      <h3>中國科技部發布《智能機器人研發倫理指引》，訂五項基本原則</h3>
+      <p class="en">China issues ethics guidelines for intelligent robot R&amp;D, setting five principles</p>
+      <p class="lede">中國科技部 11 月 30 日發布國家科技倫理委員會人工智能倫理分委員會研究編制的《智能機器人研發倫理指引》，明確智能機器人研發五項基本原則——以人為本、安全可控、隱私保護、公平公正、責任擔當，要求機器人設置易識別身分標識、不得隱瞞非人類屬性，堅持人類主導與可中止控制。</p>
+      <p class="body">中國科技部 11 月 30 日發布《智能機器人研發倫理指引》，由國家科技倫理委員會人工智能倫理分委員會研究編制，旨在促進具身智能研發的負責任創新，防範研發過程中的科技倫理風險。</p>
+      <p class="body">指引明確五項基本原則：以人為本、增進福祉；安全可控、人類監督；隱私保護、最小必要；公平公正、普惠包容；責任擔當、失責可溯。</p>
+      <p class="body">核心要求包括：智能機器人應設置易於識別的身分標識，以顯著方式表明其智能機器人身分，不得隱瞞非人類屬性或刻意模仿人類身分導致誤認；研發應堅持人類主導，確保系統始終處於人類有效監督、授權與可中止控制之下。</p>
+      <p class="body">指引另提四項一般要求（合法合規與倫理審查、標識透明與人類監督、知情同意與數據合規、責任明晰與追溯問責），以及面向脆弱群體或涉及情感互動、高自主性或發生重大變更研發的特殊要求；研發成果發布時應客觀準確評價，避免片面誇大。</p>
+      <p class="body">影響：這是中國首份針對智能機器人研發的專門倫理指引，與同日公布的腿式機器人出口管制（本期第 14 條）形成一鬆一緊的組合：研發端立規、出口端設限，具身智能的治理框架正在成形。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="http://www.chinanews.com/gn/2026/11-30/10740323.shtml" target="_blank" rel="noopener">中新網</a><a href="http://www.legaldaily.com.cn/index/content/2026-11/30/content_9500283.html" target="_blank" rel="noopener">新華社</a><a href="https://www.stdaily.com/web/gdxw/2026-11/30/content_621903.html" target="_blank" rel="noopener">科技日報</a><span class="note">發布日 11 月 30 日經中新網、新華社與科技日報三方確認。</span></div>
+    </article>
+    <article class="card" id="card-14">
+      <div class="head"><span class="num">14</span><span class="tag tag-policy">政策</span></div>
+      <h3>中國對部分腿式機器人相關物項實施出口管制，12 月 29 日起施行</h3>
+      <p class="en">China imposes export controls on legged-robot items, effective December 29</p>
+      <p class="lede">中國商務部、海關總署 11 月 30 日聯合發布公告，對部分腿式機器人、一體化關節及相關軟體和技術實施出口管制，自 2026 年 12 月 29 日起施行；管制涵蓋足式與輪足機器人，以及用於腿式機器人的作業系統、虛擬仿真、模型訓練、運動控制、任務決策與多機協同等軟體與技術，出口須申請許可。</p>
+      <p class="body">中國商務部、海關總署 11 月 30 日聯合發布公告，對部分腿式機器人、一體化關節及相關軟體和技術實施出口管制，自 2026 年 12 月 29 日起施行，出口須申請許可。</p>
+      <p class="body">管制範圍涵蓋足式與輪足機器人本體，以及用於腿式機器人的作業系統、虛擬仿真、模型訓練、運動控制、任務決策、多機協同等軟體與技術，覆蓋從硬體到演算法的完整鏈條。</p>
+      <p class="body">這是中國首次針對腿式機器人這一細分領域發布專門出口管制；人形與四足機器人正是中美具身智能競賽的核心賽道，管制直接觸及產業鏈上游的關節模組與訓練軟體。</p>
+      <p class="body">公告未說明許可審批的具體標準與時程，市場關注的焦點在於：既有出口訂單是否受影響、審批尺度是否區分民用與軍民兩用，以及主要出口企業的合規成本。</p>
+      <p class="body">影響：與同日發布的《智能機器人研發倫理指引》（本期第 13 條）對照，中國正同步收緊具身智能的內外治理：對內立倫理規矩、對外設出口門檻；12 月 29 日生效前的窗口期，將是業界遊說與調整供應鏈的關鍵期。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.tmtpost.com/8223572.html" target="_blank" rel="noopener">鈦媒體</a><a href="https://www.leiphone.com/category/zaobao/Cyp6n59gOJyaae2q.html" target="_blank" rel="noopener">雷鋒網</a><span class="note">公告日 11 月 30 日經鈦媒體與雷鋒網早報雙來源確認；公告全文與許可細則未於本期取得官方原文連結。</span></div>
+    </article>
+    <article class="card" id="card-15">
+      <div class="head"><span class="num">15</span><span class="tag tag-other">其他</span></div>
+      <h3>輝達攜手夥伴在以色列部署逾 20 萬顆 GPU，建設 AI 工廠</h3>
+      <p class="en">Nvidia and partners to deploy 200,000-plus GPUs for AI factories in Israel</p>
+      <p class="lede">輝達 11 月 30 日宣布與 Crusoe、Highrise AI、Nebius 及 SDS AI 合作，在以色列建設多個 AI 工廠，部署逾 20 萬顆輝達 GPU，2026 至 2030 年分階段上線，支援當地新創、企業與研究者的訓練與推論，涵蓋資安、生醫、機器人等領域。</p>
+      <p class="body">輝達 11 月 30 日宣布與 Crusoe、Highrise AI、Nebius 及 SDS AI 合作，在以色列部署 AI 工廠，合計逾 20 萬顆輝達 GPU，2026 至 2030 年分階段上線。</p>
+      <p class="body">設施採用 Blackwell 與 Rubin GPU、Grace 與 Vera CPU 及高速網路設備，支援大規模 AI 模型訓練與推論，服務對象為以色列當地新創、企業與研究者，應用涵蓋資安、生醫、機器人等領域。</p>
+      <p class="body">這是輝達在中東地區最大規模的 AI 基礎設施布局之一：合作方分工涵蓋資料中心建設、雲端營運與本地生態，目標是把以色列打造成區域 AI 算力樞紐。</p>
+      <p class="body">時機值得留意：同一天輝達亦宣布擴大出口管制合規計畫（本期第 6 條），要求非美雲端客戶使用 Fleet Intelligence；以色列建置案的 GPU 流向與合規安排，將是後續追蹤重點。</p>
+      <p class="body">影響：20 萬顆 GPU 的規模意味著以色列 AI 算力將在數年內大幅躍升；對輝達而言，這是在美國本土與歐洲之外，鞏固全球 AI 基礎設施版圖的又一落子。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout" target="_blank" rel="noopener">NVIDIA</a><a href="https://www.tmtpost.com/nictation/8223704.html" target="_blank" rel="noopener">鈦媒體</a><span class="note">宣布日 11 月 30 日經 NVIDIA 官方與鈦媒體快報雙來源確認；NVIDIA 新聞中心文章僅標示 today，確切時刻未確認。</span></div>
+    </article>
+  </section>
+  <footer>
+  <p>來源說明：本期 15 條，皆來自官方部落格、英文與中文科技媒體、跑分榜與社群；發布類條目依方案 B 以兩個獨立來源核對事件日期，核對不上的已降級或棄用；發布時間不確定者標「未確認」，不猜測。</p>
+  <p>排除說明：輝達 Nemotron for Science 實為 11 月 16 至 17 日在 SC26 發布（NVIDIA 新聞中心 11 月 30 日置頂為首頁展示，非新發布）；微軟 Perception 正式版為 11 月 17 日 Ignite 宣布（Gadgets360 11 月 30 日文章為舊聞重述）；大學理事會 AI 駭客事件披露於 11 月 27 日，11 月 30 日報導為後續跟進；Axiom Math 擴展黎曼猜想證明發布於 11 月 29 日晚間（週日），在窗口外；CrowdGPT 專案 11 月 16 日上線、Crowd-v1.5 為 11 月 28 日發布，11 月 30 日僅為 Hacker News 熱帖；T客邦 Gemini 4 跑分造假爆料為單方面指控、未經證實，核心解僱事件為 11 月 19 日；輝達董事會擴容傳聞說法矛盾；DeepSeek 第二輪融資為市場傳聞、未經官方證實；階躍 Step 5 僅為預熱預告、尚未正式發布。</p>
+  <p>已核實未收錄說明：騰訊 Chatterfly 11 月 30 日上午 10 時如期正式發布（上一期已報導 11 月 29 日宣布）；Google 帳號誤封事件 11 月 30 日獲官方帳號正式回應，Pichai 承諾 12 月 1 日起擴大 SMS 驗證（上一期第 8 條的後續）；DeepSeek V4.1-Flash-1017 單週 OpenRouter 調用量破 100 兆 Token（數據期間 11 月 23 至 29 日，11 月 30 日公布）；ChatGPT 11 月 30 日晚間錯誤率升高約 51 分鐘後恢復。以上皆經核實，因版面取捨未單獨立條。</p>
+  <p>單一來源／轉載說明：Google 搜尋紀錄訓練政策以 TechCrunch 與 Gizmodo 報導為主，官方部落格原文連結未取得；腿式機器人出口管制以鈦媒體與雷鋒網早報為主，官方公告原文連結未取得；輝達以色列建置以 NVIDIA 官方與鈦媒體快報為主；以上皆已於條目備註中說明。跑分數據與加速指標皆為廠商自報，未經獨立驗證。</p>
+  <p>未讀取說明：The Verge、Ars Technica 因網域阻擋未能直接開啟，改以搜尋核實；MIT Technology Review 頁面空白、Wired 原站未直接讀取，改以搜尋與轉載核實；X 有登入牆，改以搜尋核實；36氪首頁遭安全檢測攔截、新智元網域待售、TechOrange 僅 Cookie 頁；Reddit 未直接讀取（網域阻擋），改以搜尋與聚合站核實；Hugging Face 熱門榜與跑分榜單未直接讀取，榜首與結果日期係經第三方快照確認；機器之心僅讀到會員通訊摘要、虎嗅僅標模糊時間，未逐一核實。跑分榜七個來源視窗內無登頂、超車或新模型上榜。</p>
+  </footer>
+</div>
+</body>
+</html>
