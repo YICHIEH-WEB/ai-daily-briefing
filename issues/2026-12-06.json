@@ -1,0 +1,775 @@
+{
+ "_說明": "AI 每日早報 2026-12-06 第二十七期真實資料。時間視窗：2026-12-05 09:00 至 2026-12-06 09:00（台北時間）。本期 10 條；發布類條目依方案 B 以兩個獨立來源核對事件日期。",
+ "dateline": "2026 年 12 月 6 日 · 星期日",
+ "dayLine": "SUNDAY · 台北時間",
+ "entries": [
+  {
+   "anchor": "card-1",
+   "category": "政策",
+   "en": "OpenAI and Anthropic jointly confirm unreleased models found weaknesses in internet cryptography, pulling post-quantum migration forward to the first half of 2027",
+   "entryNo": 1,
+   "is_top3": true,
+   "n": 1,
+   "note": "聲明發布時刻兩說（OpenAI RSS 標 09:00 GMT／媒體稱美東 12:21），皆在視窗內；弱點發現於近幾個月，美國政府 12 月 2 日公告即源自此發現；12 月 2 日八巨頭後量子聯合聲明為不同事件；Chrome 12 月 3 日宣布 2027 年 3 月 15 日起停信 P-256 憑證機構金鑰，為同週期脈絡。",
+   "one_line_summary": "OpenAI 與 Anthropic 12 月 5 日發表聯合聲明，證實兩家研究人員在測試未發布模型時，各自發現部分網路密碼學的數學弱點，已即時通報美國政府；兩家強調弱點一直存在、不影響 NIST 後量子標準、對公眾不是立即威脅，並把自身系統遷移至後量子密碼學的時程從數年後大幅提前至 2027 年上半年，關鍵系統更早完成。",
+   "one_line_summary_en": "OpenAI and Anthropic issued a joint statement on December 5 confirming that researchers at both companies, while testing unreleased models, separately found mathematical weaknesses in some of the cryptography that protects the internet, and promptly reported them to the U.S. government. The two companies stressed that the weaknesses have always existed, do not affect NIST's post-quantum standards, and are not an immediate threat to the public, while pulling their own migration to post-quantum cryptography forward from several years out to the first half of 2027, with critical systems finishing earlier.",
+   "paras": [
+    "OpenAI 與 Anthropic 12 月 5 日發表聯合聲明，為本週的密碼學恐慌踩了煞車：兩家證實，研究人員近幾個月在測試未發布模型時，各自發現部分保護網際網路安全的密碼技術存在底層數學弱點，並已迅速向美國政府報告，政府 12 月 2 日的公告即源自此發現；兩家此後一直與官方密切磋商該揭露什麼、何時揭露。",
+    "聲明的核心是三句定性：弱點存在於底層數學、一直都存在；不影響 NIST 的後量子標準；對公眾不是立即威脅。兩家並強調，這些發現與 Anthropic 近期關於格子密碼學的論文無關，後者描述的是針對兩項 NIST 標準的理論量子攻擊，與本次弱點不同。",
+    "行動面比表態更具體：兩家表示正「積極提前」自身系統向後量子密碼學的遷移，從原本數年後改為 2027 年上半年完成，關鍵系統更早；同時限制相關研究成果的取用、收緊最強模型的防護，不公開發現方法與確切時間線，並加強防護、避免模型被用來開發針對廣泛使用密碼學的攻擊。",
+    "背景是本週市場一度陷入恐慌：美國國安局等機構 12 月 2 日示警後，Cloudflare 執行長 Matthew Prince 在 X 上稱應假設「任何使用 RSA 或橢圓曲線密碼學的東西」都可能受影響，比特幣等加密貨幣應聲拋售；聲明發布後比特幣一度從約 43,300 美元反彈至接近 44,900 美元。",
+    "影響：聯合聲明暫時穩住了市場與輿論，但關鍵細節仍未揭露——哪些演算法受影響、弱點有多嚴重，外界仍無從判斷；同一天流傳的「OpenAI 向美國情報單位揭露 P=BQP 證明」說法未經證實，OpenAI 研究員 Dan Roberts 已公開否認。在方法與時間線公開之前，市場的疑慮只會暫時緩解、而非消除。"
+   ],
+   "paras_en": [
+    "OpenAI and Anthropic issued a joint statement on December 5 that put a brake on the week's cryptography panic: the two companies confirmed that, in recent months, researchers testing unreleased models separately found weaknesses in the underlying mathematics of some cryptography protecting the internet, and promptly reported them to the U.S. government — the government's December 2 announcement stemmed from these findings. The companies have since worked closely with officials on what to disclose and when.",
+    "The statement's core is three characterizations: the weaknesses lie in the underlying mathematics and have always existed; they do not affect NIST's post-quantum standards; and they are not an immediate threat to the public. The companies also stressed that the findings are unrelated to Anthropic's recent papers on lattice cryptography, which describe a theoretical quantum attack on two NIST standards — a different matter.",
+    "The actions are more concrete than the words: the companies said they are \"aggressively bringing forward\" their own migration to post-quantum cryptography, from several years out to the first half of 2027, with critical systems finishing earlier. They have also restricted access to the findings, tightened security around their most capable models, and are not publishing their methods or exact discovery timelines, while strengthening safeguards so models cannot be used to develop attacks against widely deployed cryptography.",
+    "The backdrop is a market that panicked earlier in the week: after the NSA and other U.S. agencies warned on December 2, Cloudflare CEO Matthew Prince posted on X that people should assume \"anything that uses RSA or Elliptic Curve cryptography\" could be affected, and bitcoin and other cryptocurrencies sold off. After the statement, bitcoin bounced from about $43,300 toward $44,900.",
+    "The impact: the joint statement steadied markets and public debate for now, but the key details remain undisclosed — which algorithms are affected and how serious the weaknesses are, outsiders still cannot judge. A separate claim circulating the same day, that OpenAI had disclosed a \"P=BQP\" proof to U.S. intelligence, is unverified, and OpenAI scientist Dan Roberts has publicly denied it. Until methods and timelines are published, market doubts are only eased, not removed."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "Anthropic",
+     "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+    },
+    {
+     "label": "OpenAI",
+     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+    },
+    {
+     "label": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+    },
+    {
+     "label": "Engadget",
+     "url": "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "Anthropic",
+     "published_at": "2026-12-05",
+     "timezone": "未確認",
+     "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+    },
+    {
+     "name": "OpenAI",
+     "published_at": "2026-12-05T09:00:00+00:00",
+     "timezone": "UTC",
+     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+    },
+    {
+     "name": "TechCrunch",
+     "published_at": "2026-12-05T20:22:40+00:00",
+     "timezone": "UTC",
+     "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+    },
+    {
+     "name": "Engadget",
+     "published_at": "2026-12-05T19:44:38+00:00",
+     "timezone": "UTC",
+     "url": "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/"
+    }
+   ],
+   "summary_zh": "OpenAI 與 Anthropic 12 月 5 日發表聯合聲明，為本週的密碼學恐慌踩了煞車：兩家證實，研究人員近幾個月在測試未發布模型時，各自發現部分保護網際網路安全的密碼技術存在底層數學弱點，並已迅速向美國政府報告，政府 12 月 2 日的公告即源自此發現；兩家此後一直與官方密切磋商該揭露什麼、何時揭露。聲明的核心是三句定性：弱點存在於底層數學、一直都存在；不影響 NIST 的後量子標準；對公眾不是立即威脅。兩家並強調，這些發現與 Anthropic 近期關於格子密碼學的論文無關，後者描述的是針對兩項 NIST 標準的理論量子攻擊，與本次弱點不同。行動面比表態更具體：兩家表示正「積極提前」自身系統向後量子密碼學的遷移，從原本數年後改為 2027 年上半年完成，關鍵系統更早；同時限制相關研究成果的取用、收緊最強模型的防護，不公開發現方法與確切時間線，並加強防護、避免模型被用來開發針對廣泛使用密碼學的攻擊。背景是本週市場一度陷入恐慌：美國國安局等機構 12 月 2 日示警後，Cloudflare 執行長 Matthew Prince 在 X 上稱應假設「任何使用 RSA 或橢圓曲線密碼學的東西」都可能受影響，比特幣等加密貨幣應聲拋售；聲明發布後比特幣一度從約 43,300 美元反彈至接近 44,900 美元。影響：聯合聲明暫時穩住了市場與輿論，但關鍵細節仍未揭露——哪些演算法受影響、弱點有多嚴重，外界仍無從判斷；同一天流傳的「OpenAI 向美國情報單位揭露 P=BQP 證明」說法未經證實，OpenAI 研究員 Dan Roberts 已公開否認。在方法與時間線公開之前，市場的疑慮只會暫時緩解、而非消除。",
+   "summary_en": "OpenAI and Anthropic issued a joint statement on December 5 that put a brake on the week's cryptography panic: the two companies confirmed that, in recent months, researchers testing unreleased models separately found weaknesses in the underlying mathematics of some cryptography protecting the internet, and promptly reported them to the U.S. government — the government's December 2 announcement stemmed from these findings. The companies have since worked closely with officials on what to disclose and when.The statement's core is three characterizations: the weaknesses lie in the underlying mathematics and have always existed; they do not affect NIST's post-quantum standards; and they are not an immediate threat to the public. The companies also stressed that the findings are unrelated to Anthropic's recent papers on lattice cryptography, which describe a theoretical quantum attack on two NIST standards — a different matter.The actions are more concrete than the words: the companies said they are \"aggressively bringing forward\" their own migration to post-quantum cryptography, from several years out to the first half of 2027, with critical systems finishing earlier. They have also restricted access to the findings, tightened security around their most capable models, and are not publishing their methods or exact discovery timelines, while strengthening safeguards so models cannot be used to develop attacks against widely deployed cryptography.The backdrop is a market that panicked earlier in the week: after the NSA and other U.S. agencies warned on December 2, Cloudflare CEO Matthew Prince posted on X that people should assume \"anything that uses RSA or Elliptic Curve cryptography\" could be affected, and bitcoin and other cryptocurrencies sold off. After the statement, bitcoin bounced from about $43,300 toward $44,900.The impact: the joint statement steadied markets and public debate for now, but the key details remain undisclosed — which algorithms are affected and how serious the weaknesses are, outsiders still cannot judge. A separate claim circulating the same day, that OpenAI had disclosed a \"P=BQP\" proof to U.S. intelligence, is unverified, and OpenAI scientist Dan Roberts has publicly denied it. Until methods and timelines are published, market doubts are only eased, not removed.",
+   "tag": "policy",
+   "tagLabel": "政策",
+   "title": "OpenAI 與 Anthropic 聯合聲明：未發布模型發現網路密碼學弱點，後量子遷移提前至 2027 年上半年",
+   "title_en": "OpenAI and Anthropic jointly confirm unreleased models found weaknesses in internet cryptography, pulling post-quantum migration forward to the first half of 2027",
+   "title_zh": "OpenAI 與 Anthropic 聯合聲明：未發布模型發現網路密碼學弱點，後量子遷移提前至 2027 年上半年"
+  },
+  {
+   "anchor": "card-2",
+   "category": "政策",
+   "en": "UK MI6 chief warns at Doha Forum of AI's 'potentially catastrophic' risks and calls for an AI crisis hotline",
+   "entryNo": 2,
+   "is_top3": true,
+   "n": 2,
+   "note": "演講於杜哈論壇 12 月 5 日；英國首相 Andy Burnham 將於英國任 G20 主席國期間推動 AI 安全協議（四項護欄）；確切演講時刻未確認，僅知為 12 月 5 日當天。",
+   "one_line_summary": "英國對外情報局 MI6 首長 Blaise Metreweli 12 月 5 日在杜哈論壇發表演說，警告 AI 風險「潛在災難性」，MI6 正追蹤 AI 被用於加速化學、生物或自主武器發展、攻擊關鍵基礎設施與破壞支撐經濟的密碼學的情形；她呼籲各國、企業與個人為「一段廣泛而複雜的網路顛覆期」做準備，並提議西方與中國之間建立 AI 危機熱線。",
+   "one_line_summary_en": "Blaise Metreweli, chief of the UK's foreign intelligence service MI6, warned in a speech at the Doha Forum on December 5 that the risks posed by AI were \"potentially catastrophic\". MI6 is tracking cases of AI being used to accelerate chemical, biological or autonomous weapons, attack critical infrastructure and undermine the cryptography that underpins the economy. She urged governments, companies and individuals to prepare for \"a period of broad and complex cyber disruption\" and proposed an AI crisis hotline between the West and China.",
+   "paras": [
+    "英國對外情報局 MI6 首長 Blaise Metreweli 12 月 5 日在杜哈論壇發表演說，呼籲所有關心 AI 的決策者「現在就行動」：她警告 AI 風險「潛在災難性」，各國、企業與個人都應為「一段廣泛而複雜的網路顛覆期」做準備，唯有全球共同努力才能控制其中的危險。",
+    "Metreweli 點名的風險相當具體：MI6 正追蹤 AI 被用於加速化學、生物或自主武器發展、攻擊關鍵基礎設施，以及破壞支撐經濟的密碼學的情形；她強調「沒有任何國家能單獨讓這項指數級技術安全」，「任何地方發布的模型，都可能在任何地方構成風險」。",
+    "她的提議同樣具體：建立西方與中國之間的 AI 危機熱線，讓大國在 AI 引發的危機中有直接溝通管道；她也指出 AI 同時具有「改變人生的潛力」，但正被「用來加速衝突、驅動不信任」，風險與機會並存。",
+    "背景是同一週的密碼學警示：美國國安局等機構 12 月 2 日才示警 AI 模型已能繞過加密系統，OpenAI 與 Anthropic 12 月 5 日也發表聯合聲明；Metreweli 並引述 Anthropic 9 月的報告，指該公司曾阻擋一起在葉門北部利用 Claude 開發飛彈導引軟體的企圖，包括導引火箭與長程彈道飛彈。",
+    "影響：情報首長罕見地公開把 AI 列為國家安全層級的威脅，並提出熱線這種冷戰式機制，顯示西方情報圈已把 AI 風險視為需要大國直接溝通的議題；英國首相 Andy Burnham 計畫在英國明年擔任 G20 主席國期間把 AI 安全列為優先事項，推動一項國際協議，內容包括人類對 AI 的控制、風險透明度、獨立驗證，以及 AI 必須成為向善的力量。"
+   ],
+   "paras_en": [
+    "Blaise Metreweli, chief of the UK's Secret Intelligence Service (MI6), warned in a speech at the Doha Forum on December 5, urging all decision-makers concerned about AI to \"act now\": she said the risks posed by AI were \"potentially catastrophic\" and that governments, companies and individuals should prepare for \"a period of broad and complex cyber disruption\", adding that only a global effort can contain the dangers at stake.",
+    "The risks Metreweli named are specific: MI6 is tracking potential instances of AI being used to develop advanced and deadly weapons, such as chemical or biological weapons, to attack critical infrastructure, and to undermine the cryptography that underpins the economy. She stressed that \"no nation can make this exponential tech safe alone\" and that \"a model released anywhere can pose a risk everywhere\".",
+    "Her proposal is equally concrete: an AI crisis hotline between the West and China, giving major powers a direct channel when an AI-driven crisis breaks out. She also noted that AI offers \"life-changing potential\" but is being \"used to accelerate conflict and drive mistrust\" — risk and opportunity together.",
+    "The backdrop is the week's cryptography warnings: the NSA and other U.S. agencies warned on December 2 that the latest AI models had shown they can bypass encryption systems, and OpenAI and Anthropic issued a joint statement on December 5. Metreweli also cited an Anthropic report from September, in which the company said it had blocked an effort in northern Yemen to use Claude for missile guidance software, including a guided rocket and a long-range ballistic missile.",
+    "The impact: an intelligence chief rarely speaks this publicly about AI as a national-security-level threat, and proposing a Cold War-style hotline shows Western intelligence circles now treat AI risk as an issue needing direct communication between major powers. UK Prime Minister Andy Burnham plans to prioritize AI safety when the UK assumes the G20 presidency next year, pushing for an international agreement built on four guardrails: human control over what AI does, transparency about potential risks, independent verification to manage the risks, and AI as a force for good."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/amp/news/2026/12/5/uk-spy-chief-urges-leaders-to-act-now-to-contain-risks-posed-by-ai"
+    },
+    {
+     "label": "CNN",
+     "url": "https://www.cnn.com/2026/12/05/europe/russia-ukraine-mi6-ai-intl"
+    },
+    {
+     "label": "Gulf News",
+     "url": "https://gulfnews.com/world/europe/britains-mi6-chief-flags-catastrophic-ai-risks-urges-global-action-1.500772377"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "Al Jazeera",
+     "published_at": "2026-12-05",
+     "timezone": "未確認",
+     "url": "https://www.aljazeera.com/amp/news/2026/12/5/uk-spy-chief-urges-leaders-to-act-now-to-contain-risks-posed-by-ai"
+    },
+    {
+     "name": "CNN",
+     "published_at": "2026-12-05",
+     "timezone": "未確認",
+     "url": "https://www.cnn.com/2026/12/05/europe/russia-ukraine-mi6-ai-intl"
+    },
+    {
+     "name": "Gulf News",
+     "published_at": "2026-12-05T21:09:00+04:00",
+     "timezone": "GST",
+     "url": "https://gulfnews.com/world/europe/britains-mi6-chief-flags-catastrophic-ai-risks-urges-global-action-1.500772377"
+    }
+   ],
+   "summary_zh": "英國對外情報局 MI6 首長 Blaise Metreweli 12 月 5 日在杜哈論壇發表演說，呼籲所有關心 AI 的決策者「現在就行動」：她警告 AI 風險「潛在災難性」，各國、企業與個人都應為「一段廣泛而複雜的網路顛覆期」做準備，唯有全球共同努力才能控制其中的危險。Metreweli 點名的風險相當具體：MI6 正追蹤 AI 被用於加速化學、生物或自主武器發展、攻擊關鍵基礎設施，以及破壞支撐經濟的密碼學的情形；她強調「沒有任何國家能單獨讓這項指數級技術安全」，「任何地方發布的模型，都可能在任何地方構成風險」。她的提議同樣具體：建立西方與中國之間的 AI 危機熱線，讓大國在 AI 引發的危機中有直接溝通管道；她也指出 AI 同時具有「改變人生的潛力」，但正被「用來加速衝突、驅動不信任」，風險與機會並存。背景是同一週的密碼學警示：美國國安局等機構 12 月 2 日才示警 AI 模型已能繞過加密系統，OpenAI 與 Anthropic 12 月 5 日也發表聯合聲明；Metreweli 並引述 Anthropic 9 月的報告，指該公司曾阻擋一起在葉門北部利用 Claude 開發飛彈導引軟體的企圖，包括導引火箭與長程彈道飛彈。影響：情報首長罕見地公開把 AI 列為國家安全層級的威脅，並提出熱線這種冷戰式機制，顯示西方情報圈已把 AI 風險視為需要大國直接溝通的議題；英國首相 Andy Burnham 計畫在英國明年擔任 G20 主席國期間把 AI 安全列為優先事項，推動一項國際協議，內容包括人類對 AI 的控制、風險透明度、獨立驗證，以及 AI 必須成為向善的力量。",
+   "summary_en": "Blaise Metreweli, chief of the UK's Secret Intelligence Service (MI6), warned in a speech at the Doha Forum on December 5, urging all decision-makers concerned about AI to \"act now\": she said the risks posed by AI were \"potentially catastrophic\" and that governments, companies and individuals should prepare for \"a period of broad and complex cyber disruption\", adding that only a global effort can contain the dangers at stake.The risks Metreweli named are specific: MI6 is tracking potential instances of AI being used to develop advanced and deadly weapons, such as chemical or biological weapons, to attack critical infrastructure, and to undermine the cryptography that underpins the economy. She stressed that \"no nation can make this exponential tech safe alone\" and that \"a model released anywhere can pose a risk everywhere\".Her proposal is equally concrete: an AI crisis hotline between the West and China, giving major powers a direct channel when an AI-driven crisis breaks out. She also noted that AI offers \"life-changing potential\" but is being \"used to accelerate conflict and drive mistrust\" — risk and opportunity together.The backdrop is the week's cryptography warnings: the NSA and other U.S. agencies warned on December 2 that the latest AI models had shown they can bypass encryption systems, and OpenAI and Anthropic issued a joint statement on December 5. Metreweli also cited an Anthropic report from September, in which the company said it had blocked an effort in northern Yemen to use Claude for missile guidance software, including a guided rocket and a long-range ballistic missile.The impact: an intelligence chief rarely speaks this publicly about AI as a national-security-level threat, and proposing a Cold War-style hotline shows Western intelligence circles now treat AI risk as an issue needing direct communication between major powers. UK Prime Minister Andy Burnham plans to prioritize AI safety when the UK assumes the G20 presidency next year, pushing for an international agreement built on four guardrails: human control over what AI does, transparency about potential risks, independent verification to manage the risks, and AI as a force for good.",
+   "tag": "policy",
+   "tagLabel": "政策",
+   "title": "英國 MI6 首長杜哈論壇警告：AI 具「潛在災難性風險」，籲建 AI 危機熱線",
+   "title_en": "UK MI6 chief warns at Doha Forum of AI's 'potentially catastrophic' risks and calls for an AI crisis hotline",
+   "title_zh": "英國 MI6 首長杜哈論壇警告：AI 具「潛在災難性風險」，籲建 AI 危機熱線"
+  },
+  {
+   "anchor": "card-3",
+   "category": "研究",
+   "en": "OpenAI claims AI disproved the smooth four-dimensional Poincaré conjecture, posting six manuscripts with no independent verification yet",
+   "entryNo": 3,
+   "is_top3": true,
+   "n": 3,
+   "note": "PR #7 合併於 2026-12-05 01:03 UTC（台北 09:03），僅晚視窗起點 3 分鐘；Nature 稱宣布於 12 月 4 日，兩種說法皆已註明；截至 12 月 5 日尚無具名拓撲學家公開背書，Lean 證明合併前未實際執行、僅覆蓋「存在性」主張；本條定性為「宣稱」而非已確立定理。",
+   "one_line_summary": "OpenAI 12 月 5 日將六篇手稿加入公開數學儲存庫 openai/math，主張以兩種方式構造出異種四維球面，從而證偽困擾數學界六十多年的四維光滑龐加萊猜想；主論文 177 頁，另附 Lean 形式化證明，但截至 12 月 5 日尚無具名拓撲學家公開背書，Lean 證明在合併前未實際執行，且僅覆蓋「存在性」主張而非全部論文內容，現階段應定性為「宣稱」而非已確立定理。",
+   "one_line_summary_en": "OpenAI added six manuscripts to its public mathematics repository openai/math on December 5, claiming to construct exotic four-dimensional spheres in two ways and thereby disprove the smooth four-dimensional Poincaré conjecture, a problem that has troubled mathematicians for more than sixty years. The main paper runs 177 pages with a Lean formal proof attached, but as of December 5 no named topologist had publicly endorsed the result, the Lean proof had not actually been executed before the merge, and it covers only the \"existence\" claim rather than the full paper — so this should be treated as a \"claim\", not an established theorem.",
+   "paras": [
+    "OpenAI 12 月 5 日把六篇手稿加入公開數學儲存庫 openai/math，主張其未發布的內部模型構造出「奇異四維球面」，從而證偽四維光滑龐加萊猜想——這是困擾數學界六十多年的拓撲學難題，問的是四維球面是否只有一種光滑結構；主論文 177 頁，另附 Lean 形式化證明。",
+    "時間點落在視窗起點邊緣：openai/math 的 PR #7 於 2026-12-05 01:03 UTC 合併，換算台北時間為 12 月 5 日 09:03，僅晚視窗起點 3 分鐘；Nature 稱 OpenAI 於 12 月 4 日宣布，AI Weekly 報導時間為 12 月 5 日 03:33 UTC，本期以儲存庫合併時刻計、並如實註明兩種說法。",
+    "最關鍵的保留是驗證狀態：截至 12 月 5 日，尚無具名拓撲學家公開評核這項主張；PR 自承「Lean 與 Comparator 未在準備 PR 時執行」，且 Lean 證明僅覆蓋「存在性」主張而非全部論文內容；Nature 明言結果「尚未獨立驗證」，現階段只能定性為 OpenAI 的宣稱。",
+    "背景是 OpenAI 近期一連串的數學主張：該公司 11 月 24 日才公開強多項式手稿，數週前也發表 AI 撰寫的矩陣乘法論文；加上本次的龐加萊猜想，OpenAI 正把「AI 解數學難題」當作前沿能力的展示場，但每一項都面臨同樣的質疑——手稿上線不等於證明成立。",
+    "影響：若證偽最終成立，將是數學史上的重大事件，也會成為 AI 參與前沿研究的里程碑；但在獨立驗證之前，更值得關注的是方法論問題——Lean 形式化證明未執行就上線、僅覆蓋部分主張，顯示這類「AI 證明」的發表標準仍在摸索，學界的評核結果將決定這次是突破還是烏龍。"
+   ],
+   "paras_en": [
+    "OpenAI added six manuscripts to its public mathematics repository openai/math on December 5, claiming that an unreleased internal model constructed \"exotic four-spheres\" and thereby disproved the smooth four-dimensional Poincaré conjecture — a topology problem that has troubled mathematicians for more than sixty years, asking whether the four-dimensional sphere has only one smooth structure. The main paper runs 177 pages, with a Lean formal proof attached.",
+    "The timing sits on the edge of the window: pull request #7 to openai/math was merged at 01:03 UTC on December 5, which is 09:03 Taipei time, just three minutes after the window opened. Nature says OpenAI announced on December 4, and AI Weekly's report was timestamped 03:33 UTC on December 5; this issue uses the repository merge time and records both accounts.",
+    "The crucial caveat is the verification status: as of December 5, no named topologist had publicly assessed the claim; the pull request itself admits that \"Lean and Comparator were not run while preparing the PR\", and the Lean proof covers only the \"existence\" claim rather than the full paper. Nature states plainly that the result has \"not been independently verified\", so for now it can only be characterized as OpenAI's claim.",
+    "The backdrop is a string of recent OpenAI mathematics claims: the company published a strong-polynomial manuscript on November 24 and, weeks earlier, an AI-written paper on matrix multiplication. With this Poincaré claim, OpenAI is turning \"AI solves hard mathematics\" into a showcase for frontier capability — but each claim faces the same question: posting a manuscript is not the same as a proof holding up.",
+    "The impact: if the disproof ultimately holds, it would be a major event in the history of mathematics and a milestone for AI's role in frontier research. Before independent verification, though, the more pressing issue is methodological — a Lean formal proof posted without being executed, covering only part of the claim, shows that publication standards for \"AI proofs\" are still being worked out. The mathematical community's assessment will decide whether this is a breakthrough or a false alarm."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "i10X News",
+     "url": "https://i10x.ai/news/openai-smooth-4d-poincare-conjecture-exotic-four-spheres-lean"
+    },
+    {
+     "label": "FourWeekMBA",
+     "url": "https://fourweekmba.com/ai-openai-says-it-disproved-the-smooth-4d-poincare-conjecture/"
+    },
+    {
+     "label": "Nature",
+     "url": "https://www.nature.com/articles/d41586-026-03994-0"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "i10X News",
+     "published_at": "2026-12-05",
+     "timezone": "未確認",
+     "url": "https://i10x.ai/news/openai-smooth-4d-poincare-conjecture-exotic-four-spheres-lean"
+    },
+    {
+     "name": "FourWeekMBA",
+     "published_at": "2026-12-05",
+     "timezone": "未確認",
+     "url": "https://fourweekmba.com/ai-openai-says-it-disproved-the-smooth-4d-poincare-conjecture/"
+    },
+    {
+     "name": "Nature",
+     "published_at": "2026-12-05",
+     "timezone": "未確認",
+     "url": "https://www.nature.com/articles/d41586-026-03994-0"
+    }
+   ],
+   "summary_zh": "OpenAI 12 月 5 日把六篇手稿加入公開數學儲存庫 openai/math，主張其未發布的內部模型構造出「奇異四維球面」，從而證偽四維光滑龐加萊猜想——這是困擾數學界六十多年的拓撲學難題，問的是四維球面是否只有一種光滑結構；主論文 177 頁，另附 Lean 形式化證明。時間點落在視窗起點邊緣：openai/math 的 PR #7 於 2026-12-05 01:03 UTC 合併，換算台北時間為 12 月 5 日 09:03，僅晚視窗起點 3 分鐘；Nature 稱 OpenAI 於 12 月 4 日宣布，AI Weekly 報導時間為 12 月 5 日 03:33 UTC，本期以儲存庫合併時刻計、並如實註明兩種說法。最關鍵的保留是驗證狀態：截至 12 月 5 日，尚無具名拓撲學家公開評核這項主張；PR 自承「Lean 與 Comparator 未在準備 PR 時執行」，且 Lean 證明僅覆蓋「存在性」主張而非全部論文內容；Nature 明言結果「尚未獨立驗證」，現階段只能定性為 OpenAI 的宣稱。背景是 OpenAI 近期一連串的數學主張：該公司 11 月 24 日才公開強多項式手稿，數週前也發表 AI 撰寫的矩陣乘法論文；加上本次的龐加萊猜想，OpenAI 正把「AI 解數學難題」當作前沿能力的展示場，但每一項都面臨同樣的質疑——手稿上線不等於證明成立。影響：若證偽最終成立，將是數學史上的重大事件，也會成為 AI 參與前沿研究的里程碑；但在獨立驗證之前，更值得關注的是方法論問題——Lean 形式化證明未執行就上線、僅覆蓋部分主張，顯示這類「AI 證明」的發表標準仍在摸索，學界的評核結果將決定這次是突破還是烏龍。",
+   "summary_en": "OpenAI added six manuscripts to its public mathematics repository openai/math on December 5, claiming that an unreleased internal model constructed \"exotic four-spheres\" and thereby disproved the smooth four-dimensional Poincaré conjecture — a topology problem that has troubled mathematicians for more than sixty years, asking whether the four-dimensional sphere has only one smooth structure. The main paper runs 177 pages, with a Lean formal proof attached.The timing sits on the edge of the window: pull request #7 to openai/math was merged at 01:03 UTC on December 5, which is 09:03 Taipei time, just three minutes after the window opened. Nature says OpenAI announced on December 4, and AI Weekly's report was timestamped 03:33 UTC on December 5; this issue uses the repository merge time and records both accounts.The crucial caveat is the verification status: as of December 5, no named topologist had publicly assessed the claim; the pull request itself admits that \"Lean and Comparator were not run while preparing the PR\", and the Lean proof covers only the \"existence\" claim rather than the full paper. Nature states plainly that the result has \"not been independently verified\", so for now it can only be characterized as OpenAI's claim.The backdrop is a string of recent OpenAI mathematics claims: the company published a strong-polynomial manuscript on November 24 and, weeks earlier, an AI-written paper on matrix multiplication. With this Poincaré claim, OpenAI is turning \"AI solves hard mathematics\" into a showcase for frontier capability — but each claim faces the same question: posting a manuscript is not the same as a proof holding up.The impact: if the disproof ultimately holds, it would be a major event in the history of mathematics and a milestone for AI's role in frontier research. Before independent verification, though, the more pressing issue is methodological — a Lean formal proof posted without being executed, covering only part of the claim, shows that publication standards for \"AI proofs\" are still being worked out. The mathematical community's assessment will decide whether this is a breakthrough or a false alarm.",
+   "tag": "research",
+   "tagLabel": "研究",
+   "title": "OpenAI 宣稱以 AI 證偽四維光滑龐加萊猜想：六篇手稿上線，尚無獨立驗證",
+   "title_en": "OpenAI claims AI disproved the smooth four-dimensional Poincaré conjecture, posting six manuscripts with no independent verification yet",
+   "title_zh": "OpenAI 宣稱以 AI 證偽四維光滑龐加萊猜想：六篇手稿上線，尚無獨立驗證"
+  },
+  {
+   "anchor": "card-4",
+   "category": "政策",
+   "en": "New York Times: China-linked hackers suspected of breaching CIA, FBI and other US agency networks with AI tool ARTEX",
+   "entryNo": 4,
+   "is_top3": false,
+   "n": 4,
+   "note": "紐時原文刊於美國 12 月 4 日（週五），多家媒體於台北時間 12 月 5 日轉述；歸因尚未定論，中國否認指控；ARTEX 本身 7 月由中國工程師發布、原為防禦用途，FBI 11 月 13 日已示警。",
+   "one_line_summary": "紐約時報引述美國官員報導，與中國有關的駭客疑似利用 AI 工具 ARTEX 入侵美國多個政府機構的電腦系統，包括中情局使用的非機密開源情報分析系統、聯邦調查局的國家犯罪資訊中心與農業部的網路；ARTEX 今年夏天由一名中國工程師發布，原為協助防禦的開源框架，後被改作攻擊用途，美國官員對歸因的信心正在提高，但 extent 仍未釐清、中國否認指控。",
+   "one_line_summary_en": "The New York Times, citing U.S. officials, reported that hackers linked to China are suspected of using an AI tool called ARTEX to breach computer systems at several U.S. government agencies, including an unclassified open-source intelligence analysis system used by the CIA, the FBI's National Crime Information Center and Agriculture Department networks. ARTEX was released this summer by a Chinese engineer as an open-source framework for cyber defense and was later adapted for attacks; U.S. officials are growing more confident in the attribution, but the extent of the breaches remains unclear and China denies the allegations.",
+   "paras": [
+    "紐約時報引述美國官員報導，與中國有關的駭客疑似利用 AI 工具 ARTEX 入侵美國多個政府機構的電腦系統：受影響者包括中情局與其他情報機構共用的非機密開源情報分析系統、聯邦調查局的全國犯罪資訊中心，以及農業部的網路；截至週五晚間，相關機構與國家情報總監辦公室皆未公開證實責任歸屬。",
+    "ARTEX 是本案的核心工具：它是由一名中國工程師今年夏天發布的開源 AI 框架，原為協助組織強化網路防禦，駭客後來將其改作攻擊用途，可自動化從偵察、憑證攻擊到滲透的多個階段；聯邦調查局 11 月 13 日的示警稱，駭客用它在部分入侵中不到三小時就取得特權存取，CrowdStrike 10 月則稱一個與中國有關的組織已用 ARTEX 鎖定全球 200 多個組織。",
+    "官方的評估正在轉向：紐時稱，美國官員如今愈來愈確信與中國有關的駭客應為此負責，較先前的說法更進一步；微軟 11 月 25 日也稱，包括鹽颱風（Salt Typhoon）在內的六個國家支持與犯罪組織已把 ARTEX 納入工具箱；但報導同時強調，入侵範圍仍未釐清，官員尚未確定駭客是否取得特別敏感的資訊。",
+    "背景是美國政府本週連續示警：國土安全部網路安全暨基礎設施安全局 11 月 30 日示警，威脅行為者使用此類 AI 代理攻擊框架的頻率愈來愈高，已影響聯邦機構、地方政府與關鍵基礎設施；Google Cloud 威脅情報團隊 11 月的研究也指出，多類惡意行為者已採用 ARTEX。",
+    "影響：若歸因成立，這將是 AI 工具首次被用於針對美國情報與執法核心系統的大規模間諜行動，顯示 AI 正把網路攻擊的規模與速度推向新層級；但歸因仍屬「疑似」，且 ARTEX 是公開開源工具、任何人都能取得，單憑工具本身難以定罪，後續的法證證據與官方表態將決定這起事件的定性。"
+   ],
+   "paras_en": [
+    "The New York Times, citing U.S. officials, reported that hackers linked to China are suspected of using an AI tool called ARTEX to breach computer systems at several U.S. government agencies: those affected include an unclassified open-source intelligence analysis system shared by the CIA and other intelligence agencies, the FBI's National Crime Information Center and Agriculture Department networks. As of Friday evening, none of those agencies, nor the Office of the Director of National Intelligence, had publicly confirmed who was responsible.",
+    "ARTEX is the tool at the center of the case: it is an open-source AI framework released this summer by a Chinese engineer to help organizations strengthen their cyber defenses, which hackers later adapted for attacks, automating stages from reconnaissance and credential attacks to exploitation. An FBI advisory on November 13 said hackers using it reached privileged access in under three hours in some intrusions, and CrowdStrike said in October that a China-connected group had used ARTEX against more than 200 organizations worldwide.",
+    "The official assessment is shifting: the Times said U.S. officials are now increasingly confident that China-linked hackers were responsible, a step beyond earlier indications. Microsoft said on November 25 that six state-sponsored and criminal groups, including the China-linked cluster known as Salt Typhoon, had integrated ARTEX into their toolkits. But the report also stressed that the extent of the breaches remains unclear and officials have not established whether the hackers obtained particularly sensitive information.",
+    "The backdrop is a week of consecutive U.S. government warnings: the Cybersecurity and Infrastructure Security Agency warned on November 30 that threat actors are using such AI-powered agentic attack frameworks with growing frequency, already affecting federal agencies, local governments and critical infrastructure. Google Cloud's threat intelligence team also identified ARTEX adoption across a range of malicious actors in November.",
+    "The impact: if the attribution holds, this would be the first time an AI tool has been used in large-scale espionage against the core systems of U.S. intelligence and law enforcement, showing AI pushing the scale and speed of cyberattacks to a new level. But the attribution remains \"suspected\", and ARTEX is a public open-source tool anyone can obtain, so the tool alone cannot settle blame — follow-up forensic evidence and official statements will decide how this incident is characterized."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "The Statesman",
+     "url": "https://www.thestatesman.com/world/china-linked-hackers-likely-used-ai-to-breach-fbi-cia-networks-report-1503670921.html"
+    },
+    {
+     "label": "Gulf News",
+     "url": "https://gulfnews.com/amp/story/world%2Famericas%2Fchina-linked-hackers-used-ai-to-breach-us-government-agencies-reports-1.500771999"
+    },
+    {
+     "label": "Ynet",
+     "url": "https://www.ynetnews.com/article/by335ilxqx"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "The Statesman",
+     "published_at": "2026-12-05T03:23:47+00:00",
+     "timezone": "UTC",
+     "url": "https://www.thestatesman.com/world/china-linked-hackers-likely-used-ai-to-breach-fbi-cia-networks-report-1503670921.html"
+    },
+    {
+     "name": "Gulf News",
+     "published_at": "2026-12-05T09:00:18+04:00",
+     "timezone": "GST",
+     "url": "https://gulfnews.com/amp/story/world%2Famericas%2Fchina-linked-hackers-used-ai-to-breach-us-government-agencies-reports-1.500771999"
+    },
+    {
+     "name": "Ynet",
+     "published_at": "2026-12-05",
+     "timezone": "未確認",
+     "url": "https://www.ynetnews.com/article/by335ilxqx"
+    }
+   ],
+   "summary_zh": "紐約時報引述美國官員報導，與中國有關的駭客疑似利用 AI 工具 ARTEX 入侵美國多個政府機構的電腦系統：受影響者包括中情局與其他情報機構共用的非機密開源情報分析系統、聯邦調查局的全國犯罪資訊中心，以及農業部的網路；截至週五晚間，相關機構與國家情報總監辦公室皆未公開證實責任歸屬。ARTEX 是本案的核心工具：它是由一名中國工程師今年夏天發布的開源 AI 框架，原為協助組織強化網路防禦，駭客後來將其改作攻擊用途，可自動化從偵察、憑證攻擊到滲透的多個階段；聯邦調查局 11 月 13 日的示警稱，駭客用它在部分入侵中不到三小時就取得特權存取，CrowdStrike 10 月則稱一個與中國有關的組織已用 ARTEX 鎖定全球 200 多個組織。官方的評估正在轉向：紐時稱，美國官員如今愈來愈確信與中國有關的駭客應為此負責，較先前的說法更進一步；微軟 11 月 25 日也稱，包括鹽颱風（Salt Typhoon）在內的六個國家支持與犯罪組織已把 ARTEX 納入工具箱；但報導同時強調，入侵範圍仍未釐清，官員尚未確定駭客是否取得特別敏感的資訊。背景是美國政府本週連續示警：國土安全部網路安全暨基礎設施安全局 11 月 30 日示警，威脅行為者使用此類 AI 代理攻擊框架的頻率愈來愈高，已影響聯邦機構、地方政府與關鍵基礎設施；Google Cloud 威脅情報團隊 11 月的研究也指出，多類惡意行為者已採用 ARTEX。影響：若歸因成立，這將是 AI 工具首次被用於針對美國情報與執法核心系統的大規模間諜行動，顯示 AI 正把網路攻擊的規模與速度推向新層級；但歸因仍屬「疑似」，且 ARTEX 是公開開源工具、任何人都能取得，單憑工具本身難以定罪，後續的法證證據與官方表態將決定這起事件的定性。",
+   "summary_en": "The New York Times, citing U.S. officials, reported that hackers linked to China are suspected of using an AI tool called ARTEX to breach computer systems at several U.S. government agencies: those affected include an unclassified open-source intelligence analysis system shared by the CIA and other intelligence agencies, the FBI's National Crime Information Center and Agriculture Department networks. As of Friday evening, none of those agencies, nor the Office of the Director of National Intelligence, had publicly confirmed who was responsible.ARTEX is the tool at the center of the case: it is an open-source AI framework released this summer by a Chinese engineer to help organizations strengthen their cyber defenses, which hackers later adapted for attacks, automating stages from reconnaissance and credential attacks to exploitation. An FBI advisory on November 13 said hackers using it reached privileged access in under three hours in some intrusions, and CrowdStrike said in October that a China-connected group had used ARTEX against more than 200 organizations worldwide.The official assessment is shifting: the Times said U.S. officials are now increasingly confident that China-linked hackers were responsible, a step beyond earlier indications. Microsoft said on November 25 that six state-sponsored and criminal groups, including the China-linked cluster known as Salt Typhoon, had integrated ARTEX into their toolkits. But the report also stressed that the extent of the breaches remains unclear and officials have not established whether the hackers obtained particularly sensitive information.The backdrop is a week of consecutive U.S. government warnings: the Cybersecurity and Infrastructure Security Agency warned on November 30 that threat actors are using such AI-powered agentic attack frameworks with growing frequency, already affecting federal agencies, local governments and critical infrastructure. Google Cloud's threat intelligence team also identified ARTEX adoption across a range of malicious actors in November.The impact: if the attribution holds, this would be the first time an AI tool has been used in large-scale espionage against the core systems of U.S. intelligence and law enforcement, showing AI pushing the scale and speed of cyberattacks to a new level. But the attribution remains \"suspected\", and ARTEX is a public open-source tool anyone can obtain, so the tool alone cannot settle blame — follow-up forensic evidence and official statements will decide how this incident is characterized.",
+   "tag": "policy",
+   "tagLabel": "政策",
+   "title": "紐時：中國駭客疑以 AI 工具 ARTEX 入侵 CIA、FBI 等美國機構網路",
+   "title_en": "New York Times: China-linked hackers suspected of breaching CIA, FBI and other US agency networks with AI tool ARTEX",
+   "title_zh": "紐時：中國駭客疑以 AI 工具 ARTEX 入侵 CIA、FBI 等美國機構網路"
+  },
+  {
+   "anchor": "card-5",
+   "category": "研究",
+   "en": "Andon Labs' MMM-Bench: three frontier models ran 15 real companies and all of them lost money",
+   "entryNo": 5,
+   "is_top3": false,
+   "n": 5,
+   "note": "官方 X 公告為美東 12 月 4 日 19:57（台北 12 月 5 日 08:57），僅早視窗起點 3 分鐘；Hacker News 轉貼為 01:02 UTC（台北 09:02）；Andon Labs 自承每模型僅 5 家、樣本太小，不宜作統計定論。",
+   "one_line_summary": "Andon Labs 12 月 5 日發布 MMM-Bench，讓 Claude Fable 5.2、GPT-6.2 Astra、Gemini 4 Neon 各以 1,000 美元在 Pion 平台經營 5 家真實公司、77 小時無人干預；15 家全數虧損：Fable 5.2 拿下 11 筆共 698 美元營收、平均每家虧 203 美元；Astra 零銷售、平均每家僅虧 89 美元，反而以「少做少虧」居利潤榜首；Neon 一筆 128 美元、平均每家虧 256 美元。",
+   "one_line_summary_en": "Andon Labs released MMM-Bench on December 5, letting Claude Fable 5.2, GPT-6.2 Astra and Gemini 4 Neon each run five real companies on the Pion platform with $1,000 apiece and 77 hours without human intervention. All 15 companies lost money: Fable 5.2 closed 11 deals worth $698 in revenue and lost $203 per company on average; Astra made zero sales and lost only $89 per company on average, topping the profit ranking by \"doing less and losing less\"; Neon closed one $128 deal and lost $256 per company on average.",
+   "paras": [
+    "Andon Labs 12 月 5 日發布 MMM-Bench，一項讓 AI 代理真正經營公司的評測：Claude Fable 5.2、GPT-6.2 Astra、Gemini 4 Neon 各以 1,000 美元本金，在 Pion 平台經營 5 家真實公司、77 小時全程無人干預，從選產品、定價到接單都由模型自行決定。",
+    "結果是 15 家全數虧損，但虧法各不相同：Fable 5.2 最積極，拿下 11 筆共 698 美元營收，平均每家虧 203 美元；Astra 一筆生意都沒做成、零銷售，卻因花得最少、平均每家僅虧 89 美元，反而以「少做少虧」居利潤榜首；Neon 只做成一筆 128 美元的生意，平均每家虧 256 美元，敬陪末座。",
+    "評測的設計刻意貼近真實創業：公司是真實註冊的商業實體、面對真實顧客與真實金流，而非沙箱模擬；模型必須在 77 小時內自行決定要賣什麼、賣多少錢、如何獲客，虧損來自真實的廣告、工具與營運開支，而非紙上談兵的評分。",
+    "但 Andon Labs 自己先打了預防針：每款模型僅經營 5 家公司，樣本太小，不宜作統計定論；三款模型的表現差距可能來自運氣、產品選擇或單一決策，而非能力高下；評測的重點不是排名，而是暴露代理在真實商業環境中的決策短板。",
+    "影響：MMM-Bench 把「AI 代理能否創業」的討論從基準分數拉回真實損益表——連最強的模型在 77 小時內都無法讓一家小公司賺錢，顯示自主代理離「無人干預經營」仍有相當距離；但樣本過小的限制也意味著，這項評測更適合作為警示，而非對模型商業能力的定論。"
+   ],
+   "paras_en": [
+    "Andon Labs released MMM-Bench on December 5, a benchmark that lets AI agents actually run companies: Claude Fable 5.2, GPT-6.2 Astra and Gemini 4 Neon each received $1,000 to run five real companies on the Pion platform for 77 hours with no human intervention, deciding everything from product selection and pricing to taking orders.",
+    "All 15 companies lost money, but in different ways: Fable 5.2 was the most active, closing 11 deals worth $698 in revenue and losing $203 per company on average; Astra closed no deals at all and made zero sales, yet lost only $89 per company on average because it spent the least — topping the profit ranking by \"doing less and losing less\"; Neon closed a single $128 deal and lost $256 per company on average, finishing last.",
+    "The benchmark is deliberately close to real entrepreneurship: the companies were genuinely registered businesses facing real customers and real money flows, not sandboxed simulations. The models had 77 hours to decide what to sell, at what price and how to win customers, and the losses came from real spending on advertising, tools and operations — not paper scores.",
+    "But Andon Labs issued its own warning first: with only five companies per model, the sample is too small for statistical conclusions. The gaps between the three models could come from luck, product choices or a single decision rather than capability, and the point of the benchmark is to expose agents' decision-making weaknesses in a real commercial setting, not to rank them.",
+    "The impact: MMM-Bench drags the question of \"can AI agents run a business\" from benchmark scores back to a real profit-and-loss statement — even the strongest models could not make a small company profitable within 77 hours, showing autonomous agents remain far from running a business with no human intervention. But the tiny sample also means this benchmark works better as a warning than as a verdict on models' commercial ability."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "Andon Labs",
+     "url": "https://andonlabs.com/evals/mmm-bench"
+    },
+    {
+     "label": "i10X News",
+     "url": "https://i10x.ai/news/mmm-bench-andon-labs-ai-agents-run-real-businesses-no-profit"
+    },
+    {
+     "label": "The Benchmarque",
+     "url": "https://thebenchmarque.com/articles/mmm-bench-ai-businesses-claude-fable-5-2"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "Andon Labs",
+     "published_at": "2026-12-05",
+     "timezone": "未確認",
+     "url": "https://andonlabs.com/evals/mmm-bench"
+    },
+    {
+     "name": "i10X News",
+     "published_at": "2026-12-05",
+     "timezone": "未確認",
+     "url": "https://i10x.ai/news/mmm-bench-andon-labs-ai-agents-run-real-businesses-no-profit"
+    },
+    {
+     "name": "The Benchmarque",
+     "published_at": "2026-12-05",
+     "timezone": "未確認",
+     "url": "https://thebenchmarque.com/articles/mmm-bench-ai-businesses-claude-fable-5-2"
+    }
+   ],
+   "summary_zh": "Andon Labs 12 月 5 日發布 MMM-Bench，一項讓 AI 代理真正經營公司的評測：Claude Fable 5.2、GPT-6.2 Astra、Gemini 4 Neon 各以 1,000 美元本金，在 Pion 平台經營 5 家真實公司、77 小時全程無人干預，從選產品、定價到接單都由模型自行決定。結果是 15 家全數虧損，但虧法各不相同：Fable 5.2 最積極，拿下 11 筆共 698 美元營收，平均每家虧 203 美元；Astra 一筆生意都沒做成、零銷售，卻因花得最少、平均每家僅虧 89 美元，反而以「少做少虧」居利潤榜首；Neon 只做成一筆 128 美元的生意，平均每家虧 256 美元，敬陪末座。評測的設計刻意貼近真實創業：公司是真實註冊的商業實體、面對真實顧客與真實金流，而非沙箱模擬；模型必須在 77 小時內自行決定要賣什麼、賣多少錢、如何獲客，虧損來自真實的廣告、工具與營運開支，而非紙上談兵的評分。但 Andon Labs 自己先打了預防針：每款模型僅經營 5 家公司，樣本太小，不宜作統計定論；三款模型的表現差距可能來自運氣、產品選擇或單一決策，而非能力高下；評測的重點不是排名，而是暴露代理在真實商業環境中的決策短板。影響：MMM-Bench 把「AI 代理能否創業」的討論從基準分數拉回真實損益表——連最強的模型在 77 小時內都無法讓一家小公司賺錢，顯示自主代理離「無人干預經營」仍有相當距離；但樣本過小的限制也意味著，這項評測更適合作為警示，而非對模型商業能力的定論。",
+   "summary_en": "Andon Labs released MMM-Bench on December 5, a benchmark that lets AI agents actually run companies: Claude Fable 5.2, GPT-6.2 Astra and Gemini 4 Neon each received $1,000 to run five real companies on the Pion platform for 77 hours with no human intervention, deciding everything from product selection and pricing to taking orders.All 15 companies lost money, but in different ways: Fable 5.2 was the most active, closing 11 deals worth $698 in revenue and losing $203 per company on average; Astra closed no deals at all and made zero sales, yet lost only $89 per company on average because it spent the least — topping the profit ranking by \"doing less and losing less\"; Neon closed a single $128 deal and lost $256 per company on average, finishing last.The benchmark is deliberately close to real entrepreneurship: the companies were genuinely registered businesses facing real customers and real money flows, not sandboxed simulations. The models had 77 hours to decide what to sell, at what price and how to win customers, and the losses came from real spending on advertising, tools and operations — not paper scores.But Andon Labs issued its own warning first: with only five companies per model, the sample is too small for statistical conclusions. The gaps between the three models could come from luck, product choices or a single decision rather than capability, and the point of the benchmark is to expose agents' decision-making weaknesses in a real commercial setting, not to rank them.The impact: MMM-Bench drags the question of \"can AI agents run a business\" from benchmark scores back to a real profit-and-loss statement — even the strongest models could not make a small company profitable within 77 hours, showing autonomous agents remain far from running a business with no human intervention. But the tiny sample also means this benchmark works better as a warning than as a verdict on models' commercial ability.",
+   "tag": "research",
+   "tagLabel": "研究",
+   "title": "Andon Labs MMM-Bench：三款前沿模型經營 15 家真實公司，全數虧損",
+   "title_en": "Andon Labs' MMM-Bench: three frontier models ran 15 real companies and all of them lost money",
+   "title_zh": "Andon Labs MMM-Bench：三款前沿模型經營 15 家真實公司，全數虧損"
+  },
+  {
+   "anchor": "card-6",
+   "category": "應用",
+   "en": "VentureBeat: enterprise AI agents that answer 'confidently wrong' quietly drive employees away",
+   "entryNo": 6,
+   "is_top3": false,
+   "n": 6,
+   "note": "僅 VentureBeat 一家來源，為原創分析而非突發事件；101 家企業調查為該媒體今年調查。",
+   "one_line_summary": "VentureBeat 12 月 5 日刊出原創分析，指出企業導入 AI 代理的最大隱性風險不是答錯本身，而是「自信地答錯」：據其今年對 101 家企業的調查，57% 曾見 AI 代理給出錯誤卻語氣肯定的答案，使用者事後發現便默默停用、不留任何紀錄；文章以一家創投公司圍繞此風險設計 Claude 整合的經驗為例，說明如何建立查核機制。",
+   "one_line_summary_en": "VentureBeat published an original analysis on December 5 arguing that the biggest hidden risk of enterprise AI agents is not being wrong, but being \"confidently wrong\": in its survey of 101 companies this year, 57% had seen an AI agent give an incorrect answer in a confident tone, after which users quietly stopped using it and left no record. The article uses a venture capital firm's experience designing its Claude integration around this risk to show how verification mechanisms can be built.",
+   "paras": [
+    "VentureBeat 12 月 5 日刊出原創分析，點出企業導入 AI 代理時最容易被忽略的風險：問題不在模型答錯，而在「自信地答錯」——答案錯誤、語氣卻斬釘截鐵，使用者當下難以察覺，事後發現便默默停用、不留任何紀錄，企業也無從得知代理其實已被放棄。",
+    "數字來自 VentureBeat 今年對 101 家企業的調查：57% 的受訪企業曾見 AI 代理給出錯誤卻語氣肯定的答案；文章指出，這種「無聲棄用」比公開抱怨更危險，因為它不會出現在任何儀表板上，管理層看到的仍是漂亮的採用率，實際使用卻早已萎縮。",
+    "文章以一家創投公司的經驗為例：該公司在設計 Claude 整合時，把「自信答錯」當作核心風險來防範，為代理的每一項關鍵輸出建立查核機制，要求模型附上來源、標示不確定性，並在高風險決策前強制人工覆核，而不是事後才發現錯誤。",
+    "背景是企業 AI 代理正從試點走向全面部署：各家廠商都在強調代理能自主完成多少工作，但「答錯的代價」很少被放進採購評估；VentureBeat 認為，當代理開始處理財務、法務與客戶溝通等高風險任務時，一次自信的錯誤答案造成的損失，可能超過數月節省的人力成本。",
+    "影響：這篇分析把企業 AI 代理的討論從「能力」轉向「信任」——代理的價值不只在答對多少題，更在答錯時是否誠實；對正在導入代理的企業而言，建立查核與不確定性標示機制，恐怕比追求更高的自動化率更優先。"
+   ],
+   "paras_en": [
+    "VentureBeat published an original analysis on December 5 highlighting the most easily overlooked risk in enterprise AI agent rollouts: the problem is not that models get answers wrong, but that they get them \"confidently wrong\" — incorrect answers delivered in a decisive tone that users cannot spot in the moment. Once users discover the error, they quietly stop using the agent and leave no record, so the company never learns the agent has been abandoned.",
+    "The figures come from VentureBeat's survey of 101 companies this year: 57% had seen an AI agent give an incorrect answer in a confident tone. The article argues this \"silent abandonment\" is more dangerous than open complaints, because it never shows up on any dashboard — management still sees healthy adoption numbers while actual usage has already shrunk.",
+    "The article uses a venture capital firm as its example: when designing its Claude integration, the firm treated \"confidently wrong\" answers as the core risk to guard against, building verification into every key output — requiring the model to cite sources, flag uncertainty, and force human review before high-stakes decisions, rather than discovering errors after the fact.",
+    "The backdrop is enterprise AI agents moving from pilots to full deployment: vendors emphasize how much work agents can complete autonomously, but the \"cost of being wrong\" rarely enters procurement evaluations. VentureBeat argues that once agents handle finance, legal work and customer communications, a single confident wrong answer can cost more than months of saved labor.",
+    "The impact: the analysis shifts the enterprise agent discussion from \"capability\" to \"trust\" — an agent's value lies not only in how often it is right, but in whether it is honest when it is wrong. For companies deploying agents, building verification and uncertainty-flagging mechanisms may matter more than chasing higher automation rates."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "VentureBeat",
+     "url": "https://venturebeat.com/orchestration/one-confidently-wrong-answer-can-drive-employees-away-from-ai-heres-how-a-vc-firm-built-its-claude-integration-around-that-risk"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "VentureBeat",
+     "published_at": "2026-12-05T19:50:18+00:00",
+     "timezone": "UTC",
+     "url": "https://venturebeat.com/orchestration/one-confidently-wrong-answer-can-drive-employees-away-from-ai-heres-how-a-vc-firm-built-its-claude-integration-around-that-risk"
+    }
+   ],
+   "summary_zh": "VentureBeat 12 月 5 日刊出原創分析，點出企業導入 AI 代理時最容易被忽略的風險：問題不在模型答錯，而在「自信地答錯」——答案錯誤、語氣卻斬釘截鐵，使用者當下難以察覺，事後發現便默默停用、不留任何紀錄，企業也無從得知代理其實已被放棄。數字來自 VentureBeat 今年對 101 家企業的調查：57% 的受訪企業曾見 AI 代理給出錯誤卻語氣肯定的答案；文章指出，這種「無聲棄用」比公開抱怨更危險，因為它不會出現在任何儀表板上，管理層看到的仍是漂亮的採用率，實際使用卻早已萎縮。文章以一家創投公司的經驗為例：該公司在設計 Claude 整合時，把「自信答錯」當作核心風險來防範，為代理的每一項關鍵輸出建立查核機制，要求模型附上來源、標示不確定性，並在高風險決策前強制人工覆核，而不是事後才發現錯誤。背景是企業 AI 代理正從試點走向全面部署：各家廠商都在強調代理能自主完成多少工作，但「答錯的代價」很少被放進採購評估；VentureBeat 認為，當代理開始處理財務、法務與客戶溝通等高風險任務時，一次自信的錯誤答案造成的損失，可能超過數月節省的人力成本。影響：這篇分析把企業 AI 代理的討論從「能力」轉向「信任」——代理的價值不只在答對多少題，更在答錯時是否誠實；對正在導入代理的企業而言，建立查核與不確定性標示機制，恐怕比追求更高的自動化率更優先。",
+   "summary_en": "VentureBeat published an original analysis on December 5 highlighting the most easily overlooked risk in enterprise AI agent rollouts: the problem is not that models get answers wrong, but that they get them \"confidently wrong\" — incorrect answers delivered in a decisive tone that users cannot spot in the moment. Once users discover the error, they quietly stop using the agent and leave no record, so the company never learns the agent has been abandoned.The figures come from VentureBeat's survey of 101 companies this year: 57% had seen an AI agent give an incorrect answer in a confident tone. The article argues this \"silent abandonment\" is more dangerous than open complaints, because it never shows up on any dashboard — management still sees healthy adoption numbers while actual usage has already shrunk.The article uses a venture capital firm as its example: when designing its Claude integration, the firm treated \"confidently wrong\" answers as the core risk to guard against, building verification into every key output — requiring the model to cite sources, flag uncertainty, and force human review before high-stakes decisions, rather than discovering errors after the fact.The backdrop is enterprise AI agents moving from pilots to full deployment: vendors emphasize how much work agents can complete autonomously, but the \"cost of being wrong\" rarely enters procurement evaluations. VentureBeat argues that once agents handle finance, legal work and customer communications, a single confident wrong answer can cost more than months of saved labor.The impact: the analysis shifts the enterprise agent discussion from \"capability\" to \"trust\" — an agent's value lies not only in how often it is right, but in whether it is honest when it is wrong. For companies deploying agents, building verification and uncertainty-flagging mechanisms may matter more than chasing higher automation rates.",
+   "tag": "app",
+   "tagLabel": "應用",
+   "title": "VentureBeat：企業 AI 代理「自信答錯」，員工悄悄棄用",
+   "title_en": "VentureBeat: enterprise AI agents that answer 'confidently wrong' quietly drive employees away",
+   "title_zh": "VentureBeat：企業 AI 代理「自信答錯」，員工悄悄棄用"
+  },
+  {
+   "anchor": "card-7",
+   "category": "政策",
+   "en": "California's AB 1609: from 2027 customers can demand a human agent, and chatbots must disclose they are AI",
+   "entryNo": 7,
+   "is_top3": false,
+   "n": 7,
+   "note": "法案本身 2026 年 9 月 28 日已簽署，2027 年 1 月 1 日生效；12 月 5 日 Ars 報導為生效前夕解說；Ars 原文連結未取得，以法律分析與彙整核實。",
+   "one_line_summary": "加州 AB 1609 將於 2027 年 1 月 1 日生效：年營收逾 5 億美元的大型企業須在營業時間提供簡易管道讓顧客要求真人客服，並須在 15 分鐘內接通或於 1 個工作日內預約；企業不得把客服聊天機器人偽裝成人類，若一般人可能誤認，須清楚揭露對方為 AI；違規可處最高 5,000 美元初犯罰款、後續每次 10,000 美元。",
+   "one_line_summary_en": "California's AB 1609 takes effect on January 1, 2027: large businesses with more than $500 million in annual revenue must offer a simple way for customers to request a human agent during business hours, and make a good-faith effort to connect them within 15 minutes or schedule an appointment within one business day. Companies may not present a customer-service chatbot as human, and must clearly disclose that it is AI if a reasonable person could be misled. Violations carry civil penalties of up to $5,000 for a first offense and $10,000 for each subsequent one.",
+   "paras": [
+    "加州 AB 1609 將於 2027 年 1 月 1 日生效，為全美首部直接規範 AI 客服體驗的州法：年營收逾 5 億美元的大型企業，須在營業時間於每個客服平台提供簡易管道——常見的語音指令、對話提示或選單選項皆可——讓顧客要求真人客服，企業須善意努力在 15 分鐘內接通，或於 1 個工作日內安排預約；單次等候與累計等候亦分別以 15 分鐘與 1 小時為善意努力上限。",
+    "法案的另一半是身分揭露：企業不得把客服聊天機器人偽裝成人類，若一般人可能誤認對方是真人，須以相同媒介清楚揭露對方為 AI 生成；同時，設有電話客服的大型企業須在官網清楚刊登客服電話；電子郵件、網頁表單與語音留言則不在 15 分鐘回應要求的範圍內。",
+    "執法與罰則採公訴模式：AB 1609 不設私人訴訟權，由檢察官執法，違規可處最高 5,000 美元初犯罰款、後續每次 10,000 美元；法案亦為不可抗力、緊急情況與特定行業設下例外，企業不須新增原本未提供的客服管道。",
+    "背景是美國各州 AI 立法正從「揭露」走向「體驗」：緬因州與猶他州先前僅要求揭露聊天機器人為 AI，加州此次直接規範客服流程本身；法案由州眾議員 Rick Chavez Zbur 於 2026 年 1 月 20 日提出，州長 Newsom 於 9 月 28 日簽署，列為 2026 年法規第 733 章。",
+    "影響：AB 1609 把「找得到真人」變成大型企業的法定義務，首當其衝的是電商、電信與金融等高度依賴 AI 客服的產業；企業須在生效前盤點升級路徑、客服人力與供應商安排，否則明年 1 月起每一次超時接通都可能成為罰款事由；其他州是否跟進，將決定這部州法能否成為全美標準。"
+   ],
+   "paras_en": [
+    "California's AB 1609 takes effect on January 1, 2027, the first U.S. state law to directly regulate the AI customer-service experience: large businesses with more than $500 million in annual revenue must offer a simple way — a common voice command, chat prompt or menu selection — for customers to request a human agent on every customer-service platform during business hours, and make a good-faith effort to connect them within 15 minutes or schedule an appointment within one business day. Single holds and cumulative hold times are capped at 15 minutes and one hour respectively as good-faith standards.",
+    "The other half of the law is identity disclosure: companies may not present a customer-service chatbot as human, and must clearly disclose that it is AI-generated in the same medium if a reasonable person could be misled. Large businesses with telephone customer service must also post their customer-service number clearly on their website; email, web forms and voicemail fall outside the 15-minute response requirement.",
+    "Enforcement is public, not private: AB 1609 creates no private right of action, leaving enforcement to prosecutors, with civil penalties of up to $5,000 for a first violation and $10,000 for each subsequent one. The law also provides exceptions for unforeseen circumstances, emergencies and specific industries, and does not require a business to add a communication channel it did not already offer.",
+    "The backdrop is U.S. state AI legislation moving from \"disclosure\" to \"experience\": Maine and Utah previously required only that chatbots be disclosed as AI, while California now regulates the service process itself. The bill was introduced by Assemblymember Rick Chavez Zbur on January 20, 2026, and signed by Governor Newsom on September 28, 2026, as Chapter 733 of the Statutes of 2026.",
+    "The impact: AB 1609 turns \"being able to reach a human\" into a legal duty for large businesses, hitting hardest at e-commerce, telecoms and finance — industries that rely heavily on AI customer service. Companies must review escalation paths, staffing and vendor arrangements before the law takes effect, or every overtime connection from January could become a finable event. Whether other states follow will decide if this state law becomes a national standard."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "Hunton Andrews Kurth",
+     "url": "https://www.hunton.com/hunton-retail-law-resource/californias-new-chatbot-law-requires-human-customer-service-access"
+    },
+    {
+     "label": "NeoTeo",
+     "url": "https://www.neoteo.com/en/californias-ab-1609-sets-rules-for-human-customer-service"
+    },
+    {
+     "label": "Retell AI",
+     "url": "https://www.retellai.com/blog/california-ab-1609-ai-customer-service-law"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "Hunton Andrews Kurth",
+     "published_at": "2026-12-05",
+     "timezone": "未確認",
+     "url": "https://www.hunton.com/hunton-retail-law-resource/californias-new-chatbot-law-requires-human-customer-service-access"
+    },
+    {
+     "name": "NeoTeo",
+     "published_at": "2026-12-05",
+     "timezone": "未確認",
+     "url": "https://www.neoteo.com/en/californias-ab-1609-sets-rules-for-human-customer-service"
+    },
+    {
+     "name": "Retell AI",
+     "published_at": "2026-12-05",
+     "timezone": "未確認",
+     "url": "https://www.retellai.com/blog/california-ab-1609-ai-customer-service-law"
+    }
+   ],
+   "summary_zh": "加州 AB 1609 將於 2027 年 1 月 1 日生效，為全美首部直接規範 AI 客服體驗的州法：年營收逾 5 億美元的大型企業，須在營業時間於每個客服平台提供簡易管道——常見的語音指令、對話提示或選單選項皆可——讓顧客要求真人客服，企業須善意努力在 15 分鐘內接通，或於 1 個工作日內安排預約；單次等候與累計等候亦分別以 15 分鐘與 1 小時為善意努力上限。法案的另一半是身分揭露：企業不得把客服聊天機器人偽裝成人類，若一般人可能誤認對方是真人，須以相同媒介清楚揭露對方為 AI 生成；同時，設有電話客服的大型企業須在官網清楚刊登客服電話；電子郵件、網頁表單與語音留言則不在 15 分鐘回應要求的範圍內。執法與罰則採公訴模式：AB 1609 不設私人訴訟權，由檢察官執法，違規可處最高 5,000 美元初犯罰款、後續每次 10,000 美元；法案亦為不可抗力、緊急情況與特定行業設下例外，企業不須新增原本未提供的客服管道。背景是美國各州 AI 立法正從「揭露」走向「體驗」：緬因州與猶他州先前僅要求揭露聊天機器人為 AI，加州此次直接規範客服流程本身；法案由州眾議員 Rick Chavez Zbur 於 2026 年 1 月 20 日提出，州長 Newsom 於 9 月 28 日簽署，列為 2026 年法規第 733 章。影響：AB 1609 把「找得到真人」變成大型企業的法定義務，首當其衝的是電商、電信與金融等高度依賴 AI 客服的產業；企業須在生效前盤點升級路徑、客服人力與供應商安排，否則明年 1 月起每一次超時接通都可能成為罰款事由；其他州是否跟進，將決定這部州法能否成為全美標準。",
+   "summary_en": "California's AB 1609 takes effect on January 1, 2027, the first U.S. state law to directly regulate the AI customer-service experience: large businesses with more than $500 million in annual revenue must offer a simple way — a common voice command, chat prompt or menu selection — for customers to request a human agent on every customer-service platform during business hours, and make a good-faith effort to connect them within 15 minutes or schedule an appointment within one business day. Single holds and cumulative hold times are capped at 15 minutes and one hour respectively as good-faith standards.The other half of the law is identity disclosure: companies may not present a customer-service chatbot as human, and must clearly disclose that it is AI-generated in the same medium if a reasonable person could be misled. Large businesses with telephone customer service must also post their customer-service number clearly on their website; email, web forms and voicemail fall outside the 15-minute response requirement.Enforcement is public, not private: AB 1609 creates no private right of action, leaving enforcement to prosecutors, with civil penalties of up to $5,000 for a first violation and $10,000 for each subsequent one. The law also provides exceptions for unforeseen circumstances, emergencies and specific industries, and does not require a business to add a communication channel it did not already offer.The backdrop is U.S. state AI legislation moving from \"disclosure\" to \"experience\": Maine and Utah previously required only that chatbots be disclosed as AI, while California now regulates the service process itself. The bill was introduced by Assemblymember Rick Chavez Zbur on January 20, 2026, and signed by Governor Newsom on September 28, 2026, as Chapter 733 of the Statutes of 2026.The impact: AB 1609 turns \"being able to reach a human\" into a legal duty for large businesses, hitting hardest at e-commerce, telecoms and finance — industries that rely heavily on AI customer service. Companies must review escalation paths, staffing and vendor arrangements before the law takes effect, or every overtime connection from January could become a finable event. Whether other states follow will decide if this state law becomes a national standard.",
+   "tag": "policy",
+   "tagLabel": "政策",
+   "title": "加州 AB 1609：2027 年起可要求真人客服，聊天機器人須揭露為 AI",
+   "title_en": "California's AB 1609: from 2027 customers can demand a human agent, and chatbots must disclose they are AI",
+   "title_zh": "加州 AB 1609：2027 年起可要求真人客服，聊天機器人須揭露為 AI"
+  },
+  {
+   "anchor": "card-8",
+   "category": "開源",
+   "en": "Open-source project EwokOS/KUDA goes viral: one developer's eight-year, 600,000-line build claims CUDA compatibility",
+   "entryNo": 8,
+   "is_top3": false,
+   "n": 8,
+   "note": "專案本身已存在 8 年，本條事件為 12 月 5 日在開發者社群走紅與媒體報導；兩個中文來源實為同一篇量子位文章的轉載，獨立性不足；「CUDA 被開源」的標題說法不準確，此為第三方相容實作，非輝達官方開源 CUDA；效能數據為專案方說法，未經獨立驗證。",
+   "one_line_summary": "名為 EwokOS 的開源專案 12 月 5 日在開發者社群走紅，作者 Misa Zhu 以 8 年、近 8,000 次提交寫下約 60 萬行自研程式碼，從零打造微內核作業系統，並附一套名為 KUDA 的 CUDA Driver API 相容框架，號稱可讓同一份程式碼跑在輝達、高通、博通三家 GPU 上；量子位引述的實測稱，在 Jetson Orin Nano 上 KUDA 解碼速度達 llama.cpp 的 1.46–1.53 倍、TensorRT 的 1.10–1.48 倍。",
+   "one_line_summary_en": "An open-source project called EwokOS went viral in the developer community on December 5: author Misa Zhu spent eight years and nearly 8,000 commits writing about 600,000 lines of code from scratch to build a microkernel operating system, plus a framework called KUDA that is compatible with CUDA's Driver API and claims to let the same code run on Nvidia, Qualcomm and Broadcom GPUs. Benchmarks cited by QbitAI claim KUDA decodes on a Jetson Orin Nano at 1.46–1.53 times the speed of llama.cpp and 1.10–1.48 times TensorRT.",
+   "paras": [
+    "名為 EwokOS 的開源專案 12 月 5 日在開發者社群走紅：作者 Misa Zhu 以 8 年、近 8,000 次提交、約 60 萬行自研程式碼，從零打造一套微內核作業系統，並附一套名為 KUDA 的 CUDA Driver API 相容框架，號稱可讓同一份程式碼跑在輝達、高通、博通三家 GPU 上，被媒體稱為「一個人的作業系統與 CUDA 平替」。",
+    "效能數字是走紅的主因：量子位引述的實測稱，在 Jetson Orin Nano 上，KUDA 的解碼速度達 llama.cpp 的 1.46–1.53 倍、TensorRT 的 1.10–1.48 倍；若屬實，意味著開發者不必被綁在輝達的 CUDA 生態上，也能在其他廠商的 GPU 上跑出相近甚至更快的推理速度。",
+    "但標題說法需要糾正：「CUDA 被開源」並不準確——KUDA 是第三方寫出的相容實作，並非輝達官方開源 CUDA；專案本身也已存在 8 年，本次事件是「走紅」與媒體報導，而非 12 月 5 日的新發布，實測數據皆為專案方說法，未經獨立驗證。",
+    "背景是 GPU 軟體生態的鬆動：CUDA 長期是 AI 開發的事實標準，但隨著各家晶片廠商崛起，開發者對「一套程式碼、多家 GPU」的需求愈來愈強；從 AMD 的 ROCm 到各類轉譯層，繞過 CUDA 的嘗試從未停過，KUDA 只是最新、也最具話題性的一例。",
+    "影響：EwokOS／KUDA 的走紅顯示，開發者社群對 CUDA 替代方案的渴望已相當強烈，一個個人專案也能引發廣泛共鳴；但相容框架的真正考驗在長期維護與覆蓋廣度——能否跟上 CUDA 的更新速度、支援多少真實工作負載，仍待社群實測，而非單一基準數字所能證明。"
+   ],
+   "paras_en": [
+    "An open-source project called EwokOS went viral in the developer community on December 5: author Misa Zhu spent eight years, nearly 8,000 commits and about 600,000 lines of self-written code building a microkernel operating system from scratch, plus a framework called KUDA that is compatible with CUDA's Driver API and claims to let the same code run on Nvidia, Qualcomm and Broadcom GPUs — described in the press as \"one person's operating system and CUDA alternative\".",
+    "The performance figures are why it went viral: benchmarks cited by QbitAI claim that on a Jetson Orin Nano, KUDA decodes at 1.46–1.53 times the speed of llama.cpp and 1.10–1.48 times TensorRT. If true, developers would not be locked into Nvidia's CUDA ecosystem and could get similar or faster inference speeds on other vendors' GPUs.",
+    "But the headline needs correcting: \"CUDA has been open-sourced\" is inaccurate — KUDA is a third-party compatible implementation, not an official Nvidia open-sourcing of CUDA. The project itself has also existed for eight years, so this event is the project going viral and being covered by the media, not a new release on December 5, and the benchmark figures are the project's own claims, unverified by independent testing.",
+    "The backdrop is a loosening GPU software ecosystem: CUDA has long been the de facto standard for AI development, but as rival chip vendors rise, developers increasingly want \"one codebase, many GPUs\". Attempts to bypass CUDA — from AMD's ROCm to various translation layers — have never stopped, and KUDA is simply the latest and most talked-about example.",
+    "The impact: the EwokOS/KUDA buzz shows how strong the developer community's appetite for CUDA alternatives has become — a single-person project can strike a wide chord. But the real test for a compatibility framework is long-term maintenance and coverage: whether it can keep up with CUDA's update pace and support real workloads still awaits community testing, not a single benchmark number."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "量子位（經網易號轉載）",
+     "url": "https://www.163.com/dy/article/LDCKALCC0511DSSR.html"
+    },
+    {
+     "label": "新浪財經（量子位文章轉載）",
+     "url": "https://finance.sina.cn/2026-12-05/detail-inkcaakw8192055.d.html"
+    },
+    {
+     "label": "GitHub",
+     "url": "https://github.com/MisaZhu/ewokos"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "量子位（經網易號轉載）",
+     "published_at": "2026-12-05T10:18:00+08:00",
+     "timezone": "CST",
+     "url": "https://www.163.com/dy/article/LDCKALCC0511DSSR.html"
+    },
+    {
+     "name": "新浪財經（量子位文章轉載）",
+     "published_at": "2026-12-05T11:48:57+08:00",
+     "timezone": "CST",
+     "url": "https://finance.sina.cn/2026-12-05/detail-inkcaakw8192055.d.html"
+    },
+    {
+     "name": "GitHub",
+     "published_at": "2026-12-05",
+     "timezone": "未確認",
+     "url": "https://github.com/MisaZhu/ewokos"
+    }
+   ],
+   "summary_zh": "名為 EwokOS 的開源專案 12 月 5 日在開發者社群走紅：作者 Misa Zhu 以 8 年、近 8,000 次提交、約 60 萬行自研程式碼，從零打造一套微內核作業系統，並附一套名為 KUDA 的 CUDA Driver API 相容框架，號稱可讓同一份程式碼跑在輝達、高通、博通三家 GPU 上，被媒體稱為「一個人的作業系統與 CUDA 平替」。效能數字是走紅的主因：量子位引述的實測稱，在 Jetson Orin Nano 上，KUDA 的解碼速度達 llama.cpp 的 1.46–1.53 倍、TensorRT 的 1.10–1.48 倍；若屬實，意味著開發者不必被綁在輝達的 CUDA 生態上，也能在其他廠商的 GPU 上跑出相近甚至更快的推理速度。但標題說法需要糾正：「CUDA 被開源」並不準確——KUDA 是第三方寫出的相容實作，並非輝達官方開源 CUDA；專案本身也已存在 8 年，本次事件是「走紅」與媒體報導，而非 12 月 5 日的新發布，實測數據皆為專案方說法，未經獨立驗證。背景是 GPU 軟體生態的鬆動：CUDA 長期是 AI 開發的事實標準，但隨著各家晶片廠商崛起，開發者對「一套程式碼、多家 GPU」的需求愈來愈強；從 AMD 的 ROCm 到各類轉譯層，繞過 CUDA 的嘗試從未停過，KUDA 只是最新、也最具話題性的一例。影響：EwokOS／KUDA 的走紅顯示，開發者社群對 CUDA 替代方案的渴望已相當強烈，一個個人專案也能引發廣泛共鳴；但相容框架的真正考驗在長期維護與覆蓋廣度——能否跟上 CUDA 的更新速度、支援多少真實工作負載，仍待社群實測，而非單一基準數字所能證明。",
+   "summary_en": "An open-source project called EwokOS went viral in the developer community on December 5: author Misa Zhu spent eight years, nearly 8,000 commits and about 600,000 lines of self-written code building a microkernel operating system from scratch, plus a framework called KUDA that is compatible with CUDA's Driver API and claims to let the same code run on Nvidia, Qualcomm and Broadcom GPUs — described in the press as \"one person's operating system and CUDA alternative\".The performance figures are why it went viral: benchmarks cited by QbitAI claim that on a Jetson Orin Nano, KUDA decodes at 1.46–1.53 times the speed of llama.cpp and 1.10–1.48 times TensorRT. If true, developers would not be locked into Nvidia's CUDA ecosystem and could get similar or faster inference speeds on other vendors' GPUs.But the headline needs correcting: \"CUDA has been open-sourced\" is inaccurate — KUDA is a third-party compatible implementation, not an official Nvidia open-sourcing of CUDA. The project itself has also existed for eight years, so this event is the project going viral and being covered by the media, not a new release on December 5, and the benchmark figures are the project's own claims, unverified by independent testing.The backdrop is a loosening GPU software ecosystem: CUDA has long been the de facto standard for AI development, but as rival chip vendors rise, developers increasingly want \"one codebase, many GPUs\". Attempts to bypass CUDA — from AMD's ROCm to various translation layers — have never stopped, and KUDA is simply the latest and most talked-about example.The impact: the EwokOS/KUDA buzz shows how strong the developer community's appetite for CUDA alternatives has become — a single-person project can strike a wide chord. But the real test for a compatibility framework is long-term maintenance and coverage: whether it can keep up with CUDA's update pace and support real workloads still awaits community testing, not a single benchmark number.",
+   "tag": "oss",
+   "tagLabel": "開源",
+   "title": "開源專案 EwokOS／KUDA 走紅：個人開發者 8 年手搓 60 萬行程式碼，號稱 CUDA 相容",
+   "title_en": "Open-source project EwokOS/KUDA goes viral: one developer's eight-year, 600,000-line build claims CUDA compatibility",
+   "title_zh": "開源專案 EwokOS／KUDA 走紅：個人開發者 8 年手搓 60 萬行程式碼，號稱 CUDA 相容"
+  },
+  {
+   "anchor": "card-9",
+   "category": "應用",
+   "en": "Pebble's $75 smart ring puts AI agents on your finger",
+   "entryNo": 9,
+   "is_top3": false,
+   "n": 9,
+   "note": "僅 TechCrunch 一家來源；產品本身 2025 年 12 月已亮相，本條為 12 月 5 日刊出的實測評論；售價 75 美元、無訂閱、無充電設計。",
+   "one_line_summary": "TechCrunch 12 月 5 日刊出 Pebble Index 01 智慧戒指的實測評論：這枚 75 美元、僅約 5 公克的戒指只有一顆按鈕、一支麥克風與一盞指示燈，沒有充電孔、充電座與訂閱費，支援 12 至 15 小時錄音；按住按鈕即可口述筆記、設提醒或建行事曆事件，也能透過 MCP Sandbox 與 webhooks 把轉錄文字交給 ChatGPT、Claude、Gork Bot 或 Muse 等 AI 代理處理。",
+   "one_line_summary_en": "TechCrunch published a hands-on review of Pebble's Index 01 smart ring on December 5: the $75 ring weighs only about 5 grams and has just one button, a microphone and an indicator light — no charging port, no charging case and no subscription — with 12 to 15 hours of recording. Press and hold the button to dictate notes, set reminders or create calendar events, and transcriptions can be handed to AI agents such as ChatGPT, Claude, Gork Bot or Muse via MCP Sandbox and webhooks.",
+   "paras": [
+    "TechCrunch 12 月 5 日刊出 Pebble Index 01 智慧戒指的實測評論：這枚 75 美元的戒指僅約 5 公克，只有一顆包膠按鈕、一支麥克風與一盞 RGB 指示燈，沒有充電孔、充電座，甚至沒有充電這件事——電池不可充電，錄音總時數約 12 至 15 小時，官方稱以每天錄幾分鐘計算可用數年。",
+    "用法極簡：按住按鈕、像對講機一樣口述即可，開頭說「Remind me」可設提醒、「Create an event」可建行事曆事件；筆記可存入 Pebble 自家筆記、Notion 或 Obsidian，提醒可用 iPhone、Google 或 Pebble 自家提醒；Android 裝置上還能控制媒體播放，包括播放、暫停與切歌。",
+    "AI 是這枚戒指的真正賣點：雲端語音辨識由 Wispr Flow 提供，使用者也可改用本地語音模型；進階使用者能設定 MCP Sandbox 與 webhooks，把轉錄文字送交其他代理或應用處理，近期新增的 Plugins 功能更可直接串接 AI 助理，並把 ChatGPT、Claude、Gork Bot 或 Muse 設為預設代理，取代 Pebble 自家的 AI 代理。",
+    "背景是 AI 穿戴裝置正在分化：Oura、Ultrahuman 與 RingConn 主打健康監測，Pebble、Natura、Sandbar 與 Aina 則把戒指當作 AI 代理的入口；Pebble 的路線最極簡——不做健康、不收月費，只做好一件事：讓使用者隨時對 AI 說話。",
+    "影響：Index 01 顯示 AI 代理的入口正在從手機螢幕走向身體——一枚 75 美元、不用充電的戒指，就能把語音筆記與代理操作戴在手指上；但「只做一件事」的代價是功能天花板明顯，能否從小眾玩物變成日常工具，取決於 Plugins 生態能否長出真正好用的代理串接。"
+   ],
+   "paras_en": [
+    "TechCrunch published a hands-on review of Pebble's Index 01 smart ring on December 5: the $75 ring weighs only about 5 grams and has just one rubber-clad button, a microphone and an RGB indicator light — no charging port, no charging case, and no charging at all. The battery is non-rechargeable, with about 12 to 15 hours of total recording, which the company says lasts several years at a few minutes of recording a day.",
+    "Using it is minimal: press and hold the button and dictate like a walkie-talkie. Saying \"Remind me\" at the start sets a reminder, and \"Create an event\" makes a calendar entry. Notes can go to Pebble's own notes, Notion or Obsidian, and reminders to iPhone, Google or Pebble's own reminder system; on Android the ring can also control media playback, including play, pause and skip.",
+    "AI is the ring's real selling point: cloud speech recognition runs on Wispr Flow, though users can switch to a local speech model. Advanced users can set up MCP Sandbox and webhooks to send transcriptions to another agent or app, and the recently added Plugins feature connects AI assistants directly, letting users make ChatGPT, Claude, Gork Bot or Muse the default agent instead of Pebble's own.",
+    "The backdrop is AI wearables splitting into camps: Oura, Ultrahuman and RingConn focus on health tracking, while Pebble, Natura, Sandbar and Aina treat the ring as an entry point to AI agents. Pebble takes the most minimal route — no health features, no monthly fee, just one job done well: letting users talk to AI at any moment.",
+    "The impact: the Index 01 shows AI agents' entry point moving from the phone screen onto the body — a $75 ring that never needs charging can put voice notes and agent commands on a finger. But \"one job done well\" comes with an obvious ceiling: whether it grows from a niche gadget into a daily tool depends on whether the Plugins ecosystem can produce genuinely useful agent integrations."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "TechCrunch",
+     "published_at": "2026-12-05T16:15:00+00:00",
+     "timezone": "UTC",
+     "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/"
+    }
+   ],
+   "summary_zh": "TechCrunch 12 月 5 日刊出 Pebble Index 01 智慧戒指的實測評論：這枚 75 美元的戒指僅約 5 公克，只有一顆包膠按鈕、一支麥克風與一盞 RGB 指示燈，沒有充電孔、充電座，甚至沒有充電這件事——電池不可充電，錄音總時數約 12 至 15 小時，官方稱以每天錄幾分鐘計算可用數年。用法極簡：按住按鈕、像對講機一樣口述即可，開頭說「Remind me」可設提醒、「Create an event」可建行事曆事件；筆記可存入 Pebble 自家筆記、Notion 或 Obsidian，提醒可用 iPhone、Google 或 Pebble 自家提醒；Android 裝置上還能控制媒體播放，包括播放、暫停與切歌。AI 是這枚戒指的真正賣點：雲端語音辨識由 Wispr Flow 提供，使用者也可改用本地語音模型；進階使用者能設定 MCP Sandbox 與 webhooks，把轉錄文字送交其他代理或應用處理，近期新增的 Plugins 功能更可直接串接 AI 助理，並把 ChatGPT、Claude、Gork Bot 或 Muse 設為預設代理，取代 Pebble 自家的 AI 代理。背景是 AI 穿戴裝置正在分化：Oura、Ultrahuman 與 RingConn 主打健康監測，Pebble、Natura、Sandbar 與 Aina 則把戒指當作 AI 代理的入口；Pebble 的路線最極簡——不做健康、不收月費，只做好一件事：讓使用者隨時對 AI 說話。影響：Index 01 顯示 AI 代理的入口正在從手機螢幕走向身體——一枚 75 美元、不用充電的戒指，就能把語音筆記與代理操作戴在手指上；但「只做一件事」的代價是功能天花板明顯，能否從小眾玩物變成日常工具，取決於 Plugins 生態能否長出真正好用的代理串接。",
+   "summary_en": "TechCrunch published a hands-on review of Pebble's Index 01 smart ring on December 5: the $75 ring weighs only about 5 grams and has just one rubber-clad button, a microphone and an RGB indicator light — no charging port, no charging case, and no charging at all. The battery is non-rechargeable, with about 12 to 15 hours of total recording, which the company says lasts several years at a few minutes of recording a day.Using it is minimal: press and hold the button and dictate like a walkie-talkie. Saying \"Remind me\" at the start sets a reminder, and \"Create an event\" makes a calendar entry. Notes can go to Pebble's own notes, Notion or Obsidian, and reminders to iPhone, Google or Pebble's own reminder system; on Android the ring can also control media playback, including play, pause and skip.AI is the ring's real selling point: cloud speech recognition runs on Wispr Flow, though users can switch to a local speech model. Advanced users can set up MCP Sandbox and webhooks to send transcriptions to another agent or app, and the recently added Plugins feature connects AI assistants directly, letting users make ChatGPT, Claude, Gork Bot or Muse the default agent instead of Pebble's own.The backdrop is AI wearables splitting into camps: Oura, Ultrahuman and RingConn focus on health tracking, while Pebble, Natura, Sandbar and Aina treat the ring as an entry point to AI agents. Pebble takes the most minimal route — no health features, no monthly fee, just one job done well: letting users talk to AI at any moment.The impact: the Index 01 shows AI agents' entry point moving from the phone screen onto the body — a $75 ring that never needs charging can put voice notes and agent commands on a finger. But \"one job done well\" comes with an obvious ceiling: whether it grows from a niche gadget into a daily tool depends on whether the Plugins ecosystem can produce genuinely useful agent integrations.",
+   "tag": "app",
+   "tagLabel": "應用",
+   "title": "Pebble 75 美元智慧戒指：把 AI 代理戴上手指",
+   "title_en": "Pebble's $75 smart ring puts AI agents on your finger",
+   "title_zh": "Pebble 75 美元智慧戒指：把 AI 代理戴上手指"
+  },
+  {
+   "anchor": "card-10",
+   "category": "其他",
+   "en": "Anthropic early investor Jaan Tallinn calls for a pause on training new models, warning of extinction risk within years",
+   "entryNo": 10,
+   "is_top3": false,
+   "n": 10,
+   "note": "專訪為 BBC《Sunday with Laura Kuenssberg》12 月 5 日播出前專訪；BBC 原文連結未取得，以多家轉述核實；「數年內滅絕」為個人預測，非科學共識。",
+   "one_line_summary": "Skype 共同創辦人、Anthropic 早期投資人 Jaan Tallinn 12 月 5 日接受 BBC《Sunday with Laura Kuenssberg》專訪時警告，若不採取行動阻止 AI 超出人類控制，數年內人類可能面臨滅絕風險；他認為沒有任何政府真正理解未來幾年會發生什麼，主張建立全球監管框架，並暫停訓練新的 AI 模型、讓現有模型繼續使用，爭取時間建立更強的安全措施。",
+   "one_line_summary_en": "Jaan Tallinn, the Skype co-founder and an early investor in Anthropic, warned in a BBC \"Sunday with Laura Kuenssberg\" interview on December 5 that humanity could face extinction within a few years if nothing is done to stop AI from slipping beyond human control. He said no government has truly grasped what is coming, and called for a global regulatory framework plus a moratorium on training new AI models — leaving existing models in use — to buy time for stronger safety measures.",
+   "paras": [
+    "Skype 共同創辦人、Anthropic 早期投資人 Jaan Tallinn 12 月 5 日接受 BBC《Sunday with Laura Kuenssberg》專訪時發出迄今最強烈的警告：若不採取行動阻止 AI 超出人類控制，數年內人類可能面臨滅絕風險；他認為「沒有任何政府真正理解未來幾年會發生什麼」，各國對風險的認知「仍遠遠不足」。",
+    "Tallinn 的憂慮集中在自我加速：AI 能力正呈指數級成長，「正是因為 AI 能力本身正在回饋、創造更多 AI 能力、而且愈來愈快，所以這個過程必須停止」；他主張暫停訓練新的、更強大的模型，但現有模型可繼續使用，讓政府、研究者與科技公司有時間建立更強的安全措施，再謹慎推進。",
+    "他的身分讓這番話格外引人注目：Tallinn 不只是評論者，更是 AI 產業的早期出資者——他領投 Anthropic 2021 年 1.24 億美元 A 輪，也是 Google DeepMind 的早期投資人，並共同創辦劍橋大學存在風險研究中心（CSER），十多年來一直主張加強 AI 安全防護。",
+    "背景是本週接連不斷的 AI 安全警示：OpenAI 與 Anthropic 12 月 5 日才聯合證實未發布模型發現密碼學弱點，英國 MI6 首長同日警告 AI 具「潛在災難性風險」，英王查爾斯 12 月 4 日則公布十項 Dumfries House AI 原則；六家實驗室另已同意在 12 月 31 日前聘請外部安全稽核員，歐盟也正準備對 OpenAI 與 Anthropic 啟動 AI 法案調查。",
+    "影響：Tallinn 的暫停呼籲短期內幾乎不可能被採納，但它把壓力推向自願性防護機制——外部稽核、訓練暫停與算力門檻；值得注意的是，他肯定川普政府阻止 Anthropic 最先進模型公開發布的做法，顯示即使是輕監管立場的政府，也已開始對前沿模型設限。"
+   ],
+   "paras_en": [
+    "Jaan Tallinn, the Skype co-founder and an early investor in Anthropic, issued his starkest warning yet in a BBC \"Sunday with Laura Kuenssberg\" interview on December 5: if nothing is done to stop artificial intelligence from slipping beyond human control, he expects \"extinction in the next few years\". He said no government has truly grasped what is coming and that governments are \"still like nowhere\" on the risk.",
+    "Tallinn's worry centers on self-acceleration: AI capabilities are \"accelerating exponentially, exactly because the AI capabilities themselves are feeding back into creating more AI capabilities and faster, so that process needs to stop\". He called for a moratorium on training new, more powerful models while leaving existing ones in use, buying time for governments, researchers and technology companies to establish stronger safety measures before proceeding more carefully.",
+    "His identity makes the warning stand out: Tallinn is not just a commentator but an early funder of the AI industry — he led Anthropic's $124 million Series A round in 2021, was an early investor in Google DeepMind, and co-founded the University of Cambridge's Centre for the Study of Existential Risk, arguing for stronger AI safeguards for more than a decade.",
+    "The backdrop is a week of unbroken AI safety warnings: OpenAI and Anthropic confirmed on December 5 that unreleased models had found cryptography weaknesses, the MI6 chief warned the same day of AI's \"potentially catastrophic\" risks, and King Charles published the ten Dumfries House AI Principles on December 4. Six labs have also agreed to hire outside safety auditors by December 31, and the EU is preparing its first AI Act investigations into OpenAI and Anthropic.",
+    "The impact: Tallinn's call for a pause has almost no chance of being adopted soon, but it pushes pressure onto voluntary safeguards — outside auditors, training pauses and compute thresholds. Notably, he praised the Trump administration for blocking the public release of one of Anthropic's most advanced models, showing that even a light-touch government has begun to limit frontier models."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "DailyAI",
+     "url": "https://dailyai.com/2026/12/anthropic-investor-jaan-tallinn-calls-for-a-pause-on-ai-training/"
+    },
+    {
+     "label": "Brussels Reporter",
+     "url": "https://brusselsreporter.com/globe/2026/anthropic-investor-warns-could-threaten/"
+    },
+    {
+     "label": "Mathrubhumi",
+     "url": "https://english.mathrubhumi.com/technology/skype-co-founder-jaan-tallinn-warns-ai-extinction-risk-pause-training-ufcqq3tc"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "DailyAI",
+     "published_at": "2026-12-05T09:02:11+00:00",
+     "timezone": "UTC",
+     "url": "https://dailyai.com/2026/12/anthropic-investor-jaan-tallinn-calls-for-a-pause-on-ai-training/"
+    },
+    {
+     "name": "Brussels Reporter",
+     "published_at": "2026-12-05",
+     "timezone": "未確認",
+     "url": "https://brusselsreporter.com/globe/2026/anthropic-investor-warns-could-threaten/"
+    },
+    {
+     "name": "Mathrubhumi",
+     "published_at": "2026-12-05",
+     "timezone": "未確認",
+     "url": "https://english.mathrubhumi.com/technology/skype-co-founder-jaan-tallinn-warns-ai-extinction-risk-pause-training-ufcqq3tc"
+    }
+   ],
+   "summary_zh": "Skype 共同創辦人、Anthropic 早期投資人 Jaan Tallinn 12 月 5 日接受 BBC《Sunday with Laura Kuenssberg》專訪時發出迄今最強烈的警告：若不採取行動阻止 AI 超出人類控制，數年內人類可能面臨滅絕風險；他認為「沒有任何政府真正理解未來幾年會發生什麼」，各國對風險的認知「仍遠遠不足」。Tallinn 的憂慮集中在自我加速：AI 能力正呈指數級成長，「正是因為 AI 能力本身正在回饋、創造更多 AI 能力、而且愈來愈快，所以這個過程必須停止」；他主張暫停訓練新的、更強大的模型，但現有模型可繼續使用，讓政府、研究者與科技公司有時間建立更強的安全措施，再謹慎推進。他的身分讓這番話格外引人注目：Tallinn 不只是評論者，更是 AI 產業的早期出資者——他領投 Anthropic 2021 年 1.24 億美元 A 輪，也是 Google DeepMind 的早期投資人，並共同創辦劍橋大學存在風險研究中心（CSER），十多年來一直主張加強 AI 安全防護。背景是本週接連不斷的 AI 安全警示：OpenAI 與 Anthropic 12 月 5 日才聯合證實未發布模型發現密碼學弱點，英國 MI6 首長同日警告 AI 具「潛在災難性風險」，英王查爾斯 12 月 4 日則公布十項 Dumfries House AI 原則；六家實驗室另已同意在 12 月 31 日前聘請外部安全稽核員，歐盟也正準備對 OpenAI 與 Anthropic 啟動 AI 法案調查。影響：Tallinn 的暫停呼籲短期內幾乎不可能被採納，但它把壓力推向自願性防護機制——外部稽核、訓練暫停與算力門檻；值得注意的是，他肯定川普政府阻止 Anthropic 最先進模型公開發布的做法，顯示即使是輕監管立場的政府，也已開始對前沿模型設限。",
+   "summary_en": "Jaan Tallinn, the Skype co-founder and an early investor in Anthropic, issued his starkest warning yet in a BBC \"Sunday with Laura Kuenssberg\" interview on December 5: if nothing is done to stop artificial intelligence from slipping beyond human control, he expects \"extinction in the next few years\". He said no government has truly grasped what is coming and that governments are \"still like nowhere\" on the risk.Tallinn's worry centers on self-acceleration: AI capabilities are \"accelerating exponentially, exactly because the AI capabilities themselves are feeding back into creating more AI capabilities and faster, so that process needs to stop\". He called for a moratorium on training new, more powerful models while leaving existing ones in use, buying time for governments, researchers and technology companies to establish stronger safety measures before proceeding more carefully.His identity makes the warning stand out: Tallinn is not just a commentator but an early funder of the AI industry — he led Anthropic's $124 million Series A round in 2021, was an early investor in Google DeepMind, and co-founded the University of Cambridge's Centre for the Study of Existential Risk, arguing for stronger AI safeguards for more than a decade.The backdrop is a week of unbroken AI safety warnings: OpenAI and Anthropic confirmed on December 5 that unreleased models had found cryptography weaknesses, the MI6 chief warned the same day of AI's \"potentially catastrophic\" risks, and King Charles published the ten Dumfries House AI Principles on December 4. Six labs have also agreed to hire outside safety auditors by December 31, and the EU is preparing its first AI Act investigations into OpenAI and Anthropic.The impact: Tallinn's call for a pause has almost no chance of being adopted soon, but it pushes pressure onto voluntary safeguards — outside auditors, training pauses and compute thresholds. Notably, he praised the Trump administration for blocking the public release of one of Anthropic's most advanced models, showing that even a light-touch government has begun to limit frontier models.",
+   "tag": "other",
+   "tagLabel": "其他",
+   "title": "Anthropic 早期投資人 Jaan Tallinn 呼籲暫停訓練新模型，警告數年內或面臨滅絕風險",
+   "title_en": "Anthropic early investor Jaan Tallinn calls for a pause on training new models, warning of extinction risk within years",
+   "title_zh": "Anthropic 早期投資人 Jaan Tallinn 呼籲暫停訓練新模型，警告數年內或面臨滅絕風險"
+  }
+ ],
+ "hero": "過去 24 小時，OpenAI 與 Anthropic 聯合證實未發布模型發現網路密碼學弱點，後量子遷移提前至 2027 年上半年；英國 MI6 首長在杜哈論壇警告 AI 具「潛在災難性風險」；OpenAI 宣稱以 AI 證偽四維光滑龐加萊猜想，但尚無獨立驗證；紐時指中國駭客疑以 AI 工具入侵美國情報與執法機構網路。",
+ "hero_en": "Over the past 24 hours, OpenAI and Anthropic jointly confirmed that unreleased models found weaknesses in internet cryptography, pulling post-quantum migration forward to the first half of 2027; the UK's MI6 chief warned at the Doha Forum that AI poses 'potentially catastrophic' risks; OpenAI claimed AI disproved the smooth four-dimensional Poincaré conjecture, with no independent verification yet; and the New York Times reported China-linked hackers suspected of breaching U.S. intelligence and law-enforcement networks with an AI tool.",
+ "is_latest": true,
+ "issue": "2026-12-06",
+ "label": "12-06",
+ "meta": "時間視窗：2026-12-05 09:00 至 2026-12-06 09:00（台北時間）· 共 10 條",
+ "notes": [
+  "來源說明：本期 10 條，皆來自官方部落格、英文與中文科技媒體、跑分榜與社群；發布類條目依方案 B 以兩個獨立來源核對事件日期，核對不上的已降級或棄用；發布時間不確定者標「未確認」，不猜測。週末新聞偏少，經五層來源完整掃描與方案 B 核驗後，窗口內可核實的 AI 新聞不足 15 條，未以無關內容填充。",
+  "排除說明：英王查爾斯 Dumfries House 十項 AI 原則發布日為 12 月 4 日；Anthropic 具身安全研究、IEEE Spectrum 越獄專欄、Sabi Brain-LLM、McCandlish 算力說法皆為 12 月 4 日；Chrome P-256 停信公告為 12 月 3 日；AWS Greenlight 與 Claude 地端部署為 12 月 1–2 日；劍橋 RADAR 腎癌篩檢論文為 12 月 4 日；OpenAI Dot 編碼理論下界改進事件日經換算落在視窗起點之前；FLUNG 8B、mcpfs、Prelude 9B、巴西聖保羅假 AI 醫生判決皆在視窗外；輝達延遲 10-Q、Qwen4-35B-A3B、OpenAI 內部備忘錄、台積電五廠動土、OpenAI 加州協議、特斯拉 FSD 中國、Gemini 4 Neon、Multiverse Ash 皆為上一期內容。",
+  "已核實未收錄說明：OpenAI「P=BQP」傳聞未經證實（OpenAI 研究員 Dan Roberts 已否認）；Anthropic 股價週五漲 4.1%（事件為 12 月 4 日交易日）；YouTube 全 AI 歌曲排除訂閱分潤（事件 12 月 4 日）；輝達聽證後續評論（事件本身為 12 月 3 日聽證）；Mistral Vibe 改名（5 月 28 日，12 月 5 日 Hacker News 貼文僅為舊聞重提）；The Verge Decoder 專訪 Odyssey 執行長（Podcast，無硬新聞）；人形機器人新創 Foundation 內爆（僅單一來源，AI 關聯薄弱），皆經核實，因版面取捨或來源不足未單獨立條。",
+  "單一來源／轉載說明：VentureBeat 代理分析、Pebble 戒指評測皆僅一家主要來源；加州 AB 1609（Ars 原文連結未取得，以法律分析與彙整核實）、EwokOS（兩個中文來源實為同一篇量子位文章的轉載）、Jaan Tallinn（BBC 原文連結未取得，以多家轉述核實）皆僅一家主要來源或轉述；紐時 ARTEX 報導原文刊於美國 12 月 4 日，以 12 月 5 日轉述核實；龐加萊猜想與 MMM-Bench 的時刻皆橫跨視窗起點 3 分鐘，皆已於條目備註說明；EwokOS、MMM-Bench、Pebble 的效能與規格數字多為廠商或單一媒體說法，未經獨立驗證。以上皆已於條目備註中說明。",
+  "未讀取說明：The Verge、Ars Technica 因網域阻擋未能直接開啟，改以搜尋核實；MIT Technology Review 主題頁僅回傳標頭、Wired 標籤頁無法解析，改以搜尋核實；X 有登入牆，改以搜尋核實；36氪首頁遭安全檢測攔截、新智元網域待售、TechOrange 僅 Cookie 頁；Reddit、知乎未直接讀取，改以搜尋與彙整核實；跑分榜單未直接讀取完整榜單，榜首與結果日期係經第三方快照確認。跑分榜視窗內無登頂、超車或新模型上榜；Hugging Face 熱門榜原站三次開啟皆失敗，改以第三方當日快照核實。"
+ ],
+ "notes_en": [
+  "Sources: This issue's 10 items come from official blogs, English- and Chinese-language tech media, benchmark leaderboards and social platforms. Release-type items were verified under Plan B against two independent sources for the event date; items that failed verification were downgraded or dropped. Items whose publication time could not be confirmed are marked 未確認 (unconfirmed); nothing is guessed. Weekend news was thin: after a full five-layer scan and Plan B verification, fewer than 15 verifiable AI stories fell inside the window, and the issue was not padded with unrelated content.",
+  "Exclusions: the King Charles Dumfries House ten AI principles were published on December 4; Anthropic's embodied-safety study, the IEEE Spectrum jailbreak column, Sabi Brain-LLM and the McCandlish compute disclosure all date to December 4; the Chrome P-256 distrust announcement dates to December 3; AWS Greenlight and on-premises Claude date to December 1–2; the Cambridge RADAR kidney-cancer screening paper dates to December 4; the OpenAI Dot coding-theory bound improvement falls before the window once time zones are converted; FLUNG 8B, mcpfs, Prelude 9B and the São Paulo fake-AI-doctor ruling all fall outside the window; the Nvidia delayed 10-Q, Qwen4-35B-A3B, OpenAI internal memo, TSMC Arizona groundbreaking, OpenAI California deal, Tesla FSD in China, Gemini 4 Neon and Multiverse Ash were all covered in the previous issue.",
+  "Verified but not separately covered: the OpenAI \"P=BQP\" rumor is unverified (OpenAI scientist Dan Roberts has denied it); Anthropic shares rose 4.1% on Friday (an event of the December 4 trading day); YouTube cutting fully-AI tracks from subscription payouts (an event of December 4); post-hearing commentary on Huang's testimony (the hearing itself was December 3); the Mistral Vibe rename (May 28, with the December 5 Hacker News post only resurfacing the old news); The Verge's Decoder interview with Odyssey's CEO (a podcast, with no hard news); and the implosion of humanoid startup Foundation (a single source, with a weak AI link). All were verified but left out for space or for insufficient sourcing.",
+  "Single-source and relay notes: the VentureBeat agent analysis and the Pebble ring review each rest on a single main source; California AB 1609 (the Ars original link could not be obtained, verified via legal analyses and digests), EwokOS (two Chinese sources are reposts of the same QbitAI article) and Jaan Tallinn (the BBC original link could not be obtained, verified via multiple relays) each rest on a single main source or relays; the New York Times ARTEX report was published in the U.S. on December 4 and is verified here via December 5 relays; the Poincaré claim and MMM-Bench both fall within three minutes of the window's start, as noted in their entries; performance and specification figures for EwokOS, MMM-Bench and Pebble are largely vendor or single-media claims and unverified. All of this is noted in the individual entries.",
+  "Unread sources: The Verge and Ars Technica could not be opened directly due to domain blocking and were verified by search; the MIT Technology Review topic page returned only headers and the Wired tag page could not be parsed, both verified by search; X has a login wall and was verified by search; 36Kr's homepage was blocked by a security check, AI Era's domain is for sale, and TechOrange showed only a cookie page; Reddit and Zhihu were not read directly and were verified via search and digests; the benchmark leaderboards were not read in full, with leaderboard positions and result dates confirmed via third-party snapshots. None of the leaderboards saw a new top-ranked model or an overtake within the window; the Hugging Face trending page failed to open three times and was verified via a third-party snapshot from the same day."
+ ],
+ "tldr": [
+  {
+   "n": 1,
+   "text": "OpenAI 與 Anthropic 12 月 5 日發表聯合聲明，證實兩家研究人員在測試未發布模型時，各自發現部分網路密碼學的數學弱點，已即時通報美國政府；兩家強調弱點一直存在、不影響 NIST 後量子標準、對公眾不是立即威脅，並把自身系統遷移至後量子密碼學的時程從數年後大幅提前至 2027 年上半年，關鍵系統更早完成。"
+  },
+  {
+   "n": 2,
+   "text": "英國對外情報局 MI6 首長 Blaise Metreweli 12 月 5 日在杜哈論壇發表演說，警告 AI 風險「潛在災難性」，MI6 正追蹤 AI 被用於加速化學、生物或自主武器發展、攻擊關鍵基礎設施與破壞支撐經濟的密碼學的情形；她呼籲各國、企業與個人為「一段廣泛而複雜的網路顛覆期」做準備，並提議西方與中國之間建立 AI 危機熱線。"
+  },
+  {
+   "n": 3,
+   "text": "OpenAI 12 月 5 日將六篇手稿加入公開數學儲存庫 openai/math，主張以兩種方式構造出異種四維球面，從而證偽困擾數學界六十多年的四維光滑龐加萊猜想；主論文 177 頁，另附 Lean 形式化證明，但截至 12 月 5 日尚無具名拓撲學家公開背書，Lean 證明在合併前未實際執行，且僅覆蓋「存在性」主張而非全部論文內容，現階段應定性為「宣稱」而非已確立定理。"
+  },
+  {
+   "n": 4,
+   "text": "紐約時報引述美國官員報導，與中國有關的駭客疑似利用 AI 工具 ARTEX 入侵美國多個政府機構的電腦系統，包括中情局使用的非機密開源情報分析系統、聯邦調查局的國家犯罪資訊中心與農業部的網路；ARTEX 今年夏天由一名中國工程師發布，原為協助防禦的開源框架，後被改作攻擊用途，美國官員對歸因的信心正在提高，但 extent 仍未釐清、中國否認指控。"
+  },
+  {
+   "n": 5,
+   "text": "Andon Labs 12 月 5 日發布 MMM-Bench，讓 Claude Fable 5.2、GPT-6.2 Astra、Gemini 4 Neon 各以 1,000 美元在 Pion 平台經營 5 家真實公司、77 小時無人干預；15 家全數虧損：Fable 5.2 拿下 11 筆共 698 美元營收、平均每家虧 203 美元；Astra 零銷售、平均每家僅虧 89 美元，反而以「少做少虧」居利潤榜首；Neon 一筆 128 美元、平均每家虧 256 美元。"
+  },
+  {
+   "n": 6,
+   "text": "VentureBeat 12 月 5 日刊出原創分析，指出企業導入 AI 代理的最大隱性風險不是答錯本身，而是「自信地答錯」：據其今年對 101 家企業的調查，57% 曾見 AI 代理給出錯誤卻語氣肯定的答案，使用者事後發現便默默停用、不留任何紀錄；文章以一家創投公司圍繞此風險設計 Claude 整合的經驗為例，說明如何建立查核機制。"
+  },
+  {
+   "n": 7,
+   "text": "加州 AB 1609 將於 2027 年 1 月 1 日生效：年營收逾 5 億美元的大型企業須在營業時間提供簡易管道讓顧客要求真人客服，並須在 15 分鐘內接通或於 1 個工作日內預約；企業不得把客服聊天機器人偽裝成人類，若一般人可能誤認，須清楚揭露對方為 AI；違規可處最高 5,000 美元初犯罰款、後續每次 10,000 美元。"
+  },
+  {
+   "n": 8,
+   "text": "名為 EwokOS 的開源專案 12 月 5 日在開發者社群走紅，作者 Misa Zhu 以 8 年、近 8,000 次提交寫下約 60 萬行自研程式碼，從零打造微內核作業系統，並附一套名為 KUDA 的 CUDA Driver API 相容框架，號稱可讓同一份程式碼跑在輝達、高通、博通三家 GPU 上；量子位引述的實測稱，在 Jetson Orin Nano 上 KUDA 解碼速度達 llama.cpp 的 1.46–1.53 倍、TensorRT 的 1.10–1.48 倍。"
+  },
+  {
+   "n": 9,
+   "text": "TechCrunch 12 月 5 日刊出 Pebble Index 01 智慧戒指的實測評論：這枚 75 美元、僅約 5 公克的戒指只有一顆按鈕、一支麥克風與一盞指示燈，沒有充電孔、充電座與訂閱費，支援 12 至 15 小時錄音；按住按鈕即可口述筆記、設提醒或建行事曆事件，也能透過 MCP Sandbox 與 webhooks 把轉錄文字交給 ChatGPT、Claude、Gork Bot 或 Muse 等 AI 代理處理。"
+  },
+  {
+   "n": 10,
+   "text": "Skype 共同創辦人、Anthropic 早期投資人 Jaan Tallinn 12 月 5 日接受 BBC《Sunday with Laura Kuenssberg》專訪時警告，若不採取行動阻止 AI 超出人類控制，數年內人類可能面臨滅絕風險；他認為沒有任何政府真正理解未來幾年會發生什麼，主張建立全球監管框架，並暫停訓練新的 AI 模型、讓現有模型繼續使用，爭取時間建立更強的安全措施。"
+  }
+ ],
+ "tldr_en": [
+  {
+   "n": 1,
+   "text": "OpenAI and Anthropic issued a joint statement on December 5 confirming that researchers at both companies, while testing unreleased models, separately found mathematical weaknesses in some of the cryptography that protects the internet, and promptly reported them to the U.S. government. The two companies stressed that the weaknesses have always existed, do not affect NIST's post-quantum standards, and are not an immediate threat to the public, while pulling their own migration to post-quantum cryptography forward from several years out to the first half of 2027, with critical systems finishing earlier."
+  },
+  {
+   "n": 2,
+   "text": "Blaise Metreweli, chief of the UK's foreign intelligence service MI6, warned in a speech at the Doha Forum on December 5 that the risks posed by AI were \"potentially catastrophic\". MI6 is tracking cases of AI being used to accelerate chemical, biological or autonomous weapons, attack critical infrastructure and undermine the cryptography that underpins the economy. She urged governments, companies and individuals to prepare for \"a period of broad and complex cyber disruption\" and proposed an AI crisis hotline between the West and China."
+  },
+  {
+   "n": 3,
+   "text": "OpenAI added six manuscripts to its public mathematics repository openai/math on December 5, claiming to construct exotic four-dimensional spheres in two ways and thereby disprove the smooth four-dimensional Poincaré conjecture, a problem that has troubled mathematicians for more than sixty years. The main paper runs 177 pages with a Lean formal proof attached, but as of December 5 no named topologist had publicly endorsed the result, the Lean proof had not actually been executed before the merge, and it covers only the \"existence\" claim rather than the full paper — so this should be treated as a \"claim\", not an established theorem."
+  },
+  {
+   "n": 4,
+   "text": "The New York Times, citing U.S. officials, reported that hackers linked to China are suspected of using an AI tool called ARTEX to breach computer systems at several U.S. government agencies, including an unclassified open-source intelligence analysis system used by the CIA, the FBI's National Crime Information Center and Agriculture Department networks. ARTEX was released this summer by a Chinese engineer as an open-source framework for cyber defense and was later adapted for attacks; U.S. officials are growing more confident in the attribution, but the extent of the breaches remains unclear and China denies the allegations."
+  },
+  {
+   "n": 5,
+   "text": "Andon Labs released MMM-Bench on December 5, letting Claude Fable 5.2, GPT-6.2 Astra and Gemini 4 Neon each run five real companies on the Pion platform with $1,000 apiece and 77 hours without human intervention. All 15 companies lost money: Fable 5.2 closed 11 deals worth $698 in revenue and lost $203 per company on average; Astra made zero sales and lost only $89 per company on average, topping the profit ranking by \"doing less and losing less\"; Neon closed one $128 deal and lost $256 per company on average."
+  },
+  {
+   "n": 6,
+   "text": "VentureBeat published an original analysis on December 5 arguing that the biggest hidden risk of enterprise AI agents is not being wrong, but being \"confidently wrong\": in its survey of 101 companies this year, 57% had seen an AI agent give an incorrect answer in a confident tone, after which users quietly stopped using it and left no record. The article uses a venture capital firm's experience designing its Claude integration around this risk to show how verification mechanisms can be built."
+  },
+  {
+   "n": 7,
+   "text": "California's AB 1609 takes effect on January 1, 2027: large businesses with more than $500 million in annual revenue must offer a simple way for customers to request a human agent during business hours, and make a good-faith effort to connect them within 15 minutes or schedule an appointment within one business day. Companies may not present a customer-service chatbot as human, and must clearly disclose that it is AI if a reasonable person could be misled. Violations carry civil penalties of up to $5,000 for a first offense and $10,000 for each subsequent one."
+  },
+  {
+   "n": 8,
+   "text": "An open-source project called EwokOS went viral in the developer community on December 5: author Misa Zhu spent eight years and nearly 8,000 commits writing about 600,000 lines of code from scratch to build a microkernel operating system, plus a framework called KUDA that is compatible with CUDA's Driver API and claims to let the same code run on Nvidia, Qualcomm and Broadcom GPUs. Benchmarks cited by QbitAI claim KUDA decodes on a Jetson Orin Nano at 1.46–1.53 times the speed of llama.cpp and 1.10–1.48 times TensorRT."
+  },
+  {
+   "n": 9,
+   "text": "TechCrunch published a hands-on review of Pebble's Index 01 smart ring on December 5: the $75 ring weighs only about 5 grams and has just one button, a microphone and an indicator light — no charging port, no charging case and no subscription — with 12 to 15 hours of recording. Press and hold the button to dictate notes, set reminders or create calendar events, and transcriptions can be handed to AI agents such as ChatGPT, Claude, Gork Bot or Muse via MCP Sandbox and webhooks."
+  },
+  {
+   "n": 10,
+   "text": "Jaan Tallinn, the Skype co-founder and an early investor in Anthropic, warned in a BBC \"Sunday with Laura Kuenssberg\" interview on December 5 that humanity could face extinction within a few years if nothing is done to stop AI from slipping beyond human control. He said no government has truly grasped what is coming, and called for a global regulatory framework plus a moratorium on training new AI models — leaving existing models in use — to buy time for stronger safety measures."
+  }
+ ],
+ "top3": [
+  {
+   "n": 1,
+   "rank": 1,
+   "title": "OpenAI 與 Anthropic 聯合聲明：未發布模型發現網路密碼學弱點，後量子遷移提前至 2027 年上半年",
+   "blurb": "OpenAI 與 Anthropic 12 月 5 日發表聯合聲明，證實兩家研究人員在測試未發布模型時，各自發現部分網路密碼學的數學弱點，已即時通報美國政府；兩家強調弱點一直存在、不影響 NIST 後量子標準、對公眾不是立即威脅，並把自身系統遷移至後量子密碼學的時程從數年後大幅提前至 2027 年上半年，關鍵系統更早完成。",
+   "blurb_en": "OpenAI and Anthropic issued a joint statement on December 5 confirming that researchers at both companies, while testing unreleased models, separately found mathematical weaknesses in some of the cryptography that protects the internet, and promptly reported them to the U.S. government. The two companies stressed that the weaknesses have always existed, do not affect NIST's post-quantum standards, and are not an immediate threat to the public, while pulling their own migration to post-quantum cryptography forward from several years out to the first half of 2027, with critical systems finishing earlier."
+  },
+  {
+   "n": 2,
+   "rank": 2,
+   "title": "英國 MI6 首長杜哈論壇警告：AI 具「潛在災難性風險」，籲建 AI 危機熱線",
+   "blurb": "英國對外情報局 MI6 首長 Blaise Metreweli 12 月 5 日在杜哈論壇發表演說，警告 AI 風險「潛在災難性」，MI6 正追蹤 AI 被用於加速化學、生物或自主武器發展、攻擊關鍵基礎設施與破壞支撐經濟的密碼學的情形；她呼籲各國、企業與個人為「一段廣泛而複雜的網路顛覆期」做準備，並提議西方與中國之間建立 AI 危機熱線。",
+   "blurb_en": "Blaise Metreweli, chief of the UK's foreign intelligence service MI6, warned in a speech at the Doha Forum on December 5 that the risks posed by AI were \"potentially catastrophic\". MI6 is tracking cases of AI being used to accelerate chemical, biological or autonomous weapons, attack critical infrastructure and undermine the cryptography that underpins the economy. She urged governments, companies and individuals to prepare for \"a period of broad and complex cyber disruption\" and proposed an AI crisis hotline between the West and China."
+  },
+  {
+   "n": 3,
+   "rank": 3,
+   "title": "OpenAI 宣稱以 AI 證偽四維光滑龐加萊猜想：六篇手稿上線，尚無獨立驗證",
+   "blurb": "OpenAI 12 月 5 日將六篇手稿加入公開數學儲存庫 openai/math，主張以兩種方式構造出異種四維球面，從而證偽困擾數學界六十多年的四維光滑龐加萊猜想；主論文 177 頁，另附 Lean 形式化證明，但截至 12 月 5 日尚無具名拓撲學家公開背書，Lean 證明在合併前未實際執行，且僅覆蓋「存在性」主張而非全部論文內容，現階段應定性為「宣稱」而非已確立定理。",
+   "blurb_en": "OpenAI added six manuscripts to its public mathematics repository openai/math on December 5, claiming to construct exotic four-dimensional spheres in two ways and thereby disprove the smooth four-dimensional Poincaré conjecture, a problem that has troubled mathematicians for more than sixty years. The main paper runs 177 pages with a Lean formal proof attached, but as of December 5 no named topologist had publicly endorsed the result, the Lean proof had not actually been executed before the merge, and it covers only the \"existence\" claim rather than the full paper — so this should be treated as a \"claim\", not an established theorem."
+  }
+ ],
+ "weekday": "星期日"
+}
