@@ -1,0 +1,765 @@
+{
+ "_說明": "AI 每日早報 2026-12-07 第二十八期真實資料。時間視窗：2026-12-06 09:00 至 2026-12-07 09:00（台北時間）。本期 10 條；發布類條目依方案 B 以兩個獨立來源核對事件日期。",
+ "dateline": "2026 年 12 月 7 日 · 星期一",
+ "dayLine": "MONDAY · 台北時間",
+ "entries": [
+  {
+   "anchor": "card-1",
+   "category": "政策",
+   "en": "NSA Weighs Sweeping Restrictions on AI-Powered Cryptography Research",
+   "entryNo": 1,
+   "is_top3": true,
+   "n": 1,
+   "note": "路透刊出時刻為 21:53 UTC（台北時間 12 月 7 日 05:53）；暫停本身較早（Google 自 11 月、Anthropic 自 10 月），12 月 6 日的新進展是管制提案本身與 Google 暫停首度曝光；路透無法確認提案是否會成為正式規定。",
+   "one_line_summary": "路透 12 月 6 日獨家報導，美國國家安全局正研議對 AI 公司的密碼學研究祭出全面限制，包括要求從事敏感密碼學研究的人員取得美國政府安全許可、限制商用 AI 尋找加密演算法弱點的能力，以及 NSA 對重大發現有優先檢視權；Google、OpenAI 與 Anthropic 已應 NSA 要求暫停相關研究，其中 Google 自 11 月起實質停擺、Anthropic 自 10 月起暫停。路透無法確認提案是否會成為正式規定、如何執行、由誰監管；若成真，將是美國政府首次對前沿實驗室的研究議題設下事前審查式管制。",
+   "one_line_summary_en": "In a December 6 exclusive, Reuters reported that the US National Security Agency is weighing sweeping restrictions on AI companies' cryptography research, including requiring US government-issued security clearances for sensitive cryptography work, limiting commercial AI users' ability to find weaknesses in encryption algorithms, and giving the NSA a first look at significant findings. Google, OpenAI and Anthropic have already paused related research at the NSA's request — Google effectively halted since November, Anthropic since October. Reuters could not confirm whether the proposals will become formal requirements, how they would be enforced, or who would police them; if enacted, it would be the first pre-review-style control the US government has placed on a frontier lab research topic.",
+   "paras": [
+    "12 月 5 日 OpenAI 與 Anthropic 才發表聯合聲明，證實兩家研究人員在測試未發布模型時，各自發現部分網路密碼學的底層數學弱點，並已通報美國政府；路透 12 月 6 日的獨家報導揭露，美國國家安全局早已要求三大實驗室暫停相關研究，並正研議把管制變成正式規則。",
+    "據兩名知情人士說法，NSA 考慮中的限制包括：從事敏感密碼學研究的人員須取得美國政府核發的安全許可、限制商用 AI 用戶尋找加密演算法弱點的能力，以及 NSA 對重大發現有優先檢視權；NSA 已把擬議規則分享給 AI 公司。",
+    "Google、OpenAI 與 Anthropic 已應 NSA 要求暫停 AI 密碼學研究，其中 Google 自 11 月起實質停擺，Anthropic 自 10 月起暫停；Google 暫停與 NSA 擬加嚴管制的消息此前未曾曝光。",
+    "路透坦言無法確認這些提案是否會成為美國政府的正式要求、如何執行、由哪個機構監管；消息人士也透露，NSA 的動作與中國可能竊取美國 AI 密碼學研究成果的擔憂有關，有估計稱中國模型的能力僅落後美國約 90 天。",
+    "若成真，這將是美國政府首次對前沿 AI 實驗室的研究議題設下事前審查式管制，與上一期「後量子遷移提前至 2027 年上半年」形成政策組合拳；但專家質疑管制能否奏效，因為外國 AI 企業仍可自由進行同類研究，而一旦研究列為機密，非美國籍密碼學家可能無權查閱自己的成果。"
+   ],
+   "paras_en": [
+    "Just a day after OpenAI and Anthropic issued a joint statement confirming that researchers at both companies had separately found weaknesses in the underlying mathematics of some internet cryptography while testing unreleased models, Reuters reported exclusively on December 6 that the US National Security Agency had already asked the three leading labs to pause related research — and is now weighing turning the controls into formal rules.",
+    "According to two people familiar with the matter, the restrictions under consideration include requiring US government-issued security clearances for people doing sensitive cryptography work, limiting commercial AI users' ability to find weaknesses in encryption algorithms, and giving the NSA a first look at any significant findings; the agency has already shared its proposed rules with AI companies.",
+    "Google, OpenAI and Anthropic have paused AI-powered cryptography research at the NSA's request, with Google effectively bringing its work to a standstill in November and Anthropic in a holding pattern since October; neither Google's pause nor the NSA's plans for tighter restrictions had previously been reported.",
+    "Reuters acknowledged it could not determine whether the proposals would become formal US government requirements, how they would be imposed, or which agency would ultimately police them; the sources also said the NSA's move was driven in part by concern that China could steal US AI cryptography research, with some estimates putting Chinese models only about 90 days behind their American counterparts.",
+    "If enacted, this would be the first time the US government has imposed pre-review-style controls on a research topic at frontier AI labs, forming a policy one-two punch with last issue's news that post-quantum migration is being pulled forward to the first half of 2027; but experts question whether the controls could work, since foreign AI companies could freely pursue the same research, and once work is classified, non-US cryptographers might lose access to their own findings."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "路透社",
+     "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
+    },
+    {
+     "label": "中央社",
+     "url": "https://www.cna.com.tw/news/ait/202612070012.aspx"
+    },
+    {
+     "label": "民視新聞網",
+     "url": "https://www.ftvnews.com.tw/news/detail/2026C07W0121"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "路透社",
+     "published_at": "2026-12-06T21:53:00+00:00",
+     "timezone": "UTC",
+     "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
+    },
+    {
+     "name": "中央社",
+     "published_at": "2026-12-07",
+     "timezone": "台北時間",
+     "url": "https://www.cna.com.tw/news/ait/202612070012.aspx"
+    },
+    {
+     "name": "民視新聞網",
+     "published_at": "2026-12-07",
+     "timezone": "台北時間",
+     "url": "https://www.ftvnews.com.tw/news/detail/2026C07W0121"
+    }
+   ],
+   "summary_zh": "12 月 5 日 OpenAI 與 Anthropic 才發表聯合聲明，證實兩家研究人員在測試未發布模型時，各自發現部分網路密碼學的底層數學弱點，並已通報美國政府；路透 12 月 6 日的獨家報導揭露，美國國家安全局早已要求三大實驗室暫停相關研究，並正研議把管制變成正式規則。據兩名知情人士說法，NSA 考慮中的限制包括：從事敏感密碼學研究的人員須取得美國政府核發的安全許可、限制商用 AI 用戶尋找加密演算法弱點的能力，以及 NSA 對重大發現有優先檢視權；NSA 已把擬議規則分享給 AI 公司。Google、OpenAI 與 Anthropic 已應 NSA 要求暫停 AI 密碼學研究，其中 Google 自 11 月起實質停擺，Anthropic 自 10 月起暫停；Google 暫停與 NSA 擬加嚴管制的消息此前未曾曝光。路透坦言無法確認這些提案是否會成為美國政府的正式要求、如何執行、由哪個機構監管；消息人士也透露，NSA 的動作與中國可能竊取美國 AI 密碼學研究成果的擔憂有關，有估計稱中國模型的能力僅落後美國約 90 天。若成真，這將是美國政府首次對前沿 AI 實驗室的研究議題設下事前審查式管制，與上一期「後量子遷移提前至 2027 年上半年」形成政策組合拳；但專家質疑管制能否奏效，因為外國 AI 企業仍可自由進行同類研究，而一旦研究列為機密，非美國籍密碼學家可能無權查閱自己的成果。",
+   "summary_en": "Just a day after OpenAI and Anthropic issued a joint statement confirming that researchers at both companies had separately found weaknesses in the underlying mathematics of some internet cryptography while testing unreleased models, Reuters reported exclusively on December 6 that the US National Security Agency had already asked the three leading labs to pause related research — and is now weighing turning the controls into formal rules.According to two people familiar with the matter, the restrictions under consideration include requiring US government-issued security clearances for people doing sensitive cryptography work, limiting commercial AI users' ability to find weaknesses in encryption algorithms, and giving the NSA a first look at any significant findings; the agency has already shared its proposed rules with AI companies.Google, OpenAI and Anthropic have paused AI-powered cryptography research at the NSA's request, with Google effectively bringing its work to a standstill in November and Anthropic in a holding pattern since October; neither Google's pause nor the NSA's plans for tighter restrictions had previously been reported.Reuters acknowledged it could not determine whether the proposals would become formal US government requirements, how they would be imposed, or which agency would ultimately police them; the sources also said the NSA's move was driven in part by concern that China could steal US AI cryptography research, with some estimates putting Chinese models only about 90 days behind their American counterparts.If enacted, this would be the first time the US government has imposed pre-review-style controls on a research topic at frontier AI labs, forming a policy one-two punch with last issue's news that post-quantum migration is being pulled forward to the first half of 2027; but experts question whether the controls could work, since foreign AI companies could freely pursue the same research, and once work is classified, non-US cryptographers might lose access to their own findings.",
+   "tag": "policy",
+   "tagLabel": "政策",
+   "title": "NSA 擬對 AI 密碼學研究設限：須持安全許可、重大發現先送審；Google、OpenAI、Anthropic 已暫停",
+   "title_en": "NSA Weighs Sweeping Restrictions on AI-Powered Cryptography Research",
+   "title_zh": "NSA 擬對 AI 密碼學研究設限：須持安全許可、重大發現先送審；Google、OpenAI、Anthropic 已暫停"
+  },
+  {
+   "anchor": "card-2",
+   "category": "政策",
+   "en": "Attorney General Blanche Says No Evidence Nvidia or Huang Broke Laws",
+   "entryNo": 2,
+   "is_top3": true,
+   "n": 2,
+   "note": "路透同日另報導兩黨議員質疑商務部長盧特尼克對出口的監督；12 月 17 日傳喚盧特尼克為計畫，尚未舉行。",
+   "one_line_summary": "司法部長 Todd Blanche 12 月 6 日接連上 NBC《Meet the Press》與 ABC《This Week》，重申司法部目前沒有證據顯示輝達或黃仁勳違反刑事法律，並稱輝達是「良好的企業公民」；但他同時證實，司法部正調查多家涉嫌把輝達產品轉運至中國的公司，調查對象是買家而非輝達本身，並稱若出現新證據，評估會改變。參議院擬於 12 月 17 日傳喚商務部長盧特尼克作證，出口管制調查與國會聽證仍在進行。",
+   "one_line_summary_en": "Attorney General Todd Blanche appeared on NBC's Meet the Press and ABC's This Week on December 6, reiterating that the Justice Department currently has no evidence that Nvidia or CEO Jensen Huang violated criminal laws and calling Nvidia \"a good corporate citizen.\" He also confirmed the department is investigating several companies suspected of diverting Nvidia products to China — with the buyers, not Nvidia, as the target — and said the assessment would change if new evidence emerged. The Senate plans to summon Commerce Secretary Howard Lutnick on December 17, and the export-control investigations and hearings continue.",
+   "paras": [
+    "黃仁勳 12 月 3 日在參議院銀行委員會就晶片走私作證後，兩黨議員持續質疑輝達是否違法，參議員華倫更稱黃仁勳向國會說謊、應被起訴；川普先前也公開表示司法部沒有輝達犯罪的證據。",
+    "司法部長 Todd Blanche 12 月 6 日接連上 NBC《Meet the Press》與 ABC《This Week》，重申司法部目前沒有證據顯示輝達或黃仁勳違反刑事法律，並稱輝達是「良好的企業公民」；被問及黃仁勳是否違法，他回答「就看過聽證會而言，沒有」。",
+    "Blanche 同時證實，司法部正調查多家涉嫌把輝達產品轉運至中國的公司，調查對象是買家而非輝達本身；他說調查是「因為他們是誰、以及他們往來的公司」，而非因為輝達涉嫌犯罪，並稱若出現新證據，評估會改變。",
+    "Blanche 也否認黃仁勳構成國安風險，並稱輝達曾探討協助追蹤伺服器的方法，包括在每台伺服器加裝追蹤器，但現行法規不允許；他拒絕透露是否曾向川普表示黃仁勳已洗清嫌疑。",
+    "這是川普政府高層首次在電視上為輝達公開背書，短期緩解輝達的刑事風險敘事；但出口管制調查與國會聽證仍在進行，參議院擬於 12 月 17 日傳喚商務部長盧特尼克作證，華倫則推動跨黨派法案，封堵先進晶片出口中國、要求晶片加裝追蹤技術，事件未結案。"
+   ],
+   "paras_en": [
+    "After Jensen Huang testified before the Senate Banking Committee on December 3 about chip smuggling, lawmakers from both parties kept questioning whether Nvidia had broken the law, with Senator Elizabeth Warren saying Huang lied to Congress and should be prosecuted; President Trump had also said publicly that the Justice Department had no evidence of a crime by Nvidia.",
+    "Attorney General Todd Blanche appeared on NBC's Meet the Press and ABC's This Week on December 6, reiterating that the Justice Department currently has no evidence that Nvidia or Huang violated criminal laws and calling Nvidia \"a good corporate citizen\"; asked whether Huang had broken any laws, he answered, \"I mean, no. Not based on watching the hearing.\"",
+    "Blanche also confirmed that the Justice Department is investigating several companies suspected of diverting Nvidia products to China, with the buyers — not Nvidia — as the target; he said the investigations exist \"because of who they are and the companies they deal with,\" not because Nvidia is suspected of a crime, adding that the assessment would change if new evidence emerged.",
+    "Blanche also rejected the idea that Huang poses a national security risk, and said Nvidia had explored ways to help track its servers, including putting trackers in every server it manufactures, but current regulations do not allow it; he declined to say whether he had told Trump that Huang had been cleared of wrongdoing.",
+    "This is the first time a senior Trump administration official has publicly vouched for Nvidia on television, easing the criminal-risk narrative around the company in the short term; but the export-control investigations and congressional hearings continue, with the Senate planning to summon Commerce Secretary Howard Lutnick on December 17 and Warren pushing a bipartisan bill to block advanced chip exports to China and require tracking technology on US-made chips, so the matter is not closed."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
+    },
+    {
+     "label": "CNN",
+     "url": "https://www.cnn.com/2026/12/06/politics/blanche-doj-no-evidence-nvidia-huang"
+    },
+    {
+     "label": "耶路撒冷郵報",
+     "url": "https://www.jpost.com/international/article-917306"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "TechCrunch",
+     "published_at": "2026-12-06T12:29:00-08:00",
+     "timezone": "美西時間",
+     "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
+    },
+    {
+     "name": "CNN",
+     "published_at": "2026-12-06",
+     "timezone": "未確認",
+     "url": "https://www.cnn.com/2026/12/06/politics/blanche-doj-no-evidence-nvidia-huang"
+    },
+    {
+     "name": "耶路撒冷郵報",
+     "published_at": "2026-12-06",
+     "timezone": "未確認",
+     "url": "https://www.jpost.com/international/article-917306"
+    }
+   ],
+   "summary_zh": "黃仁勳 12 月 3 日在參議院銀行委員會就晶片走私作證後，兩黨議員持續質疑輝達是否違法，參議員華倫更稱黃仁勳向國會說謊、應被起訴；川普先前也公開表示司法部沒有輝達犯罪的證據。司法部長 Todd Blanche 12 月 6 日接連上 NBC《Meet the Press》與 ABC《This Week》，重申司法部目前沒有證據顯示輝達或黃仁勳違反刑事法律，並稱輝達是「良好的企業公民」；被問及黃仁勳是否違法，他回答「就看過聽證會而言，沒有」。Blanche 同時證實，司法部正調查多家涉嫌把輝達產品轉運至中國的公司，調查對象是買家而非輝達本身；他說調查是「因為他們是誰、以及他們往來的公司」，而非因為輝達涉嫌犯罪，並稱若出現新證據，評估會改變。Blanche 也否認黃仁勳構成國安風險，並稱輝達曾探討協助追蹤伺服器的方法，包括在每台伺服器加裝追蹤器，但現行法規不允許；他拒絕透露是否曾向川普表示黃仁勳已洗清嫌疑。這是川普政府高層首次在電視上為輝達公開背書，短期緩解輝達的刑事風險敘事；但出口管制調查與國會聽證仍在進行，參議院擬於 12 月 17 日傳喚商務部長盧特尼克作證，華倫則推動跨黨派法案，封堵先進晶片出口中國、要求晶片加裝追蹤技術，事件未結案。",
+   "summary_en": "After Jensen Huang testified before the Senate Banking Committee on December 3 about chip smuggling, lawmakers from both parties kept questioning whether Nvidia had broken the law, with Senator Elizabeth Warren saying Huang lied to Congress and should be prosecuted; President Trump had also said publicly that the Justice Department had no evidence of a crime by Nvidia.Attorney General Todd Blanche appeared on NBC's Meet the Press and ABC's This Week on December 6, reiterating that the Justice Department currently has no evidence that Nvidia or Huang violated criminal laws and calling Nvidia \"a good corporate citizen\"; asked whether Huang had broken any laws, he answered, \"I mean, no. Not based on watching the hearing.\"Blanche also confirmed that the Justice Department is investigating several companies suspected of diverting Nvidia products to China, with the buyers — not Nvidia — as the target; he said the investigations exist \"because of who they are and the companies they deal with,\" not because Nvidia is suspected of a crime, adding that the assessment would change if new evidence emerged.Blanche also rejected the idea that Huang poses a national security risk, and said Nvidia had explored ways to help track its servers, including putting trackers in every server it manufactures, but current regulations do not allow it; he declined to say whether he had told Trump that Huang had been cleared of wrongdoing.This is the first time a senior Trump administration official has publicly vouched for Nvidia on television, easing the criminal-risk narrative around the company in the short term; but the export-control investigations and congressional hearings continue, with the Senate planning to summon Commerce Secretary Howard Lutnick on December 17 and Warren pushing a bipartisan bill to block advanced chip exports to China and require tracking technology on US-made chips, so the matter is not closed.",
+   "tag": "policy",
+   "tagLabel": "政策",
+   "title": "美司法部長 Blanche：無證據顯示輝達或黃仁勳違法，調查對象是把晶片轉運至中國的買家",
+   "title_en": "Attorney General Blanche Says No Evidence Nvidia or Huang Broke Laws",
+   "title_zh": "美司法部長 Blanche：無證據顯示輝達或黃仁勳違法，調查對象是把晶片轉運至中國的買家"
+  },
+  {
+   "anchor": "card-3",
+   "category": "政策",
+   "en": "UK Business Secretary Reynolds Rules Out Standalone AI Law",
+   "entryNo": 3,
+   "is_top3": true,
+   "n": 3,
+   "note": "《衛報》原文連結未取得，以 Bytes Europe 轉載與 CryptoBriefing、The Times 交叉核實；MI6 首長警告為上一期內容。",
+   "one_line_summary": "英國商務大臣 Jonathan Reynolds 12 月 6 日在 BBC《Sunday with Laura Kuenssberg》節目上拒絕另立 AI 新法，稱若英國單方面立法、結果失去前沿模型的使用權，將「適得其反」；他也反對把發布前獨立測試列為法定義務。Reynolds 說前沿模型開發主要在美國、其次中國，單一國家無法有效立法規範；英國目前沒有專門的 AI 法律，依靠既有機構分業監管，工黨承諾過的前沿模型法案至今仍未送交國會。",
+   "one_line_summary_en": "UK Business Secretary Jonathan Reynolds rejected calls for a new AI law on the BBC's Sunday with Laura Kuenssberg on December 6, saying that legislating unilaterally and losing access to frontier models as a result would be \"counterproductive\"; he also opposed making pre-release independent testing a legal requirement. Reynolds argued frontier models are developed mainly in the US and then China, so no single country could effectively legislate for them. Britain has no dedicated AI statute and relies on existing regulators, and the frontier-models bill Labour promised has still not reached Parliament.",
+   "paras": [
+    "英國國會人權聯合委員會 9 月曾呼籲設立單一獨立 AI 監管機構並立法，MI6 首長 12 月 5 日亦在杜哈論壇警告 AI 風險；要求政府立法管制的呼聲持續升高。",
+    "商務大臣 Jonathan Reynolds 12 月 6 日在 BBC《Sunday with Laura Kuenssberg》節目上拒絕另立 AI 新法，稱若英國單方面立法、結果失去前沿模型的使用權，將「適得其反」；他也反對把發布前獨立測試列為法定義務。",
+    "Reynolds 說前沿模型開發主要在美國、其次中國，單一國家無法有效立法規範，「提議監管體系的國家根本沒有可監管的對象，與有業者卻無監管一樣糟」；他強調英國仍主張「人類控制」與國際合作，並非放任不管。",
+    "英國目前沒有專門的 AI 法律，依靠 Ofcom 與資訊專員辦公室等既有機構分業監管；工黨承諾過的前沿模型法案至今仍未送交國會，官員也不願照搬歐盟《AI 法案》，希望在英國明年主辦 G20 時推動國際規則。",
+    "英國正式表態走「不另立 AI 專法」路線，與歐盟《AI 法案》形成對照，也回應了 Jaan Tallinn 等人要求暫停訓練的呼聲；但在 MI6 警告隔天就由內閣大臣公開踩煞車，政府內部對 AI 風險的步調差異也隨之浮上檯面。"
+   ],
+   "paras_en": [
+    "The UK Parliament's Joint Committee on Human Rights called in September for a single independent AI oversight body established by law, and MI6 chief Blaise Metreweli warned about AI risks at the Doha Forum on December 5; calls for the government to legislate have kept growing.",
+    "Business Secretary Jonathan Reynolds rejected calls for a new AI law on the BBC's Sunday with Laura Kuenssberg on December 6, saying that if Britain legislated unilaterally and lost access to frontier models as a result, it would be \"counterproductive\"; he also opposed making pre-release independent testing a legal requirement.",
+    "Reynolds argued that frontier models are developed mainly in the United States and then, after a lag, in China, so no single country could effectively legislate for them — \"countries proposing systems of regulation when they've got no one to regulate\" is just as bad as \"having all the players and no regulation\"; he stressed Britain still stands for \"human control\" and international cooperation, not a free-for-all.",
+    "Britain currently has no dedicated AI statute and relies on sector-specific regulation by existing bodies such as Ofcom and the Information Commissioner's Office; the frontier-models bill Labour promised has still not been introduced to Parliament, and officials do not want to copy the EU's AI Act, preferring to push for international rules when Britain hosts the G20 next year.",
+    "Britain has now formally chosen a \"no standalone AI law\" path, in contrast with the EU's AI Act, and answered calls from figures such as Jaan Tallinn to pause training; but with a cabinet minister publicly applying the brakes the day after the MI6 warning, the differing pace inside the government on AI risk is now on display."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "Bytes Europe（衛報轉載）",
+     "url": "https://www.byteseu.com/2572678/"
+    },
+    {
+     "label": "CryptoBriefing",
+     "url": "https://cryptobriefing.com/uk-government-rejects-new-ai-regulation/"
+    },
+    {
+     "label": "The Times",
+     "url": "https://www.thetimes.com/uk/politics/article/ceos-warned-replace-technology-ai-attacks-cyber-security-ncsc-s6bnnbdv6"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "Bytes Europe（衛報轉載）",
+     "published_at": "2026-12-06",
+     "timezone": "未確認",
+     "url": "https://www.byteseu.com/2572678/"
+    },
+    {
+     "name": "CryptoBriefing",
+     "published_at": "2026-12-06",
+     "timezone": "未確認",
+     "url": "https://cryptobriefing.com/uk-government-rejects-new-ai-regulation/"
+    },
+    {
+     "name": "The Times",
+     "published_at": "2026-12-06",
+     "timezone": "未確認",
+     "url": "https://www.thetimes.com/uk/politics/article/ceos-warned-replace-technology-ai-attacks-cyber-security-ncsc-s6bnnbdv6"
+    }
+   ],
+   "summary_zh": "英國國會人權聯合委員會 9 月曾呼籲設立單一獨立 AI 監管機構並立法，MI6 首長 12 月 5 日亦在杜哈論壇警告 AI 風險；要求政府立法管制的呼聲持續升高。商務大臣 Jonathan Reynolds 12 月 6 日在 BBC《Sunday with Laura Kuenssberg》節目上拒絕另立 AI 新法，稱若英國單方面立法、結果失去前沿模型的使用權，將「適得其反」；他也反對把發布前獨立測試列為法定義務。Reynolds 說前沿模型開發主要在美國、其次中國，單一國家無法有效立法規範，「提議監管體系的國家根本沒有可監管的對象，與有業者卻無監管一樣糟」；他強調英國仍主張「人類控制」與國際合作，並非放任不管。英國目前沒有專門的 AI 法律，依靠 Ofcom 與資訊專員辦公室等既有機構分業監管；工黨承諾過的前沿模型法案至今仍未送交國會，官員也不願照搬歐盟《AI 法案》，希望在英國明年主辦 G20 時推動國際規則。英國正式表態走「不另立 AI 專法」路線，與歐盟《AI 法案》形成對照，也回應了 Jaan Tallinn 等人要求暫停訓練的呼聲；但在 MI6 警告隔天就由內閣大臣公開踩煞車，政府內部對 AI 風險的步調差異也隨之浮上檯面。",
+   "summary_en": "The UK Parliament's Joint Committee on Human Rights called in September for a single independent AI oversight body established by law, and MI6 chief Blaise Metreweli warned about AI risks at the Doha Forum on December 5; calls for the government to legislate have kept growing.Business Secretary Jonathan Reynolds rejected calls for a new AI law on the BBC's Sunday with Laura Kuenssberg on December 6, saying that if Britain legislated unilaterally and lost access to frontier models as a result, it would be \"counterproductive\"; he also opposed making pre-release independent testing a legal requirement.Reynolds argued that frontier models are developed mainly in the United States and then, after a lag, in China, so no single country could effectively legislate for them — \"countries proposing systems of regulation when they've got no one to regulate\" is just as bad as \"having all the players and no regulation\"; he stressed Britain still stands for \"human control\" and international cooperation, not a free-for-all.Britain currently has no dedicated AI statute and relies on sector-specific regulation by existing bodies such as Ofcom and the Information Commissioner's Office; the frontier-models bill Labour promised has still not been introduced to Parliament, and officials do not want to copy the EU's AI Act, preferring to push for international rules when Britain hosts the G20 next year.Britain has now formally chosen a \"no standalone AI law\" path, in contrast with the EU's AI Act, and answered calls from figures such as Jaan Tallinn to pause training; but with a cabinet minister publicly applying the brakes the day after the MI6 warning, the differing pace inside the government on AI risk is now on display.",
+   "tag": "policy",
+   "tagLabel": "政策",
+   "title": "英國商務大臣 Reynolds：單獨為 AI 立法「適得其反」，恐失去前沿模型使用權",
+   "title_en": "UK Business Secretary Reynolds Rules Out Standalone AI Law",
+   "title_zh": "英國商務大臣 Reynolds：單獨為 AI 立法「適得其反」，恐失去前沿模型使用權"
+  },
+  {
+   "anchor": "card-4",
+   "category": "其他",
+   "en": "Musk Says Colossus 2 Will Roughly Double to About 2.5 GW Within 30 Days",
+   "entryNo": 4,
+   "is_top3": false,
+   "n": 4,
+   "note": "馬斯克 X 貼文時刻為 09:27 UTC；2.5 吉瓦為 1,246 兆瓦翻倍的換算數字，馬斯克本人未直接說出該數字；Epoch AI 預測 2027 年第一季僅 1,776 兆瓦，目標未經獨立核實。",
+   "one_line_summary": "馬斯克 12 月 6 日在 X 上轉發 Epoch AI 的排名並評論，稱 SpaceX 的 Colossus 2 數據中心 IT 電力容量將在約 30 天內增至目前的約兩倍；按 Epoch AI 估計，Colossus 2 目前 IT 電力容量達 1,246 兆瓦，為全球最大，領先亞馬遜新卡萊爾園區的 1,037 兆瓦與 OpenAI 阿比林星際之門的 824 兆瓦，翻倍後約達 2.5 吉瓦。此目標未經獨立核實，Epoch AI 自身僅預估 2027 年第一季達 1,776 兆瓦，應視為目標而非已確認的里程碑。",
+   "one_line_summary_en": "Elon Musk said on X on December 6 that SpaceX's Colossus 2 data center will roughly double its IT power capacity within about 30 days. Epoch AI estimates the site currently has 1,246 MW of IT power — the largest in the world, ahead of Amazon's New Carlisle campus (1,037 MW) and OpenAI's Stargate Abilene (824 MW) — so doubling would take it to about 2.5 GW. The target has not been independently verified, and Epoch AI's own forecast is only 1,776 MW by Q1 2027, so it should be treated as a target, not a confirmed milestone.",
+   "paras": [
+    "馬斯克 12 月 6 日在 X 上轉發 Epoch AI 的排名並評論，稱 SpaceX 的 Colossus 2 數據中心 IT 電力容量將在約 30 天內增至目前的約兩倍；他轉發的貼文引述 Epoch AI 估計，Colossus 2 目前 IT 電力容量達 1,246 兆瓦，為全球最大。",
+    "按 Epoch AI 的數據，Colossus 2 領先亞馬遜新卡萊爾園區的 1,037 兆瓦與 OpenAI 阿比林星際之門的 824 兆瓦；翻倍後約達 2.5 吉瓦（2,492 兆瓦），將遠遠拋開其他園區。",
+    "馬斯克前一天（12 月 5 日）才在 X 上徵求現成的 GB300 算力租賃以供 Grok 推理，顯示擴張需求迫切；11 月底園區已接入田納西河谷管理局 500 千伏電網，另有約 1.24 吉瓦的燃氣渦輪機許可容量。",
+    "此目標未經獨立核實，Epoch AI 自身的預測較為保守，僅預估 2027 年第一季達 1,776 兆瓦；以 Epoch 的換算，馬斯克列出的晶片數量僅能支撐約 2,115 兆瓦，且馬斯克過去的時程也曾跑在獨立估計之前。",
+    "應把 30 天翻倍視為目標而非已確認的里程碑；但即便打折，Colossus 2 的擴張速度仍在拉大與對手的差距，算力競賽的勝負將取決於誰能持續把電力接進園區，而非誰先宣布數字。"
+   ],
+   "paras_en": [
+    "Elon Musk quoted an Epoch AI ranking on X on December 6 and commented that SpaceX's Colossus 2 data center will reach roughly double its current IT power capacity within about 30 days; the post he quoted cited Epoch AI's estimate that Colossus 2 currently has 1,246 megawatts of IT power, making it the largest in the world.",
+    "According to Epoch AI's figures, Colossus 2 leads Amazon's New Carlisle campus at 1,037 MW and OpenAI's Stargate Abilene at 824 MW; doubling would take it to about 2.5 gigawatts (2,492 MW), far ahead of any other site.",
+    "Just the day before, on December 5, Musk had asked on X for available GB300 compute rentals for Grok inference, a sign of how urgent the expansion is; in late November the site was connected to the Tennessee Valley Authority grid at 500 kV, on top of on-site gas turbines with a permitted capacity of about 1.24 GW.",
+    "The target has not been independently verified, and Epoch AI's own forecast is more conservative, projecting only 1,776 MW by the first quarter of 2027; by Epoch's math, the chip counts Musk has listed would support only about 2,115 MW, and Musk's timelines have run ahead of independent estimates before.",
+    "The 30-day doubling should be treated as a stated target, not a confirmed milestone; but even discounted, Colossus 2's pace of expansion is widening its lead, and the compute race will be decided by who can keep energizing capacity, not by who announces a number first."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "TeslaNorth",
+     "url": "https://teslanorth.com/2026/12/06/spacex-colossus-2-double-it-power-musk/"
+    },
+    {
+     "label": "i10x",
+     "url": "https://i10x.ai/news/colossus-2-double-30-days-musk-gb300-rent-epoch"
+    },
+    {
+     "label": "CryptoBriefing",
+     "url": "https://cryptobriefing.com/colossus-2-double-it-power-30-days/"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "TeslaNorth",
+     "published_at": "2026-12-06T10:11:00-08:00",
+     "timezone": "美西時間",
+     "url": "https://teslanorth.com/2026/12/06/spacex-colossus-2-double-it-power-musk/"
+    },
+    {
+     "name": "i10x",
+     "published_at": "2026-12-06",
+     "timezone": "未確認",
+     "url": "https://i10x.ai/news/colossus-2-double-30-days-musk-gb300-rent-epoch"
+    },
+    {
+     "name": "CryptoBriefing",
+     "published_at": "2026-12-06T09:31:23+00:00",
+     "timezone": "UTC",
+     "url": "https://cryptobriefing.com/colossus-2-double-it-power-30-days/"
+    }
+   ],
+   "summary_zh": "馬斯克 12 月 6 日在 X 上轉發 Epoch AI 的排名並評論，稱 SpaceX 的 Colossus 2 數據中心 IT 電力容量將在約 30 天內增至目前的約兩倍；他轉發的貼文引述 Epoch AI 估計，Colossus 2 目前 IT 電力容量達 1,246 兆瓦，為全球最大。按 Epoch AI 的數據，Colossus 2 領先亞馬遜新卡萊爾園區的 1,037 兆瓦與 OpenAI 阿比林星際之門的 824 兆瓦；翻倍後約達 2.5 吉瓦（2,492 兆瓦），將遠遠拋開其他園區。馬斯克前一天（12 月 5 日）才在 X 上徵求現成的 GB300 算力租賃以供 Grok 推理，顯示擴張需求迫切；11 月底園區已接入田納西河谷管理局 500 千伏電網，另有約 1.24 吉瓦的燃氣渦輪機許可容量。此目標未經獨立核實，Epoch AI 自身的預測較為保守，僅預估 2027 年第一季達 1,776 兆瓦；以 Epoch 的換算，馬斯克列出的晶片數量僅能支撐約 2,115 兆瓦，且馬斯克過去的時程也曾跑在獨立估計之前。應把 30 天翻倍視為目標而非已確認的里程碑；但即便打折，Colossus 2 的擴張速度仍在拉大與對手的差距，算力競賽的勝負將取決於誰能持續把電力接進園區，而非誰先宣布數字。",
+   "summary_en": "Elon Musk quoted an Epoch AI ranking on X on December 6 and commented that SpaceX's Colossus 2 data center will reach roughly double its current IT power capacity within about 30 days; the post he quoted cited Epoch AI's estimate that Colossus 2 currently has 1,246 megawatts of IT power, making it the largest in the world.According to Epoch AI's figures, Colossus 2 leads Amazon's New Carlisle campus at 1,037 MW and OpenAI's Stargate Abilene at 824 MW; doubling would take it to about 2.5 gigawatts (2,492 MW), far ahead of any other site.Just the day before, on December 5, Musk had asked on X for available GB300 compute rentals for Grok inference, a sign of how urgent the expansion is; in late November the site was connected to the Tennessee Valley Authority grid at 500 kV, on top of on-site gas turbines with a permitted capacity of about 1.24 GW.The target has not been independently verified, and Epoch AI's own forecast is more conservative, projecting only 1,776 MW by the first quarter of 2027; by Epoch's math, the chip counts Musk has listed would support only about 2,115 MW, and Musk's timelines have run ahead of independent estimates before.The 30-day doubling should be treated as a stated target, not a confirmed milestone; but even discounted, Colossus 2's pace of expansion is widening its lead, and the compute race will be decided by who can keep energizing capacity, not by who announces a number first.",
+   "tag": "other",
+   "tagLabel": "其他",
+   "title": "馬斯克稱 Colossus 2 約 30 天內翻倍至 2.5GW，續居全球最大 AI 數據中心",
+   "title_en": "Musk Says Colossus 2 Will Roughly Double to About 2.5 GW Within 30 Days",
+   "title_zh": "馬斯克稱 Colossus 2 約 30 天內翻倍至 2.5GW，續居全球最大 AI 數據中心"
+  },
+  {
+   "anchor": "card-5",
+   "category": "應用",
+   "en": "Vibe-Coding Startup Anything Shuts Down Its AI App Builder a Year After $100M Valuation",
+   "entryNo": 5,
+   "is_top3": false,
+   "n": 5,
+   "note": "編輯器停用（12 月 11 日）、代管下線（2027 年 1 月 4 日）、刪除期限（2027 年 3 月 4 日）皆為公司公告時程；關閉原因與新方向未說明。",
+   "one_line_summary": "舊金山 vibe-coding 新創 Anything 週末發信通知用戶，宣布不再做 AI 應用建構器，距其以 1 億美元估值募得 1,100 萬美元僅約一年多；編輯器 12 月 11 日停用，代管服務 2027 年 1 月 4 日下線，用戶須在 2027 年 3 月 4 日前匯出或遷移專案，否則程式碼、資料庫與資產將被永久刪除，公司建議遷往 Replit，8 月推出的 AI 代理平台 Skydive 也同步收攤。",
+   "one_line_summary_en": "San Francisco vibe-coding startup Anything emailed users over the weekend to announce it will no longer be an AI app builder, just over a year after raising $11 million at a $100 million valuation. Its editor goes dark on December 11 and hosting ends on January 4, 2027; users must export or migrate by March 4, 2027 or their code, databases and assets will be permanently deleted. The company recommends migrating to Replit, and its August-launched AI agent platform Skydive is also shutting down.",
+   "paras": [
+    "舊金山 vibe-coding 新創 Anything 週末發信通知用戶，宣布不再做 AI 應用建構器，距其以 1 億美元估值募得 1,100 萬美元僅約一年多；公司已停止新用戶註冊。",
+    "編輯器 12 月 11 日停用，代管服務 2027 年 1 月 4 日下線，屆時平台上的應用將全部離線；用戶須在 2027 年 3 月 4 日前匯出或遷移專案，否則程式碼、資料庫與資產將被永久刪除。",
+    "公司建議用戶遷往競爭對手 Replit，並提供匯出為 ZIP 與網域轉移指引；其 8 月推出的 AI 代理建構平台 Skydive 也同步收攤，未用完的預付點數將於 1 月 4 日前退費。",
+    "Anything 由 Dhruv Amin 與 Marcus Lowe 創立，投資方包括 Footwork、Uncork Capital、Bessemer Venture Partners 與 M13，網站自稱有 150 萬名建構者；公司稱是「艱難決定」，要把公司帶往「新方向」，但未說明新方向是什麼，也未說明關閉原因。",
+    "這是繼印度 Rocket（11 月 29 日宣布 12 月 31 日關閉）後，短期內第二家 vibe-coding 新創收攤，反映該賽道在 Lovable、Replit 夾擊下的洗牌；也提醒用戶 vibe-coding 平台的代管依賴風險，對「AI 泡沫」敘事亦有指標意義。"
+   ],
+   "paras_en": [
+    "San Francisco vibe-coding startup Anything emailed users over the weekend to announce it will no longer be an AI app builder, just over a year after raising $11 million at a $100 million valuation; the company has already stopped new sign-ups.",
+    "Its app editor will be disabled on December 11 and hosting services discontinued on January 4, 2027, taking apps running on the platform offline; users have until March 4, 2027 to export or migrate their projects, after which code, databases and other assets will be permanently deleted.",
+    "The company recommends users migrate to rival vibe-coding platform Replit, and offers a ZIP export and domain-transfer guidance; Skydive, its AI agent-building platform launched in August, is also being wound down, with unused prepaid credits refunded by January 4.",
+    "Anything was founded by Dhruv Amin and Marcus Lowe, backed by Footwork, Uncork Capital, Bessemer Venture Partners and M13, and claims 1.5 million builders on its website; the company called the move a \"hard decision\" to take Anything in a \"new direction,\" but did not say what that direction is or why it is closing the builder.",
+    "This is the second vibe-coding startup to shut down in a short span, after India's Rocket announced on November 29 that it would close on December 31, reflecting a shakeout in a crowded market squeezed by Lovable and Replit; it is also a reminder of the hosting-dependency risk for users of vibe-coding platforms, and a data point for the \"AI bubble\" narrative."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+    },
+    {
+     "label": "CryptoBriefing",
+     "url": "https://cryptobriefing.com/anything-shuts-down-ai-app-builder-a-year-after-100m-valuation/"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "TechCrunch",
+     "published_at": "2026-12-06T21:42:49+00:00",
+     "timezone": "UTC",
+     "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+    },
+    {
+     "name": "CryptoBriefing",
+     "published_at": "2026-12-06T21:44:20+00:00",
+     "timezone": "UTC",
+     "url": "https://cryptobriefing.com/anything-shuts-down-ai-app-builder-a-year-after-100m-valuation/"
+    }
+   ],
+   "summary_zh": "舊金山 vibe-coding 新創 Anything 週末發信通知用戶，宣布不再做 AI 應用建構器，距其以 1 億美元估值募得 1,100 萬美元僅約一年多；公司已停止新用戶註冊。編輯器 12 月 11 日停用，代管服務 2027 年 1 月 4 日下線，屆時平台上的應用將全部離線；用戶須在 2027 年 3 月 4 日前匯出或遷移專案，否則程式碼、資料庫與資產將被永久刪除。公司建議用戶遷往競爭對手 Replit，並提供匯出為 ZIP 與網域轉移指引；其 8 月推出的 AI 代理建構平台 Skydive 也同步收攤，未用完的預付點數將於 1 月 4 日前退費。Anything 由 Dhruv Amin 與 Marcus Lowe 創立，投資方包括 Footwork、Uncork Capital、Bessemer Venture Partners 與 M13，網站自稱有 150 萬名建構者；公司稱是「艱難決定」，要把公司帶往「新方向」，但未說明新方向是什麼，也未說明關閉原因。這是繼印度 Rocket（11 月 29 日宣布 12 月 31 日關閉）後，短期內第二家 vibe-coding 新創收攤，反映該賽道在 Lovable、Replit 夾擊下的洗牌；也提醒用戶 vibe-coding 平台的代管依賴風險，對「AI 泡沫」敘事亦有指標意義。",
+   "summary_en": "San Francisco vibe-coding startup Anything emailed users over the weekend to announce it will no longer be an AI app builder, just over a year after raising $11 million at a $100 million valuation; the company has already stopped new sign-ups.Its app editor will be disabled on December 11 and hosting services discontinued on January 4, 2027, taking apps running on the platform offline; users have until March 4, 2027 to export or migrate their projects, after which code, databases and other assets will be permanently deleted.The company recommends users migrate to rival vibe-coding platform Replit, and offers a ZIP export and domain-transfer guidance; Skydive, its AI agent-building platform launched in August, is also being wound down, with unused prepaid credits refunded by January 4.Anything was founded by Dhruv Amin and Marcus Lowe, backed by Footwork, Uncork Capital, Bessemer Venture Partners and M13, and claims 1.5 million builders on its website; the company called the move a \"hard decision\" to take Anything in a \"new direction,\" but did not say what that direction is or why it is closing the builder.This is the second vibe-coding startup to shut down in a short span, after India's Rocket announced on November 29 that it would close on December 31, reflecting a shakeout in a crowded market squeezed by Lovable and Replit; it is also a reminder of the hosting-dependency risk for users of vibe-coding platforms, and a data point for the \"AI bubble\" narrative.",
+   "tag": "app",
+   "tagLabel": "應用",
+   "title": "Vibe-coding 新創 Anything 關閉 AI 應用建構器：編輯器 12/11 停用、代管 2027/1/4 下線",
+   "title_en": "Vibe-Coding Startup Anything Shuts Down Its AI App Builder a Year After $100M Valuation",
+   "title_zh": "Vibe-coding 新創 Anything 關閉 AI 應用建構器：編輯器 12/11 停用、代管 2027/1/4 下線"
+  },
+  {
+   "anchor": "card-6",
+   "category": "政策",
+   "en": "Asus and Compal Issue Emergency Filings Denying Nvidia Asked Them to Halt AI Server Shipments",
+   "entryNo": 6,
+   "is_top3": false,
+   "n": 6,
+   "note": "底層傳聞本身未經證實且已被否認，本條以「公司駁斥」為報導角度；原始爆料為單一外媒。",
+   "one_line_summary": "外媒報導指美國收緊先進晶片出口管制，輝達要求台灣合作夥伴暫停搭載其先進晶片的 AI 伺服器出貨，被點名的業者包括仁寶與華碩，單季恐有新台幣千億元營收面臨風險；華碩與仁寶 12 月 6 日週日罕見接連發布重大訊息，雙雙駁斥報導，強調伺服器業務營運正常、遵循相關規範。原始爆料為單一外媒，傳聞本身未經證實且已被否認，本條以「公司駁斥」為報導角度。",
+   "one_line_summary_en": "A foreign media report claimed Nvidia had asked Taiwanese partners to suspend shipments of AI servers carrying its advanced chips, naming Compal and Asus and putting as much as NT$100 billion in quarterly revenue at risk; Asus and Compal both issued emergency filings on Sunday, December 6, denying the report and stressing their server businesses are operating normally and in compliance. The underlying claim came from a single foreign outlet, is unconfirmed, and has been denied, so this item is framed as a company denial rather than fact.",
+   "paras": [
+    "外媒報導指美國收緊先進晶片出口管制，輝達要求台灣合作夥伴暫停搭載其先進晶片的 AI 伺服器出貨，被點名的業者包括仁寶與華碩，單季恐有新台幣千億元營收面臨風險；華碩與仁寶 12 月 6 日週日罕見接連發布重大訊息，雙雙駁斥報導。",
+    "兩家公司強調伺服器業務營運正常、遵循相關規範；仁寶與華碩皆未說明是否接獲輝達任何通知，僅否認報導內容。",
+    "背景是美國新一輪出口管制措施於 2026 年 11 月 19 日生效，74 台 B300 伺服器涉嫌轉運至中國一案持續延燒；黃仁勳 12 月 3 日才在參議院銀行委員會就晶片走私作證，司法部長 Blanche 12 月 6 日亦就此事表態。",
+    "原始爆料為單一外媒，兩家台媒均引述該爆料加上公司重訊；傳聞本身未經證實，且已被當事公司否認。",
+    "後續值得追蹤的三項進展為管制措施實施情形、台灣相關出口管制法案審議進度，以及 B300 轉運案的司法發展；本條以「公司駁斥」為報導角度，不以傳聞為事實。"
+   ],
+   "paras_en": [
+    "A foreign media report claimed that, as the US tightens advanced-chip export controls, Nvidia had asked its Taiwanese partners to suspend shipments of AI servers carrying its advanced chips, naming Compal and Asus among those affected and putting as much as NT$100 billion in quarterly revenue at risk; Asus and Compal both issued emergency filings on Sunday, December 6, denying the report.",
+    "Both companies stressed that their server businesses are operating normally and in compliance with relevant regulations; neither said whether it had received any notice from Nvidia, only denying the report's claims.",
+    "The backdrop is a new round of US export controls that took effect on November 19, 2026, and the continuing case of 74 B300 servers allegedly diverted to China; Jensen Huang had testified about chip smuggling before the Senate Banking Committee on December 3, and Attorney General Todd Blanche addressed the matter on December 6.",
+    "The original report came from a single foreign outlet, and both Taiwanese reports cited it alongside the companies' filings; the underlying claim is unconfirmed and has now been denied by the companies named.",
+    "Three developments are worth tracking next: how the controls are enforced, the progress of Taiwan's export-control legislation, and the judicial course of the B300 diversion case; this item is framed as a company denial, not as established fact."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "今周刊",
+     "url": "https://www.businesstoday.com.tw/article/category/183025/post/202612060003/"
+    },
+    {
+     "label": "東森新聞",
+     "url": "https://news.ebc.net.tw/news/world/584124"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "今周刊",
+     "published_at": "2026-12-06T14:00:00+08:00",
+     "timezone": "台北時間",
+     "url": "https://www.businesstoday.com.tw/article/category/183025/post/202612060003/"
+    },
+    {
+     "name": "東森新聞",
+     "published_at": "2026-12-06",
+     "timezone": "台北時間",
+     "url": "https://news.ebc.net.tw/news/world/584124"
+    }
+   ],
+   "summary_zh": "外媒報導指美國收緊先進晶片出口管制，輝達要求台灣合作夥伴暫停搭載其先進晶片的 AI 伺服器出貨，被點名的業者包括仁寶與華碩，單季恐有新台幣千億元營收面臨風險；華碩與仁寶 12 月 6 日週日罕見接連發布重大訊息，雙雙駁斥報導。兩家公司強調伺服器業務營運正常、遵循相關規範；仁寶與華碩皆未說明是否接獲輝達任何通知，僅否認報導內容。背景是美國新一輪出口管制措施於 2026 年 11 月 19 日生效，74 台 B300 伺服器涉嫌轉運至中國一案持續延燒；黃仁勳 12 月 3 日才在參議院銀行委員會就晶片走私作證，司法部長 Blanche 12 月 6 日亦就此事表態。原始爆料為單一外媒，兩家台媒均引述該爆料加上公司重訊；傳聞本身未經證實，且已被當事公司否認。後續值得追蹤的三項進展為管制措施實施情形、台灣相關出口管制法案審議進度，以及 B300 轉運案的司法發展；本條以「公司駁斥」為報導角度，不以傳聞為事實。",
+   "summary_en": "A foreign media report claimed that, as the US tightens advanced-chip export controls, Nvidia had asked its Taiwanese partners to suspend shipments of AI servers carrying its advanced chips, naming Compal and Asus among those affected and putting as much as NT$100 billion in quarterly revenue at risk; Asus and Compal both issued emergency filings on Sunday, December 6, denying the report.Both companies stressed that their server businesses are operating normally and in compliance with relevant regulations; neither said whether it had received any notice from Nvidia, only denying the report's claims.The backdrop is a new round of US export controls that took effect on November 19, 2026, and the continuing case of 74 B300 servers allegedly diverted to China; Jensen Huang had testified about chip smuggling before the Senate Banking Committee on December 3, and Attorney General Todd Blanche addressed the matter on December 6.The original report came from a single foreign outlet, and both Taiwanese reports cited it alongside the companies' filings; the underlying claim is unconfirmed and has now been denied by the companies named.Three developments are worth tracking next: how the controls are enforced, the progress of Taiwan's export-control legislation, and the judicial course of the B300 diversion case; this item is framed as a company denial, not as established fact.",
+   "tag": "policy",
+   "tagLabel": "政策",
+   "title": "傳輝達要求暫停 AI 伺服器出貨，華碩、仁寶 12 月 6 日發重訊駁斥",
+   "title_en": "Asus and Compal Issue Emergency Filings Denying Nvidia Asked Them to Halt AI Server Shipments",
+   "title_zh": "傳輝達要求暫停 AI 伺服器出貨，華碩、仁寶 12 月 6 日發重訊駁斥"
+  },
+  {
+   "anchor": "card-7",
+   "category": "應用",
+   "en": "Pangram CEO Admits Its AI Detector Is Not Infallible, Mixed Text Is the Weakest Spot",
+   "entryNo": 7,
+   "is_top3": false,
+   "n": 7,
+   "note": "僅 TechCrunch 一家主要媒體＋執行長本人 X 貼文，TokenPost 為轉述；65% 一數見於轉述報導，TechCrunch 原文未必有此數。",
+   "one_line_summary": "程式設計師 Eric S. Raymond 因 LessWrong 用 Pangram 審查其貼文、標示部分內容疑似 AI 生成，公開批評 Pangram 是「騙局」；Pangram 執行長 Max Spero 12 月 6 日在 X 回應，呼籲外界「不要假裝 Pangram 是萬無一失的：錯誤是會發生的」，並稱混合文本（AI 草稿經人工編輯）是目前最大弱點。Pangram 近期剛宣布由 a16z 領投的 5,000 萬美元融資，Substack 今年夏天已整合其檢測工具，準確度爭議直接影響出版與教育場景的採用。",
+   "one_line_summary_en": "Programmer Eric S. Raymond publicly called Pangram a \"scam\" after LessWrong used it to review his post and flagged parts as possibly AI-generated. Pangram CEO Max Spero responded on X on December 6, urging people \"not to pretend Pangram is infallible: mistakes happen,\" and said mixed text — AI drafts edited by humans — is the biggest weakness. Pangram recently announced a $50 million round led by a16z, and Substack integrated its tool this summer, so the accuracy debate directly affects adoption in publishing and education.",
+   "paras": [
+    "程式設計師 Eric S. Raymond 因 LessWrong 用 Pangram 審查其貼文、標示部分內容疑似 AI 生成，公開批評 Pangram 是「騙局」「無用垃圾」。",
+    "Pangram 執行長 Max Spero 12 月 6 日在 X 回應，呼籲外界「不要假裝 Pangram 是萬無一失的：錯誤是會發生的」；他表示純人類撰寫的文本，公司高度有信心會評為 100% 人類，但純 AI 生成的文本未必每次都拿到 100% AI 分數。",
+    "混合文本（AI 草稿經人工編輯）是目前最大弱點、改善重點；據轉述報導引述的內部測試，混合文本的正確分類率僅約 65%，但此數字見於轉述報導，TechCrunch 原文未必有此數，引用時宜謹慎。",
+    "Pangram 近期剛宣布由 a16z 領投的 5,000 萬美元融資，且 Substack 今年夏天已整合其檢測工具；準確度爭議直接影響其在出版與教育場景的採用。",
+    "連檢測工具商執行長都公開承認誤判，凸顯 AI 生成內容檢測作為「裁判」的可靠性邊界；在校園與出版場域以檢測結果定奪原創性的做法，恐怕得重新評估。"
+   ],
+   "paras_en": [
+    "Programmer Eric S. Raymond publicly called Pangram a \"scam\" and \"useless garbage\" after LessWrong used Pangram to review his post and flagged parts of it as possibly AI-generated.",
+    "Pangram CEO Max Spero responded on X on December 6, urging people \"not to pretend Pangram is infallible: mistakes happen\"; he said the company is highly confident purely human-written text will be rated 100% human, but purely AI-generated text does not always receive a 100% AI score.",
+    "Mixed text — AI drafts edited by humans — is the biggest weakness and the current focus for improvement; according to internal testing cited in syndicated coverage, mixed text is classified correctly only about 65% of the time, though that figure appears in syndicated reports and may not be in the original TechCrunch article, so it should be cited with care.",
+    "Pangram recently announced a $50 million funding round led by a16z, and Substack integrated its detection tool this summer; the accuracy debate directly affects adoption in publishing and education.",
+    "When even the CEO of a detection vendor publicly concedes errors, it underscores the reliability limits of AI-generated-content detection as a \"referee\"; practices that use detection results to rule on originality in schools and publishing may need to be reconsidered."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
+    },
+    {
+     "label": "TokenPost",
+     "url": "https://www.tokenpost.com/news/technology/69926"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "TechCrunch",
+     "published_at": "2026-12-06T12:04:00-08:00",
+     "timezone": "美西時間",
+     "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
+    },
+    {
+     "name": "TokenPost",
+     "published_at": "2026-12-06",
+     "timezone": "未確認",
+     "url": "https://www.tokenpost.com/news/technology/69926"
+    }
+   ],
+   "summary_zh": "程式設計師 Eric S. Raymond 因 LessWrong 用 Pangram 審查其貼文、標示部分內容疑似 AI 生成，公開批評 Pangram 是「騙局」「無用垃圾」。Pangram 執行長 Max Spero 12 月 6 日在 X 回應，呼籲外界「不要假裝 Pangram 是萬無一失的：錯誤是會發生的」；他表示純人類撰寫的文本，公司高度有信心會評為 100% 人類，但純 AI 生成的文本未必每次都拿到 100% AI 分數。混合文本（AI 草稿經人工編輯）是目前最大弱點、改善重點；據轉述報導引述的內部測試，混合文本的正確分類率僅約 65%，但此數字見於轉述報導，TechCrunch 原文未必有此數，引用時宜謹慎。Pangram 近期剛宣布由 a16z 領投的 5,000 萬美元融資，且 Substack 今年夏天已整合其檢測工具；準確度爭議直接影響其在出版與教育場景的採用。連檢測工具商執行長都公開承認誤判，凸顯 AI 生成內容檢測作為「裁判」的可靠性邊界；在校園與出版場域以檢測結果定奪原創性的做法，恐怕得重新評估。",
+   "summary_en": "Programmer Eric S. Raymond publicly called Pangram a \"scam\" and \"useless garbage\" after LessWrong used Pangram to review his post and flagged parts of it as possibly AI-generated.Pangram CEO Max Spero responded on X on December 6, urging people \"not to pretend Pangram is infallible: mistakes happen\"; he said the company is highly confident purely human-written text will be rated 100% human, but purely AI-generated text does not always receive a 100% AI score.Mixed text — AI drafts edited by humans — is the biggest weakness and the current focus for improvement; according to internal testing cited in syndicated coverage, mixed text is classified correctly only about 65% of the time, though that figure appears in syndicated reports and may not be in the original TechCrunch article, so it should be cited with care.Pangram recently announced a $50 million funding round led by a16z, and Substack integrated its detection tool this summer; the accuracy debate directly affects adoption in publishing and education.When even the CEO of a detection vendor publicly concedes errors, it underscores the reliability limits of AI-generated-content detection as a \"referee\"; practices that use detection results to rule on originality in schools and publishing may need to be reconsidered.",
+   "tag": "app",
+   "tagLabel": "應用",
+   "title": "Pangram 執行長坦承：自家 AI 檢測器並非萬無一失，混合文本最弱",
+   "title_en": "Pangram CEO Admits Its AI Detector Is Not Infallible, Mixed Text Is the Weakest Spot",
+   "title_zh": "Pangram 執行長坦承：自家 AI 檢測器並非萬無一失，混合文本最弱"
+  },
+  {
+   "anchor": "card-8",
+   "category": "政策",
+   "en": "Taiwan's Environment Ministry Releases Nearly 14,000 Research Reports for AI Training",
+   "entryNo": 8,
+   "is_top3": false,
+   "n": 8,
+   "note": "相同數據（語料庫總量 65 億詞元、環境部約 35 億詞元）數發部已於 12 月 4 日成果交流會公布，12 月 6 日為環境部自己的新聞稿，本條以新聞稿發布日計。",
+   "one_line_summary": "環境部 12 月 6 日發布新聞稿，表示參加數位發展部推動的「台灣主權 AI 訓練語料庫」，將 20 多年累積的近 1.4 萬本環境研究報告整理成可供大型語言模型訓練的繁體中文語料並對外釋出，規模約 35 億詞元，占整體 AI 訓練語料數量超過一半，居全國政府機關第一名。相同數據數發部已於 12 月 4 日成果交流會公布，12 月 6 日為環境部自己的新聞稿。",
+   "one_line_summary_en": "Taiwan's Ministry of Environment issued a press release on December 6 saying it has joined the Ministry of Digital Affairs' \"Taiwan Sovereign AI Training Corpus,\" organizing nearly 14,000 environmental research reports accumulated over 20-plus years into Traditional Chinese training data for large language models and releasing it publicly. The corpus is about 3.5 billion tokens — more than half of the total training corpus and the largest among government agencies. The same figures were already announced by the digital ministry on December 4; December 6 is the Environment Ministry's own press release.",
+   "paras": [
+    "環境部 12 月 6 日發布新聞稿，表示參加數位發展部推動的「台灣主權 AI 訓練語料庫」，將 20 多年累積的近 1.4 萬本環境研究報告整理成可供大型語言模型訓練的繁體中文語料並對外釋出。",
+    "規模約 35 億詞元，占整體 AI 訓練語料數量超過一半，居全國政府機關第一名；報告涵蓋空氣品質、水質、化學物質、資源循環及氣候變遷等議題。",
+    "目的是讓 AI 從台灣的環境經驗學習在地用語，民眾用日常生活說法詢問環境問題時也能得到易懂的解答；此舉有助台灣主權 AI 發展，讓模型訓練資料更貼近台灣語言與專業領域。",
+    "數發部已於 12 月 4 日的語料庫成果交流會公布相同數據（語料庫總量 65 億詞元，其中環境部約 35 億詞元），12 月 6 日為環境部自己的新聞稿；本條以環境部發布新聞稿為事件日。",
+    "政府機關的專業語料持續釋出，有助繁體中文模型補上在地知識缺口；但語料品質與授權條件仍待後續檢驗，開放數量不等於訓練效果。"
+   ],
+   "paras_en": [
+    "Taiwan's Ministry of Environment issued a press release on December 6 saying it has joined the \"Taiwan Sovereign AI Training Corpus\" promoted by the Ministry of Digital Affairs, organizing its nearly 14,000 environmental research reports accumulated over more than 20 years into Traditional Chinese training data for large language models and releasing it publicly.",
+    "The corpus runs to about 3.5 billion tokens, more than half of the total AI training corpus and the largest contribution among all government agencies; the reports cover air quality, water quality, chemicals, resource recycling and climate change.",
+    "The aim is for AI to learn local phrasing from Taiwan's environmental experience, so that people asking environmental questions in everyday language can get understandable answers; the move supports Taiwan's sovereign AI effort by bringing training data closer to Taiwanese language and professional domains.",
+    "The Ministry of Digital Affairs had already announced the same figures at a corpus results exchange meeting on December 4 (65 billion tokens in total, about 35 billion from the Environment Ministry); December 6 is the Environment Ministry's own press release, which is the event date used for this item.",
+    "Continued releases of professional government corpora should help Traditional Chinese models fill local-knowledge gaps; but corpus quality and licensing terms remain to be examined, and the volume released does not equal training effectiveness."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "環境部",
+     "url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14650"
+    },
+    {
+     "label": "自由時報",
+     "url": "https://news.ltn.com.tw/news/life/breakingnews/5664835"
+    },
+    {
+     "label": "聯合新聞網",
+     "url": "https://udn.com/news/story/7266/9923418"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "環境部",
+     "published_at": "2026-12-06",
+     "timezone": "台北時間",
+     "url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14650"
+    },
+    {
+     "name": "自由時報",
+     "published_at": "2026-12-06",
+     "timezone": "台北時間",
+     "url": "https://news.ltn.com.tw/news/life/breakingnews/5664835"
+    },
+    {
+     "name": "聯合新聞網",
+     "published_at": "2026-12-06",
+     "timezone": "台北時間",
+     "url": "https://udn.com/news/story/7266/9923418"
+    }
+   ],
+   "summary_zh": "環境部 12 月 6 日發布新聞稿，表示參加數位發展部推動的「台灣主權 AI 訓練語料庫」，將 20 多年累積的近 1.4 萬本環境研究報告整理成可供大型語言模型訓練的繁體中文語料並對外釋出。規模約 35 億詞元，占整體 AI 訓練語料數量超過一半，居全國政府機關第一名；報告涵蓋空氣品質、水質、化學物質、資源循環及氣候變遷等議題。目的是讓 AI 從台灣的環境經驗學習在地用語，民眾用日常生活說法詢問環境問題時也能得到易懂的解答；此舉有助台灣主權 AI 發展，讓模型訓練資料更貼近台灣語言與專業領域。數發部已於 12 月 4 日的語料庫成果交流會公布相同數據（語料庫總量 65 億詞元，其中環境部約 35 億詞元），12 月 6 日為環境部自己的新聞稿；本條以環境部發布新聞稿為事件日。政府機關的專業語料持續釋出，有助繁體中文模型補上在地知識缺口；但語料品質與授權條件仍待後續檢驗，開放數量不等於訓練效果。",
+   "summary_en": "Taiwan's Ministry of Environment issued a press release on December 6 saying it has joined the \"Taiwan Sovereign AI Training Corpus\" promoted by the Ministry of Digital Affairs, organizing its nearly 14,000 environmental research reports accumulated over more than 20 years into Traditional Chinese training data for large language models and releasing it publicly.The corpus runs to about 3.5 billion tokens, more than half of the total AI training corpus and the largest contribution among all government agencies; the reports cover air quality, water quality, chemicals, resource recycling and climate change.The aim is for AI to learn local phrasing from Taiwan's environmental experience, so that people asking environmental questions in everyday language can get understandable answers; the move supports Taiwan's sovereign AI effort by bringing training data closer to Taiwanese language and professional domains.The Ministry of Digital Affairs had already announced the same figures at a corpus results exchange meeting on December 4 (65 billion tokens in total, about 35 billion from the Environment Ministry); December 6 is the Environment Ministry's own press release, which is the event date used for this item.Continued releases of professional government corpora should help Traditional Chinese models fill local-knowledge gaps; but corpus quality and licensing terms remain to be examined, and the volume released does not equal training effectiveness.",
+   "tag": "policy",
+   "tagLabel": "政策",
+   "title": "環境部釋出近 1.4 萬本研究報告供 AI 訓練，約 35 億詞元居政府機關第一",
+   "title_en": "Taiwan's Environment Ministry Releases Nearly 14,000 Research Reports for AI Training",
+   "title_zh": "環境部釋出近 1.4 萬本研究報告供 AI 訓練，約 35 億詞元居政府機關第一"
+  },
+  {
+   "anchor": "card-9",
+   "category": "政策",
+   "en": "Taiwan's Digital Ministry Drafts Web-Crawler Governance Guidelines for AI Training",
+   "entryNo": 9,
+   "is_top3": false,
+   "n": 9,
+   "note": "單一原始來源（中央社），經濟日報與聯合新聞網皆為中央社轉載；刊出時刻 09:56 台北時間，視窗開始後 56 分鐘。",
+   "one_line_summary": "數發部研擬「網路爬蟲治理參考文件」，規劃以三層檢核法協助內容業者釐清資料類型、是否開放爬取，以及是否同意被用於訓練 AI，目前已有兩家電子書業者試用，目標明年上半年公布。數發部指出，robots.txt 僅具公告作用而不具上鎖功能，即使網站未阻擋爬蟲，也不代表同意資料用於 AI 訓練；參考文件不具強制力，實際約束仍待後續立法或產業自律。",
+   "one_line_summary_en": "Taiwan's Ministry of Digital Affairs is drafting \"web-crawler governance reference guidelines\" built around a three-layer check to help content owners determine the data type, whether crawling is allowed, and whether use for AI training is consented to; two e-book publishers are piloting the framework, with publication targeted for the first half of next year. The ministry noted robots.txt is only a notice, not a lock: not blocking crawlers does not mean consenting to AI training use. The guidelines would not be binding, so real constraints will depend on future legislation or self-regulation.",
+   "paras": [
+    "AI 模型訓練需要大量資料，部分透過網路爬蟲取得，衍生侵權爭議；網站技術上讓人抓取、條款上卻不准用的落差是爭議根源。",
+    "數發部研擬「網路爬蟲治理參考文件」，規劃以三層檢核法協助內容業者釐清資料類型、是否開放爬取，以及是否同意被用於訓練 AI，目前已有兩家電子書業者試用；目標明年上半年公布參考文件。",
+    "數發部指出，robots.txt 僅具公告作用而不具上鎖功能，即使網站未阻擋爬蟲，也不代表同意資料用於 AI 訓練；技術可抓取與授權同意是兩回事。",
+    "數發部已舉行利害關係人政策溝通會議，並與台灣電子書協會、台北市雜誌商業同業公會等討論。",
+    "參考文件若順利公布，將給內容業者一套判斷工具，也給 AI 業者一條較明確的取用邊界；但參考文件不具強制力，實際約束仍待後續立法或產業自律。"
+   ],
+   "paras_en": [
+    "AI model training needs large amounts of data, some of it gathered by web crawlers, which has generated copyright disputes; at the root of the disputes is the gap between what a website technically allows to be scraped and what its terms actually permit.",
+    "Taiwan's Ministry of Digital Affairs is drafting \"web-crawler governance reference guidelines\" built around a three-layer check to help content owners determine the data type, whether crawling is allowed, and whether use for AI training is consented to; two e-book publishers are already piloting the framework, and the ministry aims to publish the guidelines in the first half of next year.",
+    "The ministry noted that robots.txt serves only as a notice, not a lock: even if a website does not block crawlers, that does not mean it consents to its data being used for AI training; technical crawlability and licensed consent are two different things.",
+    "The ministry has held stakeholder policy meetings and discussed the framework with the Taiwan E-book Association and the Taipei Magazine Business Association, among others.",
+    "If published on schedule, the guidelines would give content owners a decision tool and AI companies a clearer boundary for data use; but as reference guidelines they carry no binding force, and real constraints will depend on future legislation or industry self-regulation."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "中央社",
+     "url": "https://www.cna.com.tw/news/afe/202612060021.aspx"
+    },
+    {
+     "label": "經濟日報",
+     "url": "https://money.udn.com/money/story/5612/9922871"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "中央社",
+     "published_at": "2026-12-06T09:56:00+08:00",
+     "timezone": "台北時間",
+     "url": "https://www.cna.com.tw/news/afe/202612060021.aspx"
+    },
+    {
+     "name": "經濟日報",
+     "published_at": "2026-12-06",
+     "timezone": "台北時間",
+     "url": "https://money.udn.com/money/story/5612/9922871"
+    }
+   ],
+   "summary_zh": "AI 模型訓練需要大量資料，部分透過網路爬蟲取得，衍生侵權爭議；網站技術上讓人抓取、條款上卻不准用的落差是爭議根源。數發部研擬「網路爬蟲治理參考文件」，規劃以三層檢核法協助內容業者釐清資料類型、是否開放爬取，以及是否同意被用於訓練 AI，目前已有兩家電子書業者試用；目標明年上半年公布參考文件。數發部指出，robots.txt 僅具公告作用而不具上鎖功能，即使網站未阻擋爬蟲，也不代表同意資料用於 AI 訓練；技術可抓取與授權同意是兩回事。數發部已舉行利害關係人政策溝通會議，並與台灣電子書協會、台北市雜誌商業同業公會等討論。參考文件若順利公布，將給內容業者一套判斷工具，也給 AI 業者一條較明確的取用邊界；但參考文件不具強制力，實際約束仍待後續立法或產業自律。",
+   "summary_en": "AI model training needs large amounts of data, some of it gathered by web crawlers, which has generated copyright disputes; at the root of the disputes is the gap between what a website technically allows to be scraped and what its terms actually permit.Taiwan's Ministry of Digital Affairs is drafting \"web-crawler governance reference guidelines\" built around a three-layer check to help content owners determine the data type, whether crawling is allowed, and whether use for AI training is consented to; two e-book publishers are already piloting the framework, and the ministry aims to publish the guidelines in the first half of next year.The ministry noted that robots.txt serves only as a notice, not a lock: even if a website does not block crawlers, that does not mean it consents to its data being used for AI training; technical crawlability and licensed consent are two different things.The ministry has held stakeholder policy meetings and discussed the framework with the Taiwan E-book Association and the Taipei Magazine Business Association, among others.If published on schedule, the guidelines would give content owners a decision tool and AI companies a clearer boundary for data use; but as reference guidelines they carry no binding force, and real constraints will depend on future legislation or industry self-regulation.",
+   "tag": "policy",
+   "tagLabel": "政策",
+   "title": "數發部研擬網路爬蟲治理參考原則，三層檢核釐清 AI 訓練能否用網站資料",
+   "title_en": "Taiwan's Digital Ministry Drafts Web-Crawler Governance Guidelines for AI Training",
+   "title_zh": "數發部研擬網路爬蟲治理參考原則，三層檢核釐清 AI 訓練能否用網站資料"
+  },
+  {
+   "anchor": "card-10",
+   "category": "其他",
+   "en": "Etsy Sellers Close Shops in Protest Over AI Training Clause Ahead of Christmas",
+   "entryNo": 10,
+   "is_top3": false,
+   "n": 10,
+   "note": "條款本身為 10 月舊聞（11 月 23 日收窄、12 月 16 日生效），新聞點是 12 月 6 日的《衛報》報導與關店潮；《衛報》原文連結未取得，以轉載核實。",
+   "one_line_summary": "《衛報》12 月 6 日報導，多位 Etsy 賣家因不滿平台新的 AI 訓練條款，在聖誕銷售旺季關店抗議，稱是「背後捅刀」；新條款允許平台及其第三方夥伴使用賣家內容「開發、訓練、測試與改進 AI 與機器學習技術」，12 月 16 日生效，美國賣家無一般性退出選項。條款本身是 10 月底發布、11 月 23 日收窄，新聞點是 12 月 6 日的報導與關店潮，而非新條款。",
+   "one_line_summary_en": "The Guardian reported on December 6 that several Etsy sellers have closed their shops in protest over the platform's new AI training clause during the peak Christmas selling season, calling it a \"stab in the back.\" The terms let the platform and third-party partners use sellers' content to \"develop, train, test and improve AI and machine learning technologies,\" take effect December 16, and give US sellers no general opt-out. The clause itself dates from late October and was narrowed November 23; the news is the December 6 report and the closures, not a new clause.",
+   "paras": [
+    "《衛報》12 月 6 日報導，多位 Etsy 賣家因不滿平台新的 AI 訓練條款，在聖誕銷售旺季關店抗議，稱是「背後捅刀」。",
+    "新條款允許平台及其第三方夥伴使用賣家內容「開發、訓練、測試與改進 AI 與機器學習技術」，12 月 16 日生效，美國賣家無一般性退出選項。",
+    "經營多年、聖誕旺季正值銷售高峰的賣家（War and Peas、Cognitive Surplus 等）關店抗議；Etsy 承諾不會用賣家內容訓練「複製原創作品」的模型，但廣泛訓練權仍保留。",
+    "條款本身是 10 月底發布、11 月 23 日收窄，12 月 16 日生效；新聞點是 12 月 6 日的《衛報》報導與關店潮，而非新條款。",
+    "創作者平台的 AI 訓練授權爭議再添一例，顯示平台條款與創作者權益的拉扯已從訴訟走向集體行動；聖誕旺季關店也讓抗議的經濟代價格外醒目。"
+   ],
+   "paras_en": [
+    "The Guardian reported on December 6 that several Etsy sellers, unhappy with the platform's new AI training clause, have closed their shops in protest during the peak Christmas selling season, calling it a \"stab in the back.\"",
+    "The new terms allow the platform and its third-party partners to use sellers' content to \"develop, train, test and improve AI and machine learning technologies\"; they take effect on December 16, and US sellers have no general opt-out.",
+    "Long-established sellers (War and Peas, Cognitive Surplus and others) shut their shops at the height of the Christmas rush; Etsy has promised it will not use sellers' content to train models that \"replicate original works,\" but the broad training right remains.",
+    "The clause itself was published in late October, narrowed on November 23 and takes effect December 16; the news here is the December 6 Guardian report and the wave of closures, not a new clause.",
+    "This is another case in the running dispute over AI training licences on creator platforms, showing the tug-of-war between platform terms and creators' rights moving from lawsuits toward collective action; closing shop in the Christmas season also makes the economic cost of the protest unusually visible."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "finwire（衛報轉載）",
+     "url": "http://finwire.io/news/business-news/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy"
+    },
+    {
+     "label": "AI Weekly",
+     "url": "https://aiweekly.co/alerts/etsy-sellers-shutter-shops-before-christmas-over-ai-training-clause"
+    },
+    {
+     "label": "el-fondo",
+     "url": "https://www.el-fondo.com/en/news/etsy-sellers-close-shops-over-new-ai-training-policy"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "finwire（衛報轉載）",
+     "published_at": "2026-12-06",
+     "timezone": "未確認",
+     "url": "http://finwire.io/news/business-news/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy"
+    },
+    {
+     "name": "AI Weekly",
+     "published_at": "2026-12-06",
+     "timezone": "未確認",
+     "url": "https://aiweekly.co/alerts/etsy-sellers-shutter-shops-before-christmas-over-ai-training-clause"
+    },
+    {
+     "name": "el-fondo",
+     "published_at": "2026-12-06",
+     "timezone": "未確認",
+     "url": "https://www.el-fondo.com/en/news/etsy-sellers-close-shops-over-new-ai-training-policy"
+    }
+   ],
+   "summary_zh": "《衛報》12 月 6 日報導，多位 Etsy 賣家因不滿平台新的 AI 訓練條款，在聖誕銷售旺季關店抗議，稱是「背後捅刀」。新條款允許平台及其第三方夥伴使用賣家內容「開發、訓練、測試與改進 AI 與機器學習技術」，12 月 16 日生效，美國賣家無一般性退出選項。經營多年、聖誕旺季正值銷售高峰的賣家（War and Peas、Cognitive Surplus 等）關店抗議；Etsy 承諾不會用賣家內容訓練「複製原創作品」的模型，但廣泛訓練權仍保留。條款本身是 10 月底發布、11 月 23 日收窄，12 月 16 日生效；新聞點是 12 月 6 日的《衛報》報導與關店潮，而非新條款。創作者平台的 AI 訓練授權爭議再添一例，顯示平台條款與創作者權益的拉扯已從訴訟走向集體行動；聖誕旺季關店也讓抗議的經濟代價格外醒目。",
+   "summary_en": "The Guardian reported on December 6 that several Etsy sellers, unhappy with the platform's new AI training clause, have closed their shops in protest during the peak Christmas selling season, calling it a \"stab in the back.\"The new terms allow the platform and its third-party partners to use sellers' content to \"develop, train, test and improve AI and machine learning technologies\"; they take effect on December 16, and US sellers have no general opt-out.Long-established sellers (War and Peas, Cognitive Surplus and others) shut their shops at the height of the Christmas rush; Etsy has promised it will not use sellers' content to train models that \"replicate original works,\" but the broad training right remains.The clause itself was published in late October, narrowed on November 23 and takes effect December 16; the news here is the December 6 Guardian report and the wave of closures, not a new clause.This is another case in the running dispute over AI training licences on creator platforms, showing the tug-of-war between platform terms and creators' rights moving from lawsuits toward collective action; closing shop in the Christmas season also makes the economic cost of the protest unusually visible.",
+   "tag": "other",
+   "tagLabel": "其他",
+   "title": "Etsy 賣家因 AI 訓練條款關店抗議：聖誕旺季稱「背後捅刀」",
+   "title_en": "Etsy Sellers Close Shops in Protest Over AI Training Clause Ahead of Christmas",
+   "title_zh": "Etsy 賣家因 AI 訓練條款關店抗議：聖誕旺季稱「背後捅刀」"
+  }
+ ],
+ "hero": "過去 24 小時，路透揭露美國國安局正研議對 AI 密碼學研究設限，三大實驗室已應要求暫停；司法部長 Blanche 公開為輝達背書，稱無證據顯示違法、調查對象是轉運晶片的買家；英國商務大臣拒絕另立 AI 新法，稱恐失去前沿模型使用權；馬斯克稱 Colossus 2 約 30 天內翻倍至 2.5GW。",
+ "hero_en": "Over the past 24 hours, Reuters revealed the US National Security Agency is weighing restrictions on AI cryptography research, with the three leading labs already paused at its request; Attorney General Blanche publicly vouched for Nvidia, saying there is no evidence of wrongdoing and that the investigation targets buyers diverting chips to China; the UK business secretary ruled out a standalone AI law, warning it could cost Britain access to frontier models; and Elon Musk said Colossus 2 will roughly double to 2.5 GW within about 30 days.",
+ "is_latest": true,
+ "issue": "2026-12-07",
+ "label": "12-07",
+ "meta": "時間視窗：2026-12-06 09:00 至 2026-12-07 09:00（台北時間）· 共 10 條",
+ "notes": [
+  "來源說明：本期 10 條，皆來自官方部落格、英文與中文科技媒體、跑分榜與社群；發布類條目依方案 B 以兩個獨立來源核對事件日期，核對不上的已降級或棄用；發布時間不確定者標「未確認」，不猜測。週末新聞偏少，經五層來源完整掃描與方案 B 核驗後，窗口內可核實的 AI 新聞不足 15 條，未以無關內容填充。",
+  "排除說明：上一期 10 條本日無新進展可另立條；VentureBeat 代理分析文章 RSS 於 12 月 6 日 23:00 UTC 重新列出，但文章本身刊於 12 月 5 日，屬聚合翻新，已排除；FBI ARTEX 警示（12 月 5 日）、DoorDash AI 輔助入侵揭露（12 月 3 日）、YouTube 全 AI 音樂排除分潤（12 月 4 日）、歐盟擬對 OpenAI、Anthropic 啟動 AI 法案程序（12 月 4 日）、Qwen4-35B-A3B 開源（12 月 4 日）、MiniMax M4（12 月 3 日）、Mistral Le Chat 改名 Vibe（12 月 5 日）、微軟 Freehand（12 月 5 日）、OECD 經濟展望（12 月 4 日）、輝達 SEC 申報延遲（12 月 4 日）皆在視窗外；MSRA Freehand 論文提交日為 12 月 1 日、中國電信星辰大模型確切發布日未確認、第十六屆中國航展 12 月 7 日開幕（視窗結束之後），皆未收錄。",
+  "已核實未收錄說明：VentureBeat 代理安全評論（單一來源純觀點、無新聞事件）、SNL 惡搞黃仁勳聽證會（娛樂性質）、eToro 量子抗性比特幣測試網（與 AI 關聯薄弱）、X 流傳的 Opus 5.5、Gemini 4 Krypton 等傳聞（皆單一社群來源、未經媒體或官方跟進）、中國電信星辰大模型 285B（確切發布日未確認）、摩爾線程 2 萬卡 GPU 交付（僅聚合榜單標題、無原始報導），皆經核實，因版面取捨或來源不足未單獨立條。",
+  "單一來源／轉載說明：Pangram 檢測器僅 TechCrunch 一家主要媒體＋執行長本人 X 貼文，TokenPost 為轉述；數發部爬蟲治理僅中央社一家原始來源，經濟日報與聯合新聞網皆為中央社轉載；華碩／仁寶重訊的底層傳聞為單一外媒爆料且已被否認；Etsy 關店抗議《衛報》原文連結未取得，以多家轉載核實；Reynolds《衛報》原文連結未取得，以轉載與 CryptoBriefing、The Times 交叉核實；Colossus 2 翻倍為馬斯克本人說法、目標未經獨立核實；以上皆已於條目備註中說明。",
+  "未讀取說明：Bloomberg Technology RSS 因網域阻擋未能直接開啟，改以搜尋核實；The Verge、Ars Technica、MIT Technology Review、Wired 原站未直接打開，改以搜尋核實；X 有登入牆，改以搜尋與轉述核實；36氪首頁遭安全檢測攔截、新智元網域待售、TechOrange 僅 Cookie 頁；Reddit、知乎未直接讀取，改以搜尋與彙整核實；跑分榜視窗內無登頂、超車或新模型上榜；Hugging Face 熱門榜原站三次開啟皆失敗，改以第三方快照核實。"
+ ],
+ "notes_en": [
+  "Sources: This issue's 10 items come from official blogs, English- and Chinese-language tech media, benchmark leaderboards and social platforms. Release-type items were verified under Plan B against two independent sources for the event date; items that failed verification were downgraded or dropped. Items whose publication time could not be confirmed are marked 未確認 (unconfirmed); nothing is guessed. Weekend news was thin; after a full five-layer scan and Plan B verification, verifiable AI news within the window fell short of 15 items, and no unrelated content was used as filler.",
+  "Exclusions: The previous issue's 10 items had no new developments worth a separate item today. A VentureBeat article on AI agents was relisted in RSS on December 6 at 23:00 UTC, but the article itself was published December 5 — an aggregator refresh, excluded. The FBI ARTEX advisory (Dec 5), DoorDash's disclosure of an AI-assisted intrusion (Dec 3), YouTube excluding fully AI-generated music from subscription revenue sharing (Dec 4), the EU's planned AI Act proceedings against OpenAI and Anthropic (Dec 4), Qwen4-35B-A3B open-sourcing (Dec 4), MiniMax M4 (Dec 3), Mistral's Le Chat rebrand to Vibe (Dec 5), Microsoft Freehand (Dec 5), the OECD economic outlook (Dec 4) and Nvidia's delayed SEC filing (Dec 4) all fall outside the window. MSRA's Freehand paper was submitted December 1, China Telecom's Xingchen model's exact release date could not be confirmed, and the 16th China Airshow opens December 7, after the window ends — none were included.",
+  "Verified but not included: the VentureBeat commentary on AI agent safety (single source, pure opinion, no news event), the SNL sketch mocking Huang's hearing (entertainment), eToro's quantum-resistant Bitcoin testnet (weak AI relevance), X rumors about Opus 5.5 and Gemini 4 Krypton (single social sources, no media or official follow-up), China Telecom's Xingchen 285B model (exact release date unconfirmed), and Moore Threads' 20,000-GPU delivery (aggregator headline only, no original report) were all verified and left out for space or insufficient sourcing.",
+  "Single-source / syndicated items: the Pangram detector story rests on TechCrunch plus the CEO's own X post, with TokenPost as syndication; the digital ministry's crawler guidelines rest on a single original source (CNA), with the Economic Daily News and UDN as reprints; the Asus/Compal denial rests on a single foreign outlet's report, which has been denied; the Etsy protest was verified through syndicated coverage, as the Guardian original link could not be obtained; the Reynolds story was cross-checked through syndicated coverage, CryptoBriefing and The Times, as the Guardian original link could not be obtained; the Colossus 2 doubling is Musk's own claim and the target is unverified. All are noted in the item notes.",
+  "Unread sources: Bloomberg Technology RSS could not be opened directly (domain blocked) and was verified via search; The Verge, Ars Technica, MIT Technology Review and Wired were not opened directly and were verified via search; X has a login wall and was verified via search and syndicated coverage; 36Kr's homepage was blocked by a security check, AI Era's domain is for sale, and TechOrange shows only a cookie page; Reddit and Zhihu were not read directly and were verified via search and roundups. No leaderboard had a new top ranking, overtake or new model entry within the window; the Hugging Face trending page failed to open three times and was verified via a third-party snapshot."
+ ],
+ "tldr": [
+  {
+   "n": 1,
+   "text": "路透 12 月 6 日獨家報導，美國國家安全局正研議對 AI 公司的密碼學研究祭出全面限制，包括要求從事敏感密碼學研究的人員取得美國政府安全許可、限制商用 AI 尋找加密演算法弱點的能力，以及 NSA 對重大發現有優先檢視權；Google、OpenAI 與 Anthropic 已應 NSA 要求暫停相關研究，其中 Google 自 11 月起實質停擺、Anthropic 自 10 月起暫停。路透無法確認提案是否會成為正式規定、如何執行、由誰監管；若成真，將是美國政府首次對前沿實驗室的研究議題設下事前審查式管制。"
+  },
+  {
+   "n": 2,
+   "text": "司法部長 Todd Blanche 12 月 6 日接連上 NBC《Meet the Press》與 ABC《This Week》，重申司法部目前沒有證據顯示輝達或黃仁勳違反刑事法律，並稱輝達是「良好的企業公民」；但他同時證實，司法部正調查多家涉嫌把輝達產品轉運至中國的公司，調查對象是買家而非輝達本身，並稱若出現新證據，評估會改變。參議院擬於 12 月 17 日傳喚商務部長盧特尼克作證，出口管制調查與國會聽證仍在進行。"
+  },
+  {
+   "n": 3,
+   "text": "英國商務大臣 Jonathan Reynolds 12 月 6 日在 BBC《Sunday with Laura Kuenssberg》節目上拒絕另立 AI 新法，稱若英國單方面立法、結果失去前沿模型的使用權，將「適得其反」；他也反對把發布前獨立測試列為法定義務。Reynolds 說前沿模型開發主要在美國、其次中國，單一國家無法有效立法規範；英國目前沒有專門的 AI 法律，依靠既有機構分業監管，工黨承諾過的前沿模型法案至今仍未送交國會。"
+  },
+  {
+   "n": 4,
+   "text": "馬斯克 12 月 6 日在 X 上轉發 Epoch AI 的排名並評論，稱 SpaceX 的 Colossus 2 數據中心 IT 電力容量將在約 30 天內增至目前的約兩倍；按 Epoch AI 估計，Colossus 2 目前 IT 電力容量達 1,246 兆瓦，為全球最大，領先亞馬遜新卡萊爾園區的 1,037 兆瓦與 OpenAI 阿比林星際之門的 824 兆瓦，翻倍後約達 2.5 吉瓦。此目標未經獨立核實，Epoch AI 自身僅預估 2027 年第一季達 1,776 兆瓦，應視為目標而非已確認的里程碑。"
+  },
+  {
+   "n": 5,
+   "text": "舊金山 vibe-coding 新創 Anything 週末發信通知用戶，宣布不再做 AI 應用建構器，距其以 1 億美元估值募得 1,100 萬美元僅約一年多；編輯器 12 月 11 日停用，代管服務 2027 年 1 月 4 日下線，用戶須在 2027 年 3 月 4 日前匯出或遷移專案，否則程式碼、資料庫與資產將被永久刪除，公司建議遷往 Replit，8 月推出的 AI 代理平台 Skydive 也同步收攤。"
+  },
+  {
+   "n": 6,
+   "text": "外媒報導指美國收緊先進晶片出口管制，輝達要求台灣合作夥伴暫停搭載其先進晶片的 AI 伺服器出貨，被點名的業者包括仁寶與華碩，單季恐有新台幣千億元營收面臨風險；華碩與仁寶 12 月 6 日週日罕見接連發布重大訊息，雙雙駁斥報導，強調伺服器業務營運正常、遵循相關規範。原始爆料為單一外媒，傳聞本身未經證實且已被否認，本條以「公司駁斥」為報導角度。"
+  },
+  {
+   "n": 7,
+   "text": "程式設計師 Eric S. Raymond 因 LessWrong 用 Pangram 審查其貼文、標示部分內容疑似 AI 生成，公開批評 Pangram 是「騙局」；Pangram 執行長 Max Spero 12 月 6 日在 X 回應，呼籲外界「不要假裝 Pangram 是萬無一失的：錯誤是會發生的」，並稱混合文本（AI 草稿經人工編輯）是目前最大弱點。Pangram 近期剛宣布由 a16z 領投的 5,000 萬美元融資，Substack 今年夏天已整合其檢測工具，準確度爭議直接影響出版與教育場景的採用。"
+  },
+  {
+   "n": 8,
+   "text": "環境部 12 月 6 日發布新聞稿，表示參加數位發展部推動的「台灣主權 AI 訓練語料庫」，將 20 多年累積的近 1.4 萬本環境研究報告整理成可供大型語言模型訓練的繁體中文語料並對外釋出，規模約 35 億詞元，占整體 AI 訓練語料數量超過一半，居全國政府機關第一名。相同數據數發部已於 12 月 4 日成果交流會公布，12 月 6 日為環境部自己的新聞稿。"
+  },
+  {
+   "n": 9,
+   "text": "數發部研擬「網路爬蟲治理參考文件」，規劃以三層檢核法協助內容業者釐清資料類型、是否開放爬取，以及是否同意被用於訓練 AI，目前已有兩家電子書業者試用，目標明年上半年公布。數發部指出，robots.txt 僅具公告作用而不具上鎖功能，即使網站未阻擋爬蟲，也不代表同意資料用於 AI 訓練；參考文件不具強制力，實際約束仍待後續立法或產業自律。"
+  },
+  {
+   "n": 10,
+   "text": "《衛報》12 月 6 日報導，多位 Etsy 賣家因不滿平台新的 AI 訓練條款，在聖誕銷售旺季關店抗議，稱是「背後捅刀」；新條款允許平台及其第三方夥伴使用賣家內容「開發、訓練、測試與改進 AI 與機器學習技術」，12 月 16 日生效，美國賣家無一般性退出選項。條款本身是 10 月底發布、11 月 23 日收窄，新聞點是 12 月 6 日的報導與關店潮，而非新條款。"
+  }
+ ],
+ "tldr_en": [
+  {
+   "n": 1,
+   "text": "In a December 6 exclusive, Reuters reported that the US National Security Agency is weighing sweeping restrictions on AI companies' cryptography research, including requiring US government-issued security clearances for sensitive cryptography work, limiting commercial AI users' ability to find weaknesses in encryption algorithms, and giving the NSA a first look at significant findings. Google, OpenAI and Anthropic have already paused related research at the NSA's request — Google effectively halted since November, Anthropic since October. Reuters could not confirm whether the proposals will become formal requirements, how they would be enforced, or who would police them; if enacted, it would be the first pre-review-style control the US government has placed on a frontier lab research topic."
+  },
+  {
+   "n": 2,
+   "text": "Attorney General Todd Blanche appeared on NBC's Meet the Press and ABC's This Week on December 6, reiterating that the Justice Department currently has no evidence that Nvidia or CEO Jensen Huang violated criminal laws and calling Nvidia \"a good corporate citizen.\" He also confirmed the department is investigating several companies suspected of diverting Nvidia products to China — with the buyers, not Nvidia, as the target — and said the assessment would change if new evidence emerged. The Senate plans to summon Commerce Secretary Howard Lutnick on December 17, and the export-control investigations and hearings continue."
+  },
+  {
+   "n": 3,
+   "text": "UK Business Secretary Jonathan Reynolds rejected calls for a new AI law on the BBC's Sunday with Laura Kuenssberg on December 6, saying that legislating unilaterally and losing access to frontier models as a result would be \"counterproductive\"; he also opposed making pre-release independent testing a legal requirement. Reynolds argued frontier models are developed mainly in the US and then China, so no single country could effectively legislate for them. Britain has no dedicated AI statute and relies on existing regulators, and the frontier-models bill Labour promised has still not reached Parliament."
+  },
+  {
+   "n": 4,
+   "text": "Elon Musk said on X on December 6 that SpaceX's Colossus 2 data center will roughly double its IT power capacity within about 30 days. Epoch AI estimates the site currently has 1,246 MW of IT power — the largest in the world, ahead of Amazon's New Carlisle campus (1,037 MW) and OpenAI's Stargate Abilene (824 MW) — so doubling would take it to about 2.5 GW. The target has not been independently verified, and Epoch AI's own forecast is only 1,776 MW by Q1 2027, so it should be treated as a target, not a confirmed milestone."
+  },
+  {
+   "n": 5,
+   "text": "San Francisco vibe-coding startup Anything emailed users over the weekend to announce it will no longer be an AI app builder, just over a year after raising $11 million at a $100 million valuation. Its editor goes dark on December 11 and hosting ends on January 4, 2027; users must export or migrate by March 4, 2027 or their code, databases and assets will be permanently deleted. The company recommends migrating to Replit, and its August-launched AI agent platform Skydive is also shutting down."
+  },
+  {
+   "n": 6,
+   "text": "A foreign media report claimed Nvidia had asked Taiwanese partners to suspend shipments of AI servers carrying its advanced chips, naming Compal and Asus and putting as much as NT$100 billion in quarterly revenue at risk; Asus and Compal both issued emergency filings on Sunday, December 6, denying the report and stressing their server businesses are operating normally and in compliance. The underlying claim came from a single foreign outlet, is unconfirmed, and has been denied, so this item is framed as a company denial rather than fact."
+  },
+  {
+   "n": 7,
+   "text": "Programmer Eric S. Raymond publicly called Pangram a \"scam\" after LessWrong used it to review his post and flagged parts as possibly AI-generated. Pangram CEO Max Spero responded on X on December 6, urging people \"not to pretend Pangram is infallible: mistakes happen,\" and said mixed text — AI drafts edited by humans — is the biggest weakness. Pangram recently announced a $50 million round led by a16z, and Substack integrated its tool this summer, so the accuracy debate directly affects adoption in publishing and education."
+  },
+  {
+   "n": 8,
+   "text": "Taiwan's Ministry of Environment issued a press release on December 6 saying it has joined the Ministry of Digital Affairs' \"Taiwan Sovereign AI Training Corpus,\" organizing nearly 14,000 environmental research reports accumulated over 20-plus years into Traditional Chinese training data for large language models and releasing it publicly. The corpus is about 3.5 billion tokens — more than half of the total training corpus and the largest among government agencies. The same figures were already announced by the digital ministry on December 4; December 6 is the Environment Ministry's own press release."
+  },
+  {
+   "n": 9,
+   "text": "Taiwan's Ministry of Digital Affairs is drafting \"web-crawler governance reference guidelines\" built around a three-layer check to help content owners determine the data type, whether crawling is allowed, and whether use for AI training is consented to; two e-book publishers are piloting the framework, with publication targeted for the first half of next year. The ministry noted robots.txt is only a notice, not a lock: not blocking crawlers does not mean consenting to AI training use. The guidelines would not be binding, so real constraints will depend on future legislation or self-regulation."
+  },
+  {
+   "n": 10,
+   "text": "The Guardian reported on December 6 that several Etsy sellers have closed their shops in protest over the platform's new AI training clause during the peak Christmas selling season, calling it a \"stab in the back.\" The terms let the platform and third-party partners use sellers' content to \"develop, train, test and improve AI and machine learning technologies,\" take effect December 16, and give US sellers no general opt-out. The clause itself dates from late October and was narrowed November 23; the news is the December 6 report and the closures, not a new clause."
+  }
+ ],
+ "top3": [
+  {
+   "n": 1,
+   "rank": 1,
+   "title": "NSA 擬對 AI 密碼學研究設限：須持安全許可、重大發現先送審；Google、OpenAI、Anthropic 已暫停",
+   "blurb": "路透 12 月 6 日獨家報導，美國國家安全局正研議對 AI 公司的密碼學研究祭出全面限制，包括要求從事敏感密碼學研究的人員取得美國政府安全許可、限制商用 AI 尋找加密演算法弱點的能力，以及 NSA 對重大發現有優先檢視權；Google、OpenAI 與 Anthropic 已應 NSA 要求暫停相關研究，其中 Google 自 11 月起實質停擺、Anthropic 自 10 月起暫停。路透無法確認提案是否會成為正式規定、如何執行、由誰監管；若成真，將是美國政府首次對前沿實驗室的研究議題設下事前審查式管制。",
+   "blurb_en": "In a December 6 exclusive, Reuters reported that the US National Security Agency is weighing sweeping restrictions on AI companies' cryptography research, including requiring US government-issued security clearances for sensitive cryptography work, limiting commercial AI users' ability to find weaknesses in encryption algorithms, and giving the NSA a first look at significant findings. Google, OpenAI and Anthropic have already paused related research at the NSA's request — Google effectively halted since November, Anthropic since October. Reuters could not confirm whether the proposals will become formal requirements, how they would be enforced, or who would police them; if enacted, it would be the first pre-review-style control the US government has placed on a frontier lab research topic."
+  },
+  {
+   "n": 2,
+   "rank": 2,
+   "title": "美司法部長 Blanche：無證據顯示輝達或黃仁勳違法，調查對象是把晶片轉運至中國的買家",
+   "blurb": "司法部長 Todd Blanche 12 月 6 日接連上 NBC《Meet the Press》與 ABC《This Week》，重申司法部目前沒有證據顯示輝達或黃仁勳違反刑事法律，並稱輝達是「良好的企業公民」；但他同時證實，司法部正調查多家涉嫌把輝達產品轉運至中國的公司，調查對象是買家而非輝達本身，並稱若出現新證據，評估會改變。參議院擬於 12 月 17 日傳喚商務部長盧特尼克作證，出口管制調查與國會聽證仍在進行。",
+   "blurb_en": "Attorney General Todd Blanche appeared on NBC's Meet the Press and ABC's This Week on December 6, reiterating that the Justice Department currently has no evidence that Nvidia or CEO Jensen Huang violated criminal laws and calling Nvidia \"a good corporate citizen.\" He also confirmed the department is investigating several companies suspected of diverting Nvidia products to China — with the buyers, not Nvidia, as the target — and said the assessment would change if new evidence emerged. The Senate plans to summon Commerce Secretary Howard Lutnick on December 17, and the export-control investigations and hearings continue."
+  },
+  {
+   "n": 3,
+   "rank": 3,
+   "title": "英國商務大臣 Reynolds：單獨為 AI 立法「適得其反」，恐失去前沿模型使用權",
+   "blurb": "英國商務大臣 Jonathan Reynolds 12 月 6 日在 BBC《Sunday with Laura Kuenssberg》節目上拒絕另立 AI 新法，稱若英國單方面立法、結果失去前沿模型的使用權，將「適得其反」；他也反對把發布前獨立測試列為法定義務。Reynolds 說前沿模型開發主要在美國、其次中國，單一國家無法有效立法規範；英國目前沒有專門的 AI 法律，依靠既有機構分業監管，工黨承諾過的前沿模型法案至今仍未送交國會。",
+   "blurb_en": "UK Business Secretary Jonathan Reynolds rejected calls for a new AI law on the BBC's Sunday with Laura Kuenssberg on December 6, saying that legislating unilaterally and losing access to frontier models as a result would be \"counterproductive\"; he also opposed making pre-release independent testing a legal requirement. Reynolds argued frontier models are developed mainly in the US and then China, so no single country could effectively legislate for them. Britain has no dedicated AI statute and relies on existing regulators, and the frontier-models bill Labour promised has still not reached Parliament."
+  }
+ ],
+ "weekday": "星期一"
+}
