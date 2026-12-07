@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 每日早報 · 2026-12-07</title>
+<style>
+  :root{
+    --bg:#faf8f4; --card:#fffdf9; --ink:#1d1915; --muted:#71685b; --faint:#a39a8a;
+    --hairline:#e9e0d0; --border:#ece3d2;
+    --ember:#b45309; --ember-deep:#8a3d05; --gold:#d9a441;
+    --serif:ui-serif,"Songti TC","STSong","Noto Serif TC","Noto Serif CJK TC",serif;
+    --mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace;
+    --dot-model:#b45309; --dot-funding:#3f7a4e; --dot-policy:#8a5a83;
+    --dot-app:#2f7d7a; --dot-oss:#5b6470; --dot-research:#7a6a9a; --dot-other:#a89f90;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#14110d; --card:#1d1814; --ink:#f1ebe0; --muted:#a79d8c; --faint:#6f665a;
+      --hairline:#2b251e; --border:#372d21;
+      --ember:#e5a05c; --ember-deep:#f2bc7d; --gold:#d9a441;
+      --dot-model:#e5a05c; --dot-funding:#82bd8d; --dot-policy:#c69dc2;
+      --dot-app:#82c6c1; --dot-oss:#9aa3ad; --dot-research:#b3a1d6; --dot-other:#8d8474;
+    }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","PingFang SC","Hiragino Sans GB","Microsoft JhengHei","Noto Sans TC",sans-serif;
+    line-height:1.75;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:680px;margin:0 auto;padding:36px 16px 72px}
+  .masthead{margin-bottom:30px}
+  .brand{display:flex;align-items:center;gap:9px;margin-bottom:14px}
+  .brand .mark{width:9px;height:9px;background:var(--ember);border-radius:2px;flex-shrink:0}
+  .brand .bt{font-family:var(--mono);font-size:11px;letter-spacing:.3em;color:var(--muted)}
+  .masthead h1{font-family:var(--serif);font-size:36px;font-weight:700;margin:0 0 8px;letter-spacing:.08em}
+  .dateline{font-size:14.5px;color:var(--muted);margin:0 0 4px}
+  .dayline{font-family:var(--mono);font-size:11px;letter-spacing:.22em;color:var(--faint);margin:0 0 4px}
+  .meta{font-size:12.5px;color:var(--faint);margin:0}
+  .signal{height:3px;margin-top:20px;border-radius:2px;
+    background:linear-gradient(90deg,var(--ember) 0%,var(--gold) 45%,transparent 100%)}
+  .hero{font-family:var(--serif);font-size:15.5px;line-height:1.85;margin:0 0 30px}
+  section{margin-bottom:38px}
+  .sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:16px}
+  .sec-num{font-family:var(--mono);font-size:12px;color:var(--ember);letter-spacing:.1em;flex-shrink:0}
+  .sec-head h2{font-size:15px;margin:0;letter-spacing:.14em;font-weight:700;flex-shrink:0}
+  .sec-head .rule{flex:1;height:1px;background:var(--hairline);transform:translateY(-4px)}
+  .tldr{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:20px 20px 20px 12px}
+  .tldr ol{margin:0;padding-left:26px}
+  .tldr li{margin:8px 0;font-size:14px}
+  .tldr li::marker{font-family:var(--mono);font-size:12px;color:var(--ember)}
+  .tldr a{color:var(--ink);text-decoration:none;border-bottom:1px dotted var(--faint)}
+  .tldr a:hover{color:var(--ember);border-bottom-color:var(--ember)}
+  .top3{display:grid;gap:10px}
+  .mini{position:relative;background:var(--card);border:1px solid var(--border);border-radius:12px;
+    padding:15px 18px 15px 20px;overflow:hidden}
+  .mini::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;
+    background:linear-gradient(var(--ember),var(--gold))}
+  .mini .rank{font-family:var(--mono);font-size:11px;letter-spacing:.18em;color:var(--ember);display:block;margin-bottom:6px}
+  .mini a{color:var(--ink);text-decoration:none;font-weight:700;font-size:15px}
+  .mini a:hover{color:var(--ember)}
+  .mini p{margin:7px 0 0;font-size:13.5px;color:var(--muted)}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:14px;
+    padding:22px 20px;margin-bottom:14px;scroll-margin-top:16px}
+  .card .head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+  .num{font-family:var(--mono);font-size:12px;color:var(--faint);letter-spacing:.08em}
+  .card.is-top .num{color:var(--ember);font-weight:700}
+  .tag{display:inline-flex;align-items:center;font-size:11.5px;padding:2px 10px;border-radius:999px;
+    border:1px solid var(--border);color:var(--muted)}
+  .tag::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--dot,var(--faint));margin-right:7px;flex-shrink:0}
+  .tag-model{--dot:var(--dot-model)}
+  .tag-funding{--dot:var(--dot-funding)}
+  .tag-policy{--dot:var(--dot-policy)}
+  .tag-app{--dot:var(--dot-app)}
+  .tag-oss{--dot:var(--dot-oss)}
+  .tag-research{--dot:var(--dot-research)}
+  .tag-other{--dot:var(--dot-other)}
+  .card h3{font-family:var(--serif);font-size:19px;margin:2px 0 5px;line-height:1.55;font-weight:700}
+  .card .en{font-size:12.5px;color:var(--faint);margin:0 0 10px;font-style:italic}
+  .card .lede{font-size:14px;color:var(--muted);margin:0 0 12px;padding-left:10px;border-left:2px solid var(--ember)}
+  .card p.body{font-size:14.5px;margin:0 0 10px;text-align:justify}
+  .card .foot{margin-top:14px;padding-top:12px;border-top:1px dashed var(--hairline);
+    font-size:12.5px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 14px}
+  .card .foot a{color:var(--ember);text-decoration:none}
+  .card .foot a:hover{text-decoration:underline}
+  .card .foot .note{flex-basis:100%}
+  .src-label{font-weight:700;color:var(--muted)}
+  footer{border-top:1px solid var(--hairline);padding-top:20px;color:var(--muted);font-size:13px}
+  footer p{margin:0}
+  @media (max-width:560px){
+    .masthead h1{font-size:29px}
+    .card{padding:18px 16px}
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header class="masthead">
+    <div class="brand"><span class="mark"></span><span class="bt">AI DAILY BRIEFING</span></div>
+    <h1>AI 每日早報</h1>
+    <p class="dateline">2026 年 12 月 7 日 · 星期一</p>
+    <p class="dayline">MONDAY · 台北時間</p>
+    <p class="meta">時間視窗：2026-12-06 09:00 至 2026-12-07 09:00（台北時間）· 共 10 條</p>
+    <div class="signal"></div>
+  </header>
+  <p class="hero">過去 24 小時，路透揭露美國國安局正研議對 AI 密碼學研究設限，三大實驗室已應要求暫停；司法部長 Blanche 公開為輝達背書，稱無證據顯示違法、調查對象是轉運晶片的買家；英國商務大臣拒絕另立 AI 新法，稱恐失去前沿模型使用權；馬斯克稱 Colossus 2 約 30 天內翻倍至 2.5GW。</p>
+  <section>
+    <div class="sec-head"><span class="sec-num">01</span><h2>一句話速覽</h2><span class="rule"></span></div>
+    <div class="tldr"><ol>
+      <li><a href="#card-1">路透 12 月 6 日獨家報導，美國國家安全局正研議對 AI 公司的密碼學研究祭出全面限制，包括要求從事敏感密碼學研究的人員取得美國政府安全許可、限制商用 AI 尋找加密演算法弱點的能力，以及 NSA 對重大發現有優先檢視權；Google、OpenAI 與 Anthropic 已應 NSA 要求暫停相關研究，其中 Google 自 11 月起實質停擺、Anthropic 自 10 月起暫停。路透無法確認提案是否會成為正式規定、如何執行、由誰監管；若成真，將是美國政府首次對前沿實驗室的研究議題設下事前審查式管制。</a></li>
+      <li><a href="#card-2">司法部長 Todd Blanche 12 月 6 日接連上 NBC《Meet the Press》與 ABC《This Week》，重申司法部目前沒有證據顯示輝達或黃仁勳違反刑事法律，並稱輝達是「良好的企業公民」；但他同時證實，司法部正調查多家涉嫌把輝達產品轉運至中國的公司，調查對象是買家而非輝達本身，並稱若出現新證據，評估會改變。參議院擬於 12 月 17 日傳喚商務部長盧特尼克作證，出口管制調查與國會聽證仍在進行。</a></li>
+      <li><a href="#card-3">英國商務大臣 Jonathan Reynolds 12 月 6 日在 BBC《Sunday with Laura Kuenssberg》節目上拒絕另立 AI 新法，稱若英國單方面立法、結果失去前沿模型的使用權，將「適得其反」；他也反對把發布前獨立測試列為法定義務。Reynolds 說前沿模型開發主要在美國、其次中國，單一國家無法有效立法規範；英國目前沒有專門的 AI 法律，依靠既有機構分業監管，工黨承諾過的前沿模型法案至今仍未送交國會。</a></li>
+      <li><a href="#card-4">馬斯克 12 月 6 日在 X 上轉發 Epoch AI 的排名並評論，稱 SpaceX 的 Colossus 2 數據中心 IT 電力容量將在約 30 天內增至目前的約兩倍；按 Epoch AI 估計，Colossus 2 目前 IT 電力容量達 1,246 兆瓦，為全球最大，領先亞馬遜新卡萊爾園區的 1,037 兆瓦與 OpenAI 阿比林星際之門的 824 兆瓦，翻倍後約達 2.5 吉瓦。此目標未經獨立核實，Epoch AI 自身僅預估 2027 年第一季達 1,776 兆瓦，應視為目標而非已確認的里程碑。</a></li>
+      <li><a href="#card-5">舊金山 vibe-coding 新創 Anything 週末發信通知用戶，宣布不再做 AI 應用建構器，距其以 1 億美元估值募得 1,100 萬美元僅約一年多；編輯器 12 月 11 日停用，代管服務 2027 年 1 月 4 日下線，用戶須在 2027 年 3 月 4 日前匯出或遷移專案，否則程式碼、資料庫與資產將被永久刪除，公司建議遷往 Replit，8 月推出的 AI 代理平台 Skydive 也同步收攤。</a></li>
+      <li><a href="#card-6">外媒報導指美國收緊先進晶片出口管制，輝達要求台灣合作夥伴暫停搭載其先進晶片的 AI 伺服器出貨，被點名的業者包括仁寶與華碩，單季恐有新台幣千億元營收面臨風險；華碩與仁寶 12 月 6 日週日罕見接連發布重大訊息，雙雙駁斥報導，強調伺服器業務營運正常、遵循相關規範。原始爆料為單一外媒，傳聞本身未經證實且已被否認，本條以「公司駁斥」為報導角度。</a></li>
+      <li><a href="#card-7">程式設計師 Eric S. Raymond 因 LessWrong 用 Pangram 審查其貼文、標示部分內容疑似 AI 生成，公開批評 Pangram 是「騙局」；Pangram 執行長 Max Spero 12 月 6 日在 X 回應，呼籲外界「不要假裝 Pangram 是萬無一失的：錯誤是會發生的」，並稱混合文本（AI 草稿經人工編輯）是目前最大弱點。Pangram 近期剛宣布由 a16z 領投的 5,000 萬美元融資，Substack 今年夏天已整合其檢測工具，準確度爭議直接影響出版與教育場景的採用。</a></li>
+      <li><a href="#card-8">環境部 12 月 6 日發布新聞稿，表示參加數位發展部推動的「台灣主權 AI 訓練語料庫」，將 20 多年累積的近 1.4 萬本環境研究報告整理成可供大型語言模型訓練的繁體中文語料並對外釋出，規模約 35 億詞元，占整體 AI 訓練語料數量超過一半，居全國政府機關第一名。相同數據數發部已於 12 月 4 日成果交流會公布，12 月 6 日為環境部自己的新聞稿。</a></li>
+      <li><a href="#card-9">數發部研擬「網路爬蟲治理參考文件」，規劃以三層檢核法協助內容業者釐清資料類型、是否開放爬取，以及是否同意被用於訓練 AI，目前已有兩家電子書業者試用，目標明年上半年公布。數發部指出，robots.txt 僅具公告作用而不具上鎖功能，即使網站未阻擋爬蟲，也不代表同意資料用於 AI 訓練；參考文件不具強制力，實際約束仍待後續立法或產業自律。</a></li>
+      <li><a href="#card-10">《衛報》12 月 6 日報導，多位 Etsy 賣家因不滿平台新的 AI 訓練條款，在聖誕銷售旺季關店抗議，稱是「背後捅刀」；新條款允許平台及其第三方夥伴使用賣家內容「開發、訓練、測試與改進 AI 與機器學習技術」，12 月 16 日生效，美國賣家無一般性退出選項。條款本身是 10 月底發布、11 月 23 日收窄，新聞點是 12 月 6 日的報導與關店潮，而非新條款。</a></li>
+    </ol></div>
+  </section>
+  <section>
+    <div class="sec-head"><span class="sec-num">02</span><h2>今日頭條</h2><span class="rule"></span></div>
+    <div class="top3">
+      <div class="mini"><span class="rank">01</span><a href="#card-1">NSA 擬對 AI 密碼學研究設限：須持安全許可、重大發現先送審；Google、OpenAI、Anthropic 已暫停</a><p>路透 12 月 6 日獨家報導，美國國家安全局正研議對 AI 公司的密碼學研究祭出全面限制，包括要求從事敏感密碼學研究的人員取得美國政府安全許可、限制商用 AI 尋找加密演算法弱點的能力，以及 NSA 對重大發現有優先檢視權；Google、OpenAI 與 Anthropic 已應 NSA 要求暫停相關研究，其中 Google 自 11 月起實質停擺、Anthropic 自 10 月起暫停。路透無法確認提案是否會成為正式規定、如何執行、由誰監管；若成真，將是美國政府首次對前沿實驗室的研究議題設下事前審查式管制。</p></div>
+      <div class="mini"><span class="rank">02</span><a href="#card-2">美司法部長 Blanche：無證據顯示輝達或黃仁勳違法，調查對象是把晶片轉運至中國的買家</a><p>司法部長 Todd Blanche 12 月 6 日接連上 NBC《Meet the Press》與 ABC《This Week》，重申司法部目前沒有證據顯示輝達或黃仁勳違反刑事法律，並稱輝達是「良好的企業公民」；但他同時證實，司法部正調查多家涉嫌把輝達產品轉運至中國的公司，調查對象是買家而非輝達本身，並稱若出現新證據，評估會改變。參議院擬於 12 月 17 日傳喚商務部長盧特尼克作證，出口管制調查與國會聽證仍在進行。</p></div>
+      <div class="mini"><span class="rank">03</span><a href="#card-3">英國商務大臣 Reynolds：單獨為 AI 立法「適得其反」，恐失去前沿模型使用權</a><p>英國商務大臣 Jonathan Reynolds 12 月 6 日在 BBC《Sunday with Laura Kuenssberg》節目上拒絕另立 AI 新法，稱若英國單方面立法、結果失去前沿模型的使用權，將「適得其反」；他也反對把發布前獨立測試列為法定義務。Reynolds 說前沿模型開發主要在美國、其次中國，單一國家無法有效立法規範；英國目前沒有專門的 AI 法律，依靠既有機構分業監管，工黨承諾過的前沿模型法案至今仍未送交國會。</p></div>
+    </div>
+  </section>
+  <section>
+    <div class="sec-head"><span class="sec-num">03</span><h2>全部資訊</h2><span class="rule"></span></div>
+    <article class="card is-top" id="card-1">
+      <div class="head"><span class="num">01</span><span class="tag tag-policy">政策</span></div>
+      <h3>NSA 擬對 AI 密碼學研究設限：須持安全許可、重大發現先送審；Google、OpenAI、Anthropic 已暫停</h3>
+      <p class="en">NSA Weighs Sweeping Restrictions on AI-Powered Cryptography Research</p>
+      <p class="lede">路透 12 月 6 日獨家報導，美國國家安全局正研議對 AI 公司的密碼學研究祭出全面限制，包括要求從事敏感密碼學研究的人員取得美國政府安全許可、限制商用 AI 尋找加密演算法弱點的能力，以及 NSA 對重大發現有優先檢視權；Google、OpenAI 與 Anthropic 已應 NSA 要求暫停相關研究，其中 Google 自 11 月起實質停擺、Anthropic 自 10 月起暫停。路透無法確認提案是否會成為正式規定、如何執行、由誰監管；若成真，將是美國政府首次對前沿實驗室的研究議題設下事前審查式管制。</p>
+      <p class="body">12 月 5 日 OpenAI 與 Anthropic 才發表聯合聲明，證實兩家研究人員在測試未發布模型時，各自發現部分網路密碼學的底層數學弱點，並已通報美國政府；路透 12 月 6 日的獨家報導揭露，美國國家安全局早已要求三大實驗室暫停相關研究，並正研議把管制變成正式規則。</p>
+      <p class="body">據兩名知情人士說法，NSA 考慮中的限制包括：從事敏感密碼學研究的人員須取得美國政府核發的安全許可、限制商用 AI 用戶尋找加密演算法弱點的能力，以及 NSA 對重大發現有優先檢視權；NSA 已把擬議規則分享給 AI 公司。</p>
+      <p class="body">Google、OpenAI 與 Anthropic 已應 NSA 要求暫停 AI 密碼學研究，其中 Google 自 11 月起實質停擺，Anthropic 自 10 月起暫停；Google 暫停與 NSA 擬加嚴管制的消息此前未曾曝光。</p>
+      <p class="body">路透坦言無法確認這些提案是否會成為美國政府的正式要求、如何執行、由哪個機構監管；消息人士也透露，NSA 的動作與中國可能竊取美國 AI 密碼學研究成果的擔憂有關，有估計稱中國模型的能力僅落後美國約 90 天。</p>
+      <p class="body">若成真，這將是美國政府首次對前沿 AI 實驗室的研究議題設下事前審查式管制，與上一期「後量子遷移提前至 2027 年上半年」形成政策組合拳；但專家質疑管制能否奏效，因為外國 AI 企業仍可自由進行同類研究，而一旦研究列為機密，非美國籍密碼學家可能無權查閱自己的成果。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/" target="_blank" rel="noopener">路透社</a><a href="https://www.cna.com.tw/news/ait/202612070012.aspx" target="_blank" rel="noopener">中央社</a><a href="https://www.ftvnews.com.tw/news/detail/2026C07W0121" target="_blank" rel="noopener">民視新聞網</a><span class="note">路透刊出時刻為 21:53 UTC（台北時間 12 月 7 日 05:53）；暫停本身較早（Google 自 11 月、Anthropic 自 10 月），12 月 6 日的新進展是管制提案本身與 Google 暫停首度曝光；路透無法確認提案是否會成為正式規定。</span></div>
+    </article>
+    <article class="card is-top" id="card-2">
+      <div class="head"><span class="num">02</span><span class="tag tag-policy">政策</span></div>
+      <h3>美司法部長 Blanche：無證據顯示輝達或黃仁勳違法，調查對象是把晶片轉運至中國的買家</h3>
+      <p class="en">Attorney General Blanche Says No Evidence Nvidia or Huang Broke Laws</p>
+      <p class="lede">司法部長 Todd Blanche 12 月 6 日接連上 NBC《Meet the Press》與 ABC《This Week》，重申司法部目前沒有證據顯示輝達或黃仁勳違反刑事法律，並稱輝達是「良好的企業公民」；但他同時證實，司法部正調查多家涉嫌把輝達產品轉運至中國的公司，調查對象是買家而非輝達本身，並稱若出現新證據，評估會改變。參議院擬於 12 月 17 日傳喚商務部長盧特尼克作證，出口管制調查與國會聽證仍在進行。</p>
+      <p class="body">黃仁勳 12 月 3 日在參議院銀行委員會就晶片走私作證後，兩黨議員持續質疑輝達是否違法，參議員華倫更稱黃仁勳向國會說謊、應被起訴；川普先前也公開表示司法部沒有輝達犯罪的證據。</p>
+      <p class="body">司法部長 Todd Blanche 12 月 6 日接連上 NBC《Meet the Press》與 ABC《This Week》，重申司法部目前沒有證據顯示輝達或黃仁勳違反刑事法律，並稱輝達是「良好的企業公民」；被問及黃仁勳是否違法，他回答「就看過聽證會而言，沒有」。</p>
+      <p class="body">Blanche 同時證實，司法部正調查多家涉嫌把輝達產品轉運至中國的公司，調查對象是買家而非輝達本身；他說調查是「因為他們是誰、以及他們往來的公司」，而非因為輝達涉嫌犯罪，並稱若出現新證據，評估會改變。</p>
+      <p class="body">Blanche 也否認黃仁勳構成國安風險，並稱輝達曾探討協助追蹤伺服器的方法，包括在每台伺服器加裝追蹤器，但現行法規不允許；他拒絕透露是否曾向川普表示黃仁勳已洗清嫌疑。</p>
+      <p class="body">這是川普政府高層首次在電視上為輝達公開背書，短期緩解輝達的刑事風險敘事；但出口管制調查與國會聽證仍在進行，參議院擬於 12 月 17 日傳喚商務部長盧特尼克作證，華倫則推動跨黨派法案，封堵先進晶片出口中國、要求晶片加裝追蹤技術，事件未結案。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/" target="_blank" rel="noopener">TechCrunch</a><a href="https://www.cnn.com/2026/12/06/politics/blanche-doj-no-evidence-nvidia-huang" target="_blank" rel="noopener">CNN</a><a href="https://www.jpost.com/international/article-917306" target="_blank" rel="noopener">耶路撒冷郵報</a><span class="note">路透同日另報導兩黨議員質疑商務部長盧特尼克對出口的監督；12 月 17 日傳喚盧特尼克為計畫，尚未舉行。</span></div>
+    </article>
+    <article class="card is-top" id="card-3">
+      <div class="head"><span class="num">03</span><span class="tag tag-policy">政策</span></div>
+      <h3>英國商務大臣 Reynolds：單獨為 AI 立法「適得其反」，恐失去前沿模型使用權</h3>
+      <p class="en">UK Business Secretary Reynolds Rules Out Standalone AI Law</p>
+      <p class="lede">英國商務大臣 Jonathan Reynolds 12 月 6 日在 BBC《Sunday with Laura Kuenssberg》節目上拒絕另立 AI 新法，稱若英國單方面立法、結果失去前沿模型的使用權，將「適得其反」；他也反對把發布前獨立測試列為法定義務。Reynolds 說前沿模型開發主要在美國、其次中國，單一國家無法有效立法規範；英國目前沒有專門的 AI 法律，依靠既有機構分業監管，工黨承諾過的前沿模型法案至今仍未送交國會。</p>
+      <p class="body">英國國會人權聯合委員會 9 月曾呼籲設立單一獨立 AI 監管機構並立法，MI6 首長 12 月 5 日亦在杜哈論壇警告 AI 風險；要求政府立法管制的呼聲持續升高。</p>
+      <p class="body">商務大臣 Jonathan Reynolds 12 月 6 日在 BBC《Sunday with Laura Kuenssberg》節目上拒絕另立 AI 新法，稱若英國單方面立法、結果失去前沿模型的使用權，將「適得其反」；他也反對把發布前獨立測試列為法定義務。</p>
+      <p class="body">Reynolds 說前沿模型開發主要在美國、其次中國，單一國家無法有效立法規範，「提議監管體系的國家根本沒有可監管的對象，與有業者卻無監管一樣糟」；他強調英國仍主張「人類控制」與國際合作，並非放任不管。</p>
+      <p class="body">英國目前沒有專門的 AI 法律，依靠 Ofcom 與資訊專員辦公室等既有機構分業監管；工黨承諾過的前沿模型法案至今仍未送交國會，官員也不願照搬歐盟《AI 法案》，希望在英國明年主辦 G20 時推動國際規則。</p>
+      <p class="body">英國正式表態走「不另立 AI 專法」路線，與歐盟《AI 法案》形成對照，也回應了 Jaan Tallinn 等人要求暫停訓練的呼聲；但在 MI6 警告隔天就由內閣大臣公開踩煞車，政府內部對 AI 風險的步調差異也隨之浮上檯面。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.byteseu.com/2572678/" target="_blank" rel="noopener">Bytes Europe（衛報轉載）</a><a href="https://cryptobriefing.com/uk-government-rejects-new-ai-regulation/" target="_blank" rel="noopener">CryptoBriefing</a><a href="https://www.thetimes.com/uk/politics/article/ceos-warned-replace-technology-ai-attacks-cyber-security-ncsc-s6bnnbdv6" target="_blank" rel="noopener">The Times</a><span class="note">《衛報》原文連結未取得，以 Bytes Europe 轉載與 CryptoBriefing、The Times 交叉核實；MI6 首長警告為上一期內容。</span></div>
+    </article>
+    <article class="card" id="card-4">
+      <div class="head"><span class="num">04</span><span class="tag tag-other">其他</span></div>
+      <h3>馬斯克稱 Colossus 2 約 30 天內翻倍至 2.5GW，續居全球最大 AI 數據中心</h3>
+      <p class="en">Musk Says Colossus 2 Will Roughly Double to About 2.5 GW Within 30 Days</p>
+      <p class="lede">馬斯克 12 月 6 日在 X 上轉發 Epoch AI 的排名並評論，稱 SpaceX 的 Colossus 2 數據中心 IT 電力容量將在約 30 天內增至目前的約兩倍；按 Epoch AI 估計，Colossus 2 目前 IT 電力容量達 1,246 兆瓦，為全球最大，領先亞馬遜新卡萊爾園區的 1,037 兆瓦與 OpenAI 阿比林星際之門的 824 兆瓦，翻倍後約達 2.5 吉瓦。此目標未經獨立核實，Epoch AI 自身僅預估 2027 年第一季達 1,776 兆瓦，應視為目標而非已確認的里程碑。</p>
+      <p class="body">馬斯克 12 月 6 日在 X 上轉發 Epoch AI 的排名並評論，稱 SpaceX 的 Colossus 2 數據中心 IT 電力容量將在約 30 天內增至目前的約兩倍；他轉發的貼文引述 Epoch AI 估計，Colossus 2 目前 IT 電力容量達 1,246 兆瓦，為全球最大。</p>
+      <p class="body">按 Epoch AI 的數據，Colossus 2 領先亞馬遜新卡萊爾園區的 1,037 兆瓦與 OpenAI 阿比林星際之門的 824 兆瓦；翻倍後約達 2.5 吉瓦（2,492 兆瓦），將遠遠拋開其他園區。</p>
+      <p class="body">馬斯克前一天（12 月 5 日）才在 X 上徵求現成的 GB300 算力租賃以供 Grok 推理，顯示擴張需求迫切；11 月底園區已接入田納西河谷管理局 500 千伏電網，另有約 1.24 吉瓦的燃氣渦輪機許可容量。</p>
+      <p class="body">此目標未經獨立核實，Epoch AI 自身的預測較為保守，僅預估 2027 年第一季達 1,776 兆瓦；以 Epoch 的換算，馬斯克列出的晶片數量僅能支撐約 2,115 兆瓦，且馬斯克過去的時程也曾跑在獨立估計之前。</p>
+      <p class="body">應把 30 天翻倍視為目標而非已確認的里程碑；但即便打折，Colossus 2 的擴張速度仍在拉大與對手的差距，算力競賽的勝負將取決於誰能持續把電力接進園區，而非誰先宣布數字。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://teslanorth.com/2026/12/06/spacex-colossus-2-double-it-power-musk/" target="_blank" rel="noopener">TeslaNorth</a><a href="https://i10x.ai/news/colossus-2-double-30-days-musk-gb300-rent-epoch" target="_blank" rel="noopener">i10x</a><a href="https://cryptobriefing.com/colossus-2-double-it-power-30-days/" target="_blank" rel="noopener">CryptoBriefing</a><span class="note">馬斯克 X 貼文時刻為 09:27 UTC；2.5 吉瓦為 1,246 兆瓦翻倍的換算數字，馬斯克本人未直接說出該數字；Epoch AI 預測 2027 年第一季僅 1,776 兆瓦，目標未經獨立核實。</span></div>
+    </article>
+    <article class="card" id="card-5">
+      <div class="head"><span class="num">05</span><span class="tag tag-app">應用</span></div>
+      <h3>Vibe-coding 新創 Anything 關閉 AI 應用建構器：編輯器 12/11 停用、代管 2027/1/4 下線</h3>
+      <p class="en">Vibe-Coding Startup Anything Shuts Down Its AI App Builder a Year After $100M Valuation</p>
+      <p class="lede">舊金山 vibe-coding 新創 Anything 週末發信通知用戶，宣布不再做 AI 應用建構器，距其以 1 億美元估值募得 1,100 萬美元僅約一年多；編輯器 12 月 11 日停用，代管服務 2027 年 1 月 4 日下線，用戶須在 2027 年 3 月 4 日前匯出或遷移專案，否則程式碼、資料庫與資產將被永久刪除，公司建議遷往 Replit，8 月推出的 AI 代理平台 Skydive 也同步收攤。</p>
+      <p class="body">舊金山 vibe-coding 新創 Anything 週末發信通知用戶，宣布不再做 AI 應用建構器，距其以 1 億美元估值募得 1,100 萬美元僅約一年多；公司已停止新用戶註冊。</p>
+      <p class="body">編輯器 12 月 11 日停用，代管服務 2027 年 1 月 4 日下線，屆時平台上的應用將全部離線；用戶須在 2027 年 3 月 4 日前匯出或遷移專案，否則程式碼、資料庫與資產將被永久刪除。</p>
+      <p class="body">公司建議用戶遷往競爭對手 Replit，並提供匯出為 ZIP 與網域轉移指引；其 8 月推出的 AI 代理建構平台 Skydive 也同步收攤，未用完的預付點數將於 1 月 4 日前退費。</p>
+      <p class="body">Anything 由 Dhruv Amin 與 Marcus Lowe 創立，投資方包括 Footwork、Uncork Capital、Bessemer Venture Partners 與 M13，網站自稱有 150 萬名建構者；公司稱是「艱難決定」，要把公司帶往「新方向」，但未說明新方向是什麼，也未說明關閉原因。</p>
+      <p class="body">這是繼印度 Rocket（11 月 29 日宣布 12 月 31 日關閉）後，短期內第二家 vibe-coding 新創收攤，反映該賽道在 Lovable、Replit 夾擊下的洗牌；也提醒用戶 vibe-coding 平台的代管依賴風險，對「AI 泡沫」敘事亦有指標意義。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/" target="_blank" rel="noopener">TechCrunch</a><a href="https://cryptobriefing.com/anything-shuts-down-ai-app-builder-a-year-after-100m-valuation/" target="_blank" rel="noopener">CryptoBriefing</a><span class="note">編輯器停用（12 月 11 日）、代管下線（2027 年 1 月 4 日）、刪除期限（2027 年 3 月 4 日）皆為公司公告時程；關閉原因與新方向未說明。</span></div>
+    </article>
+    <article class="card" id="card-6">
+      <div class="head"><span class="num">06</span><span class="tag tag-policy">政策</span></div>
+      <h3>傳輝達要求暫停 AI 伺服器出貨，華碩、仁寶 12 月 6 日發重訊駁斥</h3>
+      <p class="en">Asus and Compal Issue Emergency Filings Denying Nvidia Asked Them to Halt AI Server Shipments</p>
+      <p class="lede">外媒報導指美國收緊先進晶片出口管制，輝達要求台灣合作夥伴暫停搭載其先進晶片的 AI 伺服器出貨，被點名的業者包括仁寶與華碩，單季恐有新台幣千億元營收面臨風險；華碩與仁寶 12 月 6 日週日罕見接連發布重大訊息，雙雙駁斥報導，強調伺服器業務營運正常、遵循相關規範。原始爆料為單一外媒，傳聞本身未經證實且已被否認，本條以「公司駁斥」為報導角度。</p>
+      <p class="body">外媒報導指美國收緊先進晶片出口管制，輝達要求台灣合作夥伴暫停搭載其先進晶片的 AI 伺服器出貨，被點名的業者包括仁寶與華碩，單季恐有新台幣千億元營收面臨風險；華碩與仁寶 12 月 6 日週日罕見接連發布重大訊息，雙雙駁斥報導。</p>
+      <p class="body">兩家公司強調伺服器業務營運正常、遵循相關規範；仁寶與華碩皆未說明是否接獲輝達任何通知，僅否認報導內容。</p>
+      <p class="body">背景是美國新一輪出口管制措施於 2026 年 11 月 19 日生效，74 台 B300 伺服器涉嫌轉運至中國一案持續延燒；黃仁勳 12 月 3 日才在參議院銀行委員會就晶片走私作證，司法部長 Blanche 12 月 6 日亦就此事表態。</p>
+      <p class="body">原始爆料為單一外媒，兩家台媒均引述該爆料加上公司重訊；傳聞本身未經證實，且已被當事公司否認。</p>
+      <p class="body">後續值得追蹤的三項進展為管制措施實施情形、台灣相關出口管制法案審議進度，以及 B300 轉運案的司法發展；本條以「公司駁斥」為報導角度，不以傳聞為事實。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.businesstoday.com.tw/article/category/183025/post/202612060003/" target="_blank" rel="noopener">今周刊</a><a href="https://news.ebc.net.tw/news/world/584124" target="_blank" rel="noopener">東森新聞</a><span class="note">底層傳聞本身未經證實且已被否認，本條以「公司駁斥」為報導角度；原始爆料為單一外媒。</span></div>
+    </article>
+    <article class="card" id="card-7">
+      <div class="head"><span class="num">07</span><span class="tag tag-app">應用</span></div>
+      <h3>Pangram 執行長坦承：自家 AI 檢測器並非萬無一失，混合文本最弱</h3>
+      <p class="en">Pangram CEO Admits Its AI Detector Is Not Infallible, Mixed Text Is the Weakest Spot</p>
+      <p class="lede">程式設計師 Eric S. Raymond 因 LessWrong 用 Pangram 審查其貼文、標示部分內容疑似 AI 生成，公開批評 Pangram 是「騙局」；Pangram 執行長 Max Spero 12 月 6 日在 X 回應，呼籲外界「不要假裝 Pangram 是萬無一失的：錯誤是會發生的」，並稱混合文本（AI 草稿經人工編輯）是目前最大弱點。Pangram 近期剛宣布由 a16z 領投的 5,000 萬美元融資，Substack 今年夏天已整合其檢測工具，準確度爭議直接影響出版與教育場景的採用。</p>
+      <p class="body">程式設計師 Eric S. Raymond 因 LessWrong 用 Pangram 審查其貼文、標示部分內容疑似 AI 生成，公開批評 Pangram 是「騙局」「無用垃圾」。</p>
+      <p class="body">Pangram 執行長 Max Spero 12 月 6 日在 X 回應，呼籲外界「不要假裝 Pangram 是萬無一失的：錯誤是會發生的」；他表示純人類撰寫的文本，公司高度有信心會評為 100% 人類，但純 AI 生成的文本未必每次都拿到 100% AI 分數。</p>
+      <p class="body">混合文本（AI 草稿經人工編輯）是目前最大弱點、改善重點；據轉述報導引述的內部測試，混合文本的正確分類率僅約 65%，但此數字見於轉述報導，TechCrunch 原文未必有此數，引用時宜謹慎。</p>
+      <p class="body">Pangram 近期剛宣布由 a16z 領投的 5,000 萬美元融資，且 Substack 今年夏天已整合其檢測工具；準確度爭議直接影響其在出版與教育場景的採用。</p>
+      <p class="body">連檢測工具商執行長都公開承認誤判，凸顯 AI 生成內容檢測作為「裁判」的可靠性邊界；在校園與出版場域以檢測結果定奪原創性的做法，恐怕得重新評估。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/" target="_blank" rel="noopener">TechCrunch</a><a href="https://www.tokenpost.com/news/technology/69926" target="_blank" rel="noopener">TokenPost</a><span class="note">僅 TechCrunch 一家主要媒體＋執行長本人 X 貼文，TokenPost 為轉述；65% 一數見於轉述報導，TechCrunch 原文未必有此數。</span></div>
+    </article>
+    <article class="card" id="card-8">
+      <div class="head"><span class="num">08</span><span class="tag tag-policy">政策</span></div>
+      <h3>環境部釋出近 1.4 萬本研究報告供 AI 訓練，約 35 億詞元居政府機關第一</h3>
+      <p class="en">Taiwan&#x27;s Environment Ministry Releases Nearly 14,000 Research Reports for AI Training</p>
+      <p class="lede">環境部 12 月 6 日發布新聞稿，表示參加數位發展部推動的「台灣主權 AI 訓練語料庫」，將 20 多年累積的近 1.4 萬本環境研究報告整理成可供大型語言模型訓練的繁體中文語料並對外釋出，規模約 35 億詞元，占整體 AI 訓練語料數量超過一半，居全國政府機關第一名。相同數據數發部已於 12 月 4 日成果交流會公布，12 月 6 日為環境部自己的新聞稿。</p>
+      <p class="body">環境部 12 月 6 日發布新聞稿，表示參加數位發展部推動的「台灣主權 AI 訓練語料庫」，將 20 多年累積的近 1.4 萬本環境研究報告整理成可供大型語言模型訓練的繁體中文語料並對外釋出。</p>
+      <p class="body">規模約 35 億詞元，占整體 AI 訓練語料數量超過一半，居全國政府機關第一名；報告涵蓋空氣品質、水質、化學物質、資源循環及氣候變遷等議題。</p>
+      <p class="body">目的是讓 AI 從台灣的環境經驗學習在地用語，民眾用日常生活說法詢問環境問題時也能得到易懂的解答；此舉有助台灣主權 AI 發展，讓模型訓練資料更貼近台灣語言與專業領域。</p>
+      <p class="body">數發部已於 12 月 4 日的語料庫成果交流會公布相同數據（語料庫總量 65 億詞元，其中環境部約 35 億詞元），12 月 6 日為環境部自己的新聞稿；本條以環境部發布新聞稿為事件日。</p>
+      <p class="body">政府機關的專業語料持續釋出，有助繁體中文模型補上在地知識缺口；但語料品質與授權條件仍待後續檢驗，開放數量不等於訓練效果。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14650" target="_blank" rel="noopener">環境部</a><a href="https://news.ltn.com.tw/news/life/breakingnews/5664835" target="_blank" rel="noopener">自由時報</a><a href="https://udn.com/news/story/7266/9923418" target="_blank" rel="noopener">聯合新聞網</a><span class="note">相同數據（語料庫總量 65 億詞元、環境部約 35 億詞元）數發部已於 12 月 4 日成果交流會公布，12 月 6 日為環境部自己的新聞稿，本條以新聞稿發布日計。</span></div>
+    </article>
+    <article class="card" id="card-9">
+      <div class="head"><span class="num">09</span><span class="tag tag-policy">政策</span></div>
+      <h3>數發部研擬網路爬蟲治理參考原則，三層檢核釐清 AI 訓練能否用網站資料</h3>
+      <p class="en">Taiwan&#x27;s Digital Ministry Drafts Web-Crawler Governance Guidelines for AI Training</p>
+      <p class="lede">數發部研擬「網路爬蟲治理參考文件」，規劃以三層檢核法協助內容業者釐清資料類型、是否開放爬取，以及是否同意被用於訓練 AI，目前已有兩家電子書業者試用，目標明年上半年公布。數發部指出，robots.txt 僅具公告作用而不具上鎖功能，即使網站未阻擋爬蟲，也不代表同意資料用於 AI 訓練；參考文件不具強制力，實際約束仍待後續立法或產業自律。</p>
+      <p class="body">AI 模型訓練需要大量資料，部分透過網路爬蟲取得，衍生侵權爭議；網站技術上讓人抓取、條款上卻不准用的落差是爭議根源。</p>
+      <p class="body">數發部研擬「網路爬蟲治理參考文件」，規劃以三層檢核法協助內容業者釐清資料類型、是否開放爬取，以及是否同意被用於訓練 AI，目前已有兩家電子書業者試用；目標明年上半年公布參考文件。</p>
+      <p class="body">數發部指出，robots.txt 僅具公告作用而不具上鎖功能，即使網站未阻擋爬蟲，也不代表同意資料用於 AI 訓練；技術可抓取與授權同意是兩回事。</p>
+      <p class="body">數發部已舉行利害關係人政策溝通會議，並與台灣電子書協會、台北市雜誌商業同業公會等討論。</p>
+      <p class="body">參考文件若順利公布，將給內容業者一套判斷工具，也給 AI 業者一條較明確的取用邊界；但參考文件不具強制力，實際約束仍待後續立法或產業自律。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.cna.com.tw/news/afe/202612060021.aspx" target="_blank" rel="noopener">中央社</a><a href="https://money.udn.com/money/story/5612/9922871" target="_blank" rel="noopener">經濟日報</a><span class="note">單一原始來源（中央社），經濟日報與聯合新聞網皆為中央社轉載；刊出時刻 09:56 台北時間，視窗開始後 56 分鐘。</span></div>
+    </article>
+    <article class="card" id="card-10">
+      <div class="head"><span class="num">10</span><span class="tag tag-other">其他</span></div>
+      <h3>Etsy 賣家因 AI 訓練條款關店抗議：聖誕旺季稱「背後捅刀」</h3>
+      <p class="en">Etsy Sellers Close Shops in Protest Over AI Training Clause Ahead of Christmas</p>
+      <p class="lede">《衛報》12 月 6 日報導，多位 Etsy 賣家因不滿平台新的 AI 訓練條款，在聖誕銷售旺季關店抗議，稱是「背後捅刀」；新條款允許平台及其第三方夥伴使用賣家內容「開發、訓練、測試與改進 AI 與機器學習技術」，12 月 16 日生效，美國賣家無一般性退出選項。條款本身是 10 月底發布、11 月 23 日收窄，新聞點是 12 月 6 日的報導與關店潮，而非新條款。</p>
+      <p class="body">《衛報》12 月 6 日報導，多位 Etsy 賣家因不滿平台新的 AI 訓練條款，在聖誕銷售旺季關店抗議，稱是「背後捅刀」。</p>
+      <p class="body">新條款允許平台及其第三方夥伴使用賣家內容「開發、訓練、測試與改進 AI 與機器學習技術」，12 月 16 日生效，美國賣家無一般性退出選項。</p>
+      <p class="body">經營多年、聖誕旺季正值銷售高峰的賣家（War and Peas、Cognitive Surplus 等）關店抗議；Etsy 承諾不會用賣家內容訓練「複製原創作品」的模型，但廣泛訓練權仍保留。</p>
+      <p class="body">條款本身是 10 月底發布、11 月 23 日收窄，12 月 16 日生效；新聞點是 12 月 6 日的《衛報》報導與關店潮，而非新條款。</p>
+      <p class="body">創作者平台的 AI 訓練授權爭議再添一例，顯示平台條款與創作者權益的拉扯已從訴訟走向集體行動；聖誕旺季關店也讓抗議的經濟代價格外醒目。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="http://finwire.io/news/business-news/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy" target="_blank" rel="noopener">finwire（衛報轉載）</a><a href="https://aiweekly.co/alerts/etsy-sellers-shutter-shops-before-christmas-over-ai-training-clause" target="_blank" rel="noopener">AI Weekly</a><a href="https://www.el-fondo.com/en/news/etsy-sellers-close-shops-over-new-ai-training-policy" target="_blank" rel="noopener">el-fondo</a><span class="note">條款本身為 10 月舊聞（11 月 23 日收窄、12 月 16 日生效），新聞點是 12 月 6 日的《衛報》報導與關店潮；《衛報》原文連結未取得，以轉載核實。</span></div>
+    </article>
+  </section>
+  <footer>
+  <p>來源說明：本期 10 條，皆來自官方部落格、英文與中文科技媒體、跑分榜與社群；發布類條目依方案 B 以兩個獨立來源核對事件日期，核對不上的已降級或棄用；發布時間不確定者標「未確認」，不猜測。週末新聞偏少，經五層來源完整掃描與方案 B 核驗後，窗口內可核實的 AI 新聞不足 15 條，未以無關內容填充。</p>
+  <p>排除說明：上一期 10 條本日無新進展可另立條；VentureBeat 代理分析文章 RSS 於 12 月 6 日 23:00 UTC 重新列出，但文章本身刊於 12 月 5 日，屬聚合翻新，已排除；FBI ARTEX 警示（12 月 5 日）、DoorDash AI 輔助入侵揭露（12 月 3 日）、YouTube 全 AI 音樂排除分潤（12 月 4 日）、歐盟擬對 OpenAI、Anthropic 啟動 AI 法案程序（12 月 4 日）、Qwen4-35B-A3B 開源（12 月 4 日）、MiniMax M4（12 月 3 日）、Mistral Le Chat 改名 Vibe（12 月 5 日）、微軟 Freehand（12 月 5 日）、OECD 經濟展望（12 月 4 日）、輝達 SEC 申報延遲（12 月 4 日）皆在視窗外；MSRA Freehand 論文提交日為 12 月 1 日、中國電信星辰大模型確切發布日未確認、第十六屆中國航展 12 月 7 日開幕（視窗結束之後），皆未收錄。</p>
+  <p>已核實未收錄說明：VentureBeat 代理安全評論（單一來源純觀點、無新聞事件）、SNL 惡搞黃仁勳聽證會（娛樂性質）、eToro 量子抗性比特幣測試網（與 AI 關聯薄弱）、X 流傳的 Opus 5.5、Gemini 4 Krypton 等傳聞（皆單一社群來源、未經媒體或官方跟進）、中國電信星辰大模型 285B（確切發布日未確認）、摩爾線程 2 萬卡 GPU 交付（僅聚合榜單標題、無原始報導），皆經核實，因版面取捨或來源不足未單獨立條。</p>
+  <p>單一來源／轉載說明：Pangram 檢測器僅 TechCrunch 一家主要媒體＋執行長本人 X 貼文，TokenPost 為轉述；數發部爬蟲治理僅中央社一家原始來源，經濟日報與聯合新聞網皆為中央社轉載；華碩／仁寶重訊的底層傳聞為單一外媒爆料且已被否認；Etsy 關店抗議《衛報》原文連結未取得，以多家轉載核實；Reynolds《衛報》原文連結未取得，以轉載與 CryptoBriefing、The Times 交叉核實；Colossus 2 翻倍為馬斯克本人說法、目標未經獨立核實；以上皆已於條目備註中說明。</p>
+  <p>未讀取說明：Bloomberg Technology RSS 因網域阻擋未能直接開啟，改以搜尋核實；The Verge、Ars Technica、MIT Technology Review、Wired 原站未直接打開，改以搜尋核實；X 有登入牆，改以搜尋與轉述核實；36氪首頁遭安全檢測攔截、新智元網域待售、TechOrange 僅 Cookie 頁；Reddit、知乎未直接讀取，改以搜尋與彙整核實；跑分榜視窗內無登頂、超車或新模型上榜；Hugging Face 熱門榜原站三次開啟皆失敗，改以第三方快照核實。</p>
+  </footer>
+</div>
+</body>
+</html>
