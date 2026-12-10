@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 每日早報 · 2026-12-10</title>
+<style>
+  :root{
+    --bg:#faf8f4; --card:#fffdf9; --ink:#1d1915; --muted:#71685b; --faint:#a39a8a;
+    --hairline:#e9e0d0; --border:#ece3d2;
+    --ember:#b45309; --ember-deep:#8a3d05; --gold:#d9a441;
+    --serif:ui-serif,"Songti TC","STSong","Noto Serif TC","Noto Serif CJK TC",serif;
+    --mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace;
+    --dot-model:#b45309; --dot-funding:#3f7a4e; --dot-policy:#8a5a83;
+    --dot-app:#2f7d7a; --dot-oss:#5b6470; --dot-research:#7a6a9a; --dot-other:#a89f90;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#14110d; --card:#1d1814; --ink:#f1ebe0; --muted:#a79d8c; --faint:#6f665a;
+      --hairline:#2b251e; --border:#372d21;
+      --ember:#e5a05c; --ember-deep:#f2bc7d; --gold:#d9a441;
+      --dot-model:#e5a05c; --dot-funding:#82bd8d; --dot-policy:#c69dc2;
+      --dot-app:#82c6c1; --dot-oss:#9aa3ad; --dot-research:#b3a1d6; --dot-other:#8d8474;
+    }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","PingFang SC","Hiragino Sans GB","Microsoft JhengHei","Noto Sans TC",sans-serif;
+    line-height:1.75;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:680px;margin:0 auto;padding:36px 16px 72px}
+  .masthead{margin-bottom:30px}
+  .brand{display:flex;align-items:center;gap:9px;margin-bottom:14px}
+  .brand .mark{width:9px;height:9px;background:var(--ember);border-radius:2px;flex-shrink:0}
+  .brand .bt{font-family:var(--mono);font-size:11px;letter-spacing:.3em;color:var(--muted)}
+  .masthead h1{font-family:var(--serif);font-size:36px;font-weight:700;margin:0 0 8px;letter-spacing:.08em}
+  .dateline{font-size:14.5px;color:var(--muted);margin:0 0 4px}
+  .dayline{font-family:var(--mono);font-size:11px;letter-spacing:.22em;color:var(--faint);margin:0 0 4px}
+  .meta{font-size:12.5px;color:var(--faint);margin:0}
+  .signal{height:3px;margin-top:20px;border-radius:2px;
+    background:linear-gradient(90deg,var(--ember) 0%,var(--gold) 45%,transparent 100%)}
+  .hero{font-family:var(--serif);font-size:15.5px;line-height:1.85;margin:0 0 30px}
+  section{margin-bottom:38px}
+  .sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:16px}
+  .sec-num{font-family:var(--mono);font-size:12px;color:var(--ember);letter-spacing:.1em;flex-shrink:0}
+  .sec-head h2{font-size:15px;margin:0;letter-spacing:.14em;font-weight:700;flex-shrink:0}
+  .sec-head .rule{flex:1;height:1px;background:var(--hairline);transform:translateY(-4px)}
+  .tldr{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:20px 20px 20px 12px}
+  .tldr ol{margin:0;padding-left:26px}
+  .tldr li{margin:8px 0;font-size:14px}
+  .tldr li::marker{font-family:var(--mono);font-size:12px;color:var(--ember)}
+  .tldr a{color:var(--ink);text-decoration:none;border-bottom:1px dotted var(--faint)}
+  .tldr a:hover{color:var(--ember);border-bottom-color:var(--ember)}
+  .top3{display:grid;gap:10px}
+  .mini{position:relative;background:var(--card);border:1px solid var(--border);border-radius:12px;
+    padding:15px 18px 15px 20px;overflow:hidden}
+  .mini::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;
+    background:linear-gradient(var(--ember),var(--gold))}
+  .mini .rank{font-family:var(--mono);font-size:11px;letter-spacing:.18em;color:var(--ember);display:block;margin-bottom:6px}
+  .mini a{color:var(--ink);text-decoration:none;font-weight:700;font-size:15px}
+  .mini a:hover{color:var(--ember)}
+  .mini p{margin:7px 0 0;font-size:13.5px;color:var(--muted)}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:14px;
+    padding:22px 20px;margin-bottom:14px;scroll-margin-top:16px}
+  .card .head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+  .num{font-family:var(--mono);font-size:12px;color:var(--faint);letter-spacing:.08em}
+  .card.is-top .num{color:var(--ember);font-weight:700}
+  .tag{display:inline-flex;align-items:center;font-size:11.5px;padding:2px 10px;border-radius:999px;
+    border:1px solid var(--border);color:var(--muted)}
+  .tag::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--dot,var(--faint));margin-right:7px;flex-shrink:0}
+  .tag-model{--dot:var(--dot-model)}
+  .tag-funding{--dot:var(--dot-funding)}
+  .tag-policy{--dot:var(--dot-policy)}
+  .tag-app{--dot:var(--dot-app)}
+  .tag-oss{--dot:var(--dot-oss)}
+  .tag-research{--dot:var(--dot-research)}
+  .tag-other{--dot:var(--dot-other)}
+  .card h3{font-family:var(--serif);font-size:19px;margin:2px 0 5px;line-height:1.55;font-weight:700}
+  .card .en{font-size:12.5px;color:var(--faint);margin:0 0 10px;font-style:italic}
+  .card .lede{font-size:14px;color:var(--muted);margin:0 0 12px;padding-left:10px;border-left:2px solid var(--ember)}
+  .card p.body{font-size:14.5px;margin:0 0 10px;text-align:justify}
+  .card .foot{margin-top:14px;padding-top:12px;border-top:1px dashed var(--hairline);
+    font-size:12.5px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 14px}
+  .card .foot a{color:var(--ember);text-decoration:none}
+  .card .foot a:hover{text-decoration:underline}
+  .card .foot .note{flex-basis:100%}
+  .src-label{font-weight:700;color:var(--muted)}
+  footer{border-top:1px solid var(--hairline);padding-top:20px;color:var(--muted);font-size:13px}
+  footer p{margin:0}
+  @media (max-width:560px){
+    .masthead h1{font-size:29px}
+    .card{padding:18px 16px}
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header class="masthead">
+    <div class="brand"><span class="mark"></span><span class="bt">AI DAILY BRIEFING</span></div>
+    <h1>AI 每日早報</h1>
+    <p class="dateline">2026 年 12 月 10 日 · 星期四</p>
+    <p class="dayline">THURSDAY · 台北時間</p>
+    <p class="meta">時間視窗：2026-12-09 09:00 至 2026-12-10 09:00（台北時間）· 共 15 條</p>
+    <div class="signal"></div>
+  </header>
+  <p class="hero">過去 24 小時，Google 企業 Gemini 智能體全球推廣、可改跑 Claude 與 OpenAI 模型；輝達壓線補交 10-Q，警告台灣出貨恐面臨「重大」罰款；Nscale 現金告急、取消 16.5 億美元收購並暫停 Anthropic 資料中心工程；OpenAI 攜手 Moonshot 為 ChatGPT 加上暴力風險早期介入；Black Forest Labs 推出 FLUX 3.1 Video，雙榜首日登頂。</p>
+  <section>
+    <div class="sec-head"><span class="sec-num">01</span><h2>一句話速覽</h2><span class="rule"></span></div>
+    <div class="tldr"><ol>
+      <li><a href="#card-1">Google 執行長 Sundar Pichai 12 月 9 日宣布，10 月發表的企業版 Gemini 智能體即日起分階段全球推廣，直接內嵌於 Gmail、Docs、Sheets 等 Workspace 應用，並推出專做重複性工作的「minis」個人與團隊協作智能體；最大亮點是模型不再綁定自家，管理員即日起可選用 Anthropic 的 Claude Opus 5.5 與 Sonnet 5.5，OpenAI 模型下週起以預覽形式提供，Google Cloud 屆時將成為唯一同時提供三大封閉模型家族的超大雲端業者。此舉把企業智能體的競爭從「誰的模型最強」轉向「誰的平台最能容納所有模型」。</a></li>
+      <li><a href="#card-2">輝達 12 月 9 日壓線遞交延遲的 10-Q 季報，首度警告正在審查涉及單一客戶的台灣管制產品出貨，相關罰款「合理可能發生且可能重大」，金額目前無法估計；季報同時揭露美國證券交易委員會、司法部、商務部與多州政府正調查 Megaspeed、出口管制合規、黃仁勳個人關係與董事會決策，風險因素章節從約 6 頁擴至約 14 頁。另據同期申報，黃仁勳 11 月 11 日因違反公司行為準則辭職、隨後復任，同意至 2028 財年僅領 1 美元年薪、不拿現金獎金與新股，並沒收約 1.89 億美元未歸屬股票。</a></li>
+      <li><a href="#card-3">英國 AI 雲端商 Nscale 12 月 9 日宣布取消 16.5 億美元全股票收購 Anyscale，並暫停西維吉尼亞州 Monarch 資料中心園區的建設工程；主因是與輝達的關鍵信貸支持談判拖延未決，加上首次公開發行延至 2027 年，現金吃緊。Monarch 園區是為 Anthropic 興建的算力基地，六年合約金額約 446 億美元、Anthropic 可在交付延誤時退出，而完工還需至少 300 億美元資金。AI 基建「先簽大單、再找錢」的擴張模式，首次出現大型承建商撐不住的案例。</a></li>
+      <li><a href="#card-4">OpenAI 12 月 9 日宣布與暴力防治組織 Moonshot 合作，在 ChatGPT 加入暴力相關對話的早期介入機制：對持續且令人擔憂的暴力興趣對話，先發出站內警告、終止並移除對話，跨對話重複出現時可暫停帳號 24 小時，最嚴重者仍可永久停用；OpenAI 稱，有防護的帳號在早期對照中，發出具他人受害風險訊息的量平均減少 43%。這是雙方合作的首個公開成果，也回應了近期 AI 與暴力事件的社會壓力。</a></li>
+      <li><a href="#card-5">Black Forest Labs 12 月 9 日推出 FLUX 3.1 Video 影片模型，單次請求可同時吃進最多 8 張圖片、影片與音訊參考，生成帶同步配樂的短片，並經 BFL API 與 FLUX Studio 全面上線；品質模式首日即登頂 Design Arena 兩個參考轉影片榜，多圖轉影片 1,338 分、多模態轉影片 1,400 分。官方稱 5 秒 720p 影片從兩張參考圖生成僅需 28.1 秒，比同級模型平均快 2.4 倍以上。</a></li>
+      <li><a href="#card-6">上海新創 ACE ROBOTICS 12 月 9 日發布並開源世界動作基礎模型 Kairos 3.2，號稱業界首個原生為實體智能體設計的基礎模型：以 20 萬小時第一人稱人類影片與 22.9 億條階層式動作指令預訓練，支援零樣本泛化與上下文學習，可在機器人端即時運行。技術報告稱其登頂五項具身智能基準；在宇樹 G1 真機測試中，未練過的倒咖啡任務僅補一條人類示範影片、無須重新訓練，成功率從 0% 提升至 70%。</a></li>
+      <li><a href="#card-7">昆侖萬維 12 月 9 日正式發布 SkyAudio，號稱全球首個全音頻場景理解、生成、編輯一體化模型：把語音、音樂、音效與環境聲放進同一模型，既可從文字生成完整聲景，也能按指令修改已有音頻，覆蓋 74 種音頻編輯功能、支援 400 多種語言與 26 種中文方言。團隊同時開源 SkyAudio-EditBench 評測基準與 GitHub 專案 SkyAudio-V1，技術報告見 arXiv:2612.11830。</a></li>
+      <li><a href="#card-8">Sakana AI 12 月 9 日開源 AutoSim（Apache 2.0）：不訓練神經網路，而是讓 Claude Code、Codex CLI、Gemini CLI 等程式碼智能體反覆撰寫、執行並修正完整的數值模擬程式，直到預測與觀測吻合，產出方程式與假設皆可檢視的原始碼。在 20 組物理數據集上，9 組的最終步預測誤差為八種方法中最低；官方 X 公告時間為 12 月 9 日 05:10 UTC。</a></li>
+      <li><a href="#card-9">美司法部起訴書解封的簡訊 12 月 9 日進一步曝光：超微電腦共同創辦人廖益賢 2025 年 4 月傳訊給邵書偉，要求拍一張「美麗老闆」的照片，檢方稱照片中的女子即 Megaspeed 前高層 Alice Huang，她雖未被起訴，但被指為走私鏈的關鍵中間人；簡訊另揭露共謀者以 100 人團隊與「假伺服器」瞞過海關檢查。彭博同日披露，邵男早年曾販售內衣，之後才轉入電子業。本條為 12 月 9 日披露的簡訊內容，起訴書本身 12 月 8 日解封、上一期已報導。</a></li>
+      <li><a href="#card-10">Google 12 月 9 日宣布試點開放個人版 AI Ultra 訂閱，訂戶可在七款第三方程式碼智能體——Amp、Vercel 的 fx、Hermes Agent、omp、OpenClaw、OpenCode、Pi——以獨立的每月額度使用 Gemini 4 Neon、Carbon、Hydrogen 與 Gemini 3.5 Flash-Lite；試點為期 30 天、至 2027 年 1 月 9 日止，且不影響既有 Antigravity、Gemini App 與 AI Studio 的用量上限。此舉把 Gemini 4 從 Google 自家工具解放出來，直接打進開發者已在用的寫碼工作流。</a></li>
+      <li><a href="#card-11">Zscaler 12 月 9 日推出代理企業安全新品，核心是 Agent Time Machine：可逐步回放智能體過去七天的提示、檔案存取與連線行為，像黑盒子一樣還原事故經過；另有端點 AI 安全正式上線、統一 AI 與資料保護，以及整合 OpenAI GPT-5.6 Cyber 與 Anthropic Mythos 5.1 前沿網路模型，用於繪製可利用的攻擊路徑。AI 智能體開始擁有身分與行為紀錄，資安廠商正把它們當作需要問責的「員工」來管理。</a></li>
+      <li><a href="#card-12">為 AI 智能體打造搜尋引擎的 Exa 12 月 9 日宣布 5 億美元 D 輪，由 Menlo Ventures 領投，估值 70 億美元，七個月內較 2 月 2.5 億美元 C 輪的 22 億美元估值成長逾三倍；年收入已逾 1 億美元，每月處理逾 34 億次請求。同日 Exa 亦推出 Exa Flights，讓智能體可搜尋 3,700 萬個定期航班並取得即時動態。投資人正把「智能體搜尋層」視為與模型同等重要的核心基礎設施。</a></li>
+      <li><a href="#card-13">OpenAI 12 月 9 日發布 18 頁技術報告，首度以實測數據回答 ChatGPT 查詢的水電用量：以 2026 年 7 月 0.1% 的 ChatGPT 與 Codex 真實請求估算，典型查詢中位數用電 0.33 瓦時（約等於電視開 15 秒）、數據中心現場用水 0.002 毫升（約一粒芝麻大小）；但平均值高得多——用電 2.9 瓦時、用水 0.97 毫升，反映少數長時間任務拉高了平均。報告亦稱，2026 年 3 月至 7 月間，每次查詢用電下降 27%、現場用水下降 49%。</a></li>
+      <li><a href="#card-14">中國信通院 12 月 9 日公布 2026 年 12 月「方升」大模型基準測試結果：對 30 餘個國內外大模型與智能體完成 132 次系統評估，Anthropic 的 Claude Fable 5.2 以 70.95 分綜合能力居首、OpenAI 的 GPT-6.2 Astra 以 65.79 分居次；MiniMax M4 以 61.5 分位列第十，是前十中唯一的國產模型，代碼能力專項同樣是唯一進前十的國產模型。信通院稱，2026 年大模型綜合能力整體提升逾 30%。</a></li>
+      <li><a href="#card-15">Simbian 12 月 9 日發布 Simbian-1 Forester，號稱全球首個具「湧現式網路防禦能力」的 AI 模型：以 Qwen 3.8 27B 為基底、經 100 場模擬攻擊行動強化學習訓練而成，未曾被示範威脅獵捕方法，卻自行學會像資深威脅獵人一樣分頭追查；自家網路防禦基準覆蓋率從基底的 17.8% 升至 31.9%，每次成功獵捕中位成本約 0.47 美元。訓練數據已分享給多家前沿實驗室，並經 Deep Cogito 獨立驗證。</a></li>
+    </ol></div>
+  </section>
+  <section>
+    <div class="sec-head"><span class="sec-num">02</span><h2>今日頭條</h2><span class="rule"></span></div>
+    <div class="top3">
+      <div class="mini"><span class="rank">01</span><a href="#card-1">Google 企業 Gemini 智能體全球推廣：可改跑 Claude、OpenAI 模型</a><p>Google 執行長 Sundar Pichai 12 月 9 日宣布，10 月發表的企業版 Gemini 智能體即日起分階段全球推廣，直接內嵌於 Gmail、Docs、Sheets 等 Workspace 應用，並推出專做重複性工作的「minis」個人與團隊協作智能體；最大亮點是模型不再綁定自家，管理員即日起可選用 Anthropic 的 Claude Opus 5.5 與 Sonnet 5.5，OpenAI 模型下週起以預覽形式提供，Google Cloud 屆時將成為唯一同時提供三大封閉模型家族的超大雲端業者。此舉把企業智能體的競爭從「誰的模型最強」轉向「誰的平台最能容納所有模型」。</p></div>
+      <div class="mini"><span class="rank">02</span><a href="#card-2">輝達壓線補交 10-Q：台灣出貨恐面臨「重大」罰款，黃仁勳領 1 美元年薪至 2028 財年</a><p>輝達 12 月 9 日壓線遞交延遲的 10-Q 季報，首度警告正在審查涉及單一客戶的台灣管制產品出貨，相關罰款「合理可能發生且可能重大」，金額目前無法估計；季報同時揭露美國證券交易委員會、司法部、商務部與多州政府正調查 Megaspeed、出口管制合規、黃仁勳個人關係與董事會決策，風險因素章節從約 6 頁擴至約 14 頁。另據同期申報，黃仁勳 11 月 11 日因違反公司行為準則辭職、隨後復任，同意至 2028 財年僅領 1 美元年薪、不拿現金獎金與新股，並沒收約 1.89 億美元未歸屬股票。</p></div>
+      <div class="mini"><span class="rank">03</span><a href="#card-3">Nscale 現金告急：取消 16.5 億美元收購 Anyscale，暫停 Anthropic 資料中心工程</a><p>英國 AI 雲端商 Nscale 12 月 9 日宣布取消 16.5 億美元全股票收購 Anyscale，並暫停西維吉尼亞州 Monarch 資料中心園區的建設工程；主因是與輝達的關鍵信貸支持談判拖延未決，加上首次公開發行延至 2027 年，現金吃緊。Monarch 園區是為 Anthropic 興建的算力基地，六年合約金額約 446 億美元、Anthropic 可在交付延誤時退出，而完工還需至少 300 億美元資金。AI 基建「先簽大單、再找錢」的擴張模式，首次出現大型承建商撐不住的案例。</p></div>
+    </div>
+  </section>
+  <section>
+    <div class="sec-head"><span class="sec-num">03</span><h2>全部資訊</h2><span class="rule"></span></div>
+    <article class="card is-top" id="card-1">
+      <div class="head"><span class="num">01</span><span class="tag tag-app">應用</span></div>
+      <h3>Google 企業 Gemini 智能體全球推廣：可改跑 Claude、OpenAI 模型</h3>
+      <p class="en">Google launches its Gemini Agent for Workspace with support for Anthropic, OpenAI, and new &#x27;Minis&#x27;</p>
+      <p class="lede">Google 執行長 Sundar Pichai 12 月 9 日宣布，10 月發表的企業版 Gemini 智能體即日起分階段全球推廣，直接內嵌於 Gmail、Docs、Sheets 等 Workspace 應用，並推出專做重複性工作的「minis」個人與團隊協作智能體；最大亮點是模型不再綁定自家，管理員即日起可選用 Anthropic 的 Claude Opus 5.5 與 Sonnet 5.5，OpenAI 模型下週起以預覽形式提供，Google Cloud 屆時將成為唯一同時提供三大封閉模型家族的超大雲端業者。此舉把企業智能體的競爭從「誰的模型最強」轉向「誰的平台最能容納所有模型」。</p>
+      <p class="body">Google 執行長 Sundar Pichai 12 月 9 日（週三）在官方部落格宣布，企業版 Gemini 智能體即日起分階段全球推廣；10 月發表時僅為私人預覽，如今正式成為 Google Workspace 內建的預設工作方式。智能體直接嵌進 Gmail（含新 AI 收件匣，一鍵啟動多步驟工作）、Docs、Sheets、Slides、Chat 與 Drive，也能以獨立智能體在網頁與手機上使用，桌面版隨後推出。</p>
+      <p class="body">同日推出的「minis」是專做單一職能的協作智能體，負責入職、新人培訓、每週業績報告、上線準備等重複性工作，無須寫程式即可設定；個人 minis 是使用者工作流程的延伸，團隊 minis 則擁有自己的 Workspace 帳號，可跨團隊協作、參與群聊與文件討論，目前處於預覽階段、十天內陸續開放。</p>
+      <p class="body">模型選擇是本次最大轉折：管理員即日起可選用 Anthropic 的 Claude Opus 5.5 與 Sonnet 5.5，OpenAI 模型下週起在智能體內以預覽形式提供，之後數週內擴大；加上 Model Garden 的 200 多個基礎模型，企業可在同一安全邊界內混用三大封閉模型家族。Google 亦推出 Agentic Data Cloud 與 Knowledge Catalog，稱理解企業脈絡的準確率可提升近四倍、延遲最高降低 33%、token 用量最高減少 75%。</p>
+      <p class="body">背景是 Google 年底密集出貨：上月推出 Gemini 4 Neon，昨日發布 Nano Banana 3，今日再把智能體推向全球；Pichai 透露，Neon 達到 1,000 億 token 的速度比先前模型快五成，Hydrogen 與 Neon 上線前四天的用量更勝 Gemini 3 Pro 一倍以上。VentureBeat 指出，真正的戰場已是「編排層」：誰擁有能跨信件、試算表、程式碼庫與雲端資料倉儲執行多步驟任務的數位員工。</p>
+      <p class="body">影響：Google 選擇擁抱對手模型，等於承認企業客戶不會只押一家，智能體平台的價值將取決於治理、身分與稽核能力，而非單一模型的強弱；對 Anthropic 與 OpenAI 而言，多了一個企業通路，但也意味著它們的模型將在 Google 的圍牆內與 Gemini 同台比價。註：OpenAI 模型尚未上線，下週才進預覽；Claude 與 OpenAI 用量的定價未公布；部分版本（如 Enterprise Starter、教育版、個人 Google One）不在本波開放範圍。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/" target="_blank" rel="noopener">Google 官方部落格</a><a href="https://venturebeat.com/ai/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees" target="_blank" rel="noopener">VentureBeat</a><span class="note">OpenAI 模型下週才進預覽、尚未上線；Claude 與 OpenAI 用量的定價未公布；部分版本不在本波開放範圍。</span></div>
+    </article>
+    <article class="card is-top" id="card-2">
+      <div class="head"><span class="num">02</span><span class="tag tag-policy">政策</span></div>
+      <h3>輝達壓線補交 10-Q：台灣出貨恐面臨「重大」罰款，黃仁勳領 1 美元年薪至 2028 財年</h3>
+      <p class="en">Nvidia Warns of &#x27;Material&#x27; Fines Tied to Taiwan Chip Deliveries</p>
+      <p class="lede">輝達 12 月 9 日壓線遞交延遲的 10-Q 季報，首度警告正在審查涉及單一客戶的台灣管制產品出貨，相關罰款「合理可能發生且可能重大」，金額目前無法估計；季報同時揭露美國證券交易委員會、司法部、商務部與多州政府正調查 Megaspeed、出口管制合規、黃仁勳個人關係與董事會決策，風險因素章節從約 6 頁擴至約 14 頁。另據同期申報，黃仁勳 11 月 11 日因違反公司行為準則辭職、隨後復任，同意至 2028 財年僅領 1 美元年薪、不拿現金獎金與新股，並沒收約 1.89 億美元未歸屬股票。</p>
+      <p class="body">輝達 12 月 9 日（週三）向美國證券交易委員會遞交延遲的 10-Q 季報，趕在最後期限前數小時送件；自 12 月 4 日宣布延遲以來，股價已跌逾 4%，送件後盤後反漲 2.5%。這是輝達自 2006 年以來首度延遲季報，起因是內部調查發現財務報導內控存在重大缺失。</p>
+      <p class="body">季報最受關注的一段是出口管制警告：輝達正在審查涉及單一客戶的台灣管制產品出貨，並表示若發現違規將自行通報；「我們認為，與此出口管制合規事項相關的罰款與處罰合理可能發生，且可能重大」，但因事項尚在早期階段，無法估計金額。台灣客戶在截至 10 月 25 日的季度貢獻約 303 億美元營收，佔總營收逾四分之一。</p>
+      <p class="body">調查範圍同步擴大：季報揭露，美國證券交易委員會、司法部、商務部與多州政府正調查 Megaspeed、其他新舊客戶、出口管制合規、黃仁勳的個人關係與行為，以及公司內控；北加州聯邦檢察官 12 月亦以大陪審團傳票向輝達索取 Megaspeed 相關資料，輝達稱已配合提供文件。公司亦重申內控重大缺失未造成已發布財報錯報，但未來可能導致未能及時防止或發現的重大錯報。</p>
+      <p class="body">同期另一份申報揭露了黃仁勳的處分細節：他於 11 月 11 日因違反公司行為準則與利益衝突政策辭職，隨後復任，同意 2028 財年全年僅領 1 美元底薪、不拿現金獎金、2027 年 3 月薪酬週期不獲新股，並沒收約 1.89 億美元未歸屬股票；財務長 Colette Kress 獲 25 萬美元現金津貼與最高 2,000 萬美元限制股，法務長 Tim Teter 則獲目標 1,500 萬美元的兩年留任獎勵。</p>
+      <p class="body">影響：10-Q 把輝達風暴從媒體調查與國會聽證推進到正式財報揭露，罰款警告與多頭調查並列，意味著法律與財務風險已無法再以「配合調查」一句話帶過；黃仁勳的薪酬處分則顯示董事會試圖以實質懲戒止血，但調查仍在進行、更多事項可能浮現。註：罰款金額無法估計；黃仁勳 12 月 10 日將出席眾院情報委員會機密聽證。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.bloomberg.com/news/articles/2026-12-09/nvidia-files-latest-quarterly-report-before-final-sec-deadline" target="_blank" rel="noopener">彭博社</a><a href="https://www.morningstar.com/news/dow-jones/202612099614/nvidia-warns-of-possible-material-export-control-fines" target="_blank" rel="noopener">Morningstar（道瓊）</a><span class="note">罰款金額目前無法估計；黃仁勳薪酬處分細節引自同期申報，法務長留任獎勵目標為 1,500 萬美元。</span></div>
+    </article>
+    <article class="card is-top" id="card-3">
+      <div class="head"><span class="num">03</span><span class="tag tag-funding">融資</span></div>
+      <h3>Nscale 現金告急：取消 16.5 億美元收購 Anyscale，暫停 Anthropic 資料中心工程</h3>
+      <p class="en">Nscale Faces Cash Crunch, Axes $1.65 Billion Anyscale Deal</p>
+      <p class="lede">英國 AI 雲端商 Nscale 12 月 9 日宣布取消 16.5 億美元全股票收購 Anyscale，並暫停西維吉尼亞州 Monarch 資料中心園區的建設工程；主因是與輝達的關鍵信貸支持談判拖延未決，加上首次公開發行延至 2027 年，現金吃緊。Monarch 園區是為 Anthropic 興建的算力基地，六年合約金額約 446 億美元、Anthropic 可在交付延誤時退出，而完工還需至少 300 億美元資金。AI 基建「先簽大單、再找錢」的擴張模式，首次出現大型承建商撐不住的案例。</p>
+      <p class="body">Nscale 12 月 9 日（週三）宣布終止 7 月 28 日簽署的 Anyscale 收購協議：這筆全股票交易作價 16.5 億美元、交割與首次公開發行掛鉤，簽約至今僅 134 天。彭博報導稱，關鍵原因是與輝達的信貸支持談判拖延未決，加上首次公開發行已從 2026 年第四季延至 2027 年；雙方改以合作方式，本週內推出聯合服務，Anyscale 則開始自行銷售 GPU 算力。</p>
+      <p class="body">現金壓力已反映在財報上：Nscale 前九個月虧損 16.9 億美元、營收僅 3.075 億美元；公司已凍結多個職位招聘、延遲支付供應商款項，內部備忘錄顯示部分供應商一度威脅停工。首次公開發行的估值談判亦不順利：管理層希望以約 300 億美元估值上市，投資人還價僅 160 億至 190 億美元，公司 12 月 3 日宣布延後上市。</p>
+      <p class="body">更大的風險在 Monarch 園區：這座位於西維吉尼亞州的資料中心園區專為 Anthropic 興建，六年合約金額約 446 億美元，目標 2028 年上半年交付 2GW 算力；但僅第一棟樓就需要約 100 億至 105 億美元的資料中心與電力建設費，加上 210 億至 220 億美元的 GPU 與算力設備，合計超過 310 億美元，截至 9 月底僅支出約 10 億美元。Nscale 12 月 9 日在社群平台發文稱，Monarch 園區開始「有序縮減施工」，預期在解決融資問題期間暫時停工，目標 2027 年第一季完成融資。</p>
+      <p class="body">背景是 AI 基建的槓桿擴張：Nscale 手握約 1,058 億美元已簽與已承諾合約總值，其中 Anthropic 約 446 億美元、微軟約 438 億美元，但建設資金幾乎全靠舉債與上市集資；輝達既是投資人、亦曾同意提供 10 億美元融資，信貸支持卻遲遲未定案。Anthropic 若因交付延誤退出，將直接動搖 Nscale 逾四成的未來營收基本盤。</p>
+      <p class="body">影響：Nscale 事件是 AI 基建熱潮的第一道裂縫——算力需求真實存在，但承建商的資金鏈未必跟得上訂單規模；若 Monarch 延期，Anthropic 的算力供給時程亦受牽連，連帶考驗「新雲端商」模式能否撐過融資寒冬。註：Anthropic 合約金額各家報導為 446 億至 450 億美元；前九個月虧損與營收引自申報文件整理。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.bloomberg.com/news/articles/2026-12-09/nscale-axes-1-65-billion-anyscale-deal-in-deepening-cash-crunch" target="_blank" rel="noopener">彭博社</a><a href="https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic" target="_blank" rel="noopener">彭博社</a><a href="https://www.electronicsweekly.com/news/business/nscale-pulls-out-of-anyscale-deal-2026-12/" target="_blank" rel="noopener">Electronics Weekly</a><span class="note">Anthropic 六年合約金額各家報導為 446 億至 450 億美元；前九個月虧損與營收引自申報文件整理。</span></div>
+    </article>
+    <article class="card" id="card-4">
+      <div class="head"><span class="num">04</span><span class="tag tag-policy">政策</span></div>
+      <h3>OpenAI 攜手 Moonshot：ChatGPT 對暴力執念對話祭出警告與 24 小時停權</h3>
+      <p class="en">OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm</p>
+      <p class="lede">OpenAI 12 月 9 日宣布與暴力防治組織 Moonshot 合作，在 ChatGPT 加入暴力相關對話的早期介入機制：對持續且令人擔憂的暴力興趣對話，先發出站內警告、終止並移除對話，跨對話重複出現時可暫停帳號 24 小時，最嚴重者仍可永久停用；OpenAI 稱，有防護的帳號在早期對照中，發出具他人受害風險訊息的量平均減少 43%。這是雙方合作的首個公開成果，也回應了近期 AI 與暴力事件的社會壓力。</p>
+      <p class="body">OpenAI 12 月 9 日（週三）在官方部落格宣布與 Moonshot 合作，在 ChatGPT 導入暴力風險的早期介入層。Moonshot 長期從事暴力極端主義防治，雙方合作的首個成果是把介入時機提前：不再等到用戶明確要求危險內容，而是在對話顯示持續且令人擔憂的暴力興趣時就介入。</p>
+      <p class="body">介入分三級：第一級為站內警告，提醒用戶對話內容令人擔憂；第二級為終止並移除該對話；若同一帳號在不同對話中重複出現相關模式，可暫停帳號 24 小時。最嚴重者仍可永久停用，現有的拒絕回應、停權與通報執法機制維持不變。</p>
+      <p class="body">OpenAI 引用早期對照數據稱，配備相關防護的帳號，發出具他人受害風險訊息的量平均減少 43%；但公司未公布對照組規模與評估方法，該數字為 OpenAI 自己的說法。Moonshot 的角色是提供暴力風險辨識的專業知識，協助界定何種對話模式值得介入。</p>
+      <p class="body">背景是 AI 與暴力事件的社會壓力持續升高：今年以來，多起案件的行為人被指曾與聊天機器人討論暴力內容，家屬與立法者要求平台負起更大責任；OpenAI 先前已因青少年自殺相關訴訟加強安全機制，此次合作等於把「暴力執念」列為與自殘並列的重點防護對象。</p>
+      <p class="body">影響：這是主流聊天機器人首度把「對話模式」本身列為介入依據，而非僅審查單句請求；若 43% 的降幅屬實，早期介入將成為各家平台的標準配備，但「令人擔憂」的界定標準與誤判風險，仍須公開透明的評估。註：43% 為 OpenAI 早期對照說法，未公布方法細節。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://openai.com/index/violence-interventions-in-chatgpt" target="_blank" rel="noopener">OpenAI</a><a href="https://cryptobriefing.com/openai-chatgpt-violence-warnings-moonshot/" target="_blank" rel="noopener">Crypto Briefing</a><span class="note">43% 為 OpenAI 早期對照說法，未公布方法細節；介入分級引自官方部落格。</span></div>
+    </article>
+    <article class="card" id="card-5">
+      <div class="head"><span class="num">05</span><span class="tag tag-model">模型</span></div>
+      <h3>Black Forest Labs 推出 FLUX 3.1 Video：一次吃進 8 個參考素材，雙榜首日登頂</h3>
+      <p class="en">Introducing FLUX 3.1 Video</p>
+      <p class="lede">Black Forest Labs 12 月 9 日推出 FLUX 3.1 Video 影片模型，單次請求可同時吃進最多 8 張圖片、影片與音訊參考，生成帶同步配樂的短片，並經 BFL API 與 FLUX Studio 全面上線；品質模式首日即登頂 Design Arena 兩個參考轉影片榜，多圖轉影片 1,338 分、多模態轉影片 1,400 分。官方稱 5 秒 720p 影片從兩張參考圖生成僅需 28.1 秒，比同級模型平均快 2.4 倍以上。</p>
+      <p class="body">Black Forest Labs 12 月 9 日（週三）推出 FLUX 3.1 Video，主打「參考素材」而非「文字提示」：單次請求可混用最多 8 個圖片、影片與音訊參考，BFL 稱此流程為 Omni Reference，使用者可在提示中為每個參考指定角色——人物、場景或動作編排，模型再把素材拼成帶同步配樂的短片；另支援純文字生影片、首幀圖片轉影片與提示詞剪輯。</p>
+      <p class="body">榜單成績是發布日的亮點：品質模式在 Design Arena 的多圖轉影片榜以 1,338 分、 多模態轉影片榜以 1,400 分雙雙登頂，對手分別為字節跳動 Seedance 2.5 的 1,322 分與 1,342 分；快速模式在兩榜皆排第二。BFL 亦稱，5 秒 720p 影片從兩張參考圖生成僅需 28.1 秒，比同級模型平均快 2.4 倍以上。</p>
+      <p class="body">定價方面，每輸出秒 0.10 至 0.44 美元，依畫質（HD 至 4K）與模式而定，12 月 9 日至 23 日五折、12 月 23 日至 2027 年 1 月 6 日七五折；權重可授權商用，供企業自行部署或微調。輸出為 24fps 的 MP4 檔案，示範用途包括把服裝照片轉為型錄影片、把新角色套入既有駕駛影片並保持動作與節奏。</p>
+      <p class="body">背景是影片生成正從「文字抽卡」走向「素材驅動」：人物與產品在多鏡頭間保持一致，是廣告與電商最在意的環節；FLUX 3.1 Video 把角色、場景、配樂一次交給模型，等於把分鏡、剪輯與配樂的前期工作壓進一次請求。Higgsfield Arena 的通用盲測則給出不同畫面：該模型排第六、勝率 42.6%，顯示其強項在參考素材流程，而非通用電影感。</p>
+      <p class="body">影響：對廣告、電商與社群素材生產而言，可用自有素材驅動的影片模型意味著產製成本與來回溝通同步下降；但榜單成績皆為發布首日結果，長期品質與價格仍待市場驗證。註：榜單分數與生成速度皆為 BFL 說法；Higgsfield 排名引自第三方整理。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://bfl.ai/blog/flux-3-1-video" target="_blank" rel="noopener">Black Forest Labs</a><a href="https://cryptobriefing.com/black-forest-labs-flux-3-1-video-launch/" target="_blank" rel="noopener">Crypto Briefing</a><a href="https://www.unite.ai/black-forest-labs-adds-flux-3-1-video-for-multi-input-clip-creation/" target="_blank" rel="noopener">Unite.AI</a><span class="note">榜單成績為發布首日結果；價格為官方定價；Higgsfield 排名引自第三方整理。</span></div>
+    </article>
+    <article class="card" id="card-6">
+      <div class="head"><span class="num">06</span><span class="tag tag-oss">開源</span></div>
+      <h3>ACE ROBOTICS 開源世界動作模型 Kairos 3.2：一支示範影片讓機器人倒咖啡成功率從 0% 到 70%</h3>
+      <p class="en">ACE ROBOTICS Open-Sources Kairos 3.2, a World-Action Model for Physical Agents</p>
+      <p class="lede">上海新創 ACE ROBOTICS 12 月 9 日發布並開源世界動作基礎模型 Kairos 3.2，號稱業界首個原生為實體智能體設計的基礎模型：以 20 萬小時第一人稱人類影片與 22.9 億條階層式動作指令預訓練，支援零樣本泛化與上下文學習，可在機器人端即時運行。技術報告稱其登頂五項具身智能基準；在宇樹 G1 真機測試中，未練過的倒咖啡任務僅補一條人類示範影片、無須重新訓練，成功率從 0% 提升至 70%。</p>
+      <p class="body">ACE ROBOTICS 12 月 9 日（週三）透過 Media OutReach 發布 Kairos 3.2，定位為「世界—動作」基礎模型：與先規劃、再執行的典型智能體不同，它把決策變成多模態模型的一次前向推理，直接為候選動作打分，跳過多輪推理；推理時以單步預測未來，並快取短視野的視覺特徵重複使用，避免逐幀生成影片的成本。</p>
+      <p class="body">訓練規模是賣點：20 萬小時第一人稱人類影片、22.9 億條多粒度階層式動作指令，模型從人類日常動作中學會物理能力，而非只從機器人示範中學習。技術報告稱，Kairos 3.2 在五項具身智能基準登頂，包括 LIBERO-Plus、RoboTwin 2.0 與 RoboCasa50（以 JiL 智能體系統取得）；模型已上 GitHub 與 Hugging Face，技術報告見 arXiv:2612.00978。</p>
+      <p class="body">真機測試是另一亮點：量子位報導，在宇樹 G1 真機上，未練過的倒咖啡任務僅補一條人類示範影片、無須重新訓練，成功率從 0% 提升至 70%；少樣本條件下的真機成功率則從 46.4% 提升至 75%。ACE ROBOTICS 亦稱已與 MetaX、華為雲、海光、壁仞、阿里雲等合作，確保多平台首日相容。</p>
+      <p class="body">背景是物理 AI 的拼圖正在補齊：2026 年以來，視覺、語言與動作模型陸續到位，世界模型亦密集發布；Kairos 3.2 的定位是端側的「決策大腦」，與同為 12 月 8 日發布的 Niantic Vega（3D 世界模型）形成互補，也與 Sakana 同日開源的 AutoSim（從數據寫模擬器）呼應了「從人類數據學物理」的路線。</p>
+      <p class="body">影響：若少樣本泛化屬實，機器人部署將不再需要為每項任務重訓模型，示範影片即可成為新的部署方式；但登頂五榜與真機數據皆為廠商與技術報告說法，未經獨立驗證，且部分基準成績以 JiL 智能體系統取得，非單一模型成績。註：宇樹 G1 真機測試數據引自量子位 12 月 9 日報導。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.channelnewsasia.com/media-release/ace-robotics-open-sources-kairos-32-world-action-model-learns-zero-shot-and-in-context-robot-skills-egocentric-human-data-6651461" target="_blank" rel="noopener">CNA（Media OutReach 通稿）</a><a href="https://dcmetrowire.com/news/ace-robotics-open-sources-kairos-32-a-world-action-model-for-zero-shot-robot-skills" target="_blank" rel="noopener">DC Metro Wire</a><span class="note">登頂五榜與真機數據皆為廠商與技術報告說法，未經獨立驗證；宇樹 G1 測試數據引自量子位 12 月 9 日報導。</span></div>
+    </article>
+    <article class="card" id="card-7">
+      <div class="head"><span class="num">07</span><span class="tag tag-model">模型</span></div>
+      <h3>昆侖萬維推出全音頻一體化模型 SkyAudio：74 種音頻編輯、支援 400 多種語言</h3>
+      <p class="en">未確認</p>
+      <p class="lede">昆侖萬維 12 月 9 日正式發布 SkyAudio，號稱全球首個全音頻場景理解、生成、編輯一體化模型：把語音、音樂、音效與環境聲放進同一模型，既可從文字生成完整聲景，也能按指令修改已有音頻，覆蓋 74 種音頻編輯功能、支援 400 多種語言與 26 種中文方言。團隊同時開源 SkyAudio-EditBench 評測基準與 GitHub 專案 SkyAudio-V1，技術報告見 arXiv:2612.11830。</p>
+      <p class="body">昆侖萬維 12 月 9 日（週三）正式發布 SkyAudio，定位為全音頻場景理解、生成、編輯一體化模型。過去做一段聲音，要在配音、音效、配樂幾個工具之間來回切換，改一句台詞往往要重錄整段；SkyAudio 試圖把這件事拉回到一句話：哪一句要改、哪個聲音該出現、哪些內容要留下，由創作者說清楚，模型負責實現。</p>
+      <p class="body">技術路線是連續音頻 tokenizer：共享編碼器同時接受語義理解、生成與波形重建三類訓練信號，把聲音內容、生成建模與聲學細節還原一起納入訓練，為語音、音樂、音效與混合聲景提供統一表示。編輯能力覆蓋信號與空間、聲景與音效、音樂、語音、結構與時序五大類、合計 74 項功能；輸入源音頻與一句指令，即可修改語句內容、情緒或語速，添加與替換聲音事件、調整背景氛圍，或改變對白與事件的先後順序，部分任務支援參考音頻指定音色。</p>
+      <p class="body">開放程度方面，SkyAudio-V1 專案已上 GitHub，SkyAudio-EditBench 評測基準同步開源，技術報告為 arXiv:2612.11830；API 測試入口位於 Mureka 平台，需聯繫業務取得內測權限。量子位報導亦提及，文中給出語音合成與音頻編輯基準的評測結果，以及影片翻譯配音、音頻分軌兩條應用鏈路的內部評測數據。</p>
+      <p class="body">背景是音頻 AI 正從單點工具走向一體化：語音合成、音樂生成與音效製作過去各有專用模型，創作者要在多個工具間拼接；SkyAudio 與同日發布的 FLUX 3.1 Video（多參考影片生成）呼應了同一趨勢——把多模態創作收進單一模型，改以提示詞驅動整條產線。</p>
+      <p class="body">影響：對有聲書、短劇、廣告與遊戲配音而言，一體化音頻模型意味著改一句台詞不必重錄整段，後期製作的時間與成本同步下降；但基準成績與應用鏈路數據皆為廠商內部評測，未經獨立驗證。註：「全球首個」為廠商說法；英文原標題未確認。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://36kr.com/newsflashes/4104397572572675" target="_blank" rel="noopener">36氪</a><a href="https://www.qbitai.com/2026/12/516116.html" target="_blank" rel="noopener">量子位</a><span class="note">「全球首個」為廠商說法；英文原標題未確認；技術報告為 arXiv:2612.11830。</span></div>
+    </article>
+    <article class="card" id="card-8">
+      <div class="head"><span class="num">08</span><span class="tag tag-oss">開源</span></div>
+      <h3>Sakana AI 開源 AutoSim：讓程式碼智能體從觀測數據寫出可讀的物理模擬器</h3>
+      <p class="en">Introducing AutoSim: agents that write simulators from data</p>
+      <p class="lede">Sakana AI 12 月 9 日開源 AutoSim（Apache 2.0）：不訓練神經網路，而是讓 Claude Code、Codex CLI、Gemini CLI 等程式碼智能體反覆撰寫、執行並修正完整的數值模擬程式，直到預測與觀測吻合，產出方程式與假設皆可檢視的原始碼。在 20 組物理數據集上，9 組的最終步預測誤差為八種方法中最低；官方 X 公告時間為 12 月 9 日 05:10 UTC。</p>
+      <p class="body">Sakana AI 12 月 9 日（週三）發布 AutoSim，官方部落格標題為〈Introducing AutoSim: agents that write simulators from data〉，程式碼已上 GitHub，論文見 arXiv:2612.11280。做法與主流的「神經網路學物理」相反：AutoSim 不訓練模型，而是把程式碼智能體當作研究員，讓它從觀測數據出發，寫出、執行、除錯一支完整的數值模擬程式，直到模擬結果與觀測吻合。</p>
+      <p class="body">關鍵在「可讀」：產出的不是黑箱權重，而是方程式與假設都寫在原始碼裡的模擬器，研究員可以直接檢查、修改、沿用；智能體在過程中會提出假設、驗證、推翻、再提假設，整個推理鏈留在程式碼與執行紀錄中。Sakana 稱，在 20 組物理數據集上，AutoSim 在 9 組的最終步預測誤差為八種比較方法中最低。</p>
+      <p class="body">支援的智能體包括 Claude Code、Codex CLI 與 Gemini CLI，顯示這套方法不綁定單一模型，而是把「寫模擬器」變成程式碼智能體的通用任務；授權為 Apache 2.0，程式碼與論文同步公開。</p>
+      <p class="body">背景是科學 AI 的兩條路線之爭：一條是把物理裝進神經網路、以預測精度取勝，另一條是讓 AI 寫出人類可讀的科學模型、以可解釋性取勝；AutoSim 屬於後者，與同日 Kairos 3.2「從人類數據學物理」的路線呼應，也與 12 月 8 日 Nano Banana 3「可編輯、可檢視」的取向相近。</p>
+      <p class="body">影響：若此法可擴展到更複雜的物理系統，科學家將能以程式碼形式取得 AI 的物理假設，而非僅得到預測數字；但評測成績為 Sakana 說法，20 組數據集的覆蓋範圍與八種比較方法的選擇仍待獨立檢視。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://pub.sakana.ai/autosim/" target="_blank" rel="noopener">Sakana AI</a><a href="https://arxiv.org/abs/2612.11280" target="_blank" rel="noopener">arXiv</a><a href="http://i10x.ai/news/sakana-ai-autosim-coding-agents-write-physics-simulators-from-data" target="_blank" rel="noopener">i10X</a><span class="note">評測成績為 Sakana 說法；官方 X 公告時間為 12 月 9 日 05:10 UTC。</span></div>
+    </article>
+    <article class="card" id="card-9">
+      <div class="head"><span class="num">09</span><span class="tag tag-policy">政策</span></div>
+      <h3>解封簡訊揭走私細節：假伺服器瞞海關、「美麗老闆」牽出 Alice Huang</h3>
+      <p class="en">Unsealed texts show Alice Huang&#x27;s alleged role in smuggling Nvidia chips to China</p>
+      <p class="lede">美司法部起訴書解封的簡訊 12 月 9 日進一步曝光：超微電腦共同創辦人廖益賢 2025 年 4 月傳訊給邵書偉，要求拍一張「美麗老闆」的照片，檢方稱照片中的女子即 Megaspeed 前高層 Alice Huang，她雖未被起訴，但被指為走私鏈的關鍵中間人；簡訊另揭露共謀者以 100 人團隊與「假伺服器」瞞過海關檢查。彭博同日披露，邵男早年曾販售內衣，之後才轉入電子業。本條為 12 月 9 日披露的簡訊內容，起訴書本身 12 月 8 日解封、上一期已報導。</p>
+      <p class="body">美國司法部追加起訴書解封的簡訊內容 12 月 9 日（週三）經 Ars Technica、The Verge 與彭博跟進報導，焦點是 Megaspeed 前高層 Alice Huang 的角色。起訴書稱，2025 年 4 月邵書偉在 Alice Huang 家中時，廖益賢傳訊說「我想看一張美麗老闆的照片」，收到合照後回覆「哇……這就是美麗的 Megaspeed 老闆的家？」；檢方以「Owner-1」代稱該名高層，稱她雖於 2023 年 11 月卸任董事總經理，仍維持領導角色並持續與邵男合作。</p>
+      <p class="body">簡訊另揭露走私鏈的操作細節：共謀者以約 100 人的團隊運作，以「假伺服器」——無法運作的實體複製品——擺在指定地點應付檢查，讓真正的伺服器先行非法運往中國；廖益賢亦被指向超微電腦合規人員施壓，要求加速審查可疑採購，並以第三方公司下單規避管制。2025 年 7 月，他還催促邵男儘速下單 256 台伺服器，搶佔市場先機。</p>
+      <p class="body">起訴書亦稱，邵男旗下另一家公司生產中國雷達與飛彈系統零組件；三名被告中，邵男與張瑞藏仍在逃，廖益賢等候審判，若罪名成立最高可判 30 年。美國檢察官向媒體表示，目前沒有證據顯示輝達或黃仁勳參與走私計畫；超微電腦強調從未成為調查目標、亦未被指控不法。</p>
+      <p class="body">背景是纏訟一個月的輝達風暴：起訴書 12 月 8 日解封、上一期已報導，本期為 12 月 9 日披露的簡訊細節；同日輝達補交 10-Q（見本期第 2 條），黃仁勳 12 月 10 日將出席眾院情報委員會機密聽證。彭博同日另以邵男早年販售內衣的經歷為題，描繪這名中間人的發跡軌跡。</p>
+      <p class="body">影響：簡訊把走私案從「三名中間人」的層次，推向 Megaspeed 高層是否涉案的追問；Alice Huang 雖未被起訴，但檢方是否進一步起訴她，將決定本案能追到多高層級。註：起訴書本身 12 月 8 日解封、上一期第 4 條已報導；本條僅收 12 月 9 日披露的簡訊內容；所有指控皆未經法院認定，Alice Huang、Megaspeed、輝達與超微電腦皆未被起訴。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/" target="_blank" rel="noopener">Ars Technica</a><a href="https://www.bloomberg.com/news/articles/2026-12-10/china-executive-charged-by-us-sold-underwear-before-nvidia-chips" target="_blank" rel="noopener">彭博社</a><span class="note">起訴書本身 12 月 8 日解封、上一期已報導；本條僅收 12 月 9 日披露的簡訊內容；指控皆未經法院認定，Alice Huang 未被起訴。</span></div>
+    </article>
+    <article class="card" id="card-10">
+      <div class="head"><span class="num">10</span><span class="tag tag-app">應用</span></div>
+      <h3>Google 試點開放 AI Ultra 訂閱：Gemini 4 進駐七款第三方寫碼工具</h3>
+      <p class="en">Use your Google AI Ultra plan in eligible coding agents</p>
+      <p class="lede">Google 12 月 9 日宣布試點開放個人版 AI Ultra 訂閱，訂戶可在七款第三方程式碼智能體——Amp、Vercel 的 fx、Hermes Agent、omp、OpenClaw、OpenCode、Pi——以獨立的每月額度使用 Gemini 4 Neon、Carbon、Hydrogen 與 Gemini 3.5 Flash-Lite；試點為期 30 天、至 2027 年 1 月 9 日止，且不影響既有 Antigravity、Gemini App 與 AI Studio 的用量上限。此舉把 Gemini 4 從 Google 自家工具解放出來，直接打進開發者已在用的寫碼工作流。</p>
+      <p class="body">Google 12 月 9 日（週三）在官方部落格宣布，個人版 AI Ultra 訂戶即日起可在七款符合資格的第三方程式碼智能體內使用 Gemini 4：Amp、Vercel 的 fx、Hermes Agent、omp、OpenClaw、OpenCode 與 Pi。可用模型包括 Gemini 4 Neon、Carbon、Hydrogen 與 Gemini 3.5 Flash-Lite，額度獨立計算，不影響 Antigravity、Gemini App 與 AI Studio 的既有用量上限。</p>
+      <p class="body">試點為期 30 天，至 2027 年 1 月 9 日止；Google 稱此為試點性質，未承諾試點結束後是否延續或擴大適用工具。9to5Google 指出，這是 Google 首次把旗艦模型訂閱開放給第三方寫碼工具，過去 Gemini 4 僅能在 Google 自家產品內使用。</p>
+      <p class="body">背景是寫碼智能體的平台爭奪戰：Anthropic 的 Claude Code 與 OpenAI 的 Codex 各自擁有龐大開發者社群，Google 則以 Antigravity 與 Gemini CLI 應戰；如今 Google 反向操作，把模型送進對手的工具，賭的是「模型所在之處就是流量所在之處」。同日 Google 亦把企業版 Gemini 智能體全球推廣（見本期第 1 條），兩條新聞合起來，是 Google 在智能體戰場的雙線出擊。</p>
+      <p class="body">影響：對開發者而言，同一份 AI Ultra 訂閱如今可在七款工具間共用，換工具不必換帳單；對第三方工具而言，等於免費獲得 Google 旗艦模型加持，有利於與 Claude Code、Codex 競爭。但試點僅 30 天，結束後的定價與額度仍是未定之數。</p>
+      <p class="body">註：試點至 2027 年 1 月 9 日止；七款工具名單與模型清單引自 Google 官方部落格。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/" target="_blank" rel="noopener">Google 官方部落格</a><a href="https://9to5google.com/2026/12/09/google-ai-ultra-gemini-agents/" target="_blank" rel="noopener">9to5Google</a><span class="note">試點至 2027 年 1 月 9 日止；七款工具名單與模型清單引自 Google 官方部落格。</span></div>
+    </article>
+    <article class="card" id="card-11">
+      <div class="head"><span class="num">11</span><span class="tag tag-app">應用</span></div>
+      <h3>Zscaler 推出代理安全新品：Agent Time Machine 可回放智能體七日行為</h3>
+      <p class="en">Zscaler Unveils New Innovations to Secure the Agentic Enterprise</p>
+      <p class="lede">Zscaler 12 月 9 日推出代理企業安全新品，核心是 Agent Time Machine：可逐步回放智能體過去七天的提示、檔案存取與連線行為，像黑盒子一樣還原事故經過；另有端點 AI 安全正式上線、統一 AI 與資料保護，以及整合 OpenAI GPT-5.6 Cyber 與 Anthropic Mythos 5.1 前沿網路模型，用於繪製可利用的攻擊路徑。AI 智能體開始擁有身分與行為紀錄，資安廠商正把它們當作需要問責的「員工」來管理。</p>
+      <p class="body">Zscaler 12 月 9 日（週三）透過 GlobeNewswire 發布代理企業安全新品，主打 Agent Time Machine：資安團隊可逐步回放單一智能體過去七天的完整行為——它收過哪些提示、存取過哪些檔案、連過哪些外部服務，像飛機黑盒子一樣還原事故經過；SiliconANGLE 稱，這是把「智能體有身分、行為須問責」的概念產品化。</p>
+      <p class="body">同日推出的還有端點 AI 安全（Endpoint AI Security）正式上線，以及統一 AI 與資料保護；新品另整合 OpenAI GPT-5.6 Cyber 與 Anthropic Mythos 5.1 兩款前沿網路模型，用於繪製企業網路中可利用的攻擊路徑，讓防守方先看到攻擊者可能走的路。</p>
+      <p class="body">背景是智能體資安的缺口正在擴大：智能體如今能代人操作檔案、發信、下單，一旦被提示詞注入或誤用，損失不再限於一則錯誤回覆；本期第 4 條 OpenAI 與 Moonshot 的合作、以及 12 月 5 日 Anthropic 與 OpenAI 的密碼學聯合聲明，皆指向同一趨勢——前沿能力的安全邊界正從模型本身延伸到部署環境。</p>
+      <p class="body">影響：Agent Time Machine 這類「可回放、可稽核」的工具，將成為企業部署智能體的前提條件；資安預算的爭奪也從端點與網路，延伸到智能體的行為紀錄層。註：產品細節為廠商說法；前沿模型整合的實際效果未經獨立驗證。</p>
+      <p class="body">值得留意的是未公布的部分：Zscaler 未說明新品定價與全面上線時程；七天的回放窗口對需要長期留存稽核紀錄的金融、醫療等受監管行業是否足夠，仍待觀察；此外，前沿網路模型能否準確理解企業網路拓撲、而非僅憑基準分數作判斷，亦是實際部署時才見真章的環節。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.morningstar.com/news/globe-newswire/9892673/zscaler-unveils-new-innovations-to-secure-the-agentic-enterprise" target="_blank" rel="noopener">GlobeNewswire</a><a href="https://siliconangle.com/2026/12/09/ai-agents-have-identities-zscaler-wants-to-hold-them-accountable/" target="_blank" rel="noopener">SiliconANGLE</a><span class="note">產品細節為廠商說法；前沿模型整合的實際效果未經獨立驗證。</span></div>
+    </article>
+    <article class="card" id="card-12">
+      <div class="head"><span class="num">12</span><span class="tag tag-funding">融資</span></div>
+      <h3>AI 搜尋新創 Exa 獲 5 億美元 D 輪：估值 70 億美元，七個月漲三倍</h3>
+      <p class="en">AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months</p>
+      <p class="lede">為 AI 智能體打造搜尋引擎的 Exa 12 月 9 日宣布 5 億美元 D 輪，由 Menlo Ventures 領投，估值 70 億美元，七個月內較 2 月 2.5 億美元 C 輪的 22 億美元估值成長逾三倍；年收入已逾 1 億美元，每月處理逾 34 億次請求。同日 Exa 亦推出 Exa Flights，讓智能體可搜尋 3,700 萬個定期航班並取得即時動態。投資人正把「智能體搜尋層」視為與模型同等重要的核心基礎設施。</p>
+      <p class="body">Exa 12 月 9 日（週三）宣布 5 億美元 D 輪融資，由 Menlo Ventures 領投，TCV、Tiger Global、Evantic Capital 與 Sapphire Ventures 參投，估值 70 億美元；《財富》率先報導，TechCrunch 與 Exa 官方部落格同日確認。上一輪為 5 月 2.5 億美元 C 輪（Andreessen Horowitz 領投）、估值 22 億美元，七個月內估值漲逾三倍。</p>
+      <p class="body">成長數字是本輪的支撐：Exa 稱年收入已逾 1 億美元，每月處理逾 34 億次請求，開發者逾 90 萬名、付費用戶逾 5,000 家，客戶包括 Cursor、Cognition、Vercel、Mercor、Revolut、Browserbase、AWS 與 Firefox。Menlo Ventures 在投資備忘錄中稱，智能體未來的搜尋量可能達到人類的 100 萬倍。</p>
+      <p class="body">同日推出的 Exa Flights 顯示其野心不止於網頁：智能體可透過搜尋 API 查詢 3,700 萬個定期航班並取得即時動態；Exa 稱目標是整理「全世界的資訊」，而不只是網頁。定價方面，預設 auto 搜尋每 1,000 次請求 7 美元、lite 版 4 美元。</p>
+      <p class="body">背景是智能體基礎設施的融資熱：搜尋、記憶、工具呼叫等「智能體中間層」正成為與模型並列的投資主題；Exa 的上一輪 C 輪僅在七個月前，估值三級跳反映投資人對「智能體將成為搜尋最大用戶」的押注。</p>
+      <p class="body">影響：若智能體搜尋量真如預期暴增，Exa 的 API 將成為智能體經濟的收費站之一；但 70 億美元估值建立在年收入逾 1 億美元的基礎上，市銷率仍高，後續須以成長兌現。註：營收、請求量與用戶數字皆為公司說法，未經獨立審計。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/" target="_blank" rel="noopener">TechCrunch</a><a href="https://exa.ai/blog/announcing-series-d" target="_blank" rel="noopener">Exa</a><span class="note">營收、請求量與用戶數字皆為公司說法，未經獨立審計；上一輪 C 輪為 5 月、Andreessen Horowitz 領投。</span></div>
+    </article>
+    <article class="card" id="card-13">
+      <div class="head"><span class="num">13</span><span class="tag tag-research">研究</span></div>
+      <h3>OpenAI 首度公布實測數字：一次 ChatGPT 查詢中位數用電 0.33 瓦時、水 0.002 毫升</h3>
+      <p class="en">How much water and electricity does AI use?</p>
+      <p class="lede">OpenAI 12 月 9 日發布 18 頁技術報告，首度以實測數據回答 ChatGPT 查詢的水電用量：以 2026 年 7 月 0.1% 的 ChatGPT 與 Codex 真實請求估算，典型查詢中位數用電 0.33 瓦時（約等於電視開 15 秒）、數據中心現場用水 0.002 毫升（約一粒芝麻大小）；但平均值高得多——用電 2.9 瓦時、用水 0.97 毫升，反映少數長時間任務拉高了平均。報告亦稱，2026 年 3 月至 7 月間，每次查詢用電下降 27%、現場用水下降 49%。</p>
+      <p class="body">OpenAI 12 月 9 日（週三）在官方部落格發布〈How much water and electricity does AI use?〉，同步公開 18 頁技術報告。研究方法是以 2026 年 7 月 ChatGPT 與 Codex 的真實請求與數據中心紀錄估算，樣本為全部流量的 0.1%，涵蓋文字、圖片與音訊請求，並追蹤每筆請求由哪台 GPU 提供服務；中位數用電 0.33 瓦時、平均值 2.9 瓦時、90 百分位 2.7 瓦時，分布極度右偏。</p>
+      <p class="body">用水數字同樣分層：數據中心現場用水，中位數 0.002 毫升、平均值 0.97 毫升；若計入發電用水，美國站點的中位數為 0.91 毫升、平均值 11 毫升；碳排中位數為每次查詢 0.15 克二氧化碳當量。OpenAI 坦承，現場用水因冷卻技術而異：部分站點採閉環冷卻、幾乎不耗水，部分則大量蒸發，站點差異是平均值遠高於中位數的主因。</p>
+      <p class="body">效率趨勢是報告的另一重點：2026 年 3 月至 7 月間，每次查詢平均用電下降 27%、現場用水下降 49%，主因是軟體優化；同期每查詢 token 數仍在成長。Wired 指出，OpenAI 此前對水電的揭露極為簡略——執行長 Altman 去年 7 月僅稱平均每次查詢用水「十五分之一茶匙」——此次是首度以實測方法論完整揭露。</p>
+      <p class="body">但報告的邊界亦須留意：樣本僅覆蓋約四分之一的推論產能、單一月份，且發電用水與碳排估計僅限美國站點；訓練、API 流量、資料中心建設與晶片製造皆不在計算範圍內。OpenAI 承認，這只是移動中系統的快照，模型、硬體與用戶行為改變都會讓數字移動。</p>
+      <p class="body">影響：這是主流模型業者首度正面回應 AI 用水用電爭議，實測方法論有望成為後續監管與企業揭露的基準；但「中位數很小、平均值很大」的分布也顯示，真正的水電帳單集中在少數重度用戶與特定站點，監管若只看中位數將低估衝擊。註：樣本僅 2026 年 7 月 0.1% 流量、約四分之一推論產能；不含訓練與 API 流量。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://openai.com/index/how-much-water-and-electricity-does-ai-use" target="_blank" rel="noopener">OpenAI</a><a href="https://www.wired.com/story/openai-power-users-water-and-energy-use" target="_blank" rel="noopener">Wired</a><a href="https://cryptobriefing.com/openai-chatgpt-query-energy-water-use/" target="_blank" rel="noopener">Crypto Briefing</a><span class="note">樣本僅 2026 年 7 月 0.1% 流量、約四分之一推論產能；發電用水與碳排估計僅限美國站點；不含訓練與 API 流量。</span></div>
+    </article>
+    <article class="card" id="card-14">
+      <div class="head"><span class="num">14</span><span class="tag tag-research">研究</span></div>
+      <h3>信通院 12 月「方升」榜單：Claude Fable 5.2 居首，MiniMax M4 為前十唯一國產模型</h3>
+      <p class="en">未確認</p>
+      <p class="lede">中國信通院 12 月 9 日公布 2026 年 12 月「方升」大模型基準測試結果：對 30 餘個國內外大模型與智能體完成 132 次系統評估，Anthropic 的 Claude Fable 5.2 以 70.95 分綜合能力居首、OpenAI 的 GPT-6.2 Astra 以 65.79 分居次；MiniMax M4 以 61.5 分位列第十，是前十中唯一的國產模型，代碼能力專項同樣是唯一進前十的國產模型。信通院稱，2026 年大模型綜合能力整體提升逾 30%。</p>
+      <p class="body">中國信通院 12 月 9 日（週三）公布 2026 年 12 月「方升」大模型基準測試結果，IT之家與新浪財經同日轉載。評測對 30 餘個國內外大模型與智能體完成 132 次系統評估，綜合能力前三為 Claude Fable 5.2（70.95 分）、GPT-6.2 Astra（65.79 分），第三名未於轉載中載明；MiniMax M4 以 61.5 分位列第十。</p>
+      <p class="body">MiniMax M4 的第十名有兩個「唯一」：前十中唯一的國產模型，且代碼能力專項同樣是唯一進前十的國產模型。信通院稱，2026 年大模型綜合能力整體提升逾 30%，顯示中外模型的差距正在縮小，但前十仍由美國模型主導。</p>
+      <p class="body">背景是中國官方評測體系的常態化：「方升」為信通院的基準測試品牌，每月公布一次，覆蓋綜合能力、代碼、智能體等多個維度；本月結果亦呼應國際榜單的格局——LiveBench 上 Claude Fable 5.2 與 GPT-6.2 Astra 並列 84.9 分，僅次於 Gemini 4 Neon 的 87.4 分。</p>
+      <p class="body">影響：對中國模型業者而言，「前十唯一國產」的標籤既是成績、也是壓力——顯示國產模型已摸到第一梯隊的門檻，但與前兩名的分差仍近 10 分；對採購方而言，官方榜單提供了選型時的第三方參照。註：分數與排名引自信通院評測，轉載未載明第三名與完整榜單；英文原標題未確認。</p>
+      <p class="body">值得留意的是評測方法論的侷限：信通院未公開「方升」的測試集與各維度權重，跨榜單比較須謹慎；不過本月結果與國際榜單的格局一致——Claude Fable 5.2 與 GPT-6.2 Astra 在 LiveBench 亦並列前茅，顯示中外評測對前沿格局的判斷大致相同，差異主要在國產模型的相對位置。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.ithome.com/1/039/458.htm" target="_blank" rel="noopener">IT之家</a><a href="https://finance.sina.com.cn/jjxw/2026-12-09/doc-inkcpxzh6829549.shtml" target="_blank" rel="noopener">新浪財經</a><span class="note">分數與排名引自信通院評測；轉載未載明第三名與完整榜單；英文原標題未確認。</span></div>
+    </article>
+    <article class="card" id="card-15">
+      <div class="head"><span class="num">15</span><span class="tag tag-model">模型</span></div>
+      <h3>Simbian 發布 Forester 威脅獵捕模型：沒人教它抓駭客，它自己學會了</h3>
+      <p class="en">Simbian Releases the World&#x27;s First AI Model With an Emergent Cyber Defense Capability</p>
+      <p class="lede">Simbian 12 月 9 日發布 Simbian-1 Forester，號稱全球首個具「湧現式網路防禦能力」的 AI 模型：以 Qwen 3.8 27B 為基底、經 100 場模擬攻擊行動強化學習訓練而成，未曾被示範威脅獵捕方法，卻自行學會像資深威脅獵人一樣分頭追查；自家網路防禦基準覆蓋率從基底的 17.8% 升至 31.9%，每次成功獵捕中位成本約 0.47 美元。訓練數據已分享給多家前沿實驗室，並經 Deep Cogito 獨立驗證。</p>
+      <p class="body">Simbian 12 月 9 日（週三）透過 BusinessWire 發布 Simbian-1 Forester，定位為威脅獵捕模型：訓練過程中，模型在 Simbian 的強化學習環境裡自行發展出資深獵人的工作習慣——同時保留多條可疑線索、逐條追查、排除無辜者，而非死盯單一指標挖到底；官方稱「沒有人教它這麼做」，屬於湧現能力。</p>
+      <p class="body">數據方面：Forester 以 Qwen 3.8 27B 為基底，經 100 場模擬攻擊行動強化學習；在 Simbian 自家網路防禦基準上，覆蓋率從基底的 17.8% 升至 31.9%（相對提升 79%），每次成功獵捕中位成本 0.47 美元，對照基準領先者 Claude Opus 5 的 45.1% 覆蓋率與 3.76 美元成本；官方稱其表現可比擬體量 60 倍的領先開源權重模型、成本僅三成。生產案例研究中，Forester 在 Microsoft Sentinel 與 AWS 環境五次獵捕有四次找到後門管理員帳號，基底模型僅一次。</p>
+      <p class="body">Simbian 亦稱，Forester 偵測新型攻擊類型的能力較未訓練的基底提升 77%；訓練數據已分享給多家前沿實驗室，並經 Deep Cogito 獨立驗證。獨立評述指出，基準為 Simbian 自家制定，且 Forester 是在同系列的模擬行動中訓練而成；31.9% 的覆蓋率仍錯失多數攻擊步驟，沒有任何模型通過該基準的門檻。</p>
+      <p class="body">背景是 AI 攻防的對稱競賽：攻擊方已用 AI 自動化入侵，防守方則需要能自主追查的模型；Forester 的賣點正是「防守也能湧現能力」，與本期第 11 條 Zscaler 的代理安全新品、以及 12 月 8 日 OpenAI 的漏洞應變做法，構成同一週的資安防禦三連發。</p>
+      <p class="body">影響：若小模型真能以低成本學會威脅獵捕，企業資安團隊將能以零頭價格部署 24 小時獵捕能力；但基準為廠商自家制定、生產證據僅單一案例，實際效果仍待第三方驗證。註：評測基準為 Simbian 自家制定，成績未經獨立驗證；生產案例僅單一研究。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.businesswire.com/news/home/20261209909809/en/Simbian-Releases-the-Worlds-First-AI-Model-With-an-Emergent-Cyber-Defense-Capability" target="_blank" rel="noopener">BusinessWire</a><a href="http://everydayaihubhq.blogspot.com/2026/12/nobody-taught-this-ai-to-hunt-hackers.html" target="_blank" rel="noopener">Everyday AI Hub</a><span class="note">評測基準為 Simbian 自家制定，成績未經獨立驗證；生產案例僅單一研究；訓練數據經 Deep Cogito 獨立驗證為 Simbian 說法。</span></div>
+    </article>
+  </section>
+  <footer>
+  <p>本期 15 條，時間視窗為 2026-12-09 09:00 至 2026-12-10 09:00（台北時間）。方案 B：標題或內文含「發布／上線／推出／開源／首發」的條目，皆以兩個獨立來源核對事件日期——Google Gemini Agent（Google 官方部落格、VentureBeat）、FLUX 3.1 Video（BFL 官方部落格、CryptoBriefing、Unite.AI）、Kairos 3.2（Media OutReach 通稿、量子位）、昆侖 SkyAudio（36氪、量子位）、Sakana AutoSim（Sakana 官方部落格、arXiv、i10X）、Google AI Ultra（Google 官方部落格、9to5Google）、Zscaler（GlobeNewswire 通稿、SiliconANGLE）、Simbian Forester（BusinessWire 通稿、Everyday AI Hub）皆通過；OpenAI 與 Moonshot 合作（OpenAI 官方、CryptoBriefing）亦雙來源確認。本期 15 條皆有兩個以上獨立來源。</p>
+  <p>排除說明（事件日在視窗外）：Google Nano Banana 3、Meta Muse Ember 1.1、Canva Cora、千尋 Spirit v1.8、OmAI VLX-Decide、Anthropic 禁止以 Claude 破解密碼、微軟總裁立法呼籲、《紐約時報》訴 SpaceXAI、OpenAI 以 Codex 協調漏洞應變、智元精靈 G2 進駐產線（皆 12 月 8 日，上一期已報導）；MiniMax Code 技術報告（公開宣布於台北時間 12 月 9 日 07:30 前後，早於視窗起點 09:00）；Upstage Solar Mini 4.5（模型本身 12 月 8 日發布，12 月 9 日僅為評測分數公布）；輝達 NeurIPS 開放模型系列（12 月 7 日）；GitHub Copilot Fusion 全面推出（12 月 7 日）；Cohere Transcribe 2（12 月 7 日）；Anthropic Workload Authorization Grant（12 月 8 日）。</p>
+  <p>已核實未收錄：OpenAI 測試 Dots 智能體代用戶撥打對外電話（彭博單一來源）；Google 量子電腦進駐 MIT、2027 年安裝（Google 官方、中央社，重要性較低）；騰訊混元 Hy3D PolyGen 3.0（僅 36氪快訊一家）；紐約州長以 AI 清理 516 項過時法規（The Verge 原文連結未取得）；Broadcom 看好 AI 展望、Adobe 財測不如預期、Apollo 警告資料中心放緩恐拖累美國成長（皆彭博單一來源）；輝達攜手 Rapidus 加速晶片生產（僅 TrendForce 一家）；多倫多博士生以 Claude 在五小時內挖出矮行星候選天體（原始 X 連結未取得、發現時點未確認）；OpenAI 與 Mazda 以 Astra 輔助汽車設計（OpenAI 官方客戶案例，重要性較低）；太初元碁超智融合晶片與超節點（僅量子位一家）；台灣機器人年會與數發部談話（活動類、重要性較低）。</p>
+  <p>單一來源與數字出入說明：本期 15 條皆有兩個以上獨立來源；數字出入：Nscale 與 Anthropic 的六年合約金額，各家報導為 446 億至 450 億美元；輝達 10-Q 揭露的黃仁勳薪酬安排，各家報導細節略有出入（1 美元年薪至 2028 財年、沒收約 1.89 億美元未歸屬股票）；Simbian 基準為自家制定，成績未經獨立驗證；Kairos 3.2 登頂五榜與真機數據皆為廠商與技術報告說法；SkyAudio「全球首個」為廠商說法；FLUX 3.1 Video 榜單成績為發布首日結果；信通院榜單轉載未載明第三名與完整榜單；OpenAI 水電研究樣本僅 2026 年 7 月 0.1% 流量、約四分之一推論產能。以上皆已於條目備註中說明。</p>
+  <p>未讀取說明：The Verge、Ars Technica 因網域阻擋未能直接開啟，改以搜尋與鏡像站核實；MIT Technology Review 主題頁僅回傳標頭、Wired 標籤頁無法解析，改以搜尋核實；VentureBeat RSS 以瀏覽器讀取、Bloomberg Technology RSS 與 OpenAI 新聞 RSS 以 curl 直取成功；X 有登入牆，改以搜尋核實；36氪首頁遭安全檢測攔截、新智元網域待售、TechOrange 僅剩 Cookie 頁、機器之心首頁 JS 未渲染，改以搜尋與轉載核實；Reddit、知乎未直接讀取，改以搜尋與彙整核實。跑分榜：Artificial Analysis 因 Upstage Solar Mini 4.5 新登智慧指數而變動（模型本身 12 月 8 日發布，未立條）；Design Arena 因 FLUX 3.1 Video 登頂兩個參考轉影片榜而變動（已納入第 5 條）；LMArena、Hugging Face Open LLM Leaderboard、Aider、SWE-bench、HELM、LiveBench 視窗內無登頂、超車或新模型上榜；榜首與結果日期係經第三方快照確認。</p>
+  </footer>
+</div>
+</body>
+</html>
