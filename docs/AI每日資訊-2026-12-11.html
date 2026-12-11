@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 每日早報 · 2026-12-11</title>
+<style>
+  :root{
+    --bg:#faf8f4; --card:#fffdf9; --ink:#1d1915; --muted:#71685b; --faint:#a39a8a;
+    --hairline:#e9e0d0; --border:#ece3d2;
+    --ember:#b45309; --ember-deep:#8a3d05; --gold:#d9a441;
+    --serif:ui-serif,"Songti TC","STSong","Noto Serif TC","Noto Serif CJK TC",serif;
+    --mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace;
+    --dot-model:#b45309; --dot-funding:#3f7a4e; --dot-policy:#8a5a83;
+    --dot-app:#2f7d7a; --dot-oss:#5b6470; --dot-research:#7a6a9a; --dot-other:#a89f90;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#14110d; --card:#1d1814; --ink:#f1ebe0; --muted:#a79d8c; --faint:#6f665a;
+      --hairline:#2b251e; --border:#372d21;
+      --ember:#e5a05c; --ember-deep:#f2bc7d; --gold:#d9a441;
+      --dot-model:#e5a05c; --dot-funding:#82bd8d; --dot-policy:#c69dc2;
+      --dot-app:#82c6c1; --dot-oss:#9aa3ad; --dot-research:#b3a1d6; --dot-other:#8d8474;
+    }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","PingFang SC","Hiragino Sans GB","Microsoft JhengHei","Noto Sans TC",sans-serif;
+    line-height:1.75;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:680px;margin:0 auto;padding:36px 16px 72px}
+  .masthead{margin-bottom:30px}
+  .brand{display:flex;align-items:center;gap:9px;margin-bottom:14px}
+  .brand .mark{width:9px;height:9px;background:var(--ember);border-radius:2px;flex-shrink:0}
+  .brand .bt{font-family:var(--mono);font-size:11px;letter-spacing:.3em;color:var(--muted)}
+  .masthead h1{font-family:var(--serif);font-size:36px;font-weight:700;margin:0 0 8px;letter-spacing:.08em}
+  .dateline{font-size:14.5px;color:var(--muted);margin:0 0 4px}
+  .dayline{font-family:var(--mono);font-size:11px;letter-spacing:.22em;color:var(--faint);margin:0 0 4px}
+  .meta{font-size:12.5px;color:var(--faint);margin:0}
+  .signal{height:3px;margin-top:20px;border-radius:2px;
+    background:linear-gradient(90deg,var(--ember) 0%,var(--gold) 45%,transparent 100%)}
+  .hero{font-family:var(--serif);font-size:15.5px;line-height:1.85;margin:0 0 30px}
+  section{margin-bottom:38px}
+  .sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:16px}
+  .sec-num{font-family:var(--mono);font-size:12px;color:var(--ember);letter-spacing:.1em;flex-shrink:0}
+  .sec-head h2{font-size:15px;margin:0;letter-spacing:.14em;font-weight:700;flex-shrink:0}
+  .sec-head .rule{flex:1;height:1px;background:var(--hairline);transform:translateY(-4px)}
+  .tldr{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:20px 20px 20px 12px}
+  .tldr ol{margin:0;padding-left:26px}
+  .tldr li{margin:8px 0;font-size:14px}
+  .tldr li::marker{font-family:var(--mono);font-size:12px;color:var(--ember)}
+  .tldr a{color:var(--ink);text-decoration:none;border-bottom:1px dotted var(--faint)}
+  .tldr a:hover{color:var(--ember);border-bottom-color:var(--ember)}
+  .top3{display:grid;gap:10px}
+  .mini{position:relative;background:var(--card);border:1px solid var(--border);border-radius:12px;
+    padding:15px 18px 15px 20px;overflow:hidden}
+  .mini::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;
+    background:linear-gradient(var(--ember),var(--gold))}
+  .mini .rank{font-family:var(--mono);font-size:11px;letter-spacing:.18em;color:var(--ember);display:block;margin-bottom:6px}
+  .mini a{color:var(--ink);text-decoration:none;font-weight:700;font-size:15px}
+  .mini a:hover{color:var(--ember)}
+  .mini p{margin:7px 0 0;font-size:13.5px;color:var(--muted)}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:14px;
+    padding:22px 20px;margin-bottom:14px;scroll-margin-top:16px}
+  .card .head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+  .num{font-family:var(--mono);font-size:12px;color:var(--faint);letter-spacing:.08em}
+  .card.is-top .num{color:var(--ember);font-weight:700}
+  .tag{display:inline-flex;align-items:center;font-size:11.5px;padding:2px 10px;border-radius:999px;
+    border:1px solid var(--border);color:var(--muted)}
+  .tag::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--dot,var(--faint));margin-right:7px;flex-shrink:0}
+  .tag-model{--dot:var(--dot-model)}
+  .tag-funding{--dot:var(--dot-funding)}
+  .tag-policy{--dot:var(--dot-policy)}
+  .tag-app{--dot:var(--dot-app)}
+  .tag-oss{--dot:var(--dot-oss)}
+  .tag-research{--dot:var(--dot-research)}
+  .tag-other{--dot:var(--dot-other)}
+  .card h3{font-family:var(--serif);font-size:19px;margin:2px 0 5px;line-height:1.55;font-weight:700}
+  .card .en{font-size:12.5px;color:var(--faint);margin:0 0 10px;font-style:italic}
+  .card .lede{font-size:14px;color:var(--muted);margin:0 0 12px;padding-left:10px;border-left:2px solid var(--ember)}
+  .card p.body{font-size:14.5px;margin:0 0 10px;text-align:justify}
+  .card .foot{margin-top:14px;padding-top:12px;border-top:1px dashed var(--hairline);
+    font-size:12.5px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 14px}
+  .card .foot a{color:var(--ember);text-decoration:none}
+  .card .foot a:hover{text-decoration:underline}
+  .card .foot .note{flex-basis:100%}
+  .src-label{font-weight:700;color:var(--muted)}
+  footer{border-top:1px solid var(--hairline);padding-top:20px;color:var(--muted);font-size:13px}
+  footer p{margin:0}
+  @media (max-width:560px){
+    .masthead h1{font-size:29px}
+    .card{padding:18px 16px}
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header class="masthead">
+    <div class="brand"><span class="mark"></span><span class="bt">AI DAILY BRIEFING</span></div>
+    <h1>AI 每日早報</h1>
+    <p class="dateline">2026 年 12 月 11 日 · 星期五</p>
+    <p class="dayline">FRIDAY · 台北時間</p>
+    <p class="meta">時間視窗：2026-12-10 09:00 至 2026-12-11 09:00（台北時間）· 共 15 條</p>
+    <div class="signal"></div>
+  </header>
+  <p class="hero">過去 24 小時，黃仁勳第三度赴國會、承諾輝達將以「自有系統」模式防堵晶片走私；路透獨家披露 DeepSeek 擬以 2,500 億美元估值在上海 IPO；疑似 AI 輔助網攻癱瘓美國至少 17 州失業系統；Google 同日推出 Gemini 語音轉文字雙模型；德州電網審計取消 18 個 AI 專案併網資格。</p>
+  <section>
+    <div class="sec-head"><span class="sec-num">01</span><h2>一句話速覽</h2><span class="rule"></span></div>
+    <div class="tldr"><ol>
+      <li><a href="#card-1">輝達執行長黃仁勳 12 月 10 日（週四）第三度赴國會，在眾議院情報委員會閉門機密簡報中提出「端到端合規」商業模式，承諾輝達將改為供應完整電腦系統、而非零組件，並在整個使用年限內保留所有權，以防堵先進晶片走私至中國；雲端業者須向輝達揭露所有終端用戶，並在需要時取得美國商務部許可，輝達還將定期實體稽查這些系統。新模式只適用於海外區域型雲端業者，首波對象是最先進的 Vera Rubin 系統，該系統已於上季開始出貨；黃仁勳表示，若這套做法早已實施，本可避免 Megaspeed 涉嫌轉運晶片的問題，「雲端業者不能轉售不屬於自己的系統」。背景是 Megaspeed 涉嫌將輝達 Blackwell 晶片轉運中國：這家新加坡公司是黃仁勳緋聞對象 Alice Huang 曾任高層的企業，美國當局懷疑其取得受管制晶片後轉交中國買家；黃仁勳在書面聲明中首度承認，「近期的報導似乎證實，令人遺憾的是，輝達晶片確實被轉運至中國」，扭轉他長年否認走私的立場。黃仁勳同時為與 Alice Huang 的關係致歉，稱這是安全判斷上的失誤；他表示曾把個人裝置帶到中國，但未見裝置遭入侵的證據，也否認懷疑 Megaspeed 轉運晶片。這是他本月第三次赴國會：12 月 1 日出席眾議院閉門會議、12 月 3 日出席參議院銀行委員會公開聽證，當時他已首度公開承認走私。影響：輝達等於把「賣晶片」改成「租系統」，以所有權換取對晶片流向的全程可視性；若此模式成為範本，美國其他 AI 硬體業者面對同樣的走私壓力時也可能跟進。參議員 Mark Warner 已表示，明年將再傳喚黃仁勳作證，國會調查短期內不會落幕。</a></li>
+      <li><a href="#card-2">路透 12 月 10 日獨家報導，中國 AI 新創 DeepSeek 內部正在討論以約 2,500 億美元估值首次公開發行，目標 2027 年 2 月 6 日（農曆新年前夕）前向上海科創板遞交上市文件，最快 2027 年中掛牌；消息來自兩名知情人士，估值與時程皆未定案、可能隨市況改變。若以 2,500 億美元估值上市，將是 10 月融資時逾 6,000 億人民幣（約 900 億美元）估值的近三倍；該輪融資募資逾 1,000 億人民幣，騰訊與寧德時代據報為最大投資方之一。知情人士預期，模型價格上漲與機構採用加速將帶動營收成長，上市審查也可望加速。背景是美國晶片出口管制收緊與華府打擊「蒸餾」技術：路透 11 月底曾報導，美國限制開發者以更強模型的輸出訓練新模型，已迫使至少一家中國公司延後新模型開發；DeepSeek 的高估值預期，正是在此逆風下對中國 AI 產業的信心投票。DeepSeek 未回應路透的置評請求，外界也不清楚公司打算如何支撐估值的大幅躍升，財務細節至今未公開。路透指出，2 月距今仍遠，估值數字很可能改變。影響：若成真，這將是中國近年最受矚目的科技上市案之一，也是上海作為全球資本市場樞紐地位的試金石；同時，美國投資人能否參與這家中國最重要的 AI 公司之一，也將受到關注。</a></li>
+      <li><a href="#card-3">美聯社 12 月 10 日報導，美國至少 17 州的失業保險系統遭到疑似 AI 輔助的網路攻擊，至少七州被迫下線申領入口網站；攻擊自 12 月 4 日（週五）開始，12 月 9 日在美國勞工部會議上通報，勞工部監察長辦公室已展開刑事調查。攻擊手法包括冒用死者名義申領失業金、大量竄改申領人的電子郵件與銀行帳戶資料；南卡羅來納州約 2,400 人的資料外洩。官員指出，AI 讓攻擊者能以過去難以企及的速度與規模偽造身分、自動化申領流程。這是 AI 首次被指用於癱瘓美國州級福利系統的協同攻擊：各州系統長期由老舊軟體支撐、身分驗證薄弱，過去詐領多為零星個案，如今疑似由 AI 驅動的自動化攻擊可同時對多州下手。事件也凸顯公共服務數位化的脆弱面：失業金是弱勢勞工的救命錢，入口網站下線意味著真正需要補助的人無法申領；各州目前正緊急修補驗證流程，但官方尚未公布攻擊來源、是否與境外勢力有關。影響：若調查證實 AI 大幅降低了大規模福利詐騙的門檻，各州與聯邦政府勢必加速為福利系統補上身分驗證與異常偵測；這起事件也可能成為 AI 濫用立法的最新案例，進入國會的討論議程。</a></li>
+      <li><a href="#card-4">Google 12 月 10 日推出兩款語音轉文字模型 Gemini Transcribe 1 與 Gemini Transcribe Live 1，取代 Gemini 3.5 Transcribe 系列；即日起進 Gemini API、AI Studio、Gemini 商業版與 Gemini App，YouTube 自動字幕（含 Shorts）已率先採用，Chrome 與 Antigravity 陸續跟進。Transcribe 1 主攻批次轉錄：支援 93 種語言、單次可處理最長 8 小時的連續錄音，提供逐字時間戳記，15 分鐘內的錄音最多可分辨 8 位講者；在 Artificial Analysis 非串流榜上詞錯誤率 2.2%，較前代的 2.6% 更低，速度快約三成、價格便宜約 36%。Transcribe Live 1 主攻即時串流：支援 88 種語言，針對語音代理與 8kHz 電話語音調校，可應對背景噪音、快速對話與口述的帳號數字；在 Artificial Analysis 串流榜詞錯誤率 2.6%、排名第三，並在 Voice Arena 串流準確率與實體辨識居首。兩款模型皆支援每筆請求最多 1,000 個自訂詞彙，可自動偵測口說語言；Pipecat、Agora、LiveKit、Stream 等即時語音平台已開始整合 Live 1。Google 同時啟用 Gemini Audio 家族的新命名體系，兩款模型是該體系下首批音訊模型。影響：語音轉文字是語音代理、客服中心與會議紀錄的底層能力，Google 以更低錯誤率與更低價格同時搶攻即時與批次兩條線，直接對上既有語音辨識業者；YouTube 字幕全面換用新模型，也讓數十億觀看量成為最即時的品質展示場。</a></li>
+      <li><a href="#card-5">德州電網營運商 ERCOT 12 月 10 日向監管機關提交審計結果，取消 18 個資料中心專案的併網資格，合計用電需求約 11,237 百萬瓦（約 11.2 GW）；審計是州長 Greg Abbott 8 月下令對大型用電專案全面清查的一部分，另有 344 個專案（約 180 GW）通過審查。被取消資格的主因是開發商無法證明已具備接電條件：缺乏用地控制權、未提出變壓器等長交期設備的訂購證明、沒有具約束力的終端客戶合約，或未繳交電網升級所需的財務擔保；ERCOT 將於 12 月 14 日下午 5 時前通知開發商，德州公用事業委員會預定 12 月 17 日開會討論。衝擊已傳到具體專案：Rowan Digital Infrastructure 表示，因審計延誤併網進度，已暫停在德州 400 百萬瓦的 Project Stampede 資料中心工程；前一日 Nscale 也暫停了西維吉尼亞州為 Anthropic 興建的資料中心園區，AI 基建「先簽大單、再找錢」的模式連續受挫。同日提交的另一份 ERCOT 報告指出，申請併網的資料中心到 2032 年合計用電需求達 184.3 GW，約為德州歷史用電高峰的兩倍；其中近 95% 的申請案與傳統或 AI 運算有關，而非加密貨幣挖礦。影響：德州是美國資料中心擴張最快的州之一，審計等於為狂飆的併網排隊踩下煞車；通過審查的專案仍須等待啟用時程，能否如期通電仍是未知數，部分開發商可能轉向自建發電等繞道方案。</a></li>
+      <li><a href="#card-6">Meta 12 月 10 日宣布，個人 AI 代理 Muse 正式在台灣推出，可透過 iOS、Android、macOS App、官網與 Chrome 擴充功能使用；同日也在韓國、香港、紐西蘭上線，距離歐盟推出僅三天。Muse 以對話方式接受目標、自行擬定計畫並代為執行生活瑣事。台灣首波在地夥伴共 11 家：購物有 momo、PChome、蝦皮、91APP、華碩；旅遊有長榮航空、Agoda、KKday、Klook；餐飲與訂位有 FunNow 與 inline；使用者滿 18 歲、登入 Meta 帳號即可使用，服務也整合進 Facebook 與 Messenger。免費方案有每週 token 用量上限；付費方案 Power 月費 NT$669、每週 5 億 Muse token，Maximum 月費 NT$3,299、每週 30 億 token（mashdigi 報導）。Meta 同日宣布 Muse 新增 Adobe、Airtable、HubSpot 等企業整合，並開始測試月費 14.99 美元起的 Meta One 專業方案。Muse 於 9 月初在美國首發，隨後登陸加拿大、日本、歐盟、新加坡、印度、澳洲與英國；據 Sensor Tower 估算，上線約 40 天累計下載量突破 1,000 萬次。台灣版與其他市場的差異在於代撥電話功能仍僅限美國，穿戴裝置 Muse Charm 也尚未在台開賣。影響：Meta 把個人 AI 代理的戰場拉到台灣市場，直接對上已在台提供服務的各家 AI 助理；momo、長榮等在地夥伴的串接深度，將決定 Muse 能否從「聊天機器人」變成真正能幫台灣用戶辦事的代理。</a></li>
+      <li><a href="#card-7">Google DeepMind 12 月 10 日發布 AlphaFold Kinome，以 AlphaFold 3 為基礎的新模型，可預測哪種激酶會磷酸化蛋白質的哪個位點，補上已知磷酸化位點中逾 95% 激酶不明的缺口；與歐洲生物資訊研究所（EMBL-EBI）合作，在 AlphaFold 資料庫釋出逾 1.5 億筆橫跨六個物種的激酶訊號預測，供非商業研究免費使用。模型同時模擬激酶、完整目標蛋白與鎂、ADP 等化學輔因子在三維空間中的互動，而非只看蛋白質片段；測試時以未見過的人類位點對上全部 372 種活躍的絲胺酸與蘇胺酸激酶，已知激酶通常排進前 12 名，優於濕實驗篩選的前 33 名，可把生物學家待測清單縮短近三分之二。模型也懂得說「不知道」：每筆預測附帶信心分數，分為五個可信度等級；最高等級中，真正的激酶中位排名為第 5 名。模型僅以人類與小鼠資料訓練，卻能在未見過的裂殖酵母中以中位排名第 4 名找出真正的激酶（共 109 種）。活細胞驗證由諾貝爾獎得主 Paul Nurse 領導的法蘭西斯·克里克研究所實驗室完成：研究人員快速關閉裂殖酵母的關鍵細胞分裂激酶 Ark1 後，數分鐘內新預測目標的磷酸標籤隨之消失，證實預測可在真實細胞中成立。影響：AlphaFold 從「蛋白質長什麼樣子」走向「細胞內部如何傳遞訊號」，朝虛擬細胞再進一步；對癌症等訊號失調疾病的研究而言，可測試的假說清單將大幅縮小。相關工作以預印本發表，尚未經過同儕審查。</a></li>
+      <li><a href="#card-8">OpenAI 12 月 10 日與 Ligo Biosciences 推出 CryoAnalysisBench，一套 100 項任務的基準，測試 AI 代理從冷凍電鏡原始影片重建密度圖、建立原子模型的能力；GPT-6.2 Astra 可自主完成多數重建與建模流程，部分數據集數小時內達到專家級解析度，而非過去的數週。基準包含 50 項圖譜重建、30 項原子模型建立、10 項從原始影片到原子模型的全流程任務，以及 10 項局部解析度提升任務，涵蓋 40 kDa 至 3.4 MDa 的分子複合體與完整腺病毒顆粒，成績以專家製作的結構為對照。關鍵在於 Astra 不靠 RELION、Coot 等冷凍電鏡專用軟體：沒有這些工具時，它自行寫出 GPU 原生程式碼處理動態校正、顆粒挑選、分類與精修，並以中間結果引導後續分析；三個標準樣本的校正半圖解析度與專家存檔值差距在 0.1 埃以內，分別為 apoferritin 1.50 埃、β-半乳糖苷酶 1.76 埃、20S 蛋白酶體 2.03 埃。在原子模型建立上，Astra 的主鏈結構在逾八成複合體中與存檔結構高度吻合（Cα lDDT 分數至少 0.85）；較困難的目標也達到 3.17 埃（150 kDa 流感血凝素三聚體）與 3.09 埃（110 kDa 亞硝酸還原酶）。OpenAI 同時推出 BioBasicsBench，測試 AI 代理執行實體實驗室任務的能力。影響：前沿模型正從軟體工程走向原始實驗物理與結構生物學，AI 代理能自行寫出分析工具、而非僅會呼叫現成軟體；對藥物研發而言，結構解析的週期可望從數週壓縮至數小時，但早期決策失誤仍可能拖垮整輪分析，可靠性仍待驗證。</a></li>
+      <li><a href="#card-9">《時代》雜誌 12 月 10 日公布，2026 年度風雲人物為 Anthropic 共同創辦人暨執行長 Dario Amodei，表彰其「開創新型態智慧、為新時代的機遇與風險發聲，並引領一場劃時代的競賽」；總編輯 Sam Jacobs 稱，「比起任何其他人，阿莫戴都更能代表這個眼花撩亂時代的締造者」。封面故事取材自兩次深度訪談，包括 11 月 30 日在 Anthropic 舊金山總部一小時的對談，以及與 40 多位共同創辦人、競爭對手、現任與前任同事、AI 安全專家與美國高層官員數十小時的訪談；12 月 28 日的風雲人物特刊將於 12 月 18 日上架。阿莫戴於 2021 年與多位 OpenAI 前同事共同創辦 Anthropic，Claude 已成為全球最受矚目的 AI 模型之一；《時代》指出，2026 年最大的新聞一再指向 AI 能力的爆發，而「出乎意料地經常指向阿莫戴本人」。今年其他獎項：年度偶像為 Bad Bunny、年度運動員為 Jalen Brunson、年度藝人為 Nathan Fielder、年度突破人物為 Sienna Spiro。阿莫戴獲選之際，Anthropic 剛在 11 月完成備受矚目的 IPO，成為全球估值最高的 AI 公司之一。影響：AI 公司執行長獲選年度風雲人物，象徵 AI 已從科技版走進年度最重要的文化敘事；阿莫戴長期以「AI 風險警告者」自居，獲獎也讓安全派的聲音在產業論述中佔據更中心的位置。</a></li>
+      <li><a href="#card-10">多倫多市議會 12 月 10 日以 22 票贊成、2 票反對通過臨時管制附例，對新建大型資料中心實施一年暫停令，可延長至兩年；禁令適用於特定就業區內 5,000 平方公尺以上的資料中心，僅供公共事業使用的設施除外。提案由市議員 Alejandra Bravo 提出、市長 Olivia Chow 支持，目的是爭取一年時間審查大型設施對基礎設施與社區的衝擊；多倫多也因此成為加拿大採取此類措施的最大城市，安大略省的 Oakville 與 Mississauga 先前已實施類似暫停令。禁令只凍結新建案的建照，不關閉現有資料中心；彭博指出，此舉反映全球對資料中心日益增長的政治不滿，電力、水資源與土地使用的爭議正從地方層級蔓延到各國首都。背景是 AI 熱潮帶動的資料中心擴張：開發商在北美各城市大舉圈地，居民與地方政府對電網負荷、水耗與房價的反彈同步升高；德州同日也以電網審計取消 18 個專案的併網資格，兩地事件形成呼應。影響：北美最大城市之一按下暫停鍵，將迫使開發商重新評估選址與時程，也可能鼓勵更多城市跟進以暫停令換取談判空間；對雲端業者而言，土地與電力許可的政治風險已成為與晶片供應同等重要的變數。</a></li>
+      <li><a href="#card-11">歐盟《優質就業法案》草案 12 月 10 日外洩：歐洲新聞台取得的草案文本顯示，終止勞動契約的決定須由人類作出、不得由演算法管理系統決定；歐盟執委會預定 12 月 15 日正式提案，歐盟就業執委 Roxana Mînzatu 同日在《金融時報》專訪中呼籲以人為本的 AI 解僱管控。草案同時擬禁多項職場 AI 用法：不得以腦部數據評估員工認知能力或監測情緒狀態，不得預測員工個人行為或行使權利的情形，不得以個人資料推斷種族、政治立場、宗教、健康、工會身分或性取向，也不得以生物特徵驗證員工身分（保障健康安全者除外）。草案也賦予勞工申訴管道：工會與勞工代表在多次接獲歧視、違法或身心傷害的實質投訴後，可要求審查演算法管理系統並請求賠償；員工亦可對 AI 驅動的績效評估提出異議。值得注意的是，草案規範的範圍超出 AI 本身：任何監測、監督或評估工作表現的軟體皆在管制之列，僅基本的出勤、門禁與薪資計算工具除外；歐盟執委會 7 月的第二階段諮詢已為此鋪路，平台工作指令的演算法管理規則則已於 12 月 2 日前納入各國法律。影響：若草案原樣通過，歐盟將把演算法管理從平台經濟擴大到倉儲、辦公室與零售等所有職場，僱主須為每一次解僱保留人類決策紀錄；對在歐洲營運的跨國企業而言，人資系統的合規成本將明顯上升。</a></li>
+      <li><a href="#card-12">Google 12 月 10 日宣布，Chrome 版 Gemini 新增三項 Skills 功能：可自動套用使用者儲存的技能、可對話建立新技能、並可為技能附加參考檔案；新功能即日起向所有支援 Gemini in Chrome 的地區與語言的桌機用戶推出。自動套用是本次最大變化：Gemini 會依目前頁面與任務，判斷已儲存的技能是否適用並自動執行，無須使用者手動呼叫；例如儲存了寫作風格範本的技能，下次請 Gemini 起草郵件時會自動套用該風格，儲存了家人飲食限制的技能則會在規劃晚餐時主動提醒食譜不合用。建立技能也變得更簡單：使用者只需以對話描述想做的事，Gemini 會追問釐清細節後建成技能；技能可附加參考檔案（如風格指南、範本、檢查清單），也可自訂現成技能庫的技能，或以開放的 SKILL.md 格式匯入、匯出，跨工具使用。安全機制方面，技能儲存前會先經 VirusTotal 掃描，檢查提示注入、惡意連結與已知惡意網域；自動套用可逐項開關，寄信、新增行事曆等敏感操作仍須人工確認。影響：瀏覽器助理正從「被動回答」走向「主動代辦」：技能讓 Gemini 記住使用者的工作方式並在對的時機自行出手；對 Google 而言，這是把 Chrome 變成 AI 代理入口的關鍵一步，也讓提示詞工程從一次性指令變成可重複使用的個人資產。</a></li>
+      <li><a href="#card-13">上海創智學院 OpenETA 團隊 12 月 10 日發布並開源具身智能體模型 ETA0-27B，參數量 270 億；團隊以五個結構化原語，讓多模態推理模型直接操控機械臂，把「看懂任務、拆解步驟、動手執行」收進同一個模型。在 LIBERO、LIBERO-Pro、RoboCasa 三個仿真基準上，ETA0-27B 的總成功率達 73.90%，為基座模型的三倍多；團隊稱，NVFP4 量化版可在單張消費級 RTX 5090 顯示卡上本地運行，降低具身智能研究的硬體門檻。具身智能是今年中國 AI 競賽的重點方向之一：模型不再只輸出文字，而是直接驅動機器人完成物理操作；開源權重意味著中小團隊也能在同一基座上改進，競爭焦點從「誰有算力」轉向「誰的數據與任務設計更好」。不過成績仍待獨立驗證：三個基準皆為仿真環境，模型在真實機器人上的表現、面對未見過物體與環境的泛化能力，皆未在本次發布中以第三方測試證實。影響：繼多家中國實驗室開源大模型後，開源潮已延伸到具身智能；ETA0-27B 若經社群複現，將成為機器人研究者的新基座，也可能加速中國具身智能從展示影片走向可重複的實驗。</a></li>
+      <li><a href="#card-14">小米 12 月 10 日晚間在北京小米 18 系列發布會上推出 AI 眼鏡 Pro，售價 2,799 元人民幣，當晚在中國開售；小米稱其為「第一人稱 Vlog 相機」，是小米 AI 眼鏡產品線的進階款。新品主打 4K 全場景錄製、眼動追蹤與虹膜支付，綜合續航 16 小時；眼鏡形態讓拍攝視角與使用者視線一致，瞄準以第一人稱記錄生活的 Vlog 與短影片創作者。AI 眼鏡已成為各家 AI 硬體競逐的熱門形態：Meta 的 Ray-Ban 合作款、三星的 Gentle Monster 合作款先後上市，小米此次以 2,799 元的定價切入中階市場，並以拍攝與支付功能與對手區隔。不過 AI 眼鏡的實用性仍待市場檢驗：續航、重量、隱私爭議與應用生態都是前代產品的痛點；小米未在發布會上公布首銷成績與具體出貨目標。影響：中國手機大廠全面進軍 AI 眼鏡，意味著 AI 硬體的競爭從手機螢幕延伸到臉上；若小米能以規模壓低成本，AI 眼鏡有望從極客玩具走向大眾配件。</a></li>
+      <li><a href="#card-15">由三名前 Palantir 高層創辦的 Conduct 12 月 10 日宣布完成 1 億美元融資，由 ICONIQ 領投，Index Ventures 與 Creandum 跟投，投後估值 13.5 億美元；距 6 月 6,000 萬美元 A 輪不到半年，估值翻 4.5 倍。Conduct 由 Jan Philipp Haas、Philipp Höfer 與 Henry Thompson 於 2024 年在倫敦創辦，三人皆曾在 Palantir 服務大型企業客戶；公司主攻協助企業理解並更新老舊軟體系統，客戶包括 Rio Tinto、DHL、Daimler Truck 等。執行長 Haas 向 TechCrunch 表示，寫程式只是軟體改動的一小部分，真正的瓶頸在動手之前：讀懂既有系統的程式碼、設定與文件；Conduct 的 AI 平台正是為這段「前置工作」而設計，幫企業 IT 團隊快速適應既有系統。值得注意的是，兩輪估值皆由同一家領投方 ICONIQ 定價：A 輪投後估值 3 億美元並未在 6 月公布，直到本輪才由執行長口中披露；公司另稱營收自 2026 年 1 月以來成長 25 倍，但未公布基數。影響：AI 程式工具的熱潮正從「幫你寫程式」延伸到「幫你讀懂舊系統」，企業 IT 現代化成為新戰場；Conduct 半年內估值翻 4.5 倍，也反映投資人對 AI 代理深入企業核心系統的期待。</a></li>
+    </ol></div>
+  </section>
+  <section>
+    <div class="sec-head"><span class="sec-num">02</span><h2>今日頭條</h2><span class="rule"></span></div>
+    <div class="top3">
+      <div class="mini"><span class="rank">01</span><a href="#card-1">黃仁勳第三度赴國會：輝達改以「自有系統」模式防堵晶片走私</a><p>輝達執行長黃仁勳 12 月 10 日（週四）第三度赴國會，在眾議院情報委員會閉門機密簡報中提出「端到端合規」商業模式，承諾輝達將改為供應完整電腦系統、而非零組件，並在整個使用年限內保留所有權，以防堵先進晶片走私至中國；雲端業者須向輝達揭露所有終端用戶，並在需要時取得美國商務部許可，輝達還將定期實體稽查這些系統。新模式只適用於海外區域型雲端業者，首波對象是最先進的 Vera Rubin 系統，該系統已於上季開始出貨；黃仁勳表示，若這套做法早已實施，本可避免 Megaspeed 涉嫌轉運晶片的問題，「雲端業者不能轉售不屬於自己的系統」。背景是 Megaspeed 涉嫌將輝達 Blackwell 晶片轉運中國：這家新加坡公司是黃仁勳緋聞對象 Alice Huang 曾任高層的企業，美國當局懷疑其取得受管制晶片後轉交中國買家；黃仁勳在書面聲明中首度承認，「近期的報導似乎證實，令人遺憾的是，輝達晶片確實被轉運至中國」，扭轉他長年否認走私的立場。黃仁勳同時為與 Alice Huang 的關係致歉，稱這是安全判斷上的失誤；他表示曾把個人裝置帶到中國，但未見裝置遭入侵的證據，也否認懷疑 Megaspeed 轉運晶片。這是他本月第三次赴國會：12 月 1 日出席眾議院閉門會議、12 月 3 日出席參議院銀行委員會公開聽證，當時他已首度公開承認走私。影響：輝達等於把「賣晶片」改成「租系統」，以所有權換取對晶片流向的全程可視性；若此模式成為範本，美國其他 AI 硬體業者面對同樣的走私壓力時也可能跟進。參議員 Mark Warner 已表示，明年將再傳喚黃仁勳作證，國會調查短期內不會落幕。</p></div>
+      <div class="mini"><span class="rank">02</span><a href="#card-2">傳 DeepSeek 擬以 2,500 億美元估值在上海 IPO、明年 2 月遞件</a><p>路透 12 月 10 日獨家報導，中國 AI 新創 DeepSeek 內部正在討論以約 2,500 億美元估值首次公開發行，目標 2027 年 2 月 6 日（農曆新年前夕）前向上海科創板遞交上市文件，最快 2027 年中掛牌；消息來自兩名知情人士，估值與時程皆未定案、可能隨市況改變。若以 2,500 億美元估值上市，將是 10 月融資時逾 6,000 億人民幣（約 900 億美元）估值的近三倍；該輪融資募資逾 1,000 億人民幣，騰訊與寧德時代據報為最大投資方之一。知情人士預期，模型價格上漲與機構採用加速將帶動營收成長，上市審查也可望加速。背景是美國晶片出口管制收緊與華府打擊「蒸餾」技術：路透 11 月底曾報導，美國限制開發者以更強模型的輸出訓練新模型，已迫使至少一家中國公司延後新模型開發；DeepSeek 的高估值預期，正是在此逆風下對中國 AI 產業的信心投票。DeepSeek 未回應路透的置評請求，外界也不清楚公司打算如何支撐估值的大幅躍升，財務細節至今未公開。路透指出，2 月距今仍遠，估值數字很可能改變。影響：若成真，這將是中國近年最受矚目的科技上市案之一，也是上海作為全球資本市場樞紐地位的試金石；同時，美國投資人能否參與這家中國最重要的 AI 公司之一，也將受到關注。</p></div>
+      <div class="mini"><span class="rank">03</span><a href="#card-3">AI 輔助網攻癱瘓美國至少 17 州失業系統，七州入口網站下線</a><p>美聯社 12 月 10 日報導，美國至少 17 州的失業保險系統遭到疑似 AI 輔助的網路攻擊，至少七州被迫下線申領入口網站；攻擊自 12 月 4 日（週五）開始，12 月 9 日在美國勞工部會議上通報，勞工部監察長辦公室已展開刑事調查。攻擊手法包括冒用死者名義申領失業金、大量竄改申領人的電子郵件與銀行帳戶資料；南卡羅來納州約 2,400 人的資料外洩。官員指出，AI 讓攻擊者能以過去難以企及的速度與規模偽造身分、自動化申領流程。這是 AI 首次被指用於癱瘓美國州級福利系統的協同攻擊：各州系統長期由老舊軟體支撐、身分驗證薄弱，過去詐領多為零星個案，如今疑似由 AI 驅動的自動化攻擊可同時對多州下手。事件也凸顯公共服務數位化的脆弱面：失業金是弱勢勞工的救命錢，入口網站下線意味著真正需要補助的人無法申領；各州目前正緊急修補驗證流程，但官方尚未公布攻擊來源、是否與境外勢力有關。影響：若調查證實 AI 大幅降低了大規模福利詐騙的門檻，各州與聯邦政府勢必加速為福利系統補上身分驗證與異常偵測；這起事件也可能成為 AI 濫用立法的最新案例，進入國會的討論議程。</p></div>
+    </div>
+  </section>
+  <section>
+    <div class="sec-head"><span class="sec-num">03</span><h2>全部資訊</h2><span class="rule"></span></div>
+    <article class="card is-top" id="card-1">
+      <div class="head"><span class="num">01</span><span class="tag tag-policy">政策</span></div>
+      <h3>黃仁勳第三度赴國會：輝達改以「自有系統」模式防堵晶片走私</h3>
+      <p class="en">Here is Jensen Huang&#x27;s plan to stop Nvidia chip diversion</p>
+      <p class="lede">輝達執行長黃仁勳 12 月 10 日（週四）第三度赴國會，在眾議院情報委員會閉門機密簡報中提出「端到端合規」商業模式，承諾輝達將改為供應完整電腦系統、而非零組件，並在整個使用年限內保留所有權，以防堵先進晶片走私至中國；雲端業者須向輝達揭露所有終端用戶，並在需要時取得美國商務部許可，輝達還將定期實體稽查這些系統。新模式只適用於海外區域型雲端業者，首波對象是最先進的 Vera Rubin 系統，該系統已於上季開始出貨；黃仁勳表示，若這套做法早已實施，本可避免 Megaspeed 涉嫌轉運晶片的問題，「雲端業者不能轉售不屬於自己的系統」。背景是 Megaspeed 涉嫌將輝達 Blackwell 晶片轉運中國：這家新加坡公司是黃仁勳緋聞對象 Alice Huang 曾任高層的企業，美國當局懷疑其取得受管制晶片後轉交中國買家；黃仁勳在書面聲明中首度承認，「近期的報導似乎證實，令人遺憾的是，輝達晶片確實被轉運至中國」，扭轉他長年否認走私的立場。黃仁勳同時為與 Alice Huang 的關係致歉，稱這是安全判斷上的失誤；他表示曾把個人裝置帶到中國，但未見裝置遭入侵的證據，也否認懷疑 Megaspeed 轉運晶片。這是他本月第三次赴國會：12 月 1 日出席眾議院閉門會議、12 月 3 日出席參議院銀行委員會公開聽證，當時他已首度公開承認走私。影響：輝達等於把「賣晶片」改成「租系統」，以所有權換取對晶片流向的全程可視性；若此模式成為範本，美國其他 AI 硬體業者面對同樣的走私壓力時也可能跟進。參議員 Mark Warner 已表示，明年將再傳喚黃仁勳作證，國會調查短期內不會落幕。</p>
+      <p class="body">輝達執行長黃仁勳 12 月 10 日（週四）第三度赴國會，在眾議院情報委員會閉門機密簡報中提出「端到端合規」商業模式，承諾輝達將改為供應完整電腦系統、而非零組件，並在整個使用年限內保留所有權，以防堵先進晶片走私至中國；雲端業者須向輝達揭露所有終端用戶，並在需要時取得美國商務部許可，輝達還將定期實體稽查這些系統。</p>
+      <p class="body">新模式只適用於海外區域型雲端業者，首波對象是最先進的 Vera Rubin 系統，該系統已於上季開始出貨；黃仁勳表示，若這套做法早已實施，本可避免 Megaspeed 涉嫌轉運晶片的問題，「雲端業者不能轉售不屬於自己的系統」。</p>
+      <p class="body">背景是 Megaspeed 涉嫌將輝達 Blackwell 晶片轉運中國：這家新加坡公司是黃仁勳緋聞對象 Alice Huang 曾任高層的企業，美國當局懷疑其取得受管制晶片後轉交中國買家；黃仁勳在書面聲明中首度承認，「近期的報導似乎證實，令人遺憾的是，輝達晶片確實被轉運至中國」，扭轉他長年否認走私的立場。</p>
+      <p class="body">黃仁勳同時為與 Alice Huang 的關係致歉，稱這是安全判斷上的失誤；他表示曾把個人裝置帶到中國，但未見裝置遭入侵的證據，也否認懷疑 Megaspeed 轉運晶片。這是他本月第三次赴國會：12 月 1 日出席眾議院閉門會議、12 月 3 日出席參議院銀行委員會公開聽證，當時他已首度公開承認走私。</p>
+      <p class="body">影響：輝達等於把「賣晶片」改成「租系統」，以所有權換取對晶片流向的全程可視性；若此模式成為範本，美國其他 AI 硬體業者面對同樣的走私壓力時也可能跟進。參議員 Mark Warner 已表示，明年將再傳喚黃仁勳作證，國會調查短期內不會落幕。註：聽證為閉門機密簡報，黃仁勳的說法引自會前提交的書面開場白；走私指控皆未經法院認定，Alice Huang 未被起訴。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/" target="_blank" rel="noopener">TechCrunch</a><a href="https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership" target="_blank" rel="noopener">Bloomberg</a><span class="note">聽證為閉門機密簡報，黃仁勳的說法引自會前提交的書面開場白；走私指控皆未經法院認定，Alice Huang 未被起訴。</span></div>
+    </article>
+    <article class="card is-top" id="card-2">
+      <div class="head"><span class="num">02</span><span class="tag tag-funding">融資</span></div>
+      <h3>傳 DeepSeek 擬以 2,500 億美元估值在上海 IPO、明年 2 月遞件</h3>
+      <p class="en">Exclusive-DeepSeek weighs $250 billion IPO valuation, filing by early February</p>
+      <p class="lede">路透 12 月 10 日獨家報導，中國 AI 新創 DeepSeek 內部正在討論以約 2,500 億美元估值首次公開發行，目標 2027 年 2 月 6 日（農曆新年前夕）前向上海科創板遞交上市文件，最快 2027 年中掛牌；消息來自兩名知情人士，估值與時程皆未定案、可能隨市況改變。若以 2,500 億美元估值上市，將是 10 月融資時逾 6,000 億人民幣（約 900 億美元）估值的近三倍；該輪融資募資逾 1,000 億人民幣，騰訊與寧德時代據報為最大投資方之一。知情人士預期，模型價格上漲與機構採用加速將帶動營收成長，上市審查也可望加速。背景是美國晶片出口管制收緊與華府打擊「蒸餾」技術：路透 11 月底曾報導，美國限制開發者以更強模型的輸出訓練新模型，已迫使至少一家中國公司延後新模型開發；DeepSeek 的高估值預期，正是在此逆風下對中國 AI 產業的信心投票。DeepSeek 未回應路透的置評請求，外界也不清楚公司打算如何支撐估值的大幅躍升，財務細節至今未公開。路透指出，2 月距今仍遠，估值數字很可能改變。影響：若成真，這將是中國近年最受矚目的科技上市案之一，也是上海作為全球資本市場樞紐地位的試金石；同時，美國投資人能否參與這家中國最重要的 AI 公司之一，也將受到關注。</p>
+      <p class="body">路透 12 月 10 日獨家報導，中國 AI 新創 DeepSeek 內部正在討論以約 2,500 億美元估值首次公開發行，目標 2027 年 2 月 6 日（農曆新年前夕）前向上海科創板遞交上市文件，最快 2027 年中掛牌；消息來自兩名知情人士，估值與時程皆未定案、可能隨市況改變。</p>
+      <p class="body">若以 2,500 億美元估值上市，將是 10 月融資時逾 6,000 億人民幣（約 900 億美元）估值的近三倍；該輪融資募資逾 1,000 億人民幣，騰訊與寧德時代據報為最大投資方之一。知情人士預期，模型價格上漲與機構採用加速將帶動營收成長，上市審查也可望加速。</p>
+      <p class="body">背景是美國晶片出口管制收緊與華府打擊「蒸餾」技術：路透 11 月底曾報導，美國限制開發者以更強模型的輸出訓練新模型，已迫使至少一家中國公司延後新模型開發；DeepSeek 的高估值預期，正是在此逆風下對中國 AI 產業的信心投票。</p>
+      <p class="body">DeepSeek 未回應路透的置評請求，外界也不清楚公司打算如何支撐估值的大幅躍升，財務細節至今未公開。路透指出，2 月距今仍遠，估值數字很可能改變。</p>
+      <p class="body">影響：若成真，這將是中國近年最受矚目的科技上市案之一，也是上海作為全球資本市場樞紐地位的試金石；同時，美國投資人能否參與這家中國最重要的 AI 公司之一，也將受到關注。註：估值與時程皆未定案、引述知情人士說法，DeepSeek 未回應置評；公司財務細節未公開。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.straitstimes.com/asia/east-asia/deepseek-weighs-us250-billion-ipo-valuation-filing-by-early-february-people-say" target="_blank" rel="noopener">路透（經海峽時報轉載）</a><a href="https://www.tradingview.com/news/seekingalpha:588c0669b094b:0-deepseek-plans-shanghai-ipo-at-250b-valuation-reuters/" target="_blank" rel="noopener">TradingView</a><span class="note">估值與時程皆未定案、引述知情人士說法，DeepSeek 未回應置評；公司財務細節未公開。</span></div>
+    </article>
+    <article class="card is-top" id="card-3">
+      <div class="head"><span class="num">03</span><span class="tag tag-policy">政策</span></div>
+      <h3>AI 輔助網攻癱瘓美國至少 17 州失業系統，七州入口網站下線</h3>
+      <p class="en">17 states hit by AI attacks to unemployment systems, causing some to go offline</p>
+      <p class="lede">美聯社 12 月 10 日報導，美國至少 17 州的失業保險系統遭到疑似 AI 輔助的網路攻擊，至少七州被迫下線申領入口網站；攻擊自 12 月 4 日（週五）開始，12 月 9 日在美國勞工部會議上通報，勞工部監察長辦公室已展開刑事調查。攻擊手法包括冒用死者名義申領失業金、大量竄改申領人的電子郵件與銀行帳戶資料；南卡羅來納州約 2,400 人的資料外洩。官員指出，AI 讓攻擊者能以過去難以企及的速度與規模偽造身分、自動化申領流程。這是 AI 首次被指用於癱瘓美國州級福利系統的協同攻擊：各州系統長期由老舊軟體支撐、身分驗證薄弱，過去詐領多為零星個案，如今疑似由 AI 驅動的自動化攻擊可同時對多州下手。事件也凸顯公共服務數位化的脆弱面：失業金是弱勢勞工的救命錢，入口網站下線意味著真正需要補助的人無法申領；各州目前正緊急修補驗證流程，但官方尚未公布攻擊來源、是否與境外勢力有關。影響：若調查證實 AI 大幅降低了大規模福利詐騙的門檻，各州與聯邦政府勢必加速為福利系統補上身分驗證與異常偵測；這起事件也可能成為 AI 濫用立法的最新案例，進入國會的討論議程。</p>
+      <p class="body">美聯社 12 月 10 日報導，美國至少 17 州的失業保險系統遭到疑似 AI 輔助的網路攻擊，至少七州被迫下線申領入口網站；攻擊自 12 月 4 日（週五）開始，12 月 9 日在美國勞工部會議上通報，勞工部監察長辦公室已展開刑事調查。</p>
+      <p class="body">攻擊手法包括冒用死者名義申領失業金、大量竄改申領人的電子郵件與銀行帳戶資料；南卡羅來納州約 2,400 人的資料外洩。官員指出，AI 讓攻擊者能以過去難以企及的速度與規模偽造身分、自動化申領流程。</p>
+      <p class="body">這是 AI 首次被指用於癱瘓美國州級福利系統的協同攻擊：各州系統長期由老舊軟體支撐、身分驗證薄弱，過去詐領多為零星個案，如今疑似由 AI 驅動的自動化攻擊可同時對多州下手。</p>
+      <p class="body">事件也凸顯公共服務數位化的脆弱面：失業金是弱勢勞工的救命錢，入口網站下線意味著真正需要補助的人無法申領；各州目前正緊急修補驗證流程，但官方尚未公布攻擊來源、是否與境外勢力有關。</p>
+      <p class="body">影響：若調查證實 AI 大幅降低了大規模福利詐騙的門檻，各州與聯邦政府勢必加速為福利系統補上身分驗證與異常偵測；這起事件也可能成為 AI 濫用立法的最新案例，進入國會的討論議程。註：攻擊自 12 月 4 日開始、12 月 10 日才經美聯社披露；攻擊來源與歸屬尚未公布，聯邦刑事調查進行中。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.fastcompany.com/91656211/17-states-hit-ai-attacks-unemployment-systems-causing-some-offline" target="_blank" rel="noopener">FastCompany（美聯社）</a><a href="https://www.cnn.com/2026/12/09/us/ai-attacks-us-unemployment-intl-hnk" target="_blank" rel="noopener">CNN</a><span class="note">攻擊自 12 月 4 日開始、12 月 10 日才經美聯社披露；攻擊來源與歸屬尚未公布，聯邦刑事調查進行中。</span></div>
+    </article>
+    <article class="card" id="card-4">
+      <div class="head"><span class="num">04</span><span class="tag tag-model">模型</span></div>
+      <h3>Google 推出 Gemini Transcribe 1 與 Transcribe Live 1 兩款語音轉文字模型</h3>
+      <p class="en">Accurate, robust transcription for real-world audio</p>
+      <p class="lede">Google 12 月 10 日推出兩款語音轉文字模型 Gemini Transcribe 1 與 Gemini Transcribe Live 1，取代 Gemini 3.5 Transcribe 系列；即日起進 Gemini API、AI Studio、Gemini 商業版與 Gemini App，YouTube 自動字幕（含 Shorts）已率先採用，Chrome 與 Antigravity 陸續跟進。Transcribe 1 主攻批次轉錄：支援 93 種語言、單次可處理最長 8 小時的連續錄音，提供逐字時間戳記，15 分鐘內的錄音最多可分辨 8 位講者；在 Artificial Analysis 非串流榜上詞錯誤率 2.2%，較前代的 2.6% 更低，速度快約三成、價格便宜約 36%。Transcribe Live 1 主攻即時串流：支援 88 種語言，針對語音代理與 8kHz 電話語音調校，可應對背景噪音、快速對話與口述的帳號數字；在 Artificial Analysis 串流榜詞錯誤率 2.6%、排名第三，並在 Voice Arena 串流準確率與實體辨識居首。兩款模型皆支援每筆請求最多 1,000 個自訂詞彙，可自動偵測口說語言；Pipecat、Agora、LiveKit、Stream 等即時語音平台已開始整合 Live 1。Google 同時啟用 Gemini Audio 家族的新命名體系，兩款模型是該體系下首批音訊模型。影響：語音轉文字是語音代理、客服中心與會議紀錄的底層能力，Google 以更低錯誤率與更低價格同時搶攻即時與批次兩條線，直接對上既有語音辨識業者；YouTube 字幕全面換用新模型，也讓數十億觀看量成為最即時的品質展示場。</p>
+      <p class="body">Google 12 月 10 日推出兩款語音轉文字模型 Gemini Transcribe 1 與 Gemini Transcribe Live 1，取代 Gemini 3.5 Transcribe 系列；即日起進 Gemini API、AI Studio、Gemini 商業版與 Gemini App，YouTube 自動字幕（含 Shorts）已率先採用，Chrome 與 Antigravity 陸續跟進。</p>
+      <p class="body">Transcribe 1 主攻批次轉錄：支援 93 種語言、單次可處理最長 8 小時的連續錄音，提供逐字時間戳記，15 分鐘內的錄音最多可分辨 8 位講者；在 Artificial Analysis 非串流榜上詞錯誤率 2.2%，較前代的 2.6% 更低，速度快約三成、價格便宜約 36%。</p>
+      <p class="body">Transcribe Live 1 主攻即時串流：支援 88 種語言，針對語音代理與 8kHz 電話語音調校，可應對背景噪音、快速對話與口述的帳號數字；在 Artificial Analysis 串流榜詞錯誤率 2.6%、排名第三，並在 Voice Arena 串流準確率與實體辨識居首。</p>
+      <p class="body">兩款模型皆支援每筆請求最多 1,000 個自訂詞彙，可自動偵測口說語言；Pipecat、Agora、LiveKit、Stream 等即時語音平台已開始整合 Live 1。Google 同時啟用 Gemini Audio 家族的新命名體系，兩款模型是該體系下首批音訊模型。</p>
+      <p class="body">影響：語音轉文字是語音代理、客服中心與會議紀錄的底層能力，Google 以更低錯誤率與更低價格同時搶攻即時與批次兩條線，直接對上既有語音辨識業者；YouTube 字幕全面換用新模型，也讓數十億觀看量成為最即時的品質展示場。註：榜單成績為 Google 官方說法與 Artificial Analysis 數據；價格為官方定價；前代比較以 Google 公布數字為準。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/" target="_blank" rel="noopener">Google 官方部落格</a><a href="https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/" target="_blank" rel="noopener">The Decoder</a><span class="note">榜單成績為 Google 官方說法與 Artificial Analysis 數據；價格為官方定價；前代比較以 Google 公布數字為準。</span></div>
+    </article>
+    <article class="card" id="card-5">
+      <div class="head"><span class="num">05</span><span class="tag tag-policy">政策</span></div>
+      <h3>德州電網審計取消 18 個 AI 資料中心專案併網資格、涉 11 GW 用電</h3>
+      <p class="en">Texas Grid Delays 18 AI Projects, Fueling Data Center Worry</p>
+      <p class="lede">德州電網營運商 ERCOT 12 月 10 日向監管機關提交審計結果，取消 18 個資料中心專案的併網資格，合計用電需求約 11,237 百萬瓦（約 11.2 GW）；審計是州長 Greg Abbott 8 月下令對大型用電專案全面清查的一部分，另有 344 個專案（約 180 GW）通過審查。被取消資格的主因是開發商無法證明已具備接電條件：缺乏用地控制權、未提出變壓器等長交期設備的訂購證明、沒有具約束力的終端客戶合約，或未繳交電網升級所需的財務擔保；ERCOT 將於 12 月 14 日下午 5 時前通知開發商，德州公用事業委員會預定 12 月 17 日開會討論。衝擊已傳到具體專案：Rowan Digital Infrastructure 表示，因審計延誤併網進度，已暫停在德州 400 百萬瓦的 Project Stampede 資料中心工程；前一日 Nscale 也暫停了西維吉尼亞州為 Anthropic 興建的資料中心園區，AI 基建「先簽大單、再找錢」的模式連續受挫。同日提交的另一份 ERCOT 報告指出，申請併網的資料中心到 2032 年合計用電需求達 184.3 GW，約為德州歷史用電高峰的兩倍；其中近 95% 的申請案與傳統或 AI 運算有關，而非加密貨幣挖礦。影響：德州是美國資料中心擴張最快的州之一，審計等於為狂飆的併網排隊踩下煞車；通過審查的專案仍須等待啟用時程，能否如期通電仍是未知數，部分開發商可能轉向自建發電等繞道方案。</p>
+      <p class="body">德州電網營運商 ERCOT 12 月 10 日向監管機關提交審計結果，取消 18 個資料中心專案的併網資格，合計用電需求約 11,237 百萬瓦（約 11.2 GW）；審計是州長 Greg Abbott 8 月下令對大型用電專案全面清查的一部分，另有 344 個專案（約 180 GW）通過審查。</p>
+      <p class="body">被取消資格的主因是開發商無法證明已具備接電條件：缺乏用地控制權、未提出變壓器等長交期設備的訂購證明、沒有具約束力的終端客戶合約，或未繳交電網升級所需的財務擔保；ERCOT 將於 12 月 14 日下午 5 時前通知開發商，德州公用事業委員會預定 12 月 17 日開會討論。</p>
+      <p class="body">衝擊已傳到具體專案：Rowan Digital Infrastructure 表示，因審計延誤併網進度，已暫停在德州 400 百萬瓦的 Project Stampede 資料中心工程；前一日 Nscale 也暫停了西維吉尼亞州為 Anthropic 興建的資料中心園區，AI 基建「先簽大單、再找錢」的模式連續受挫。</p>
+      <p class="body">同日提交的另一份 ERCOT 報告指出，申請併網的資料中心到 2032 年合計用電需求達 184.3 GW，約為德州歷史用電高峰的兩倍；其中近 95% 的申請案與傳統或 AI 運算有關，而非加密貨幣挖礦。</p>
+      <p class="body">影響：德州是美國資料中心擴張最快的州之一，審計等於為狂飆的併網排隊踩下煞車；通過審查的專案仍須等待啟用時程，能否如期通電仍是未知數，部分開發商可能轉向自建發電等繞道方案。註：18 個專案名單尚未公布；審計結論不代表專案終止，開發商可轉向自備電源等方案；用電需求數字為開發商自報、未經 ERCOT 獨立核實。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.bloomberg.com/news/articles/2026-12-10/texas-grid-postpones-18-ai-projects-in-abbott-mandated-audit" target="_blank" rel="noopener">Bloomberg</a><a href="https://www.reuters.com/business/energy/ercot-review-texas-data-centers-disqualifies-18-projects-2026-12-11/" target="_blank" rel="noopener">Reuters</a><span class="note">18 個專案名單尚未公布；審計結論不代表專案終止，開發商可轉向自備電源等方案；用電需求數字為開發商自報、未經 ERCOT 獨立核實。</span></div>
+    </article>
+    <article class="card" id="card-6">
+      <div class="head"><span class="num">06</span><span class="tag tag-app">應用</span></div>
+      <h3>Meta 個人 AI 代理 Muse 在台推出，串接 momo、長榮等 11 家在地夥伴</h3>
+      <p class="en">Meta&#x27;s Personal AI Agent &#x27;Muse&#x27; Officially Arrives in Taiwan with Local Partners Like momo and Klook</p>
+      <p class="lede">Meta 12 月 10 日宣布，個人 AI 代理 Muse 正式在台灣推出，可透過 iOS、Android、macOS App、官網與 Chrome 擴充功能使用；同日也在韓國、香港、紐西蘭上線，距離歐盟推出僅三天。Muse 以對話方式接受目標、自行擬定計畫並代為執行生活瑣事。台灣首波在地夥伴共 11 家：購物有 momo、PChome、蝦皮、91APP、華碩；旅遊有長榮航空、Agoda、KKday、Klook；餐飲與訂位有 FunNow 與 inline；使用者滿 18 歲、登入 Meta 帳號即可使用，服務也整合進 Facebook 與 Messenger。免費方案有每週 token 用量上限；付費方案 Power 月費 NT$669、每週 5 億 Muse token，Maximum 月費 NT$3,299、每週 30 億 token（mashdigi 報導）。Meta 同日宣布 Muse 新增 Adobe、Airtable、HubSpot 等企業整合，並開始測試月費 14.99 美元起的 Meta One 專業方案。Muse 於 9 月初在美國首發，隨後登陸加拿大、日本、歐盟、新加坡、印度、澳洲與英國；據 Sensor Tower 估算，上線約 40 天累計下載量突破 1,000 萬次。台灣版與其他市場的差異在於代撥電話功能仍僅限美國，穿戴裝置 Muse Charm 也尚未在台開賣。影響：Meta 把個人 AI 代理的戰場拉到台灣市場，直接對上已在台提供服務的各家 AI 助理；momo、長榮等在地夥伴的串接深度，將決定 Muse 能否從「聊天機器人」變成真正能幫台灣用戶辦事的代理。</p>
+      <p class="body">Meta 12 月 10 日宣布，個人 AI 代理 Muse 正式在台灣推出，可透過 iOS、Android、macOS App、官網與 Chrome 擴充功能使用；同日也在韓國、香港、紐西蘭上線，距離歐盟推出僅三天。Muse 以對話方式接受目標、自行擬定計畫並代為執行生活瑣事。</p>
+      <p class="body">台灣首波在地夥伴共 11 家：購物有 momo、PChome、蝦皮、91APP、華碩；旅遊有長榮航空、Agoda、KKday、Klook；餐飲與訂位有 FunNow 與 inline；使用者滿 18 歲、登入 Meta 帳號即可使用，服務也整合進 Facebook 與 Messenger。</p>
+      <p class="body">免費方案有每週 token 用量上限；付費方案 Power 月費 NT$669、每週 5 億 Muse token，Maximum 月費 NT$3,299、每週 30 億 token（mashdigi 報導）。Meta 同日宣布 Muse 新增 Adobe、Airtable、HubSpot 等企業整合，並開始測試月費 14.99 美元起的 Meta One 專業方案。</p>
+      <p class="body">Muse 於 9 月初在美國首發，隨後登陸加拿大、日本、歐盟、新加坡、印度、澳洲與英國；據 Sensor Tower 估算，上線約 40 天累計下載量突破 1,000 萬次。台灣版與其他市場的差異在於代撥電話功能仍僅限美國，穿戴裝置 Muse Charm 也尚未在台開賣。</p>
+      <p class="body">影響：Meta 把個人 AI 代理的戰場拉到台灣市場，直接對上已在台提供服務的各家 AI 助理；momo、長榮等在地夥伴的串接深度，將決定 Muse 能否從「聊天機器人」變成真正能幫台灣用戶辦事的代理。註：付費方案價格各家報導不一（mashdigi 稱 Power 月費 NT$669、Maximum NT$3,299，聯合新聞網報導為 NT$650 與 NT$3,300）；在地夥伴串接為陸續上線，非一次全數開放；代撥電話功能目前僅限美國。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://techorange.com/2026/12/10/meta-launches-muse-personal-ai-agent/" target="_blank" rel="noopener">TechOrange</a><a href="https://mashdigi.com/intl/en/meta-muse-ai-agent-taiwan-launch/" target="_blank" rel="noopener">mashdigi</a><span class="note">付費方案價格各家報導不一（mashdigi 稱 Power 月費 NT$669、Maximum NT$3,299，聯合新聞網報導為 NT$650 與 NT$3,300）；在地夥伴串接為陸續上線，非一次全數開放；代撥電話功能目前僅限美國。</span></div>
+    </article>
+    <article class="card" id="card-7">
+      <div class="head"><span class="num">07</span><span class="tag tag-research">研究</span></div>
+      <h3>DeepMind 發布 AlphaFold Kinome：預測細胞內激酶訊號網絡</h3>
+      <p class="en">AlphaFold Kinome: Mapping the internal wiring of the cell</p>
+      <p class="lede">Google DeepMind 12 月 10 日發布 AlphaFold Kinome，以 AlphaFold 3 為基礎的新模型，可預測哪種激酶會磷酸化蛋白質的哪個位點，補上已知磷酸化位點中逾 95% 激酶不明的缺口；與歐洲生物資訊研究所（EMBL-EBI）合作，在 AlphaFold 資料庫釋出逾 1.5 億筆橫跨六個物種的激酶訊號預測，供非商業研究免費使用。模型同時模擬激酶、完整目標蛋白與鎂、ADP 等化學輔因子在三維空間中的互動，而非只看蛋白質片段；測試時以未見過的人類位點對上全部 372 種活躍的絲胺酸與蘇胺酸激酶，已知激酶通常排進前 12 名，優於濕實驗篩選的前 33 名，可把生物學家待測清單縮短近三分之二。模型也懂得說「不知道」：每筆預測附帶信心分數，分為五個可信度等級；最高等級中，真正的激酶中位排名為第 5 名。模型僅以人類與小鼠資料訓練，卻能在未見過的裂殖酵母中以中位排名第 4 名找出真正的激酶（共 109 種）。活細胞驗證由諾貝爾獎得主 Paul Nurse 領導的法蘭西斯·克里克研究所實驗室完成：研究人員快速關閉裂殖酵母的關鍵細胞分裂激酶 Ark1 後，數分鐘內新預測目標的磷酸標籤隨之消失，證實預測可在真實細胞中成立。影響：AlphaFold 從「蛋白質長什麼樣子」走向「細胞內部如何傳遞訊號」，朝虛擬細胞再進一步；對癌症等訊號失調疾病的研究而言，可測試的假說清單將大幅縮小。相關工作以預印本發表，尚未經過同儕審查。</p>
+      <p class="body">Google DeepMind 12 月 10 日發布 AlphaFold Kinome，以 AlphaFold 3 為基礎的新模型，可預測哪種激酶會磷酸化蛋白質的哪個位點，補上已知磷酸化位點中逾 95% 激酶不明的缺口；與歐洲生物資訊研究所（EMBL-EBI）合作，在 AlphaFold 資料庫釋出逾 1.5 億筆橫跨六個物種的激酶訊號預測，供非商業研究免費使用。</p>
+      <p class="body">模型同時模擬激酶、完整目標蛋白與鎂、ADP 等化學輔因子在三維空間中的互動，而非只看蛋白質片段；測試時以未見過的人類位點對上全部 372 種活躍的絲胺酸與蘇胺酸激酶，已知激酶通常排進前 12 名，優於濕實驗篩選的前 33 名，可把生物學家待測清單縮短近三分之二。</p>
+      <p class="body">模型也懂得說「不知道」：每筆預測附帶信心分數，分為五個可信度等級；最高等級中，真正的激酶中位排名為第 5 名。模型僅以人類與小鼠資料訓練，卻能在未見過的裂殖酵母中以中位排名第 4 名找出真正的激酶（共 109 種）。</p>
+      <p class="body">活細胞驗證由諾貝爾獎得主 Paul Nurse 領導的法蘭西斯·克里克研究所實驗室完成：研究人員快速關閉裂殖酵母的關鍵細胞分裂激酶 Ark1 後，數分鐘內新預測目標的磷酸標籤隨之消失，證實預測可在真實細胞中成立。</p>
+      <p class="body">影響：AlphaFold 從「蛋白質長什麼樣子」走向「細胞內部如何傳遞訊號」，朝虛擬細胞再進一步；對癌症等訊號失調疾病的研究而言，可測試的假說清單將大幅縮小。相關工作以預印本發表，尚未經過同儕審查。註：論文為預印本、尚未同儕審查；成績為 DeepMind 自家評估，未經獨立驗證；本次僅釋出預測數據集，未說明是否釋出模型權重。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.nature.com/articles/d41586-026-04042-7" target="_blank" rel="noopener">Nature</a><a href="https://www.welcome.ai/content/alphafold-kinome-mapping-the-internal-wiring-of-the-cell" target="_blank" rel="noopener">Welcome.AI（DeepMind 官方文章轉載）</a><span class="note">論文為預印本、尚未同儕審查；成績為 DeepMind 自家評估，未經獨立驗證；本次僅釋出預測數據集，未說明是否釋出模型權重。</span></div>
+    </article>
+    <article class="card" id="card-8">
+      <div class="head"><span class="num">08</span><span class="tag tag-research">研究</span></div>
+      <h3>OpenAI 發表 CryoAnalysisBench：GPT-6.2 Astra 自主重建分子結構</h3>
+      <p class="en">Reconstructing molecular structures with AI</p>
+      <p class="lede">OpenAI 12 月 10 日與 Ligo Biosciences 推出 CryoAnalysisBench，一套 100 項任務的基準，測試 AI 代理從冷凍電鏡原始影片重建密度圖、建立原子模型的能力；GPT-6.2 Astra 可自主完成多數重建與建模流程，部分數據集數小時內達到專家級解析度，而非過去的數週。基準包含 50 項圖譜重建、30 項原子模型建立、10 項從原始影片到原子模型的全流程任務，以及 10 項局部解析度提升任務，涵蓋 40 kDa 至 3.4 MDa 的分子複合體與完整腺病毒顆粒，成績以專家製作的結構為對照。關鍵在於 Astra 不靠 RELION、Coot 等冷凍電鏡專用軟體：沒有這些工具時，它自行寫出 GPU 原生程式碼處理動態校正、顆粒挑選、分類與精修，並以中間結果引導後續分析；三個標準樣本的校正半圖解析度與專家存檔值差距在 0.1 埃以內，分別為 apoferritin 1.50 埃、β-半乳糖苷酶 1.76 埃、20S 蛋白酶體 2.03 埃。在原子模型建立上，Astra 的主鏈結構在逾八成複合體中與存檔結構高度吻合（Cα lDDT 分數至少 0.85）；較困難的目標也達到 3.17 埃（150 kDa 流感血凝素三聚體）與 3.09 埃（110 kDa 亞硝酸還原酶）。OpenAI 同時推出 BioBasicsBench，測試 AI 代理執行實體實驗室任務的能力。影響：前沿模型正從軟體工程走向原始實驗物理與結構生物學，AI 代理能自行寫出分析工具、而非僅會呼叫現成軟體；對藥物研發而言，結構解析的週期可望從數週壓縮至數小時，但早期決策失誤仍可能拖垮整輪分析，可靠性仍待驗證。</p>
+      <p class="body">OpenAI 12 月 10 日與 Ligo Biosciences 推出 CryoAnalysisBench，一套 100 項任務的基準，測試 AI 代理從冷凍電鏡原始影片重建密度圖、建立原子模型的能力；GPT-6.2 Astra 可自主完成多數重建與建模流程，部分數據集數小時內達到專家級解析度，而非過去的數週。</p>
+      <p class="body">基準包含 50 項圖譜重建、30 項原子模型建立、10 項從原始影片到原子模型的全流程任務，以及 10 項局部解析度提升任務，涵蓋 40 kDa 至 3.4 MDa 的分子複合體與完整腺病毒顆粒，成績以專家製作的結構為對照。</p>
+      <p class="body">關鍵在於 Astra 不靠 RELION、Coot 等冷凍電鏡專用軟體：沒有這些工具時，它自行寫出 GPU 原生程式碼處理動態校正、顆粒挑選、分類與精修，並以中間結果引導後續分析；三個標準樣本的校正半圖解析度與專家存檔值差距在 0.1 埃以內，分別為 apoferritin 1.50 埃、β-半乳糖苷酶 1.76 埃、20S 蛋白酶體 2.03 埃。</p>
+      <p class="body">在原子模型建立上，Astra 的主鏈結構在逾八成複合體中與存檔結構高度吻合（Cα lDDT 分數至少 0.85）；較困難的目標也達到 3.17 埃（150 kDa 流感血凝素三聚體）與 3.09 埃（110 kDa 亞硝酸還原酶）。OpenAI 同時推出 BioBasicsBench，測試 AI 代理執行實體實驗室任務的能力。</p>
+      <p class="body">影響：前沿模型正從軟體工程走向原始實驗物理與結構生物學，AI 代理能自行寫出分析工具、而非僅會呼叫現成軟體；對藥物研發而言，結構解析的週期可望從數週壓縮至數小時，但早期決策失誤仍可能拖垮整輪分析，可靠性仍待驗證。註：技術預印本尚未同儕審查；早期決策失誤仍可能拖垮後續分析；基準為 OpenAI 與 Ligo 自家設計，成績未經獨立複現。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://openai.com/index/reconstructing-molecular-structures-with-ai" target="_blank" rel="noopener">OpenAI 官方部落格</a><a href="https://www.unite.ai/openai-benchmarks-gpt-6-2-astra-on-molecular-reconstruction/" target="_blank" rel="noopener">Unite.AI</a><span class="note">技術預印本尚未同儕審查；早期決策失誤仍可能拖垮後續分析；基準為 OpenAI 與 Ligo 自家設計，成績未經獨立複現。</span></div>
+    </article>
+    <article class="card" id="card-9">
+      <div class="head"><span class="num">09</span><span class="tag tag-other">其他</span></div>
+      <h3>Anthropic 執行長阿莫戴獲選《時代》2026 年度風雲人物</h3>
+      <p class="en">Dario Amodei named TIME&#x27;s Person of the Year</p>
+      <p class="lede">《時代》雜誌 12 月 10 日公布，2026 年度風雲人物為 Anthropic 共同創辦人暨執行長 Dario Amodei，表彰其「開創新型態智慧、為新時代的機遇與風險發聲，並引領一場劃時代的競賽」；總編輯 Sam Jacobs 稱，「比起任何其他人，阿莫戴都更能代表這個眼花撩亂時代的締造者」。封面故事取材自兩次深度訪談，包括 11 月 30 日在 Anthropic 舊金山總部一小時的對談，以及與 40 多位共同創辦人、競爭對手、現任與前任同事、AI 安全專家與美國高層官員數十小時的訪談；12 月 28 日的風雲人物特刊將於 12 月 18 日上架。阿莫戴於 2021 年與多位 OpenAI 前同事共同創辦 Anthropic，Claude 已成為全球最受矚目的 AI 模型之一；《時代》指出，2026 年最大的新聞一再指向 AI 能力的爆發，而「出乎意料地經常指向阿莫戴本人」。今年其他獎項：年度偶像為 Bad Bunny、年度運動員為 Jalen Brunson、年度藝人為 Nathan Fielder、年度突破人物為 Sienna Spiro。阿莫戴獲選之際，Anthropic 剛在 11 月完成備受矚目的 IPO，成為全球估值最高的 AI 公司之一。影響：AI 公司執行長獲選年度風雲人物，象徵 AI 已從科技版走進年度最重要的文化敘事；阿莫戴長期以「AI 風險警告者」自居，獲獎也讓安全派的聲音在產業論述中佔據更中心的位置。</p>
+      <p class="body">《時代》雜誌 12 月 10 日公布，2026 年度風雲人物為 Anthropic 共同創辦人暨執行長 Dario Amodei，表彰其「開創新型態智慧、為新時代的機遇與風險發聲，並引領一場劃時代的競賽」；總編輯 Sam Jacobs 稱，「比起任何其他人，阿莫戴都更能代表這個眼花撩亂時代的締造者」。</p>
+      <p class="body">封面故事取材自兩次深度訪談，包括 11 月 30 日在 Anthropic 舊金山總部一小時的對談，以及與 40 多位共同創辦人、競爭對手、現任與前任同事、AI 安全專家與美國高層官員數十小時的訪談；12 月 28 日的風雲人物特刊將於 12 月 18 日上架。</p>
+      <p class="body">阿莫戴於 2021 年與多位 OpenAI 前同事共同創辦 Anthropic，Claude 已成為全球最受矚目的 AI 模型之一；《時代》指出，2026 年最大的新聞一再指向 AI 能力的爆發，而「出乎意料地經常指向阿莫戴本人」。</p>
+      <p class="body">今年其他獎項：年度偶像為 Bad Bunny、年度運動員為 Jalen Brunson、年度藝人為 Nathan Fielder、年度突破人物為 Sienna Spiro。阿莫戴獲選之際，Anthropic 剛在 11 月完成備受矚目的 IPO，成為全球估值最高的 AI 公司之一。</p>
+      <p class="body">影響：AI 公司執行長獲選年度風雲人物，象徵 AI 已從科技版走進年度最重要的文化敘事；阿莫戴長期以「AI 風險警告者」自居，獲獎也讓安全派的聲音在產業論述中佔據更中心的位置。註：評選為《時代》編輯部決定；Anthropic 上市估值各家說法不一，本文不另引述。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.reuters.com/business/media-telecom/anthropic-ceo-dario-amodei-named-times-person-year-2026-12-10/" target="_blank" rel="noopener">Reuters</a><a href="https://www.prnewswire.com/news-releases/time-names-the-2026-time-person-of-the-year-dario-amodei-302963449.html" target="_blank" rel="noopener">TIME（PR Newswire）</a><span class="note">評選為《時代》編輯部決定；Anthropic 上市估值各家說法不一，本文不另引述。</span></div>
+    </article>
+    <article class="card" id="card-10">
+      <div class="head"><span class="num">10</span><span class="tag tag-policy">政策</span></div>
+      <h3>多倫多市議會通過一年禁令，凍結大型資料中心新建案</h3>
+      <p class="en">Toronto Lawmakers Vote to Ban Certain Data Centers for a Year</p>
+      <p class="lede">多倫多市議會 12 月 10 日以 22 票贊成、2 票反對通過臨時管制附例，對新建大型資料中心實施一年暫停令，可延長至兩年；禁令適用於特定就業區內 5,000 平方公尺以上的資料中心，僅供公共事業使用的設施除外。提案由市議員 Alejandra Bravo 提出、市長 Olivia Chow 支持，目的是爭取一年時間審查大型設施對基礎設施與社區的衝擊；多倫多也因此成為加拿大採取此類措施的最大城市，安大略省的 Oakville 與 Mississauga 先前已實施類似暫停令。禁令只凍結新建案的建照，不關閉現有資料中心；彭博指出，此舉反映全球對資料中心日益增長的政治不滿，電力、水資源與土地使用的爭議正從地方層級蔓延到各國首都。背景是 AI 熱潮帶動的資料中心擴張：開發商在北美各城市大舉圈地，居民與地方政府對電網負荷、水耗與房價的反彈同步升高；德州同日也以電網審計取消 18 個專案的併網資格，兩地事件形成呼應。影響：北美最大城市之一按下暫停鍵，將迫使開發商重新評估選址與時程，也可能鼓勵更多城市跟進以暫停令換取談判空間；對雲端業者而言，土地與電力許可的政治風險已成為與晶片供應同等重要的變數。</p>
+      <p class="body">多倫多市議會 12 月 10 日以 22 票贊成、2 票反對通過臨時管制附例，對新建大型資料中心實施一年暫停令，可延長至兩年；禁令適用於特定就業區內 5,000 平方公尺以上的資料中心，僅供公共事業使用的設施除外。</p>
+      <p class="body">提案由市議員 Alejandra Bravo 提出、市長 Olivia Chow 支持，目的是爭取一年時間審查大型設施對基礎設施與社區的衝擊；多倫多也因此成為加拿大採取此類措施的最大城市，安大略省的 Oakville 與 Mississauga 先前已實施類似暫停令。</p>
+      <p class="body">禁令只凍結新建案的建照，不關閉現有資料中心；彭博指出，此舉反映全球對資料中心日益增長的政治不滿，電力、水資源與土地使用的爭議正從地方層級蔓延到各國首都。</p>
+      <p class="body">背景是 AI 熱潮帶動的資料中心擴張：開發商在北美各城市大舉圈地，居民與地方政府對電網負荷、水耗與房價的反彈同步升高；德州同日也以電網審計取消 18 個專案的併網資格，兩地事件形成呼應。</p>
+      <p class="body">影響：北美最大城市之一按下暫停鍵，將迫使開發商重新評估選址與時程，也可能鼓勵更多城市跟進以暫停令換取談判空間；對雲端業者而言，土地與電力許可的政治風險已成為與晶片供應同等重要的變數。註：禁令僅針對新建案與 5,000 平方公尺以上設施，現有資料中心不受影響；一年後是否延長未定。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.bloomberg.com/news/articles/2026-12-10/toronto-lawmakers-vote-to-ban-certain-data-centers-for-a-year" target="_blank" rel="noopener">Bloomberg</a><a href="https://www.straitstimes.com/world/canadian-lawmakers-vote-to-ban-certain-data-centres-for-a-year" target="_blank" rel="noopener">The Straits Times</a><span class="note">禁令僅針對新建案與 5,000 平方公尺以上設施，現有資料中心不受影響；一年後是否延長未定。</span></div>
+    </article>
+    <article class="card" id="card-11">
+      <div class="head"><span class="num">11</span><span class="tag tag-policy">政策</span></div>
+      <h3>歐盟《優質就業法案》草案外洩：擬禁演算法解僱員工</h3>
+      <p class="en">EU Prepares Law to Ban Algorithm-Driven Dismissals</p>
+      <p class="lede">歐盟《優質就業法案》草案 12 月 10 日外洩：歐洲新聞台取得的草案文本顯示，終止勞動契約的決定須由人類作出、不得由演算法管理系統決定；歐盟執委會預定 12 月 15 日正式提案，歐盟就業執委 Roxana Mînzatu 同日在《金融時報》專訪中呼籲以人為本的 AI 解僱管控。草案同時擬禁多項職場 AI 用法：不得以腦部數據評估員工認知能力或監測情緒狀態，不得預測員工個人行為或行使權利的情形，不得以個人資料推斷種族、政治立場、宗教、健康、工會身分或性取向，也不得以生物特徵驗證員工身分（保障健康安全者除外）。草案也賦予勞工申訴管道：工會與勞工代表在多次接獲歧視、違法或身心傷害的實質投訴後，可要求審查演算法管理系統並請求賠償；員工亦可對 AI 驅動的績效評估提出異議。值得注意的是，草案規範的範圍超出 AI 本身：任何監測、監督或評估工作表現的軟體皆在管制之列，僅基本的出勤、門禁與薪資計算工具除外；歐盟執委會 7 月的第二階段諮詢已為此鋪路，平台工作指令的演算法管理規則則已於 12 月 2 日前納入各國法律。影響：若草案原樣通過，歐盟將把演算法管理從平台經濟擴大到倉儲、辦公室與零售等所有職場，僱主須為每一次解僱保留人類決策紀錄；對在歐洲營運的跨國企業而言，人資系統的合規成本將明顯上升。</p>
+      <p class="body">歐盟《優質就業法案》草案 12 月 10 日外洩：歐洲新聞台取得的草案文本顯示，終止勞動契約的決定須由人類作出、不得由演算法管理系統決定；歐盟執委會預定 12 月 15 日正式提案，歐盟就業執委 Roxana Mînzatu 同日在《金融時報》專訪中呼籲以人為本的 AI 解僱管控。</p>
+      <p class="body">草案同時擬禁多項職場 AI 用法：不得以腦部數據評估員工認知能力或監測情緒狀態，不得預測員工個人行為或行使權利的情形，不得以個人資料推斷種族、政治立場、宗教、健康、工會身分或性取向，也不得以生物特徵驗證員工身分（保障健康安全者除外）。</p>
+      <p class="body">草案也賦予勞工申訴管道：工會與勞工代表在多次接獲歧視、違法或身心傷害的實質投訴後，可要求審查演算法管理系統並請求賠償；員工亦可對 AI 驅動的績效評估提出異議。</p>
+      <p class="body">值得注意的是，草案規範的範圍超出 AI 本身：任何監測、監督或評估工作表現的軟體皆在管制之列，僅基本的出勤、門禁與薪資計算工具除外；歐盟執委會 7 月的第二階段諮詢已為此鋪路，平台工作指令的演算法管理規則則已於 12 月 2 日前納入各國法律。</p>
+      <p class="body">影響：若草案原樣通過，歐盟將把演算法管理從平台經濟擴大到倉儲、辦公室與零售等所有職場，僱主須為每一次解僱保留人類決策紀錄；對在歐洲營運的跨國企業而言，人資系統的合規成本將明顯上升。註：僅為外洩草案、尚未定案立法，Euronews 亦稱未獨立核實草案全文；正式提案預定 12 月 15 日，內容仍可能修改。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://techstrong.ai/features/ai-is-not-the-boss-of-me-new-eu-law-means-only-humans-can-fire-humans/" target="_blank" rel="noopener">TechStrong</a><a href="https://agenceurope.eu/en/bulletin/article/14000/18/european-commission-to-seek-to-strengthen-workers-rights-in-face-of-ai-subcontracting-abuses-and-psychosocial-risks" target="_blank" rel="noopener">Agence Europe</a><span class="note">僅為外洩草案、尚未定案立法，Euronews 亦稱未獨立核實草案全文；正式提案預定 12 月 15 日，內容仍可能修改。</span></div>
+    </article>
+    <article class="card" id="card-12">
+      <div class="head"><span class="num">12</span><span class="tag tag-app">應用</span></div>
+      <h3>Chrome 版 Gemini 可自動套用已儲存 Skills，對話就能新建技能</h3>
+      <p class="en">Gemini in Chrome can now automatically apply saved AI skills</p>
+      <p class="lede">Google 12 月 10 日宣布，Chrome 版 Gemini 新增三項 Skills 功能：可自動套用使用者儲存的技能、可對話建立新技能、並可為技能附加參考檔案；新功能即日起向所有支援 Gemini in Chrome 的地區與語言的桌機用戶推出。自動套用是本次最大變化：Gemini 會依目前頁面與任務，判斷已儲存的技能是否適用並自動執行，無須使用者手動呼叫；例如儲存了寫作風格範本的技能，下次請 Gemini 起草郵件時會自動套用該風格，儲存了家人飲食限制的技能則會在規劃晚餐時主動提醒食譜不合用。建立技能也變得更簡單：使用者只需以對話描述想做的事，Gemini 會追問釐清細節後建成技能；技能可附加參考檔案（如風格指南、範本、檢查清單），也可自訂現成技能庫的技能，或以開放的 SKILL.md 格式匯入、匯出，跨工具使用。安全機制方面，技能儲存前會先經 VirusTotal 掃描，檢查提示注入、惡意連結與已知惡意網域；自動套用可逐項開關，寄信、新增行事曆等敏感操作仍須人工確認。影響：瀏覽器助理正從「被動回答」走向「主動代辦」：技能讓 Gemini 記住使用者的工作方式並在對的時機自行出手；對 Google 而言，這是把 Chrome 變成 AI 代理入口的關鍵一步，也讓提示詞工程從一次性指令變成可重複使用的個人資產。</p>
+      <p class="body">Google 12 月 10 日宣布，Chrome 版 Gemini 新增三項 Skills 功能：可自動套用使用者儲存的技能、可對話建立新技能、並可為技能附加參考檔案；新功能即日起向所有支援 Gemini in Chrome 的地區與語言的桌機用戶推出。</p>
+      <p class="body">自動套用是本次最大變化：Gemini 會依目前頁面與任務，判斷已儲存的技能是否適用並自動執行，無須使用者手動呼叫；例如儲存了寫作風格範本的技能，下次請 Gemini 起草郵件時會自動套用該風格，儲存了家人飲食限制的技能則會在規劃晚餐時主動提醒食譜不合用。</p>
+      <p class="body">建立技能也變得更簡單：使用者只需以對話描述想做的事，Gemini 會追問釐清細節後建成技能；技能可附加參考檔案（如風格指南、範本、檢查清單），也可自訂現成技能庫的技能，或以開放的 SKILL.md 格式匯入、匯出，跨工具使用。</p>
+      <p class="body">安全機制方面，技能儲存前會先經 VirusTotal 掃描，檢查提示注入、惡意連結與已知惡意網域；自動套用可逐項開關，寄信、新增行事曆等敏感操作仍須人工確認。</p>
+      <p class="body">影響：瀏覽器助理正從「被動回答」走向「主動代辦」：技能讓 Gemini 記住使用者的工作方式並在對的時機自行出手；對 Google 而言，這是把 Chrome 變成 AI 代理入口的關鍵一步，也讓提示詞工程從一次性指令變成可重複使用的個人資產。註：僅限桌機版 Chrome；自動套用可逐項開關，敏感操作仍需人工確認；每次請求最多套用一個技能。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/" target="_blank" rel="noopener">Google 官方部落格</a><a href="https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/" target="_blank" rel="noopener">TechCrunch</a><span class="note">僅限桌機版 Chrome；自動套用可逐項開關，敏感操作仍需人工確認；每次請求最多套用一個技能。</span></div>
+    </article>
+    <article class="card" id="card-13">
+      <div class="head"><span class="num">13</span><span class="tag tag-oss">開源</span></div>
+      <h3>上海創智學院 OpenETA 開源具身智能體模型 ETA0-27B</h3>
+      <p class="en">ETA0-27B | Open-Weight Embodied Agentic Model</p>
+      <p class="lede">上海創智學院 OpenETA 團隊 12 月 10 日發布並開源具身智能體模型 ETA0-27B，參數量 270 億；團隊以五個結構化原語，讓多模態推理模型直接操控機械臂，把「看懂任務、拆解步驟、動手執行」收進同一個模型。在 LIBERO、LIBERO-Pro、RoboCasa 三個仿真基準上，ETA0-27B 的總成功率達 73.90%，為基座模型的三倍多；團隊稱，NVFP4 量化版可在單張消費級 RTX 5090 顯示卡上本地運行，降低具身智能研究的硬體門檻。具身智能是今年中國 AI 競賽的重點方向之一：模型不再只輸出文字，而是直接驅動機器人完成物理操作；開源權重意味著中小團隊也能在同一基座上改進，競爭焦點從「誰有算力」轉向「誰的數據與任務設計更好」。不過成績仍待獨立驗證：三個基準皆為仿真環境，模型在真實機器人上的表現、面對未見過物體與環境的泛化能力，皆未在本次發布中以第三方測試證實。影響：繼多家中國實驗室開源大模型後，開源潮已延伸到具身智能；ETA0-27B 若經社群複現，將成為機器人研究者的新基座，也可能加速中國具身智能從展示影片走向可重複的實驗。</p>
+      <p class="body">上海創智學院 OpenETA 團隊 12 月 10 日發布並開源具身智能體模型 ETA0-27B，參數量 270 億；團隊以五個結構化原語，讓多模態推理模型直接操控機械臂，把「看懂任務、拆解步驟、動手執行」收進同一個模型。</p>
+      <p class="body">在 LIBERO、LIBERO-Pro、RoboCasa 三個仿真基準上，ETA0-27B 的總成功率達 73.90%，為基座模型的三倍多；團隊稱，NVFP4 量化版可在單張消費級 RTX 5090 顯示卡上本地運行，降低具身智能研究的硬體門檻。</p>
+      <p class="body">具身智能是今年中國 AI 競賽的重點方向之一：模型不再只輸出文字，而是直接驅動機器人完成物理操作；開源權重意味著中小團隊也能在同一基座上改進，競爭焦點從「誰有算力」轉向「誰的數據與任務設計更好」。</p>
+      <p class="body">不過成績仍待獨立驗證：三個基準皆為仿真環境，模型在真實機器人上的表現、面對未見過物體與環境的泛化能力，皆未在本次發布中以第三方測試證實。</p>
+      <p class="body">影響：繼多家中國實驗室開源大模型後，開源潮已延伸到具身智能；ETA0-27B 若經社群複現，將成為機器人研究者的新基座，也可能加速中國具身智能從展示影片走向可重複的實驗。註：評測成績為團隊自述，尚無第三方複現；基座模型名稱各家寫法不一，本文不另引述。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://feng.ifeng.com/c/8ykZVkHYB6i" target="_blank" rel="noopener">機器之心（經鳳凰網轉載）</a><a href="https://openmoss.ai/OpenETA/" target="_blank" rel="noopener">OpenETA 官方主頁</a><span class="note">評測成績為團隊自述，尚無第三方複現；基座模型名稱各家寫法不一，本文不另引述。</span></div>
+    </article>
+    <article class="card" id="card-14">
+      <div class="head"><span class="num">14</span><span class="tag tag-app">應用</span></div>
+      <h3>小米發布 AI 眼鏡 Pro，售價 2,799 元、主打第一人稱 Vlog</h3>
+      <p class="en">未確認</p>
+      <p class="lede">小米 12 月 10 日晚間在北京小米 18 系列發布會上推出 AI 眼鏡 Pro，售價 2,799 元人民幣，當晚在中國開售；小米稱其為「第一人稱 Vlog 相機」，是小米 AI 眼鏡產品線的進階款。新品主打 4K 全場景錄製、眼動追蹤與虹膜支付，綜合續航 16 小時；眼鏡形態讓拍攝視角與使用者視線一致，瞄準以第一人稱記錄生活的 Vlog 與短影片創作者。AI 眼鏡已成為各家 AI 硬體競逐的熱門形態：Meta 的 Ray-Ban 合作款、三星的 Gentle Monster 合作款先後上市，小米此次以 2,799 元的定價切入中階市場，並以拍攝與支付功能與對手區隔。不過 AI 眼鏡的實用性仍待市場檢驗：續航、重量、隱私爭議與應用生態都是前代產品的痛點；小米未在發布會上公布首銷成績與具體出貨目標。影響：中國手機大廠全面進軍 AI 眼鏡，意味著 AI 硬體的競爭從手機螢幕延伸到臉上；若小米能以規模壓低成本，AI 眼鏡有望從極客玩具走向大眾配件。</p>
+      <p class="body">小米 12 月 10 日晚間在北京小米 18 系列發布會上推出 AI 眼鏡 Pro，售價 2,799 元人民幣，當晚在中國開售；小米稱其為「第一人稱 Vlog 相機」，是小米 AI 眼鏡產品線的進階款。</p>
+      <p class="body">新品主打 4K 全場景錄製、眼動追蹤與虹膜支付，綜合續航 16 小時；眼鏡形態讓拍攝視角與使用者視線一致，瞄準以第一人稱記錄生活的 Vlog 與短影片創作者。</p>
+      <p class="body">AI 眼鏡已成為各家 AI 硬體競逐的熱門形態：Meta 的 Ray-Ban 合作款、三星的 Gentle Monster 合作款先後上市，小米此次以 2,799 元的定價切入中階市場，並以拍攝與支付功能與對手區隔。</p>
+      <p class="body">不過 AI 眼鏡的實用性仍待市場檢驗：續航、重量、隱私爭議與應用生態都是前代產品的痛點；小米未在發布會上公布首銷成績與具體出貨目標。</p>
+      <p class="body">影響：中國手機大廠全面進軍 AI 眼鏡，意味著 AI 硬體的競爭從手機螢幕延伸到臉上；若小米能以規模壓低成本，AI 眼鏡有望從極客玩具走向大眾配件。註：規格與售價為小米官方說法；「第一人稱 Vlog 相機」為廠商宣傳用語；英文原標題未確認。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://36kr.com/newsflashes/4106379679172104" target="_blank" rel="noopener">36氪</a><a href="https://tech.ifeng.com/c/8ykRRbOW07c" target="_blank" rel="noopener">鳳凰網科技</a><span class="note">規格與售價為小米官方說法；「第一人稱 Vlog 相機」為廠商宣傳用語；英文原標題未確認。</span></div>
+    </article>
+    <article class="card" id="card-15">
+      <div class="head"><span class="num">15</span><span class="tag tag-funding">融資</span></div>
+      <h3>Palantir 前高管創辦的 Conduct 獲 1 億美元融資，估值 13.5 億美元</h3>
+      <p class="en">Palantir alums hit $1.35B valuation betting on what AI coding tools miss</p>
+      <p class="lede">由三名前 Palantir 高層創辦的 Conduct 12 月 10 日宣布完成 1 億美元融資，由 ICONIQ 領投，Index Ventures 與 Creandum 跟投，投後估值 13.5 億美元；距 6 月 6,000 萬美元 A 輪不到半年，估值翻 4.5 倍。Conduct 由 Jan Philipp Haas、Philipp Höfer 與 Henry Thompson 於 2024 年在倫敦創辦，三人皆曾在 Palantir 服務大型企業客戶；公司主攻協助企業理解並更新老舊軟體系統，客戶包括 Rio Tinto、DHL、Daimler Truck 等。執行長 Haas 向 TechCrunch 表示，寫程式只是軟體改動的一小部分，真正的瓶頸在動手之前：讀懂既有系統的程式碼、設定與文件；Conduct 的 AI 平台正是為這段「前置工作」而設計，幫企業 IT 團隊快速適應既有系統。值得注意的是，兩輪估值皆由同一家領投方 ICONIQ 定價：A 輪投後估值 3 億美元並未在 6 月公布，直到本輪才由執行長口中披露；公司另稱營收自 2026 年 1 月以來成長 25 倍，但未公布基數。影響：AI 程式工具的熱潮正從「幫你寫程式」延伸到「幫你讀懂舊系統」，企業 IT 現代化成為新戰場；Conduct 半年內估值翻 4.5 倍，也反映投資人對 AI 代理深入企業核心系統的期待。</p>
+      <p class="body">由三名前 Palantir 高層創辦的 Conduct 12 月 10 日宣布完成 1 億美元融資，由 ICONIQ 領投，Index Ventures 與 Creandum 跟投，投後估值 13.5 億美元；距 6 月 6,000 萬美元 A 輪不到半年，估值翻 4.5 倍。</p>
+      <p class="body">Conduct 由 Jan Philipp Haas、Philipp Höfer 與 Henry Thompson 於 2024 年在倫敦創辦，三人皆曾在 Palantir 服務大型企業客戶；公司主攻協助企業理解並更新老舊軟體系統，客戶包括 Rio Tinto、DHL、Daimler Truck 等。</p>
+      <p class="body">執行長 Haas 向 TechCrunch 表示，寫程式只是軟體改動的一小部分，真正的瓶頸在動手之前：讀懂既有系統的程式碼、設定與文件；Conduct 的 AI 平台正是為這段「前置工作」而設計，幫企業 IT 團隊快速適應既有系統。</p>
+      <p class="body">值得注意的是，兩輪估值皆由同一家領投方 ICONIQ 定價：A 輪投後估值 3 億美元並未在 6 月公布，直到本輪才由執行長口中披露；公司另稱營收自 2026 年 1 月以來成長 25 倍，但未公布基數。</p>
+      <p class="body">影響：AI 程式工具的熱潮正從「幫你寫程式」延伸到「幫你讀懂舊系統」，企業 IT 現代化成為新戰場；Conduct 半年內估值翻 4.5 倍，也反映投資人對 AI 代理深入企業核心系統的期待。註：估值為投後估值、由同一家領投方 ICONIQ 兩輪定價；營收倍數為公司說法，未公布基數。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/" target="_blank" rel="noopener">TechCrunch</a><a href="https://aimagazine.com/globenewswire/3419401" target="_blank" rel="noopener">GlobeNewswire（經 AI Magazine 轉載）</a><span class="note">估值為投後估值、由同一家領投方 ICONIQ 兩輪定價；營收倍數為公司說法，未公布基數。</span></div>
+    </article>
+  </section>
+  <footer>
+  <p>本期 15 條，時間視窗為 2026-12-10 09:00 至 2026-12-11 09:00（台北時間）。方案 B：標題或內文含「發布／上線／推出／開源／首發」的條目，皆以兩個獨立來源核對事件日期——Google Gemini Transcribe（Google 官方部落格、The Decoder）、DeepMind AlphaFold Kinome（Nature、DeepMind 官方文章轉載）、OpenAI CryoAnalysisBench（OpenAI 官方部落格、Unite.AI）、Meta Muse 在台推出（TechOrange、mashdigi）、Chrome 版 Gemini Skills（Google 官方部落格、TechCrunch）、ETA0-27B（機器之心轉載、OpenETA 官方主頁）、小米 AI 眼鏡 Pro（36氪、鳳凰網科技）、Conduct（TechCrunch、GlobeNewswire 通稿）皆通過；黃仁勳國會聽證（TechCrunch、Bloomberg）、DeepSeek IPO（路透轉載、TradingView）、17 州失業系統網攻（美聯社、CNN）、德州 ERCOT（Bloomberg、路透）、多倫多凍結資料中心（Bloomberg、海峽時報）、歐盟優質就業法案（TechStrong、Agence Europe）、Amodei 年度風雲人物（路透、TIME 新聞稿）亦雙來源確認。本期 15 條皆有兩個以上獨立來源。</p>
+  <p>排除說明（事件日在視窗外）：Google Gemini Agent for Workspace、Black Forest Labs FLUX 3.1 Video、Kairos 3.2、昆侖 SkyAudio、Sakana AutoSim、Google AI Ultra、Zscaler、Simbian、美國司法部簡訊案、Nscale、OpenAI 水電報告（皆 12 月 9 日，上一期已報導）；OpenAI 與 Moonshot 暴力風險干預（OpenAI 官方文章 12 月 9 日 18:00 UTC，上一期窗口）；博通上調 AI 晶片收入預期（美東 12 月 9 日盤後財報）；Midjourney V9 預設模型（12 月 9 日）；Anthropic 預訓練數據失調研究（12 月 9 日）；Magic 轉向對齊研究（12 月 9 日）；李飛飛任 AMD 執行副總裁（12 月 8 日）；三星收購 Modexus（12 月 9 日）；智元機器人新一輪融資（12 月 1 日）；美國 SAFE AI Act 草案（12 月 2 日）；StepFun Step 5 登 AutoScientistBench（12 月 9 日）；Instinct 進駐 Google Messages（創辦人公告為 12 月 9 日）。</p>
+  <p>已核實未收錄：Google 資深工程師 Jeff Klingner 以 AI 安全為由辭職（TechCrunch 單一來源）；Gemini Notebook 升級至 Gemini 4、幻覺減少 93%（Ars Technica 原站被擋、僅聚合確認）；Meta Muse 新增 Adobe、HubSpot 等企業整合（TechCrunch 單一來源）；亞馬遜 2027 年將推出行動 AI 裝置（Ars Technica 原站被擋、消息源為播客受訪）；微軟 Copilot Chat 進駐 Dynamics 365 ERP 公開預覽（ERP News 單一來源）；Zyphra 開源 ZAYA1.5-8B-Diffusion、SWE-bench Verified 61.1%（Hugging Face、emergent.sh，重要性較低）；Ai2 與 Google Cloud 預告新一代 Olmo（聚合站轉載，權重 2027 年初才公開）；阿里 Qwen-SVG（僅 X 貼文與聚合站，無模型權重）；Anthropic 49 萬人全球訪談（CryptoBriefing、aicoder，第二來源為彙整站）；中國信通院「方升」榜單（快科技、新浪財經，重要性較低）；Google 量子論文稱並行化 Shor 演算法可約 21 秒破解比特幣私鑰（僅 DeepTech 報導）；Google 以 Gemini 4 證明對稱 q 穩定性猜想（僅量子位一家）；網易 LobsterAI 3.0（僅 36氪快訊一句）；數位時代調查 72% 企業 AI 支出超預算（趨勢分析、原始調查日期未確認）；OpenAI 投資舊金山住房（企業社會責任、重要性較低）；VentureBeat RSS 窗口內僅一篇觀點文（非新聞事件）。</p>
+  <p>單一來源與數字出入說明：本期 15 條皆有兩個以上獨立來源；數字出入：Muse 台灣付費方案價格各家報導不一（mashdigi 稱 Power NT$669、Maximum NT$3,299，聯合新聞網報導為 NT$650 與 NT$3,300）；DeepSeek 10 月融資估值各家寫法為約 900 億美元（逾 6,000 億人民幣）；德州被取消資格的專案用電量為 11,237 百萬瓦（約 11.2 GW）；ETA0-27B 基座模型名稱各家寫法不一；Conduct 營收倍數為公司說法、未公布基數；AlphaFold Kinome、ETA0-27B、CryoAnalysisBench 的成績皆為發布方自家評估，未經獨立驗證；歐盟草案為外洩文本、尚未定案；17 州網攻的攻擊來源尚未公布。以上皆已於條目備註中說明。</p>
+  <p>未讀取說明：The Verge、Ars Technica 因網域阻擋未能直接開啟，改以搜尋與聚合站核實；MIT Technology Review 主題頁僅回傳標頭、Wired 標籤頁無法解析，改以搜尋核實；VentureBeat RSS 以瀏覽器讀取、Bloomberg Technology RSS 與 OpenAI 新聞 RSS 以 curl 直取成功；X 有登入牆，改以搜尋核實；36氪首頁遭安全檢測攔截、新智元網域待售、TechOrange 僅剩 Cookie 頁、機器之心首頁 JS 未渲染，改以搜尋與轉載核實；Reddit、知乎未直接讀取，改以搜尋與彙整核實。跑分榜：Artificial Analysis 因 Gemini Transcribe 1 與 Live 1 上榜而變動（已納入第 4 條）；LMArena、Hugging Face Open LLM Leaderboard、Aider、SWE-bench、HELM、LiveBench 視窗內無登頂、超車或新模型上榜；榜首與結果日期係經第三方快照確認。</p>
+  </footer>
+</div>
+</body>
+</html>
