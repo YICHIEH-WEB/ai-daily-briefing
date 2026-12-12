@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 每日早報 · 2026-12-12</title>
+<style>
+  :root{
+    --bg:#faf8f4; --card:#fffdf9; --ink:#1d1915; --muted:#71685b; --faint:#a39a8a;
+    --hairline:#e9e0d0; --border:#ece3d2;
+    --ember:#b45309; --ember-deep:#8a3d05; --gold:#d9a441;
+    --serif:ui-serif,"Songti TC","STSong","Noto Serif TC","Noto Serif CJK TC",serif;
+    --mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace;
+    --dot-model:#b45309; --dot-funding:#3f7a4e; --dot-policy:#8a5a83;
+    --dot-app:#2f7d7a; --dot-oss:#5b6470; --dot-research:#7a6a9a; --dot-other:#a89f90;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#14110d; --card:#1d1814; --ink:#f1ebe0; --muted:#a79d8c; --faint:#6f665a;
+      --hairline:#2b251e; --border:#372d21;
+      --ember:#e5a05c; --ember-deep:#f2bc7d; --gold:#d9a441;
+      --dot-model:#e5a05c; --dot-funding:#82bd8d; --dot-policy:#c69dc2;
+      --dot-app:#82c6c1; --dot-oss:#9aa3ad; --dot-research:#b3a1d6; --dot-other:#8d8474;
+    }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","PingFang SC","Hiragino Sans GB","Microsoft JhengHei","Noto Sans TC",sans-serif;
+    line-height:1.75;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:680px;margin:0 auto;padding:36px 16px 72px}
+  .masthead{margin-bottom:30px}
+  .brand{display:flex;align-items:center;gap:9px;margin-bottom:14px}
+  .brand .mark{width:9px;height:9px;background:var(--ember);border-radius:2px;flex-shrink:0}
+  .brand .bt{font-family:var(--mono);font-size:11px;letter-spacing:.3em;color:var(--muted)}
+  .masthead h1{font-family:var(--serif);font-size:36px;font-weight:700;margin:0 0 8px;letter-spacing:.08em}
+  .dateline{font-size:14.5px;color:var(--muted);margin:0 0 4px}
+  .dayline{font-family:var(--mono);font-size:11px;letter-spacing:.22em;color:var(--faint);margin:0 0 4px}
+  .meta{font-size:12.5px;color:var(--faint);margin:0}
+  .signal{height:3px;margin-top:20px;border-radius:2px;
+    background:linear-gradient(90deg,var(--ember) 0%,var(--gold) 45%,transparent 100%)}
+  .hero{font-family:var(--serif);font-size:15.5px;line-height:1.85;margin:0 0 30px}
+  section{margin-bottom:38px}
+  .sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:16px}
+  .sec-num{font-family:var(--mono);font-size:12px;color:var(--ember);letter-spacing:.1em;flex-shrink:0}
+  .sec-head h2{font-size:15px;margin:0;letter-spacing:.14em;font-weight:700;flex-shrink:0}
+  .sec-head .rule{flex:1;height:1px;background:var(--hairline);transform:translateY(-4px)}
+  .tldr{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:20px 20px 20px 12px}
+  .tldr ol{margin:0;padding-left:26px}
+  .tldr li{margin:8px 0;font-size:14px}
+  .tldr li::marker{font-family:var(--mono);font-size:12px;color:var(--ember)}
+  .tldr a{color:var(--ink);text-decoration:none;border-bottom:1px dotted var(--faint)}
+  .tldr a:hover{color:var(--ember);border-bottom-color:var(--ember)}
+  .top3{display:grid;gap:10px}
+  .mini{position:relative;background:var(--card);border:1px solid var(--border);border-radius:12px;
+    padding:15px 18px 15px 20px;overflow:hidden}
+  .mini::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;
+    background:linear-gradient(var(--ember),var(--gold))}
+  .mini .rank{font-family:var(--mono);font-size:11px;letter-spacing:.18em;color:var(--ember);display:block;margin-bottom:6px}
+  .mini a{color:var(--ink);text-decoration:none;font-weight:700;font-size:15px}
+  .mini a:hover{color:var(--ember)}
+  .mini p{margin:7px 0 0;font-size:13.5px;color:var(--muted)}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:14px;
+    padding:22px 20px;margin-bottom:14px;scroll-margin-top:16px}
+  .card .head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+  .num{font-family:var(--mono);font-size:12px;color:var(--faint);letter-spacing:.08em}
+  .card.is-top .num{color:var(--ember);font-weight:700}
+  .tag{display:inline-flex;align-items:center;font-size:11.5px;padding:2px 10px;border-radius:999px;
+    border:1px solid var(--border);color:var(--muted)}
+  .tag::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--dot,var(--faint));margin-right:7px;flex-shrink:0}
+  .tag-model{--dot:var(--dot-model)}
+  .tag-funding{--dot:var(--dot-funding)}
+  .tag-policy{--dot:var(--dot-policy)}
+  .tag-app{--dot:var(--dot-app)}
+  .tag-oss{--dot:var(--dot-oss)}
+  .tag-research{--dot:var(--dot-research)}
+  .tag-other{--dot:var(--dot-other)}
+  .card h3{font-family:var(--serif);font-size:19px;margin:2px 0 5px;line-height:1.55;font-weight:700}
+  .card .en{font-size:12.5px;color:var(--faint);margin:0 0 10px;font-style:italic}
+  .card .lede{font-size:14px;color:var(--muted);margin:0 0 12px;padding-left:10px;border-left:2px solid var(--ember)}
+  .card p.body{font-size:14.5px;margin:0 0 10px;text-align:justify}
+  .card .foot{margin-top:14px;padding-top:12px;border-top:1px dashed var(--hairline);
+    font-size:12.5px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 14px}
+  .card .foot a{color:var(--ember);text-decoration:none}
+  .card .foot a:hover{text-decoration:underline}
+  .card .foot .note{flex-basis:100%}
+  .src-label{font-weight:700;color:var(--muted)}
+  footer{border-top:1px solid var(--hairline);padding-top:20px;color:var(--muted);font-size:13px}
+  footer p{margin:0}
+  @media (max-width:560px){
+    .masthead h1{font-size:29px}
+    .card{padding:18px 16px}
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header class="masthead">
+    <div class="brand"><span class="mark"></span><span class="bt">AI DAILY BRIEFING</span></div>
+    <h1>AI 每日早報</h1>
+    <p class="dateline">2026 年 12 月 12 日 · 星期六</p>
+    <p class="dayline">SATURDAY · 台北時間</p>
+    <p class="meta">時間視窗：2026-12-11 09:00 至 2026-12-12 09:00（台北時間）· 共 15 條</p>
+    <div class="signal"></div>
+  </header>
+  <p class="hero">過去 24 小時，OpenAI 發布 GPT-6.3 Astra 並登頂 Code Arena，同日卻傳出第四季營收未達目標、企業產品差 42%；川普簽署 AI 網路安全備忘錄，馬里蘭州因 AI 相關網攻宣布緊急狀態；美國對量子技術實施全球出口許可；MiniMax 內部模型 MIM 展開小範圍內測。</p>
+  <section>
+    <div class="sec-head"><span class="sec-num">01</span><h2>一句話速覽</h2><span class="rule"></span></div>
+    <div class="tldr"><ol>
+      <li><a href="#card-1">OpenAI 12 月 11 日 19:00 UTC（台北時間 12 月 12 日 03:00）發布新旗艦模型 GPT-6.3 Astra，同步登陸 ChatGPT、Codex 與 API（gpt-6.3-astra）；這是 OpenAI 模型首次原生感知聲音與動態影像，Codex 與 Responses API 新增 persistent mode，可對單一問題連續工作超過 24 小時。定價維持不變：API 輸入每百萬 token 8 美元、快取輸入 0.40 美元、輸出 40 美元；Plus、Pro 與 Business 用量上限增為 GPT-6.2 的 3 倍，API 服務速度提升 25%。OpenAI 自報 Terminal-Bench 4.1 得分 67.3%、每任務成本 4.40 美元，對照 Claude Fable 5.2 的 65.8% 與 49.98 美元；安全卡則將其網路安全能力列為 Preparedness Framework 的「Critical」門檻。發布同日，GPT-6.3 Astra (Max) 以 1,829 分登頂 LMArena 的 Code Arena: WebDev，領先 Claude Opus 5.5 (Max) 的 1,817 分與 Claude Fable 5.2 (xHigh) 的 1,815 分，較前代 GPT-6.2 Astra 的 1,772 分高 57 分；Artificial Analysis 智能指數則以 64 分新進榜第 2，僅次 Fable 5.2 的 65 分，每任務成本 6.13 美元、約為 Fable 5.2 的四分之一。背景是 Anthropic 近月以 Fable 5.2 在多項榜單領先，路透指出 OpenAI 此次發布意在追趕對手；同日另有報導指 OpenAI 第四季營收未達目標（見第 2 條），新模型被視為扭轉成長放緩的關鍵。影響：原生影音感知與長時工作模式把旗艦模型的競爭從「答得準」推進到「看得懂、做得久」，而價格不變、用量的大幅放寬，也將直接擠壓對手的訂閱與 API 市場。</a></li>
+      <li><a href="#card-2">《華爾街日報》12 月 11 日揭露 OpenAI 內部數字：公司第四季多個關鍵業務營收未達目標，其中企業產品銷售目標落後 42%；11 月企業銷售月增僅 1%，消費者業務增 6%，整體營收增 3%，較夏秋兩季明顯放緩。企業業務約占 OpenAI 11 月總營收一半，其中多數來自 API；報導指出，成長放緩與 GPT-6.2 反應平淡有關，企業客戶的導入速度不如預期。背景是 OpenAI 預期明年首次公開發行，投資人正以成長曲線檢視其高估值，營收目標未達的消息出現的時點，恰在 GPT-6.3 Astra 發布同日（見第 1 條）。《華爾街日報》標題直言，財務數字顯示 OpenAI 把多少籌碼押在新模型發布上：每一次旗艦模型更新都必須帶動訂閱與 API 用量，否則成長敘事就會鬆動。Bloomberg 轉述該報導時亦指出，未達目標的幅度涵蓋「多個關鍵業務」，不只是單一產品線。影響：若 GPT-6.3 的用量放寬與影音能力能重新拉動企業採用，第四季的落差可望被視為單季波動；反之，IPO 前的估值談判將面臨更嚴格的檢視。對整個產業而言，這也顯示前沿實驗室的營收愈來愈依賴發布節奏，而非穩定的經常性收入。</a></li>
+      <li><a href="#card-3">美國總統川普 12 月 11 日（週五）簽署國家安全總統備忘錄 NSPM-19，要求聯邦文職機關以 AI 強化網路防禦：30 天內盤點對外連網的 IT 與 OT 系統，90 天內完成風險評估，並指示在「授權、適當且有效」之處使用 AI——政府文件稱之為 super intelligence。備忘錄另要求 60 天內辨識高衝擊系統，並訂定主動揭露漏洞者的民事罰則減免條件；老舊系統須在一年內移除或汰換（視經費而定）；同時啟動 30 天跨機關檢討，修訂重大網攻應變框架 PPD-41。背景是疑似 AI 輔助攻擊癱瘓至少 17 州失業保險系統（上一期報導），馬里蘭州同日宣布緊急狀態（見第 4 條）。這是川普政府把 AI 從產業政策推進到聯邦防禦基礎設施的又一步：過去的行政命令著重放寬監管與加速資料中心建設，本次則把 AI 定位為對抗 AI 輔助攻擊的工具，要求機關盤點攻擊面並以自動化偵測補強。影響：90 天的評估期限將迫使各機關在 2027 年第一季前交出系統清單與風險排序，連帶牽動資安採購與 AI 偵測工具的聯邦市場；但「視經費而定」的汰換條款，也讓老舊系統的實際退場速度仍取決於國會撥款。</a></li>
+      <li><a href="#card-4">馬里蘭州州長 Wes Moore 12 月 11 日簽署緊急狀態，成為首個因疑似 AI 輔助攻擊失業保險系統而宣布緊急狀態的州，並部署國民兵網路安全人員支援；該州 BEACON 申領系統持續離線、無法受理新申請，約 90% 申請人已在下線前完成認證、本週可領給付。事件源於 12 月 4 日起席捲至少 17 州的協同攻擊（上一期報導）：攻擊者冒用死者名義申領、大量竄改申領人的電子郵件與銀行帳戶，聯邦勞工部督察長已展開刑事調查。Moore 在宣布緊急狀態時呼籲聯邦政府監管 AI，稱各州的老舊福利系統無力獨自應對自動化攻擊。馬里蘭的決定把事件從技術故障升級為公共治理危機：緊急狀態讓州政府得以動員國民兵與跨機關資源，也向華府施壓，要求聯邦層級的 AI 濫用防制與福利系統現代化經費。川普同日簽署的 AI 網安備忘錄（見第 3 條）則是聯邦端的回應。影響：若更多州跟進宣布緊急狀態，失業保險系統的聯邦化改革與身分驗證升級將加速排上議程；對 AI 產業而言，福利詐騙案正成為監管論述中最具體的案例，影響力遠超過抽象的風險討論。</a></li>
+      <li><a href="#card-5">美國商務部工業與安全局（BIS）12 月 11 日於《聯邦公報》公告新規：四類量子與先進半導體技術出口至任何目的地皆須取得許可，12 月 15 日生效。涵蓋大型氦冷卻系統、Cryo-ECAD 軟體、超穩定諧振腔，以及晶片背面供電（BSPD）軟體與技術，並新增四個 ECCN 編碼。新規理由為國家安全與加密受威脅的疑慮：量子電腦一旦成熟，現行公開金鑰加密將面臨破解風險，華府選擇在供應鏈的關鍵節點——冷卻、設計軟體與穩定元件——先行設防。與針對中國的晶片管制不同，本次許可要求適用全球所有目的地，盟國亦不例外，採逐案審查而非全面禁止。背景是各國量子競賽加速，且前沿 AI 模型在密碼學上的進展引發學界連署（見第 13 條）；美國同時收緊硬體出口與模型存取，顯示其把「密碼學優勢」視為戰略資產。BSPD 則是先進製程的關鍵技術，納入管制意在延緩對手在 AI 晶片製造上的追趕。影響：供應商須為每一筆出口申請許可，交付時程與合規成本將上升；盟國研究機構亦受波及，可能引發外交摩擦。對產業而言，這是出口管制從「晶片本體」擴展到「製造與量子基礎設施」的明確訊號。</a></li>
+      <li><a href="#card-6">加州州長 Gavin Newsom 12 月 11 日（週五）簽署行政命令 N-16-26，指示州機關為待審的 AI 安全法案預作準備：定義遞迴自我改進（RSI）的揭露指標、建立緊急停機（risk containment）指引，並在 72 小時內下令淘汰弱加密。命令本身不創設新權力——RSI 上限與強制停機仍需州議會立法通過——但它先行建立量測與應變的行政基礎，讓法案一旦通過即可執行。背景是 Anthropic 12 月 10 日公布風險報告更新，稱其內部 Model 7 已觸發自動化 AI 研發門檻（事件在視窗外，見 notes），RSI 從學術概念變成監管議程上的具體名詞。加州是多數前沿實驗室的所在地，其監管動向對全美具有示範效應；Newsom 此舉也與聯邦層級形成對照：川普政府同日以備忘錄要求機關用 AI 防禦（見第 3 條），加州則著眼於約束 AI 本身的自我改進速度。影響：若 RSI 揭露指標成為業界標準，實驗室將須定期報告自動化研發的進展程度，透明度大幅提高；緊急停機指引則可能成為其他州與聯邦立法的範本。加密淘汰令也呼應量子威脅下「先遷移、後破解」的防禦邏輯（見第 5 條）。</a></li>
+      <li><a href="#card-7">MiniMax 12 月 11 日下午宣布，內部模型 MIM（MiniMax Internal Model）向受信任的科研機構、企業與研究人員開放小範圍內測；公開版 M4 將限制部分前沿能力、採分級發布，成為中國業者中少見比照美國前沿實驗室「內部模型／公開模型」雙軌的做法。據量子位報導，MIM 在密碼學上解出 55 個此前無公開解的國際挑戰實例，累計解決 94 個 TII McEliece 挑戰實例；公開版 M4 則以 2,000 個代理參與哥德巴赫猜想協作，7 天消耗 5,000 億 token、完成 523 題證明。以上數字皆為公司與報導說法，未經獨立驗證。背景是前沿模型在密碼分析與數學證明上的能力快速躍升：Anthropic 與 OpenAI 本月初才因模型發現密碼學弱點而收緊研究存取，引發學界連署抗議（見第 13 條）。MiniMax 此時公布 MIM 的密碼學戰績，既是能力展示，也把自己放進同一場安全辯論。影響：分級發布若成中國業者的常態，公開模型的性能上限將由安全政策而非技術決定，研究社群取得前沿能力的門檻同步提高；MIM 的挑戰實例若經第三方複現，也將改寫外界對中國模型密碼學能力的評估。</a></li>
+      <li><a href="#card-8">Midjourney 12 月 11 日發布影像模型 V9（首報 19:43 UTC，台北時間 12 月 12 日 03:43），全體使用者遷移至新版，仍可切回 V8.2 或舊介面；V9 支援更長、更複雜的提示詞，能生成排版文字、完整段落與簡單圖表，長年困擾影像模型的文字渲染大幅改善。新功能包括 Thinking mode（生成前先推理構圖）、強化跨場景臉部與角色一致性的新編輯模型，以及取代 2K 的 4K 放大器；網頁介面同步改版，輸入提示詞時即時預覽結果。背景是影像生成競爭從畫質轉向可控性與工作流：文字、一致性與即時預覽正是專業設計流程的關鍵缺口。Midjourney 過去以美學風格見長、功能迭代相對保守，V9 明顯向生產力工具靠攏；同週 Google 與 Black Forest Labs 等對手亦密集更新影像模型，市場節奏加快。V9 的段落與圖表生成能力，也讓影像模型開始侵入簡報與行銷素材的製作環節。影響：若文字渲染與角色一致性達到可用水準，設計師的後製修字與重抽次數將明顯下降，影像模型的付費價值從「靈感」轉向「交付」；對手若跟進 Thinking mode 式的推理生成，影像模型的算力成本結構也將改變。</a></li>
+      <li><a href="#card-9">Google DeepMind 12 月 11 日公布 CANOS-PST 與 CANOS-Switch 兩款物理約束機器學習模型，用既有輸電設備緩解電網壅塞：模型以圖神經網路結合可微分電力潮流求解器，在毫秒級建議移相變壓器設定與變電所開關切換，速度較傳統最佳化快 100 至 1,000 倍。在大型合成電網模擬中，CANOS-PST 使總線路過載降低 31%，CANOS-Switch 降低 21%，優於快速近似法的 10% 與慢速精確最佳化的 20%。背景是 AI 資料中心用電暴增推高壅塞成本：美國 2025 年電網壅塞成本逾 170 億美元，歐洲 2024 年約 89 億歐元，德州本週才因併網審計取消 18 個 AI 專案資格（上一期報導）。CANOS 的路線與「蓋更多線路」互補：它不新增容量，而是把既有網路的可用空間算到極致；物理約束的設計也回應了電網營運者對黑箱模型的不信任，建議必須滿足電力潮流方程式。惟目前僅以合成資料驗證，距實際控制室部署仍需專家評估與離線測試。影響：若 CANOS 類模型通過真實電網驗證，資料中心併網排隊與壅塞費用都有望緩解，AI 擴張與電網之間的摩擦降低；這也是 DeepMind 把 AI 用於基礎設施最佳化的最新案例，繼資料中心冷卻與核融合控制之後再下一城。</a></li>
+      <li><a href="#card-10">Meta Superintelligence Labs 12 月 11 日公布個人代理基準 PSIVal，Alexandr Wang 同日於 X 介紹：37 個模擬數週至數月的情境，測量個人 AI 代理的記憶、適應力與分寸——也就是代理在長期陪伴使用者時，能否記住偏好、隨情境調整，又不越界。結果並不亮眼：最強的 Muse Wonder Full 平均通過率僅 27.6%，五次測試全過的情境僅 5.4%，每輪成本約 23 美元；Muse Spark 1.3 通過率為 16.8%。基準未公開、僅測 Meta 自家模型，數字為自報，但 Meta 願意公布低分本身即是訊號：個人代理的長時可靠性遠未達產品宣稱的想像。背景是 Meta 本週才在台灣推出個人 AI 代理 Muse（上一期報導），並把「個人超級智能」定為公司主軸；PSIVal 等於為自家敘事設下量尺，也暴露記憶漂移與分寸判斷是目前模型最弱的一環。長情境模擬的成本亦顯示，評估本身已成一項昂貴工程。影響：若 PSIVal 類基準被業界採用，代理競爭將從單輪任務分數轉向數週尺度的可靠性，產品宣稱須面對可重複的量測；對使用者而言，27.6% 的通過率提醒我們，把重要事務長期託付給個人代理仍言之過早。</a></li>
+      <li><a href="#card-11">資料中心散熱新創 Karman Industries 12 月 11 日宣布完成 3.2 億美元 B 輪融資，估值 16 億美元，由 Interlagos 與 Riot Ventures 共同領投，Google、Microsoft 與 Jane Street 參投；公司以 SpaceX 式的工程文化自許，主攻 AI 資料中心的熱與電力基礎設施。其 10MW 超臨界 CO₂ 熱處理單元（HPU）零用水，可取代五台傳統冰水機；位於 Torrance 的 Gigawerx-1 廠年產能 2GW，首批預計 2027 年夏出貨，公司宣稱已掌握逾 3GW 需求。背景是資料中心用水與用電同時成為擴張瓶頸：德州本週的調查顯示，多數開發商計畫大幅降低用水、代價是更高用電，散熱技術因此成為兵家必爭。Google 與 Microsoft 同時參投，顯示雲端巨頭把散熱視為戰略供應鏈而非一般採購；Jane Street 的加入則反映量化交易商對 AI 基礎設施的布局。Karman 的零用水設計直接回應各地對資料中心耗水的政治壓力，與 CANOS 的電網最佳化（見第 9 條）同屬「不蓋新設施、先擠出效率」的路線。影響：若 HPU 如期量產，資料中心選址將較不受水源限制，乾旱地區的專案可行性提高；散熱新創拿到獨角獸估值，也將吸引更多資本進入熱管理與電力電子領域。</a></li>
+      <li><a href="#card-12">Cloudflare 12 月 11 日以 Apache 2.0 開源推論引擎 Infire：這套 Rust 引擎採 prefill／decode 分離式服務，讓 Workers AI 生產流量的 p90 每 token 時間降低約 3 倍；內部測試（Kimi K2.7 Code、8×H200）顯示 prefill 較 SGLang 0.5.18 快約 44%、decode 快約 14%。值得注意的是 Cloudflare 的定位：Infire 是「研究參考實作」，公司明言不打算用它部署新模型，未來將轉向直接貢獻 SGLang 與 vLLM 等社群專案。同日，Cloudflare 亦在 Workers AI 上線第二代開放權重決策模型 Clef 2（@cf/cloudflare/clef-2），價格維持每百萬輸入 token 0.24 美元，單次可接受至 32 張圖片，長輸入基準快 1.9 至 2.7 倍。背景是推論成本成為 AI 服務的主要支出，分離式架構與專用決策模型都是降本路線：前者提高 GPU 利用率，後者把「判斷型」工作從大型模型卸載到小模型。Cloudflare 以邊緣網路起家，Workers AI 的價格戰正把推論推向水電化。影響：Infire 的開源讓中小型部署者能複製分離式架構的經驗，SGLang 與 vLLM 社群也可望吸收其設計；Clef 2 的低價則可能改寫代理工作流中「每一步都呼叫大模型」的成本假設。</a></li>
+      <li><a href="#card-13">一群密碼學研究人員 12 月 11 日發表公開信，要求 Anthropic 與 OpenAI 在窄幅防濫用措施下，讓密碼學社群使用先進模型尋找漏洞；信中主張，阻止 AI 參與破碼研究，長期而言比開放更危險，因為攻擊者不會自我設限。背景是兩家公司 12 月 5 日稱未發布模型發現了部分密碼學弱點，Anthropic 隨後於 12 月 8 日更新使用政策、收緊相關研究存取；MiniMax 同日公布內部模型 MIM 的密碼學戰績（見第 7 條），美國則對量子技術實施全球出口許可（見第 5 條）。簽署人數各家報導不一，有約 40 多人與 140 人兩種說法。這場爭論的核心是「防禦者先行」原則：密碼學社群主張，弱點應先由守方發現並修補，封鎖研究只會讓防禦落後；實驗室則擔心模型能力被直接用於攻擊。公開信要求的是受控存取而非全面開放，試圖在兩者之間劃線。影響：若實驗室接受受控研究計畫，將建立前沿模型「紅隊存取」的先例，影響其他敏感領域（生物、網攻）的存取政策；若拒絕，學界與實驗室之間的信任裂痕將擴大，監管者也可能介入訂定研究存取規則。</a></li>
+      <li><a href="#card-14">商湯科技 12 月 11 日開源即時互動數字人音影片生成模型 SenseNova Realita，並同步推出企業即時影片互動 API；模型動作提示最快約每 0.71 秒切換一次、24 fps，官方稱可連續生成 24 小時並保持角色、衣著與背景一致，8 張消費級顯示卡在 768p 下約可達 25 fps。即時數字人的技術難點在「長時一致性」與「低延遲互動」同時成立：直播與客服場景要求角色不變臉、動作跟得上對話節奏。商湯以開源模型加企業 API 的雙軌進場，一邊建立開發者生態、一邊直接變現，與其 SenseNova 系列近月密集發布的節奏一致。背景是數字人市場從預錄影片轉向即時互動，電商直播、虛擬客服與教育陪練是主要場景；消費級顯示卡即可部署的門檻，讓中小型團隊也能自建即時數字人，價格競爭將加劇。影響：若 24 小時一致性經得起第三方實測，數字人直播的「換班」成本將大幅下降；開源權重也讓監管與內容標示的討論更迫切——即時生成的擬真人物，如何標示 AI 身分將成為平台規則的焦點。</a></li>
+      <li><a href="#card-15">台化、南亞與富邦 12 月 11 日下午簽署投資合作意向書，共同推動 80MW 大型 AI 運算中心，規模新台幣 300 億元；台化投資富邦智能運算 10% 股權、金額 30 億元，南亞投資 4.5%、金額 13.5 億元，基地位於宜蘭龍德廠區，預計 2027 年底正式供水、供電。這是傳統製造業跨足 AI 基礎設施的又一案例：台塑集團企業握有廠區土地與水電資源，正是資料中心最稀缺的要素；富邦則提供資金與智能運算平台。背景是台灣 AI 算力需求暴增、北部電力吃緊，業者轉向宜蘭等相對寬裕的區域布局。80MW 的規模在台灣屬大型等級，300 億元投資若全數到位，將是宜蘭近年最大的科技基礎設施投資之一；惟目前僅為意向書，正式投資、環評與電力申請仍待後續公告，2027 年底供水供電為規劃目標而非既定事實。影響：製造業的土地與能源資產正被重新定價為 AI 時代的戰略資源，類似合作可能在其他工業區複製；對宜蘭而言，運算中心帶來就業與稅收，也帶來用電與用水的地方討論。</a></li>
+    </ol></div>
+  </section>
+  <section>
+    <div class="sec-head"><span class="sec-num">02</span><h2>今日頭條</h2><span class="rule"></span></div>
+    <div class="top3">
+      <div class="mini"><span class="rank">01</span><a href="#card-1">OpenAI 發布 GPT-6.3 Astra：原生感知影音、連續工作逾 24 小時，登頂 Code Arena</a><p>OpenAI 12 月 11 日 19:00 UTC（台北時間 12 月 12 日 03:00）發布新旗艦模型 GPT-6.3 Astra，同步登陸 ChatGPT、Codex 與 API（gpt-6.3-astra）；這是 OpenAI 模型首次原生感知聲音與動態影像，Codex 與 Responses API 新增 persistent mode，可對單一問題連續工作超過 24 小時。定價維持不變：API 輸入每百萬 token 8 美元、快取輸入 0.40 美元、輸出 40 美元；Plus、Pro 與 Business 用量上限增為 GPT-6.2 的 3 倍，API 服務速度提升 25%。OpenAI 自報 Terminal-Bench 4.1 得分 67.3%、每任務成本 4.40 美元，對照 Claude Fable 5.2 的 65.8% 與 49.98 美元；安全卡則將其網路安全能力列為 Preparedness Framework 的「Critical」門檻。發布同日，GPT-6.3 Astra (Max) 以 1,829 分登頂 LMArena 的 Code Arena: WebDev，領先 Claude Opus 5.5 (Max) 的 1,817 分與 Claude Fable 5.2 (xHigh) 的 1,815 分，較前代 GPT-6.2 Astra 的 1,772 分高 57 分；Artificial Analysis 智能指數則以 64 分新進榜第 2，僅次 Fable 5.2 的 65 分，每任務成本 6.13 美元、約為 Fable 5.2 的四分之一。背景是 Anthropic 近月以 Fable 5.2 在多項榜單領先，路透指出 OpenAI 此次發布意在追趕對手；同日另有報導指 OpenAI 第四季營收未達目標（見第 2 條），新模型被視為扭轉成長放緩的關鍵。影響：原生影音感知與長時工作模式把旗艦模型的競爭從「答得準」推進到「看得懂、做得久」，而價格不變、用量的大幅放寬，也將直接擠壓對手的訂閱與 API 市場。</p></div>
+      <div class="mini"><span class="rank">02</span><a href="#card-2">OpenAI 第四季營收未達目標：企業產品差 42%，11 月整體僅增 3%</a><p>《華爾街日報》12 月 11 日揭露 OpenAI 內部數字：公司第四季多個關鍵業務營收未達目標，其中企業產品銷售目標落後 42%；11 月企業銷售月增僅 1%，消費者業務增 6%，整體營收增 3%，較夏秋兩季明顯放緩。企業業務約占 OpenAI 11 月總營收一半，其中多數來自 API；報導指出，成長放緩與 GPT-6.2 反應平淡有關，企業客戶的導入速度不如預期。背景是 OpenAI 預期明年首次公開發行，投資人正以成長曲線檢視其高估值，營收目標未達的消息出現的時點，恰在 GPT-6.3 Astra 發布同日（見第 1 條）。《華爾街日報》標題直言，財務數字顯示 OpenAI 把多少籌碼押在新模型發布上：每一次旗艦模型更新都必須帶動訂閱與 API 用量，否則成長敘事就會鬆動。Bloomberg 轉述該報導時亦指出，未達目標的幅度涵蓋「多個關鍵業務」，不只是單一產品線。影響：若 GPT-6.3 的用量放寬與影音能力能重新拉動企業採用，第四季的落差可望被視為單季波動；反之，IPO 前的估值談判將面臨更嚴格的檢視。對整個產業而言，這也顯示前沿實驗室的營收愈來愈依賴發布節奏，而非穩定的經常性收入。</p></div>
+      <div class="mini"><span class="rank">03</span><a href="#card-3">川普簽署 AI 網路安全備忘錄：聯邦機關 90 天內評估對外系統風險</a><p>美國總統川普 12 月 11 日（週五）簽署國家安全總統備忘錄 NSPM-19，要求聯邦文職機關以 AI 強化網路防禦：30 天內盤點對外連網的 IT 與 OT 系統，90 天內完成風險評估，並指示在「授權、適當且有效」之處使用 AI——政府文件稱之為 super intelligence。備忘錄另要求 60 天內辨識高衝擊系統，並訂定主動揭露漏洞者的民事罰則減免條件；老舊系統須在一年內移除或汰換（視經費而定）；同時啟動 30 天跨機關檢討，修訂重大網攻應變框架 PPD-41。背景是疑似 AI 輔助攻擊癱瘓至少 17 州失業保險系統（上一期報導），馬里蘭州同日宣布緊急狀態（見第 4 條）。這是川普政府把 AI 從產業政策推進到聯邦防禦基礎設施的又一步：過去的行政命令著重放寬監管與加速資料中心建設，本次則把 AI 定位為對抗 AI 輔助攻擊的工具，要求機關盤點攻擊面並以自動化偵測補強。影響：90 天的評估期限將迫使各機關在 2027 年第一季前交出系統清單與風險排序，連帶牽動資安採購與 AI 偵測工具的聯邦市場；但「視經費而定」的汰換條款，也讓老舊系統的實際退場速度仍取決於國會撥款。</p></div>
+    </div>
+  </section>
+  <section>
+    <div class="sec-head"><span class="sec-num">03</span><h2>全部資訊</h2><span class="rule"></span></div>
+    <article class="card is-top" id="card-1">
+      <div class="head"><span class="num">01</span><span class="tag tag-model">模型</span></div>
+      <h3>OpenAI 發布 GPT-6.3 Astra：原生感知影音、連續工作逾 24 小時，登頂 Code Arena</h3>
+      <p class="en">Introducing GPT‑6.3 Astra</p>
+      <p class="lede">OpenAI 12 月 11 日 19:00 UTC（台北時間 12 月 12 日 03:00）發布新旗艦模型 GPT-6.3 Astra，同步登陸 ChatGPT、Codex 與 API（gpt-6.3-astra）；這是 OpenAI 模型首次原生感知聲音與動態影像，Codex 與 Responses API 新增 persistent mode，可對單一問題連續工作超過 24 小時。定價維持不變：API 輸入每百萬 token 8 美元、快取輸入 0.40 美元、輸出 40 美元；Plus、Pro 與 Business 用量上限增為 GPT-6.2 的 3 倍，API 服務速度提升 25%。OpenAI 自報 Terminal-Bench 4.1 得分 67.3%、每任務成本 4.40 美元，對照 Claude Fable 5.2 的 65.8% 與 49.98 美元；安全卡則將其網路安全能力列為 Preparedness Framework 的「Critical」門檻。發布同日，GPT-6.3 Astra (Max) 以 1,829 分登頂 LMArena 的 Code Arena: WebDev，領先 Claude Opus 5.5 (Max) 的 1,817 分與 Claude Fable 5.2 (xHigh) 的 1,815 分，較前代 GPT-6.2 Astra 的 1,772 分高 57 分；Artificial Analysis 智能指數則以 64 分新進榜第 2，僅次 Fable 5.2 的 65 分，每任務成本 6.13 美元、約為 Fable 5.2 的四分之一。背景是 Anthropic 近月以 Fable 5.2 在多項榜單領先，路透指出 OpenAI 此次發布意在追趕對手；同日另有報導指 OpenAI 第四季營收未達目標（見第 2 條），新模型被視為扭轉成長放緩的關鍵。影響：原生影音感知與長時工作模式把旗艦模型的競爭從「答得準」推進到「看得懂、做得久」，而價格不變、用量的大幅放寬，也將直接擠壓對手的訂閱與 API 市場。</p>
+      <p class="body">OpenAI 12 月 11 日 19:00 UTC（台北時間 12 月 12 日 03:00）發布新旗艦模型 GPT-6.3 Astra，同步登陸 ChatGPT、Codex 與 API（gpt-6.3-astra）；這是 OpenAI 模型首次原生感知聲音與動態影像，Codex 與 Responses API 新增 persistent mode，可對單一問題連續工作超過 24 小時。</p>
+      <p class="body">定價維持不變：API 輸入每百萬 token 8 美元、快取輸入 0.40 美元、輸出 40 美元；Plus、Pro 與 Business 用量上限增為 GPT-6.2 的 3 倍，API 服務速度提升 25%。OpenAI 自報 Terminal-Bench 4.1 得分 67.3%、每任務成本 4.40 美元，對照 Claude Fable 5.2 的 65.8% 與 49.98 美元；安全卡則將其網路安全能力列為 Preparedness Framework 的「Critical」門檻。</p>
+      <p class="body">發布同日，GPT-6.3 Astra (Max) 以 1,829 分登頂 LMArena 的 Code Arena: WebDev，領先 Claude Opus 5.5 (Max) 的 1,817 分與 Claude Fable 5.2 (xHigh) 的 1,815 分，較前代 GPT-6.2 Astra 的 1,772 分高 57 分；Artificial Analysis 智能指數則以 64 分新進榜第 2，僅次 Fable 5.2 的 65 分，每任務成本 6.13 美元、約為 Fable 5.2 的四分之一。</p>
+      <p class="body">背景是 Anthropic 近月以 Fable 5.2 在多項榜單領先，路透指出 OpenAI 此次發布意在追趕對手；同日另有報導指 OpenAI 第四季營收未達目標（見第 2 條），新模型被視為扭轉成長放緩的關鍵。影響：原生影音感知與長時工作模式把旗艦模型的競爭從「答得準」推進到「看得懂、做得久」，而價格不變、用量的大幅放寬，也將直接擠壓對手的訂閱與 API 市場。註：Terminal-Bench 與成本數字為 OpenAI 自報；Code Arena 為初步分數，票數累積後可能變動；網路安全能力達「Critical」門檻為安全卡評級。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://openai.com/index/introducing-gpt-6-3-astra" target="_blank" rel="noopener">OpenAI</a><a href="https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/" target="_blank" rel="noopener">Reuters</a><a href="https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode" target="_blank" rel="noopener">VentureBeat</a><a href="https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence" target="_blank" rel="noopener">Artificial Analysis</a><span class="note">Terminal-Bench 與成本數字為 OpenAI 自報；Code Arena 為初步分數，票數累積後可能變動；網路安全能力達「Critical」門檻為安全卡評級。</span></div>
+    </article>
+    <article class="card is-top" id="card-2">
+      <div class="head"><span class="num">02</span><span class="tag tag-other">其他</span></div>
+      <h3>OpenAI 第四季營收未達目標：企業產品差 42%，11 月整體僅增 3%</h3>
+      <p class="en">OpenAI Misses Product Revenue Goal by 42%, WSJ Says</p>
+      <p class="lede">《華爾街日報》12 月 11 日揭露 OpenAI 內部數字：公司第四季多個關鍵業務營收未達目標，其中企業產品銷售目標落後 42%；11 月企業銷售月增僅 1%，消費者業務增 6%，整體營收增 3%，較夏秋兩季明顯放緩。企業業務約占 OpenAI 11 月總營收一半，其中多數來自 API；報導指出，成長放緩與 GPT-6.2 反應平淡有關，企業客戶的導入速度不如預期。背景是 OpenAI 預期明年首次公開發行，投資人正以成長曲線檢視其高估值，營收目標未達的消息出現的時點，恰在 GPT-6.3 Astra 發布同日（見第 1 條）。《華爾街日報》標題直言，財務數字顯示 OpenAI 把多少籌碼押在新模型發布上：每一次旗艦模型更新都必須帶動訂閱與 API 用量，否則成長敘事就會鬆動。Bloomberg 轉述該報導時亦指出，未達目標的幅度涵蓋「多個關鍵業務」，不只是單一產品線。影響：若 GPT-6.3 的用量放寬與影音能力能重新拉動企業採用，第四季的落差可望被視為單季波動；反之，IPO 前的估值談判將面臨更嚴格的檢視。對整個產業而言，這也顯示前沿實驗室的營收愈來愈依賴發布節奏，而非穩定的經常性收入。</p>
+      <p class="body">《華爾街日報》12 月 11 日揭露 OpenAI 內部數字：公司第四季多個關鍵業務營收未達目標，其中企業產品銷售目標落後 42%；11 月企業銷售月增僅 1%，消費者業務增 6%，整體營收增 3%，較夏秋兩季明顯放緩。</p>
+      <p class="body">企業業務約占 OpenAI 11 月總營收一半，其中多數來自 API；報導指出，成長放緩與 GPT-6.2 反應平淡有關，企業客戶的導入速度不如預期。背景是 OpenAI 預期明年首次公開發行，投資人正以成長曲線檢視其高估值，營收目標未達的消息出現的時點，恰在 GPT-6.3 Astra 發布同日（見第 1 條）。</p>
+      <p class="body">《華爾街日報》標題直言，財務數字顯示 OpenAI 把多少籌碼押在新模型發布上：每一次旗艦模型更新都必須帶動訂閱與 API 用量，否則成長敘事就會鬆動。Bloomberg 轉述該報導時亦指出，未達目標的幅度涵蓋「多個關鍵業務」，不只是單一產品線。</p>
+      <p class="body">影響：若 GPT-6.3 的用量放寬與影音能力能重新拉動企業採用，第四季的落差可望被視為單季波動；反之，IPO 前的估值談判將面臨更嚴格的檢視。對整個產業而言，這也顯示前沿實驗室的營收愈來愈依賴發布節奏，而非穩定的經常性收入。註：數字來自《華爾街日報》取得的內部資料，OpenAI 未公開確認；事件為 10–11 月財務表現，12 月 11 日揭露。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says" target="_blank" rel="noopener">Bloomberg</a><a href="https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98" target="_blank" rel="noopener">The Wall Street Journal</a><span class="note">數字來自《華爾街日報》取得的內部資料，OpenAI 未公開確認；事件為 10–11 月財務表現，12 月 11 日揭露。</span></div>
+    </article>
+    <article class="card is-top" id="card-3">
+      <div class="head"><span class="num">03</span><span class="tag tag-policy">政策</span></div>
+      <h3>川普簽署 AI 網路安全備忘錄：聯邦機關 90 天內評估對外系統風險</h3>
+      <p class="en">Trump Signs Memo to Boost Use of AI to Protect Federal Networks</p>
+      <p class="lede">美國總統川普 12 月 11 日（週五）簽署國家安全總統備忘錄 NSPM-19，要求聯邦文職機關以 AI 強化網路防禦：30 天內盤點對外連網的 IT 與 OT 系統，90 天內完成風險評估，並指示在「授權、適當且有效」之處使用 AI——政府文件稱之為 super intelligence。備忘錄另要求 60 天內辨識高衝擊系統，並訂定主動揭露漏洞者的民事罰則減免條件；老舊系統須在一年內移除或汰換（視經費而定）；同時啟動 30 天跨機關檢討，修訂重大網攻應變框架 PPD-41。背景是疑似 AI 輔助攻擊癱瘓至少 17 州失業保險系統（上一期報導），馬里蘭州同日宣布緊急狀態（見第 4 條）。這是川普政府把 AI 從產業政策推進到聯邦防禦基礎設施的又一步：過去的行政命令著重放寬監管與加速資料中心建設，本次則把 AI 定位為對抗 AI 輔助攻擊的工具，要求機關盤點攻擊面並以自動化偵測補強。影響：90 天的評估期限將迫使各機關在 2027 年第一季前交出系統清單與風險排序，連帶牽動資安採購與 AI 偵測工具的聯邦市場；但「視經費而定」的汰換條款，也讓老舊系統的實際退場速度仍取決於國會撥款。</p>
+      <p class="body">美國總統川普 12 月 11 日（週五）簽署國家安全總統備忘錄 NSPM-19，要求聯邦文職機關以 AI 強化網路防禦：30 天內盤點對外連網的 IT 與 OT 系統，90 天內完成風險評估，並指示在「授權、適當且有效」之處使用 AI——政府文件稱之為 super intelligence。</p>
+      <p class="body">備忘錄另要求 60 天內辨識高衝擊系統，並訂定主動揭露漏洞者的民事罰則減免條件；老舊系統須在一年內移除或汰換（視經費而定）；同時啟動 30 天跨機關檢討，修訂重大網攻應變框架 PPD-41。背景是疑似 AI 輔助攻擊癱瘓至少 17 州失業保險系統（上一期報導），馬里蘭州同日宣布緊急狀態（見第 4 條）。</p>
+      <p class="body">這是川普政府把 AI 從產業政策推進到聯邦防禦基礎設施的又一步：過去的行政命令著重放寬監管與加速資料中心建設，本次則把 AI 定位為對抗 AI 輔助攻擊的工具，要求機關盤點攻擊面並以自動化偵測補強。</p>
+      <p class="body">影響：90 天的評估期限將迫使各機關在 2027 年第一季前交出系統清單與風險排序，連帶牽動資安採購與 AI 偵測工具的聯邦市場；但「視經費而定」的汰換條款，也讓老舊系統的實際退場速度仍取決於國會撥款。註：備忘錄編號 NSPM-19；簽署確切時刻未確認；「super intelligence」為政府文件用詞。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.bloomberg.com/news/articles/2026-12-11/trump-signs-memo-to-boost-use-of-ai-to-protect-federal-networks" target="_blank" rel="noopener">Bloomberg</a><a href="https://www.nextgov.com/cybersecurity/2026/12/trump-gives-civilian-agencies-90-days-assess-cyber-risks-internet-facing-systems/417749/" target="_blank" rel="noopener">Nextgov/FCW</a><span class="note">備忘錄編號 NSPM-19；簽署確切時刻未確認；「super intelligence」為政府文件用詞。</span></div>
+    </article>
+    <article class="card" id="card-4">
+      <div class="head"><span class="num">04</span><span class="tag tag-policy">政策</span></div>
+      <h3>馬里蘭州因 AI 相關網攻宣布緊急狀態，部署國民兵網路人員</h3>
+      <p class="en">Maryland Declares Emergency After Cyberattacks Hit States</p>
+      <p class="lede">馬里蘭州州長 Wes Moore 12 月 11 日簽署緊急狀態，成為首個因疑似 AI 輔助攻擊失業保險系統而宣布緊急狀態的州，並部署國民兵網路安全人員支援；該州 BEACON 申領系統持續離線、無法受理新申請，約 90% 申請人已在下線前完成認證、本週可領給付。事件源於 12 月 4 日起席捲至少 17 州的協同攻擊（上一期報導）：攻擊者冒用死者名義申領、大量竄改申領人的電子郵件與銀行帳戶，聯邦勞工部督察長已展開刑事調查。Moore 在宣布緊急狀態時呼籲聯邦政府監管 AI，稱各州的老舊福利系統無力獨自應對自動化攻擊。馬里蘭的決定把事件從技術故障升級為公共治理危機：緊急狀態讓州政府得以動員國民兵與跨機關資源，也向華府施壓，要求聯邦層級的 AI 濫用防制與福利系統現代化經費。川普同日簽署的 AI 網安備忘錄（見第 3 條）則是聯邦端的回應。影響：若更多州跟進宣布緊急狀態，失業保險系統的聯邦化改革與身分驗證升級將加速排上議程；對 AI 產業而言，福利詐騙案正成為監管論述中最具體的案例，影響力遠超過抽象的風險討論。</p>
+      <p class="body">馬里蘭州州長 Wes Moore 12 月 11 日簽署緊急狀態，成為首個因疑似 AI 輔助攻擊失業保險系統而宣布緊急狀態的州，並部署國民兵網路安全人員支援；該州 BEACON 申領系統持續離線、無法受理新申請，約 90% 申請人已在下線前完成認證、本週可領給付。</p>
+      <p class="body">事件源於 12 月 4 日起席捲至少 17 州的協同攻擊（上一期報導）：攻擊者冒用死者名義申領、大量竄改申領人的電子郵件與銀行帳戶，聯邦勞工部督察長已展開刑事調查。Moore 在宣布緊急狀態時呼籲聯邦政府監管 AI，稱各州的老舊福利系統無力獨自應對自動化攻擊。</p>
+      <p class="body">馬里蘭的決定把事件從技術故障升級為公共治理危機：緊急狀態讓州政府得以動員國民兵與跨機關資源，也向華府施壓，要求聯邦層級的 AI 濫用防制與福利系統現代化經費。川普同日簽署的 AI 網安備忘錄（見第 3 條）則是聯邦端的回應。</p>
+      <p class="body">影響：若更多州跟進宣布緊急狀態，失業保險系統的聯邦化改革與身分驗證升級將加速排上議程；對 AI 產業而言，福利詐騙案正成為監管論述中最具體的案例，影響力遠超過抽象的風險討論。註：攻擊來源尚未公布；AI 輔助為官員說法，刑事調查進行中。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.bloomberg.com/news/articles/2026-12-11/maryland-declares-emergency-after-cybersecurity-attack-on-states" target="_blank" rel="noopener">Bloomberg</a><a href="https://www.reuters.com/legal/litigation/maryland-governor-declares-state-emergency-amid-cyberattacks-unemployment-2026-12-11/" target="_blank" rel="noopener">Reuters</a><span class="note">攻擊來源尚未公布；AI 輔助為官員說法，刑事調查進行中。</span></div>
+    </article>
+    <article class="card" id="card-5">
+      <div class="head"><span class="num">05</span><span class="tag tag-policy">政策</span></div>
+      <h3>美國對量子與先進半導體技術實施全球出口許可，12 月 15 日生效</h3>
+      <p class="en">US to Impose Export Curbs on Technology in Quantum Computing</p>
+      <p class="lede">美國商務部工業與安全局（BIS）12 月 11 日於《聯邦公報》公告新規：四類量子與先進半導體技術出口至任何目的地皆須取得許可，12 月 15 日生效。涵蓋大型氦冷卻系統、Cryo-ECAD 軟體、超穩定諧振腔，以及晶片背面供電（BSPD）軟體與技術，並新增四個 ECCN 編碼。新規理由為國家安全與加密受威脅的疑慮：量子電腦一旦成熟，現行公開金鑰加密將面臨破解風險，華府選擇在供應鏈的關鍵節點——冷卻、設計軟體與穩定元件——先行設防。與針對中國的晶片管制不同，本次許可要求適用全球所有目的地，盟國亦不例外，採逐案審查而非全面禁止。背景是各國量子競賽加速，且前沿 AI 模型在密碼學上的進展引發學界連署（見第 13 條）；美國同時收緊硬體出口與模型存取，顯示其把「密碼學優勢」視為戰略資產。BSPD 則是先進製程的關鍵技術，納入管制意在延緩對手在 AI 晶片製造上的追趕。影響：供應商須為每一筆出口申請許可，交付時程與合規成本將上升；盟國研究機構亦受波及，可能引發外交摩擦。對產業而言，這是出口管制從「晶片本體」擴展到「製造與量子基礎設施」的明確訊號。</p>
+      <p class="body">美國商務部工業與安全局（BIS）12 月 11 日於《聯邦公報》公告新規：四類量子與先進半導體技術出口至任何目的地皆須取得許可，12 月 15 日生效。涵蓋大型氦冷卻系統、Cryo-ECAD 軟體、超穩定諧振腔，以及晶片背面供電（BSPD）軟體與技術，並新增四個 ECCN 編碼。</p>
+      <p class="body">新規理由為國家安全與加密受威脅的疑慮：量子電腦一旦成熟，現行公開金鑰加密將面臨破解風險，華府選擇在供應鏈的關鍵節點——冷卻、設計軟體與穩定元件——先行設防。與針對中國的晶片管制不同，本次許可要求適用全球所有目的地，盟國亦不例外，採逐案審查而非全面禁止。</p>
+      <p class="body">背景是各國量子競賽加速，且前沿 AI 模型在密碼學上的進展引發學界連署（見第 13 條）；美國同時收緊硬體出口與模型存取，顯示其把「密碼學優勢」視為戰略資產。BSPD 則是先進製程的關鍵技術，納入管制意在延緩對手在 AI 晶片製造上的追趕。</p>
+      <p class="body">影響：供應商須為每一筆出口申請許可，交付時程與合規成本將上升；盟國研究機構亦受波及，可能引發外交摩擦。對產業而言，這是出口管制從「晶片本體」擴展到「製造與量子基礎設施」的明確訊號。註：許可制非禁令、逐案審查；四類技術新增 ECCN 編碼。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.bloomberg.com/news/articles/2026-12-11/us-to-impose-export-curbs-on-technology-for-quantum-computing" target="_blank" rel="noopener">Bloomberg</a><a href="https://www.channelnewsasia.com/business/us-require-export-licenses-quantum-related-tech-amid-encryption-fears-6711296" target="_blank" rel="noopener">Channel News Asia（Reuters）</a><span class="note">許可制非禁令、逐案審查；四類技術新增 ECCN 編碼。</span></div>
+    </article>
+    <article class="card" id="card-6">
+      <div class="head"><span class="num">06</span><span class="tag tag-policy">政策</span></div>
+      <h3>加州州長簽行政命令：為 RSI 上限、緊急停機與強化加密預作準備</h3>
+      <p class="en">Governor Newsom issues executive order advancing an emergency shutoff, caps on RSI, and stronger encryption to inform pending legislation</p>
+      <p class="lede">加州州長 Gavin Newsom 12 月 11 日（週五）簽署行政命令 N-16-26，指示州機關為待審的 AI 安全法案預作準備：定義遞迴自我改進（RSI）的揭露指標、建立緊急停機（risk containment）指引，並在 72 小時內下令淘汰弱加密。命令本身不創設新權力——RSI 上限與強制停機仍需州議會立法通過——但它先行建立量測與應變的行政基礎，讓法案一旦通過即可執行。背景是 Anthropic 12 月 10 日公布風險報告更新，稱其內部 Model 7 已觸發自動化 AI 研發門檻（事件在視窗外，見 notes），RSI 從學術概念變成監管議程上的具體名詞。加州是多數前沿實驗室的所在地，其監管動向對全美具有示範效應；Newsom 此舉也與聯邦層級形成對照：川普政府同日以備忘錄要求機關用 AI 防禦（見第 3 條），加州則著眼於約束 AI 本身的自我改進速度。影響：若 RSI 揭露指標成為業界標準，實驗室將須定期報告自動化研發的進展程度，透明度大幅提高；緊急停機指引則可能成為其他州與聯邦立法的範本。加密淘汰令也呼應量子威脅下「先遷移、後破解」的防禦邏輯（見第 5 條）。</p>
+      <p class="body">加州州長 Gavin Newsom 12 月 11 日（週五）簽署行政命令 N-16-26，指示州機關為待審的 AI 安全法案預作準備：定義遞迴自我改進（RSI）的揭露指標、建立緊急停機（risk containment）指引，並在 72 小時內下令淘汰弱加密。</p>
+      <p class="body">命令本身不創設新權力——RSI 上限與強制停機仍需州議會立法通過——但它先行建立量測與應變的行政基礎，讓法案一旦通過即可執行。背景是 Anthropic 12 月 10 日公布風險報告更新，稱其內部 Model 7 已觸發自動化 AI 研發門檻（事件在視窗外，見 notes），RSI 從學術概念變成監管議程上的具體名詞。</p>
+      <p class="body">加州是多數前沿實驗室的所在地，其監管動向對全美具有示範效應；Newsom 此舉也與聯邦層級形成對照：川普政府同日以備忘錄要求機關用 AI 防禦（見第 3 條），加州則著眼於約束 AI 本身的自我改進速度。</p>
+      <p class="body">影響：若 RSI 揭露指標成為業界標準，實驗室將須定期報告自動化研發的進展程度，透明度大幅提高；緊急停機指引則可能成為其他州與聯邦立法的範本。加密淘汰令也呼應量子威脅下「先遷移、後破解」的防禦邏輯（見第 5 條）。註：行政命令本身不創設新權力；RSI 上限與停機令仍需州議會立法。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/" target="_blank" rel="noopener">加州州長辦公室</a><a href="https://statescoop.com/newsom-executive-order-prepares-california-for-tougher-ai-safety-rules/" target="_blank" rel="noopener">StateScoop</a><span class="note">行政命令本身不創設新權力；RSI 上限與停機令仍需州議會立法。</span></div>
+    </article>
+    <article class="card" id="card-7">
+      <div class="head"><span class="num">07</span><span class="tag tag-model">模型</span></div>
+      <h3>MiniMax 內部模型 MIM 小範圍內測，公開版 M4 採分級發布</h3>
+      <p class="en">未確認</p>
+      <p class="lede">MiniMax 12 月 11 日下午宣布，內部模型 MIM（MiniMax Internal Model）向受信任的科研機構、企業與研究人員開放小範圍內測；公開版 M4 將限制部分前沿能力、採分級發布，成為中國業者中少見比照美國前沿實驗室「內部模型／公開模型」雙軌的做法。據量子位報導，MIM 在密碼學上解出 55 個此前無公開解的國際挑戰實例，累計解決 94 個 TII McEliece 挑戰實例；公開版 M4 則以 2,000 個代理參與哥德巴赫猜想協作，7 天消耗 5,000 億 token、完成 523 題證明。以上數字皆為公司與報導說法，未經獨立驗證。背景是前沿模型在密碼分析與數學證明上的能力快速躍升：Anthropic 與 OpenAI 本月初才因模型發現密碼學弱點而收緊研究存取，引發學界連署抗議（見第 13 條）。MiniMax 此時公布 MIM 的密碼學戰績，既是能力展示，也把自己放進同一場安全辯論。影響：分級發布若成中國業者的常態，公開模型的性能上限將由安全政策而非技術決定，研究社群取得前沿能力的門檻同步提高；MIM 的挑戰實例若經第三方複現，也將改寫外界對中國模型密碼學能力的評估。</p>
+      <p class="body">MiniMax 12 月 11 日下午宣布，內部模型 MIM（MiniMax Internal Model）向受信任的科研機構、企業與研究人員開放小範圍內測；公開版 M4 將限制部分前沿能力、採分級發布，成為中國業者中少見比照美國前沿實驗室「內部模型／公開模型」雙軌的做法。</p>
+      <p class="body">據量子位報導，MIM 在密碼學上解出 55 個此前無公開解的國際挑戰實例，累計解決 94 個 TII McEliece 挑戰實例；公開版 M4 則以 2,000 個代理參與哥德巴赫猜想協作，7 天消耗 5,000 億 token、完成 523 題證明。以上數字皆為公司與報導說法，未經獨立驗證。</p>
+      <p class="body">背景是前沿模型在密碼分析與數學證明上的能力快速躍升：Anthropic 與 OpenAI 本月初才因模型發現密碼學弱點而收緊研究存取，引發學界連署抗議（見第 13 條）。MiniMax 此時公布 MIM 的密碼學戰績，既是能力展示，也把自己放進同一場安全辯論。</p>
+      <p class="body">影響：分級發布若成中國業者的常態，公開模型的性能上限將由安全政策而非技術決定，研究社群取得前沿能力的門檻同步提高；MIM 的挑戰實例若經第三方複現，也將改寫外界對中國模型密碼學能力的評估。註：第二來源為轉載，獨立性有限；密碼學與哥德巴赫數字為公司／報導說法，未經獨立驗證。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://thesolo.si/news/a187a1f4-de62-4a94-94aa-031a7b4c5bfa" target="_blank" rel="noopener">量子位（轉載）</a><a href="https://tw.tradingview.com/news/gelonghui:6685e2e10acdf:0/" target="_blank" rel="noopener">格隆匯（經 TradingView）</a><span class="note">第二來源為轉載，獨立性有限；密碼學與哥德巴赫數字為公司／報導說法，未經獨立驗證。</span></div>
+    </article>
+    <article class="card" id="card-8">
+      <div class="head"><span class="num">08</span><span class="tag tag-model">模型</span></div>
+      <h3>Midjourney 發布 V9 影像模型：文字排版、Thinking mode 與 4K 放大</h3>
+      <p class="en">Midjourney rolls out V9 with improved text rendering and live web previews</p>
+      <p class="lede">Midjourney 12 月 11 日發布影像模型 V9（首報 19:43 UTC，台北時間 12 月 12 日 03:43），全體使用者遷移至新版，仍可切回 V8.2 或舊介面；V9 支援更長、更複雜的提示詞，能生成排版文字、完整段落與簡單圖表，長年困擾影像模型的文字渲染大幅改善。新功能包括 Thinking mode（生成前先推理構圖）、強化跨場景臉部與角色一致性的新編輯模型，以及取代 2K 的 4K 放大器；網頁介面同步改版，輸入提示詞時即時預覽結果。背景是影像生成競爭從畫質轉向可控性與工作流：文字、一致性與即時預覽正是專業設計流程的關鍵缺口。Midjourney 過去以美學風格見長、功能迭代相對保守，V9 明顯向生產力工具靠攏；同週 Google 與 Black Forest Labs 等對手亦密集更新影像模型，市場節奏加快。V9 的段落與圖表生成能力，也讓影像模型開始侵入簡報與行銷素材的製作環節。影響：若文字渲染與角色一致性達到可用水準，設計師的後製修字與重抽次數將明顯下降，影像模型的付費價值從「靈感」轉向「交付」；對手若跟進 Thinking mode 式的推理生成，影像模型的算力成本結構也將改變。</p>
+      <p class="body">Midjourney 12 月 11 日發布影像模型 V9（首報 19:43 UTC，台北時間 12 月 12 日 03:43），全體使用者遷移至新版，仍可切回 V8.2 或舊介面；V9 支援更長、更複雜的提示詞，能生成排版文字、完整段落與簡單圖表，長年困擾影像模型的文字渲染大幅改善。</p>
+      <p class="body">新功能包括 Thinking mode（生成前先推理構圖）、強化跨場景臉部與角色一致性的新編輯模型，以及取代 2K 的 4K 放大器；網頁介面同步改版，輸入提示詞時即時預覽結果。背景是影像生成競爭從畫質轉向可控性與工作流：文字、一致性與即時預覽正是專業設計流程的關鍵缺口。</p>
+      <p class="body">Midjourney 過去以美學風格見長、功能迭代相對保守，V9 明顯向生產力工具靠攏；同週 Google 與 Black Forest Labs 等對手亦密集更新影像模型，市場節奏加快。V9 的段落與圖表生成能力，也讓影像模型開始侵入簡報與行銷素材的製作環節。</p>
+      <p class="body">影響：若文字渲染與角色一致性達到可用水準，設計師的後製修字與重抽次數將明顯下降，影像模型的付費價值從「靈感」轉向「交付」；對手若跟進 Thinking mode 式的推理生成，影像模型的算力成本結構也將改變。註：中文第三層來源直接連結未找到，以英文報導雙來源核實事件日期。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://blockedge.org/2026/12/11/midjourney-rolls-out-v9-with-improved-text-rendering-and-live-web-previews/" target="_blank" rel="noopener">BlockEdge</a><a href="https://techpicks.dev/en/news/433dcf88-1423-81f4-a05c-c77c6a79da00" target="_blank" rel="noopener">Tech Picks</a><span class="note">中文第三層來源直接連結未找到，以英文報導雙來源核實事件日期。</span></div>
+    </article>
+    <article class="card" id="card-9">
+      <div class="head"><span class="num">09</span><span class="tag tag-research">研究</span></div>
+      <h3>DeepMind 發布 CANOS 電網模型：毫秒級緩解壅塞，模擬過載降 31%</h3>
+      <p class="en">Google DeepMind unveils AI models to ease power grid congestion in milliseconds</p>
+      <p class="lede">Google DeepMind 12 月 11 日公布 CANOS-PST 與 CANOS-Switch 兩款物理約束機器學習模型，用既有輸電設備緩解電網壅塞：模型以圖神經網路結合可微分電力潮流求解器，在毫秒級建議移相變壓器設定與變電所開關切換，速度較傳統最佳化快 100 至 1,000 倍。在大型合成電網模擬中，CANOS-PST 使總線路過載降低 31%，CANOS-Switch 降低 21%，優於快速近似法的 10% 與慢速精確最佳化的 20%。背景是 AI 資料中心用電暴增推高壅塞成本：美國 2025 年電網壅塞成本逾 170 億美元，歐洲 2024 年約 89 億歐元，德州本週才因併網審計取消 18 個 AI 專案資格（上一期報導）。CANOS 的路線與「蓋更多線路」互補：它不新增容量，而是把既有網路的可用空間算到極致；物理約束的設計也回應了電網營運者對黑箱模型的不信任，建議必須滿足電力潮流方程式。惟目前僅以合成資料驗證，距實際控制室部署仍需專家評估與離線測試。影響：若 CANOS 類模型通過真實電網驗證，資料中心併網排隊與壅塞費用都有望緩解，AI 擴張與電網之間的摩擦降低；這也是 DeepMind 把 AI 用於基礎設施最佳化的最新案例，繼資料中心冷卻與核融合控制之後再下一城。</p>
+      <p class="body">Google DeepMind 12 月 11 日公布 CANOS-PST 與 CANOS-Switch 兩款物理約束機器學習模型，用既有輸電設備緩解電網壅塞：模型以圖神經網路結合可微分電力潮流求解器，在毫秒級建議移相變壓器設定與變電所開關切換，速度較傳統最佳化快 100 至 1,000 倍。</p>
+      <p class="body">在大型合成電網模擬中，CANOS-PST 使總線路過載降低 31%，CANOS-Switch 降低 21%，優於快速近似法的 10% 與慢速精確最佳化的 20%。背景是 AI 資料中心用電暴增推高壅塞成本：美國 2025 年電網壅塞成本逾 170 億美元，歐洲 2024 年約 89 億歐元，德州本週才因併網審計取消 18 個 AI 專案資格（上一期報導）。</p>
+      <p class="body">CANOS 的路線與「蓋更多線路」互補：它不新增容量，而是把既有網路的可用空間算到極致；物理約束的設計也回應了電網營運者對黑箱模型的不信任，建議必須滿足電力潮流方程式。惟目前僅以合成資料驗證，距實際控制室部署仍需專家評估與離線測試。</p>
+      <p class="body">影響：若 CANOS 類模型通過真實電網驗證，資料中心併網排隊與壅塞費用都有望緩解，AI 擴張與電網之間的摩擦降低；這也是 DeepMind 把 AI 用於基礎設施最佳化的最新案例，繼資料中心冷卻與核融合控制之後再下一城。註：僅合成電網模擬驗證，尚未進控制室部署；官方英文標題未取得。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.siliconreport.com/google-deepmind-introduces-models-that-could-ease-grid-congestion" target="_blank" rel="noopener">Silicon Report</a><a href="https://cryptobriefing.com/deepmind-canos-ai-power-grid-congestion/" target="_blank" rel="noopener">CryptoBriefing</a><span class="note">僅合成電網模擬驗證，尚未進控制室部署；官方英文標題未取得。</span></div>
+    </article>
+    <article class="card" id="card-10">
+      <div class="head"><span class="num">10</span><span class="tag tag-research">研究</span></div>
+      <h3>Meta 發布個人代理基準 PSIVal：最強模型通過率僅 27.6%</h3>
+      <p class="en">PSIVal: Measuring Personal Superintelligence Over Long Horizons</p>
+      <p class="lede">Meta Superintelligence Labs 12 月 11 日公布個人代理基準 PSIVal，Alexandr Wang 同日於 X 介紹：37 個模擬數週至數月的情境，測量個人 AI 代理的記憶、適應力與分寸——也就是代理在長期陪伴使用者時，能否記住偏好、隨情境調整，又不越界。結果並不亮眼：最強的 Muse Wonder Full 平均通過率僅 27.6%，五次測試全過的情境僅 5.4%，每輪成本約 23 美元；Muse Spark 1.3 通過率為 16.8%。基準未公開、僅測 Meta 自家模型，數字為自報，但 Meta 願意公布低分本身即是訊號：個人代理的長時可靠性遠未達產品宣稱的想像。背景是 Meta 本週才在台灣推出個人 AI 代理 Muse（上一期報導），並把「個人超級智能」定為公司主軸；PSIVal 等於為自家敘事設下量尺，也暴露記憶漂移與分寸判斷是目前模型最弱的一環。長情境模擬的成本亦顯示，評估本身已成一項昂貴工程。影響：若 PSIVal 類基準被業界採用，代理競爭將從單輪任務分數轉向數週尺度的可靠性，產品宣稱須面對可重複的量測；對使用者而言，27.6% 的通過率提醒我們，把重要事務長期託付給個人代理仍言之過早。</p>
+      <p class="body">Meta Superintelligence Labs 12 月 11 日公布個人代理基準 PSIVal，Alexandr Wang 同日於 X 介紹：37 個模擬數週至數月的情境，測量個人 AI 代理的記憶、適應力與分寸——也就是代理在長期陪伴使用者時，能否記住偏好、隨情境調整，又不越界。</p>
+      <p class="body">結果並不亮眼：最強的 Muse Wonder Full 平均通過率僅 27.6%，五次測試全過的情境僅 5.4%，每輪成本約 23 美元；Muse Spark 1.3 通過率為 16.8%。基準未公開、僅測 Meta 自家模型，數字為自報，但 Meta 願意公布低分本身即是訊號：個人代理的長時可靠性遠未達產品宣稱的想像。</p>
+      <p class="body">背景是 Meta 本週才在台灣推出個人 AI 代理 Muse（上一期報導），並把「個人超級智能」定為公司主軸；PSIVal 等於為自家敘事設下量尺，也暴露記憶漂移與分寸判斷是目前模型最弱的一環。長情境模擬的成本亦顯示，評估本身已成一項昂貴工程。</p>
+      <p class="body">影響：若 PSIVal 類基準被業界採用，代理競爭將從單輪任務分數轉向數週尺度的可靠性，產品宣稱須面對可重複的量測；對使用者而言，27.6% 的通過率提醒我們，把重要事務長期託付給個人代理仍言之過早。註：基準未公開、僅測 Meta 自家模型，數字為自報；官方標題經二手引述。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://cryptobriefing.com/meta-superintelligence-labs-psival-benchmark/" target="_blank" rel="noopener">Crypto Briefing</a><a href="https://minutesofai.com/story/meta-introduces-psival-a-benchmark-for-personal-ai-agents-over-long-hori-f4de85" target="_blank" rel="noopener">Minutes of AI</a><span class="note">基準未公開、僅測 Meta 自家模型，數字為自報；官方標題經二手引述。</span></div>
+    </article>
+    <article class="card" id="card-11">
+      <div class="head"><span class="num">11</span><span class="tag tag-funding">融資</span></div>
+      <h3>Karman Industries 完成 3.2 億美元 B 輪，估值 16 億美元攻資料中心散熱</h3>
+      <p class="en">SpaceX-inspired heat pump startup raises $320M to cool data centers</p>
+      <p class="lede">資料中心散熱新創 Karman Industries 12 月 11 日宣布完成 3.2 億美元 B 輪融資，估值 16 億美元，由 Interlagos 與 Riot Ventures 共同領投，Google、Microsoft 與 Jane Street 參投；公司以 SpaceX 式的工程文化自許，主攻 AI 資料中心的熱與電力基礎設施。其 10MW 超臨界 CO₂ 熱處理單元（HPU）零用水，可取代五台傳統冰水機；位於 Torrance 的 Gigawerx-1 廠年產能 2GW，首批預計 2027 年夏出貨，公司宣稱已掌握逾 3GW 需求。背景是資料中心用水與用電同時成為擴張瓶頸：德州本週的調查顯示，多數開發商計畫大幅降低用水、代價是更高用電，散熱技術因此成為兵家必爭。Google 與 Microsoft 同時參投，顯示雲端巨頭把散熱視為戰略供應鏈而非一般採購；Jane Street 的加入則反映量化交易商對 AI 基礎設施的布局。Karman 的零用水設計直接回應各地對資料中心耗水的政治壓力，與 CANOS 的電網最佳化（見第 9 條）同屬「不蓋新設施、先擠出效率」的路線。影響：若 HPU 如期量產，資料中心選址將較不受水源限制，乾旱地區的專案可行性提高；散熱新創拿到獨角獸估值，也將吸引更多資本進入熱管理與電力電子領域。</p>
+      <p class="body">資料中心散熱新創 Karman Industries 12 月 11 日宣布完成 3.2 億美元 B 輪融資，估值 16 億美元，由 Interlagos 與 Riot Ventures 共同領投，Google、Microsoft 與 Jane Street 參投；公司以 SpaceX 式的工程文化自許，主攻 AI 資料中心的熱與電力基礎設施。</p>
+      <p class="body">其 10MW 超臨界 CO₂ 熱處理單元（HPU）零用水，可取代五台傳統冰水機；位於 Torrance 的 Gigawerx-1 廠年產能 2GW，首批預計 2027 年夏出貨，公司宣稱已掌握逾 3GW 需求。背景是資料中心用水與用電同時成為擴張瓶頸：德州本週的調查顯示，多數開發商計畫大幅降低用水、代價是更高用電，散熱技術因此成為兵家必爭。</p>
+      <p class="body">Google 與 Microsoft 同時參投，顯示雲端巨頭把散熱視為戰略供應鏈而非一般採購；Jane Street 的加入則反映量化交易商對 AI 基礎設施的布局。Karman 的零用水設計直接回應各地對資料中心耗水的政治壓力，與 CANOS 的電網最佳化（見第 9 條）同屬「不蓋新設施、先擠出效率」的路線。</p>
+      <p class="body">影響：若 HPU 如期量產，資料中心選址將較不受水源限制，乾旱地區的專案可行性提高；散熱新創拿到獨角獸估值，也將吸引更多資本進入熱管理與電力電子領域。註：需求逾 3GW 為公司宣稱；首批出貨預計 2027 年夏。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/" target="_blank" rel="noopener">TechCrunch</a><a href="https://www.globenewswire.com/news-release/2026/12/11/3419919/0/en/karman-industries-raises-320-million-to-build-modern-thermal-and-power-infrastructure-with-over-3gw-of-data-center-demand.html" target="_blank" rel="noopener">GlobeNewswire</a><span class="note">需求逾 3GW 為公司宣稱；首批出貨預計 2027 年夏。</span></div>
+    </article>
+    <article class="card" id="card-12">
+      <div class="head"><span class="num">12</span><span class="tag tag-oss">開源</span></div>
+      <h3>Cloudflare 開源推論引擎 Infire，同日上線決策模型 Clef 2</h3>
+      <p class="en">Cloudflare Open-Sources Infire as a Research Reference Implementation</p>
+      <p class="lede">Cloudflare 12 月 11 日以 Apache 2.0 開源推論引擎 Infire：這套 Rust 引擎採 prefill／decode 分離式服務，讓 Workers AI 生產流量的 p90 每 token 時間降低約 3 倍；內部測試（Kimi K2.7 Code、8×H200）顯示 prefill 較 SGLang 0.5.18 快約 44%、decode 快約 14%。值得注意的是 Cloudflare 的定位：Infire 是「研究參考實作」，公司明言不打算用它部署新模型，未來將轉向直接貢獻 SGLang 與 vLLM 等社群專案。同日，Cloudflare 亦在 Workers AI 上線第二代開放權重決策模型 Clef 2（@cf/cloudflare/clef-2），價格維持每百萬輸入 token 0.24 美元，單次可接受至 32 張圖片，長輸入基準快 1.9 至 2.7 倍。背景是推論成本成為 AI 服務的主要支出，分離式架構與專用決策模型都是降本路線：前者提高 GPU 利用率，後者把「判斷型」工作從大型模型卸載到小模型。Cloudflare 以邊緣網路起家，Workers AI 的價格戰正把推論推向水電化。影響：Infire 的開源讓中小型部署者能複製分離式架構的經驗，SGLang 與 vLLM 社群也可望吸收其設計；Clef 2 的低價則可能改寫代理工作流中「每一步都呼叫大模型」的成本假設。</p>
+      <p class="body">Cloudflare 12 月 11 日以 Apache 2.0 開源推論引擎 Infire：這套 Rust 引擎採 prefill／decode 分離式服務，讓 Workers AI 生產流量的 p90 每 token 時間降低約 3 倍；內部測試（Kimi K2.7 Code、8×H200）顯示 prefill 較 SGLang 0.5.18 快約 44%、decode 快約 14%。</p>
+      <p class="body">值得注意的是 Cloudflare 的定位：Infire 是「研究參考實作」，公司明言不打算用它部署新模型，未來將轉向直接貢獻 SGLang 與 vLLM 等社群專案。同日，Cloudflare 亦在 Workers AI 上線第二代開放權重決策模型 Clef 2（@cf/cloudflare/clef-2），價格維持每百萬輸入 token 0.24 美元，單次可接受至 32 張圖片，長輸入基準快 1.9 至 2.7 倍。</p>
+      <p class="body">背景是推論成本成為 AI 服務的主要支出，分離式架構與專用決策模型都是降本路線：前者提高 GPU 利用率，後者把「判斷型」工作從大型模型卸載到小模型。Cloudflare 以邊緣網路起家，Workers AI 的價格戰正把推論推向水電化。</p>
+      <p class="body">影響：Infire 的開源讓中小型部署者能複製分離式架構的經驗，SGLang 與 vLLM 社群也可望吸收其設計；Clef 2 的低價則可能改寫代理工作流中「每一步都呼叫大模型」的成本假設。註：效能數字為 Cloudflare 內部測試；Infire 明言不打算用於新模型部署。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.unite.ai/cloudflare-open-sources-infire-as-a-research-reference-implementation/" target="_blank" rel="noopener">Unite.AI</a><a href="https://chipdispatch.com/articles/cloudflare-open-sources-infire-an-rdma-disaggregated-rust-llm-inference-engine" target="_blank" rel="noopener">Chip Dispatch</a><a href="https://minutesofai.com/story/cloudflare-releases-clef-2-decision-model-on-workers-ai-with-open-weight-9562d4" target="_blank" rel="noopener">Minutes of AI</a><span class="note">效能數字為 Cloudflare 內部測試；Infire 明言不打算用於新模型部署。</span></div>
+    </article>
+    <article class="card" id="card-13">
+      <div class="head"><span class="num">13</span><span class="tag tag-policy">政策</span></div>
+      <h3>密碼學研究人員公開信：要求 Anthropic 與 OpenAI 放寬模型研究限制</h3>
+      <p class="en">未確認</p>
+      <p class="lede">一群密碼學研究人員 12 月 11 日發表公開信，要求 Anthropic 與 OpenAI 在窄幅防濫用措施下，讓密碼學社群使用先進模型尋找漏洞；信中主張，阻止 AI 參與破碼研究，長期而言比開放更危險，因為攻擊者不會自我設限。背景是兩家公司 12 月 5 日稱未發布模型發現了部分密碼學弱點，Anthropic 隨後於 12 月 8 日更新使用政策、收緊相關研究存取；MiniMax 同日公布內部模型 MIM 的密碼學戰績（見第 7 條），美國則對量子技術實施全球出口許可（見第 5 條）。簽署人數各家報導不一，有約 40 多人與 140 人兩種說法。這場爭論的核心是「防禦者先行」原則：密碼學社群主張，弱點應先由守方發現並修補，封鎖研究只會讓防禦落後；實驗室則擔心模型能力被直接用於攻擊。公開信要求的是受控存取而非全面開放，試圖在兩者之間劃線。影響：若實驗室接受受控研究計畫，將建立前沿模型「紅隊存取」的先例，影響其他敏感領域（生物、網攻）的存取政策；若拒絕，學界與實驗室之間的信任裂痕將擴大，監管者也可能介入訂定研究存取規則。</p>
+      <p class="body">一群密碼學研究人員 12 月 11 日發表公開信，要求 Anthropic 與 OpenAI 在窄幅防濫用措施下，讓密碼學社群使用先進模型尋找漏洞；信中主張，阻止 AI 參與破碼研究，長期而言比開放更危險，因為攻擊者不會自我設限。</p>
+      <p class="body">背景是兩家公司 12 月 5 日稱未發布模型發現了部分密碼學弱點，Anthropic 隨後於 12 月 8 日更新使用政策、收緊相關研究存取；MiniMax 同日公布內部模型 MIM 的密碼學戰績（見第 7 條），美國則對量子技術實施全球出口許可（見第 5 條）。簽署人數各家報導不一，有約 40 多人與 140 人兩種說法。</p>
+      <p class="body">這場爭論的核心是「防禦者先行」原則：密碼學社群主張，弱點應先由守方發現並修補，封鎖研究只會讓防禦落後；實驗室則擔心模型能力被直接用於攻擊。公開信要求的是受控存取而非全面開放，試圖在兩者之間劃線。</p>
+      <p class="body">影響：若實驗室接受受控研究計畫，將建立前沿模型「紅隊存取」的先例，影響其他敏感領域（生物、網攻）的存取政策；若拒絕，學界與實驗室之間的信任裂痕將擴大，監管者也可能介入訂定研究存取規則。註：簽署人數口徑不一致（約 40 多人與 140 人兩種說法）；公開信原文標題未取得。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.scientificamerican.com/article/scientists-call-out-anthropic-openai-saying-preventing-ai-from-codebreaking-is-riskier-in-the-long-term/" target="_blank" rel="noopener">Scientific American</a><a href="https://coingape.com/top-cryptographers-urge-anthropic-and-openai-to-reopen-models-for-crypto-security-research/" target="_blank" rel="noopener">CoinGape</a><span class="note">簽署人數口徑不一致（約 40 多人與 140 人兩種說法）；公開信原文標題未取得。</span></div>
+    </article>
+    <article class="card" id="card-14">
+      <div class="head"><span class="num">14</span><span class="tag tag-oss">開源</span></div>
+      <h3>商湯開源即時互動數字人模型 SenseNova Realita，同步推企業 API</h3>
+      <p class="en">未確認</p>
+      <p class="lede">商湯科技 12 月 11 日開源即時互動數字人音影片生成模型 SenseNova Realita，並同步推出企業即時影片互動 API；模型動作提示最快約每 0.71 秒切換一次、24 fps，官方稱可連續生成 24 小時並保持角色、衣著與背景一致，8 張消費級顯示卡在 768p 下約可達 25 fps。即時數字人的技術難點在「長時一致性」與「低延遲互動」同時成立：直播與客服場景要求角色不變臉、動作跟得上對話節奏。商湯以開源模型加企業 API 的雙軌進場，一邊建立開發者生態、一邊直接變現，與其 SenseNova 系列近月密集發布的節奏一致。背景是數字人市場從預錄影片轉向即時互動，電商直播、虛擬客服與教育陪練是主要場景；消費級顯示卡即可部署的門檻，讓中小型團隊也能自建即時數字人，價格競爭將加劇。影響：若 24 小時一致性經得起第三方實測，數字人直播的「換班」成本將大幅下降；開源權重也讓監管與內容標示的討論更迫切——即時生成的擬真人物，如何標示 AI 身分將成為平台規則的焦點。</p>
+      <p class="body">商湯科技 12 月 11 日開源即時互動數字人音影片生成模型 SenseNova Realita，並同步推出企業即時影片互動 API；模型動作提示最快約每 0.71 秒切換一次、24 fps，官方稱可連續生成 24 小時並保持角色、衣著與背景一致，8 張消費級顯示卡在 768p 下約可達 25 fps。</p>
+      <p class="body">即時數字人的技術難點在「長時一致性」與「低延遲互動」同時成立：直播與客服場景要求角色不變臉、動作跟得上對話節奏。商湯以開源模型加企業 API 的雙軌進場，一邊建立開發者生態、一邊直接變現，與其 SenseNova 系列近月密集發布的節奏一致。</p>
+      <p class="body">背景是數字人市場從預錄影片轉向即時互動，電商直播、虛擬客服與教育陪練是主要場景；消費級顯示卡即可部署的門檻，讓中小型團隊也能自建即時數字人，價格競爭將加劇。</p>
+      <p class="body">影響：若 24 小時一致性經得起第三方實測，數字人直播的「換班」成本將大幅下降；開源權重也讓監管與內容標示的討論更迫切——即時生成的擬真人物，如何標示 AI 身分將成為平台規則的焦點。註：連續生成 24 小時與效能數字為官方說法，未經獨立驗證。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.ithome.com/1/040/697.htm" target="_blank" rel="noopener">IT之家</a><a href="https://ezone.hk/article/20123743/%E5%95%86%E6%B9%AF%E9%96%8B%E6%BA%90%E5%AF%A6%E6%99%82%E4%BA%92%E5%8B%95%E6%95%B8%E5%AD%97%E4%BA%BA%E6%A8%A1%E5%9E%8B-sensenova-realita-%E5%90%8C%E6%AD%A5%E6%8E%A8%E4%BC%81%E6%A5%AD-api-%E6%94%AF%E6%8F%B4%E9%80%BE-24-%E5%B0%8F%E6%99%82%E9%80%A3%E7%BA%8C%E7%A9%A9%E5%AE%9A%E7%94%9F%E6%88%90" target="_blank" rel="noopener">ezone</a><span class="note">連續生成 24 小時與效能數字為官方說法，未經獨立驗證。</span></div>
+    </article>
+    <article class="card" id="card-15">
+      <div class="head"><span class="num">15</span><span class="tag tag-other">其他</span></div>
+      <h3>台化、南亞與富邦簽意向書，宜蘭推 80MW AI 運算中心、規模 300 億元</h3>
+      <p class="en">未確認</p>
+      <p class="lede">台化、南亞與富邦 12 月 11 日下午簽署投資合作意向書，共同推動 80MW 大型 AI 運算中心，規模新台幣 300 億元；台化投資富邦智能運算 10% 股權、金額 30 億元，南亞投資 4.5%、金額 13.5 億元，基地位於宜蘭龍德廠區，預計 2027 年底正式供水、供電。這是傳統製造業跨足 AI 基礎設施的又一案例：台塑集團企業握有廠區土地與水電資源，正是資料中心最稀缺的要素；富邦則提供資金與智能運算平台。背景是台灣 AI 算力需求暴增、北部電力吃緊，業者轉向宜蘭等相對寬裕的區域布局。80MW 的規模在台灣屬大型等級，300 億元投資若全數到位，將是宜蘭近年最大的科技基礎設施投資之一；惟目前僅為意向書，正式投資、環評與電力申請仍待後續公告，2027 年底供水供電為規劃目標而非既定事實。影響：製造業的土地與能源資產正被重新定價為 AI 時代的戰略資源，類似合作可能在其他工業區複製；對宜蘭而言，運算中心帶來就業與稅收，也帶來用電與用水的地方討論。</p>
+      <p class="body">台化、南亞與富邦 12 月 11 日下午簽署投資合作意向書，共同推動 80MW 大型 AI 運算中心，規模新台幣 300 億元；台化投資富邦智能運算 10% 股權、金額 30 億元，南亞投資 4.5%、金額 13.5 億元，基地位於宜蘭龍德廠區，預計 2027 年底正式供水、供電。</p>
+      <p class="body">這是傳統製造業跨足 AI 基礎設施的又一案例：台塑集團企業握有廠區土地與水電資源，正是資料中心最稀缺的要素；富邦則提供資金與智能運算平台。背景是台灣 AI 算力需求暴增、北部電力吃緊，業者轉向宜蘭等相對寬裕的區域布局。</p>
+      <p class="body">80MW 的規模在台灣屬大型等級，300 億元投資若全數到位，將是宜蘭近年最大的科技基礎設施投資之一；惟目前僅為意向書，正式投資、環評與電力申請仍待後續公告，2027 年底供水供電為規劃目標而非既定事實。</p>
+      <p class="body">影響：製造業的土地與能源資產正被重新定價為 AI 時代的戰略資源，類似合作可能在其他工業區複製；對宜蘭而言，運算中心帶來就業與稅收，也帶來用電與用水的地方討論。註：為投資合作意向書，正式投資與建設時程待後續公告；2027 年底供水供電為規劃目標。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.cna.com.tw/news/afe/202612110178.aspx" target="_blank" rel="noopener">中央社</a><a href="https://udn.com/news/story/7238/9934489?from=udn-ch1_breaknews-1-0-news" target="_blank" rel="noopener">聯合新聞網</a><span class="note">為投資合作意向書，正式投資與建設時程待後續公告；2027 年底供水供電為規劃目標。</span></div>
+    </article>
+  </section>
+  <footer>
+  <p>本期 15 條，時間視窗為 2026-12-11 09:00 至 2026-12-12 09:00（台北時間）。方案 B：標題或內文含「發布／上線／推出／開源／首發」的條目，皆以兩個獨立來源核對事件日期——GPT-6.3 Astra（OpenAI 官方 RSS 12 月 11 日 19:00 UTC、Reuters、VentureBeat）、Midjourney V9（BlockEdge、Tech Picks）、CANOS（Silicon Report、CryptoBriefing）、Meta PSIVal（Crypto Briefing、Minutes of AI）、Cloudflare Infire 與 Clef 2（Unite.AI、Chip Dispatch、Minutes of AI）、SenseNova Realita（IT之家、ezone）、MiniMax MIM（量子位轉載、格隆匯轉載，第二來源為轉載、獨立性有限，已於條目備註說明）皆通過；川普備忘錄（Bloomberg、Nextgov）、馬里蘭緊急狀態（Bloomberg、Reuters）、量子出口許可（Bloomberg、路透經 CNA）、加州行政命令（州長辦公室、StateScoop）、OpenAI 營收（Bloomberg、華爾街日報）、Karman 融資（TechCrunch、GlobeNewswire）、密碼學公開信（Scientific American、CoinGape）、台化等三方意向書（中央社、聯合新聞網）亦雙來源確認。</p>
+  <p>排除說明（事件日在視窗外）：Anthropic 風險報告更新與內部 Model 7 觸發自動化 AI 研發門檻（12 月 10 日公布，12 月 11 日媒體報導）、Claude Duet 結束研究預覽開放 150+ 國（12 月 10 日）、Zyphra 開源 ZAYA1.5-8B-Diffusion（12 月 10 日）、Grafana O11y-1 Flash 與 Gavel-1（12 月 10 日）、Ai2 下一代 Olmo 預覽（12 月 10 日）、GitLab 隱藏 AI 指令揭露（12 月 10 日）、TRACE Act（12 月 9 日提出）、Google SynthID Detector 新增 C2PA 檢查（12 月 10 日）、Rogo 4 億美元 E 輪（12 月 10 日）、OpenAI Mozilla Firefox 案例（官方文章 12 月 11 日 00:00 UTC，視窗開始前 1 小時）、德州 ERCOT 報告新數字（報告 12 月 10 日晚發布，與上一期同源）、KBRA AI 債務預測（12 月 8 日，舊聞翻新）。</p>
+  <p>已核實未收錄：Databricks 發布 Instructed-Retriever-2（官方部落格、RevenueAU，重要性較低）；Iconiq 旗艦基金募得 56.6 億美元（Bloomberg 單一獨立來源）；NIST 預測型 AI 安全控制草案 IR 8605（官方、iCreat）；MIT Technology Review AI 滲入 IVF 專題（專題報導非新事件）；Anthropic Kaplan Nature 專訪（受訪言論）；Warren 呼籲 AI 高層刑責（演講在視窗外）；Delightful AI 1,250 萬美元種子輪；Iberdrola Energy AI Marketplace；Curative 每月花 200 萬美元買模型（VentureBeat 單一主要來源）；Akkodis PROVEtech 全球擴展；OpenAI API 停用 GPT-5 與 o3 六個模型家族（官方停用日 12 月 11 日，屬排程執行）；星展集團來台談代理式 AI；中國企業轉向美國租用輝達算力（底層事件為 11 月）；快手可靈 4.5 preview 內測（同源消息、日期未確認）；智源 StreamDLM（實際發布日未確認）；馭算智能 Pre-A 輪（宣布日期未確認）。</p>
+  <p>單一來源與數字出入說明：MiniMax MIM 第二來源為轉載，密碼學與哥德巴赫數字為公司說法；密碼學公開信簽署人數有約 40 多人與 140 人兩種說法；GPT-6.3 Astra 的 Terminal-Bench 數字為 OpenAI 自報，Code Arena 為初步分數；CANOS 僅合成電網模擬；PSIVal 基準未公開、僅測 Meta 自家模型；SenseNova Realita 的 24 小時一致性為官方說法；Karman 的 3GW 需求為公司宣稱；台化等三方為意向書階段。以上皆已於條目備註中說明。</p>
+  <p>未讀取說明：TechCrunch feed 回 403、Microsoft AI 部落格 feed 回 403、Anthropic RSS 回 404、DeepMind RSS 回傳 0 條，改以搜尋核對官方發布日期；VentureBeat RSS 以瀏覽器讀取、Bloomberg Technology RSS 與 OpenAI 新聞 RSS 以 curl 直取成功；X 有登入牆，改以搜尋核實；36氪、機器之心、量子位、愛范兒、雷鋒網、新智元、TechOrange、虎嗅主要經轉載與聚合核實；Reddit、知乎未直接讀取，改以搜尋核實。跑分榜：LMArena Code Arena: WebDev 因 GPT-6.3 Astra 登頂而變動、Artificial Analysis 因其新進榜第 2 而變動（皆已納入第 1 條）；Hugging Face Open LLM Leaderboard、Aider、SWE-bench、HELM、LiveBench 視窗內無登頂、超車或新模型上榜；榜首與結果日期係經第三方快照確認。</p>
+  </footer>
+</div>
+</body>
+</html>
