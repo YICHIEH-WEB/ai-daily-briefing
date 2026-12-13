@@ -56,7 +56,7 @@
       .hero-bottom p{max-width:550px;margin:0;font-size:clamp(17px,1.7vw,24px);line-height:1.5;font-weight:700}
       .count{font:800 clamp(72px,9vw,136px)/.72 Cond,sans-serif;color:var(--acid);-webkit-text-stroke:1px var(--ink)}
       .count small{display:block;margin-top:15px;text-align:right;color:var(--muted);-webkit-text-stroke:0;font:9px/1.25 Mono,monospace;letter-spacing:.13em}
-      .leads{background:var(--inverse);color:var(--inverse-ink);display:grid;grid-template-rows:auto repeat(3,1fr)}
+      .leads{background:var(--inverse);color:var(--inverse-ink);display:grid;grid-template-rows:auto repeat(3,1fr);overflow:hidden}
       .leads-head{padding:24px 28px;border-bottom:1px solid color-mix(in srgb,var(--inverse-ink) 20%,transparent);display:flex;justify-content:space-between;font:11px/1.2 Mono,monospace;letter-spacing:.1em}
       .beacon{display:inline-block;width:9px;height:9px;margin-right:8px;background:var(--acid);animation:pulse 1.8s ease-in-out infinite}
       .lead{display:grid;grid-template-columns:48px minmax(0,1fr) 24px;gap:18px;padding:clamp(25px,3vw,44px) 28px;text-decoration:none;border-bottom:1px solid color-mix(in srgb,var(--inverse-ink) 20%,transparent);transition:transform .22s ease}
@@ -143,7 +143,484 @@
   <body>
     <div class="progress" aria-hidden="true"><i id="scrollBar"></i></div>
     <main class="shell">
-      <div class="issue" data-date="2026-12-12">
+      <div class="issue" data-date="2026-12-13">
+        <section class="hero" aria-labelledby="issue-title-13">
+          <div class="hero-main">
+            <div class="issue-line">
+              <div class="issue-mark">
+                <span>ISSUE / 2026.12.13</span>
+                <time datetime="2026-12-13" data-en="SUNDAY · TAIPEI TIME">SUNDAY · 台北時間</time>
+              </div>
+              <div class="mast-controls">
+                <span class="control date-control">
+                  <select class="issue-picker" aria-label="選擇早報日期" data-en-aria="Choose an issue date">
+                    <option value="2026-12-13" selected data-en="2026.12.13 · LATEST">2026.12.13 · 最新</option>
+                    <option value="2026-12-12">2026.12.12</option>
+                    <option value="2026-12-11">2026.12.11</option>
+                    <option value="2026-12-10">2026.12.10</option>
+                    <option value="2026-12-09">2026.12.09</option>
+                    <option value="2026-12-08">2026.12.08</option>
+                    <option value="2026-12-07">2026.12.07</option>
+                    <option value="2026-12-06">2026.12.06</option>
+                    <option value="2026-12-05">2026.12.05</option>
+                    <option value="2026-12-04">2026.12.04</option>
+                    <option value="2026-12-03">2026.12.03</option>
+                    <option value="2026-12-02">2026.12.02</option>
+                    <option value="2026-12-01">2026.12.01</option>
+                    <option value="2026-11-30">2026.11.30</option>
+                    <option value="2026-11-29">2026.11.29</option>
+                    <option value="2026-11-28">2026.11.28</option>
+                    <option value="2026-11-27">2026.11.27</option>
+                    <option value="2026-11-26">2026.11.26</option>
+                    <option value="2026-11-25">2026.11.25</option>
+                    <option value="2026-11-24">2026.11.24</option>
+                    <option value="2026-11-23">2026.11.23</option>
+                    <option value="2026-11-22">2026.11.22</option>
+                    <option value="2026-11-21">2026.11.21</option>
+                    <option value="2026-11-20">2026.11.20</option>
+                    <option value="2026-11-19">2026.11.19</option>
+                    <option value="2026-11-18">2026.11.18</option>
+                    <option value="2026-11-17">2026.11.17</option>
+                    <option value="2026-11-16">2026.11.16</option>
+                    <option value="2026-11-15">2026.11.15</option>
+                    <option value="2026-11-14">2026.11.14</option>
+                    <option value="2026-11-13">2026.11.13</option>
+                    <option value="2026-11-12">2026.11.12</option>
+                    <option value="2026-11-11">2026.11.11</option>
+                    <option value="2026-11-10">2026.11.10</option>
+                  </select>
+                </span>
+                <button type="button" class="control theme-toggle" id="themeToggle34" aria-label="主題：跟隨系統；點選切換到淺色">
+                  <span class="theme-icon" aria-hidden="true"></span>
+                  <span class="theme-text" id="themeText34">SYSTEM</span>
+                </button>
+                <button type="button" class="control lang-toggle" aria-label="Switch to English"><span class="lang-opt lang-opt-zh is-active">中文</span><span class="lang-opt lang-opt-en">EN</span></button>
+              </div>
+            </div>
+            <h1 id="issue-title-13" aria-label="AI 每日早報" data-en-aria="AI Daily Briefing"><span>AI</span><span>!</span></h1>
+            <div class="hero-bottom">
+              <p data-en="In the past 24 hours, OpenAI published 12 manuscripts claiming proofs of the extended Riemann hypothesis and the abc conjecture, not yet peer-reviewed; Huawei said Ascend shipments topped 1 million in 2026 as Kimi completed Ascend super-node adaptation; President Trump signed a funding bill giving him nomination power over the Register of Copyrights, and Taiwan detailed a US$100 billion, 2GW sovereign compute plan; Anthropic will join the Nasdaq-100 while CoreWeave exits.">過去 24 小時，OpenAI 公開 12 篇宣稱證明擴展黎曼與 abc 猜想的數學手稿，尚未經同行評審；華為稱昇騰 2026 年出貨突破 100 萬，Kimi 完成昇騰超節點訓推適配；川普簽署臨時撥款法取得版權局局長提名權，台灣說明 10 年千億美元、2GW 主權算力方案；Anthropic 將加入 Nasdaq-100、CoreWeave 被剔除。</p>
+              <div class="count" aria-label="15 條資訊" data-en-aria="15 stories">15<small>CURATED<br />SIGNALS</small></div>
+            </div>
+          </div>
+          <aside class="leads" aria-label="今日頭條" data-en-aria="Top stories">
+            <div class="leads-head">
+              <span><i class="beacon" aria-hidden="true"></i>TOP SIGNALS</span>
+              <span>03 / 15</span>
+            </div>
+              <a class="lead lead-1" href="#t1"><span class="lead-no">01</span><span><strong data-en="未確認">OpenAI 公開 12 篇數學手稿，宣稱證明擴展黎曼與 abc 猜想，尚未經同行評審</strong><small data-en="The extended Riemann hypothesis, the abc conjecture and Schanuel&#x27;s conjecture are core problems that have remained open in mathematics for years, and any claimed proof requires line-by-line scrutiny by the mathematical community before it stands. Claims of AI-assisted proofs have surfaced repeatedly in recent days, putting the question of how to verify model-produced proofs in the spotlight. At around 16:59 UTC on December 12, OpenAI added 12 manuscripts to its public openai/math repository, totalling roughly 1,249 pages and claiming proofs of the extended Riemann hypothesis, the abc conjecture, Schanuel&#x27;s conjecture and other results; some manuscripts are dated December 11, while the batch was made public on December 12. The extended Riemann manuscript runs 145 pages, the abc manuscript 82 pages and the Schanuel manuscript 21 pages, with roughly 4.45 million lines of Lean code in the repository; the main results of 8 of the 12 manuscripts have Lean formalisation coverage, while a third-party estimate puts formalised main results at about 42% — two different measures that should not be conflated. OpenAI describes the manuscripts as raw research data produced by an unnamed internal model, not yet peer-reviewed or independently verified by mathematicians, so for now they are claims rather than established breakthroughs. The formalisation coverage does let outside researchers check the work programmatically line by line, and if it withstands review it would mark a major milestone for AI in frontier mathematics.">擴展黎曼猜想、abc 猜想與 Schanuel 猜想都是數學中懸而未決多年的核心難題，任何證明宣稱都需要數學界逐行審查才能成立。過去數日，AI 輔助提出證明宣稱的消息接連出現，也讓「模型產出的證明如何驗證」成為焦點。12 月 12 日約 16:59 UTC，OpenAI 將 12 篇手稿加入公開倉庫 openai/math，合計約 1,249 頁，宣稱證明擴展黎曼猜想、abc 猜想、Schanuel 猜想等結果；手稿本身有 12 月 11 日落款者，批次公開則在 12 日。其中擴展黎曼猜想手稿 145 頁、abc 猜想 82 頁、Schanuel 猜想 21 頁，倉庫約有 445 萬行 Lean 程式碼；12 篇中 8 篇的主結果有 Lean 形式化涵蓋，另有第三方估算約 42% 的主要結果已形式化，兩種口徑不同、不可混寫。OpenAI 自述這批手稿為原始研究資料、由未具名的內部模型產出，尚未經同行評審、也未經獨立數學界驗證，因此目前只能視為宣稱而非已證實的突破。不過形式化涵蓋讓外部研究者能以程式逐行檢查，若經得起審查，將是 AI 參與前沿數學研究的重大里程碑。</small></span><i aria-hidden="true"></i></a>
+              <a class="lead lead-2" href="#t2"><span class="lead-no">02</span><span><strong data-en="Huawei Says Ascend Shipments Topped 1 Million, Beat Expectations">華為：昇騰 2026 年出貨突破 100 萬，未來五年拚成長 10 倍</strong><small data-en="Under US export controls, Huawei&#x27;s Ascend line is the centrepiece of China&#x27;s push for self-sufficient AI compute, and its shipment volume is a key gauge of domestic compute supply. Huawei&#x27;s official Xinsheng Community published rotating chairman Xu Zhijun&#x27;s speech to the 2026 Global Core Supplier Conference on the morning of December 12, saying Ascend AI computing product shipments topped 1 million in 2026, beating expectations set at the start of the year; the conference date itself is unconfirmed, with reports saying only that it was held recently. Xu projected tenfold growth in Ascend sales or shipments over the next five years, acknowledged that insufficient supply remains the main bottleneck, and said Huawei&#x27;s overall business scale could exceed 1 trillion yuan this year. Reports differ on the unit behind the 1 million figure, and no product breakdown or counting method was disclosed. This was an executive address to suppliers, not audited financial reporting, so the numbers should be read as company claims; if the shipment and growth figures hold, Chinese AI data centres are adopting domestic chips faster than previously estimated, with implications for Nvidia&#x27;s position in China.">在美國出口管制下，華為昇騰是中國 AI 算力自主化的核心產品，其出貨量一直是外界評估中國本土算力供給的關鍵指標。華為官方「心聲社區」12 月 12 日早間刊登輪值董事長徐直軍在 2026 全球核心供應夥伴大會的講話，稱 2026 年昇騰 AI 運算產品出貨突破 100 萬、超出年初預期；大會本身日期未確認，報導僅稱「日前」，不得斷言大會就在 12 日。徐直軍並預估未來五年昇騰銷售／出貨成長 10 倍，坦言供應不足仍是主要瓶頸；華為今年經營規模有望突破人民幣 1 兆元。各報導對「100 萬」的單位寫法不一（套／件／產品），且未披露產品型號與統計口徑。這是公司高層對供應商的講話、非經審計財報，數字應以公司說法看待；但若出貨與成長目標屬實，中國 AI 資料中心對本土晶片的採用速度將明顯高於外界先前估計，也會牽動輝達在中國市場的競爭格局。</small></span><i aria-hidden="true"></i></a>
+              <a class="lead lead-3" href="#t3"><span class="lead-no">03</span><span><strong data-en="US lawmakers give Trump greater control over copyright office">川普簽署臨時撥款法，取得美國版權局局長提名權，AI 訓練版權爭議添變數</strong><small data-en="The office of US Register of Copyrights Shira Perlmutter reported in May 2025 that training AI on copyrighted works is not always lawful, and the administration has spent roughly 19 months trying unsuccessfully to remove her. The Senate passed the stopgap funding bill 82–14 on the evening of December 11, and President Trump signed it on the afternoon of December 12 US time; the law lets the president nominate the Register of Copyrights subject to Senate confirmation, replacing appointment by the Librarian of Congress, and funds the government through March 19, 2027. The change could be used to replace Perlmutter; in September 2026 the Justice Department already filed a brief supporting OpenAI in the New York Times case, and the fair-use side of the AI training debate has been gaining ground inside the administration. The Copyright Office&#x27;s stance shapes the legal framing of AI training data and future legislation; a new register could tilt the US government&#x27;s position in AI copyright suits further toward AI companies and shift licensing leverage for content industries.">美國版權局局長 Shira Perlmutter 的辦公室 2025 年 5 月曾發表報告，稱以受版權保護作品訓練 AI「未必總是合法」，行政部門近 19 個月來試圖將其免職未果。參議院 12 月 11 日晚以 82 比 14 通過臨時撥款法，川普於 12 月 12 日下午（美國時間）簽署；法案讓總統提名版權局局長、經參議院確認，取代原由國會圖書館館長任命的方式，政府撥款則延續至 2027 年 3 月 19 日。新制可能被用來更換 Perlmutter；背景是 2026 年 9 月司法部已在紐約時報訴 OpenAI 案中提交支持 OpenAI 的意見，主張 AI 訓練屬合理使用的一方在行政部門聲勢漸強。版權局的立場會影響 AI 訓練資料的合法性論述與未來立法方向；局長人選若更換，美國政府在多起 AI 版權訴訟中的態度可能進一步倒向 AI 公司，內容產業的授權談判籌碼也將隨之變化。</small></span><i aria-hidden="true"></i></a>
+          </aside>
+        </section>
+
+        <section class="tldr-section">
+          <h2 data-en="AT A GLANCE">一句話速覽</h2>
+          <div class="tldr">
+            <ol>
+                <li><a href="#t1" data-en="The extended Riemann hypothesis, the abc conjecture and Schanuel&#x27;s conjecture are core problems that have remained open in mathematics for years, and any claimed proof requires line-by-line scrutiny by the mathematical community before it stands. Claims of AI-assisted proofs have surfaced repeatedly in recent days, putting the question of how to verify model-produced proofs in the spotlight. At around 16:59 UTC on December 12, OpenAI added 12 manuscripts to its public openai/math repository, totalling roughly 1,249 pages and claiming proofs of the extended Riemann hypothesis, the abc conjecture, Schanuel&#x27;s conjecture and other results; some manuscripts are dated December 11, while the batch was made public on December 12. The extended Riemann manuscript runs 145 pages, the abc manuscript 82 pages and the Schanuel manuscript 21 pages, with roughly 4.45 million lines of Lean code in the repository; the main results of 8 of the 12 manuscripts have Lean formalisation coverage, while a third-party estimate puts formalised main results at about 42% — two different measures that should not be conflated. OpenAI describes the manuscripts as raw research data produced by an unnamed internal model, not yet peer-reviewed or independently verified by mathematicians, so for now they are claims rather than established breakthroughs. The formalisation coverage does let outside researchers check the work programmatically line by line, and if it withstands review it would mark a major milestone for AI in frontier mathematics.">擴展黎曼猜想、abc 猜想與 Schanuel 猜想都是數學中懸而未決多年的核心難題，任何證明宣稱都需要數學界逐行審查才能成立。過去數日，AI 輔助提出證明宣稱的消息接連出現，也讓「模型產出的證明如何驗證」成為焦點。12 月 12 日約 16:59 UTC，OpenAI 將 12 篇手稿加入公開倉庫 openai/math，合計約 1,249 頁，宣稱證明擴展黎曼猜想、abc 猜想、Schanuel 猜想等結果；手稿本身有 12 月 11 日落款者，批次公開則在 12 日。其中擴展黎曼猜想手稿 145 頁、abc 猜想 82 頁、Schanuel 猜想 21 頁，倉庫約有 445 萬行 Lean 程式碼；12 篇中 8 篇的主結果有 Lean 形式化涵蓋，另有第三方估算約 42% 的主要結果已形式化，兩種口徑不同、不可混寫。OpenAI 自述這批手稿為原始研究資料、由未具名的內部模型產出，尚未經同行評審、也未經獨立數學界驗證，因此目前只能視為宣稱而非已證實的突破。不過形式化涵蓋讓外部研究者能以程式逐行檢查，若經得起審查，將是 AI 參與前沿數學研究的重大里程碑。</a></li>
+                <li><a href="#t2" data-en="Under US export controls, Huawei&#x27;s Ascend line is the centrepiece of China&#x27;s push for self-sufficient AI compute, and its shipment volume is a key gauge of domestic compute supply. Huawei&#x27;s official Xinsheng Community published rotating chairman Xu Zhijun&#x27;s speech to the 2026 Global Core Supplier Conference on the morning of December 12, saying Ascend AI computing product shipments topped 1 million in 2026, beating expectations set at the start of the year; the conference date itself is unconfirmed, with reports saying only that it was held recently. Xu projected tenfold growth in Ascend sales or shipments over the next five years, acknowledged that insufficient supply remains the main bottleneck, and said Huawei&#x27;s overall business scale could exceed 1 trillion yuan this year. Reports differ on the unit behind the 1 million figure, and no product breakdown or counting method was disclosed. This was an executive address to suppliers, not audited financial reporting, so the numbers should be read as company claims; if the shipment and growth figures hold, Chinese AI data centres are adopting domestic chips faster than previously estimated, with implications for Nvidia&#x27;s position in China.">在美國出口管制下，華為昇騰是中國 AI 算力自主化的核心產品，其出貨量一直是外界評估中國本土算力供給的關鍵指標。華為官方「心聲社區」12 月 12 日早間刊登輪值董事長徐直軍在 2026 全球核心供應夥伴大會的講話，稱 2026 年昇騰 AI 運算產品出貨突破 100 萬、超出年初預期；大會本身日期未確認，報導僅稱「日前」，不得斷言大會就在 12 日。徐直軍並預估未來五年昇騰銷售／出貨成長 10 倍，坦言供應不足仍是主要瓶頸；華為今年經營規模有望突破人民幣 1 兆元。各報導對「100 萬」的單位寫法不一（套／件／產品），且未披露產品型號與統計口徑。這是公司高層對供應商的講話、非經審計財報，數字應以公司說法看待；但若出貨與成長目標屬實，中國 AI 資料中心對本土晶片的採用速度將明顯高於外界先前估計，也會牽動輝達在中國市場的競爭格局。</a></li>
+                <li><a href="#t3" data-en="The office of US Register of Copyrights Shira Perlmutter reported in May 2025 that training AI on copyrighted works is not always lawful, and the administration has spent roughly 19 months trying unsuccessfully to remove her. The Senate passed the stopgap funding bill 82–14 on the evening of December 11, and President Trump signed it on the afternoon of December 12 US time; the law lets the president nominate the Register of Copyrights subject to Senate confirmation, replacing appointment by the Librarian of Congress, and funds the government through March 19, 2027. The change could be used to replace Perlmutter; in September 2026 the Justice Department already filed a brief supporting OpenAI in the New York Times case, and the fair-use side of the AI training debate has been gaining ground inside the administration. The Copyright Office&#x27;s stance shapes the legal framing of AI training data and future legislation; a new register could tilt the US government&#x27;s position in AI copyright suits further toward AI companies and shift licensing leverage for content industries.">美國版權局局長 Shira Perlmutter 的辦公室 2025 年 5 月曾發表報告，稱以受版權保護作品訓練 AI「未必總是合法」，行政部門近 19 個月來試圖將其免職未果。參議院 12 月 11 日晚以 82 比 14 通過臨時撥款法，川普於 12 月 12 日下午（美國時間）簽署；法案讓總統提名版權局局長、經參議院確認，取代原由國會圖書館館長任命的方式，政府撥款則延續至 2027 年 3 月 19 日。新制可能被用來更換 Perlmutter；背景是 2026 年 9 月司法部已在紐約時報訴 OpenAI 案中提交支持 OpenAI 的意見，主張 AI 訓練屬合理使用的一方在行政部門聲勢漸強。版權局的立場會影響 AI 訓練資料的合法性論述與未來立法方向；局長人選若更換，美國政府在多起 AI 版權訴訟中的態度可能進一步倒向 AI 公司，內容產業的授權談判籌碼也將隨之變化。</a></li>
+                <li><a href="#t4" data-en="President Lai Ching-te announced the Taiwan Smart Nation Action Plan on December 11 at the groundbreaking of the Shalun Smart Innovation Computing Center in Tainan, elevating sovereign AI to a national programme; the announcement itself predates this window. Premier Cho Jung-tai elaborated on the plan on the morning of December 12, reported by CNA at 12:19 Taipei time; this is the new development inside the window, and the plan&#x27;s announcement date should not be moved to December 12. The plan rests on three pillars — sovereign AI infrastructure, stronger core technologies, and industrial transformation — targeting US$100 billion in public-private investment over ten years and at least 2GW of advanced computing capacity, alongside domestic AI models and application platforms; the US$100 billion is a mobilisation target, not a government-only appropriation, and formal submission remains in administrative process. If the capacity is built on schedule and opened to traditional industries and smaller businesses, Taiwan could extend from semiconductor manufacturing into domestic models and applications; power supply, siting and access rules are not yet published, so delivery depends on administrative process and private investment.">賴清德總統 12 月 11 日在台南沙崙智慧創新算力中心動土時宣布「台灣智慧國家行動方案」，把主權 AI 列為國家級建設，方案宣布日在視窗之前。行政院長卓榮泰 12 月 12 日上午出席活動時進一步說明方案內容，中央社於當日 12:19（台北時間）刊出；這是視窗內的新說明，不可把方案宣布日寫成 12 月 12 日。方案三大支柱為建構主權 AI 基礎建設、強化核心關鍵技術、促進產業轉型升級，規劃未來 10 年公私協力帶動 1,000 億美元投資、建置至少 2GW 先進算力，並同步發展主權 AI 模型與應用平台；1,000 億美元為公私協力動員目標、非政府單獨撥款，方案正式提出仍在行政程序中。算力若如期落地並開放傳統產業與中小企業使用，台灣可望從半導體製造延伸到本土模型與應用層；但電力供給、選址與使用規則尚未公布，實際進度仍待行政程序與民間投資落實。</a></li>
+                <li><a href="#t5" data-en="Chinese frontier models have long trained and served on Nvidia&#x27;s ecosystem, and export controls have made domestic-chip adaptation a milestone model companies must publicly account for. At the 2026 Ascend open-source software conference on December 12, Kimi and Huawei disclosed completed super-node training and inference adaptation for K3.1 Pro, a 2.8-trillion-parameter model with native vision understanding and a one-million-token context. The work covers day-zero inference adaptation and LoRA fine-tuning validation on a 128-card Ascend Atlas 950 SuperPOD; LoRA fine-tuning is not full pre-training, so this does not show the model can be fully pre-trained on Ascend. If inference and fine-tuning run reliably on domestic super-nodes, Chinese model companies can gradually reduce dependence on Nvidia supply; both reports draw on the same conference coverage, however, and performance figures await independent verification.">中國前沿模型長期在輝達生態上訓練與推論，出口管制使本土晶片適配成為模型公司必須公開交代的進度。12 月 12 日 2026 昇騰開源軟體大會現場披露，Kimi 與華為昇騰完成 K3.1 Pro 的超節點訓推適配；該模型為 2.8 兆參數、原生視覺理解、百萬 token 上下文。適配內容包括 0 Day 推理適配，以及在 128 卡昇騰 Atlas 950 SuperPOD 上完成 LoRA 訓練微調驗證；須注意 LoRA 微調不等於全量預訓練，不能據此推論模型已能在昇騰上完整預訓練。若推理與微調能在本土超節點穩定運行，中國模型公司對輝達供應的依賴將逐步降低；但兩家報導皆引科創板日報／大會現場，屬同源轉載風險，效能數字仍待獨立驗證。</a></li>
+                <li><a href="#t6" data-en="European sovereign-AI vendor Aleph Alpha has shifted toward open research, aiming to build trust through inspectable models and training pipelines rather than leaderboard scores alone. Its official blog dates the Bienenelfe-Mini release to December 12, the Hugging Face GGUF repository was published the same day at 09:05 UTC, and Rowentree Report covered it the same day, so the event date is corroborated three ways. The English-German reasoning MoE has 11.9B total parameters with 0.65B active per token under Apache 2.0, releasing Base, SFT and RL checkpoints plus GGUF quantisations; it runs on a single GPU, RL training fits one 8-GPU node, and native context is 262,144 tokens. Vendor-reported scores are 57.8% on SWE-bench Verified and 86.9% on AIME 2026, not independently verified. The company states plainly that the model is for research and not recommended for production; releasing every training-stage checkpoint is worth more to researchers than the scores, and gives European open models a reproducible reference.">歐洲主權 AI 廠商 Aleph Alpha 近年轉向開放研究路線，希望以可檢視的模型與訓練流程建立信任，而非只拚榜單分數。官方部落格標示 12 月 12 日發布 Bienenelfe-Mini，Hugging Face GGUF 倉庫同日 09:05 UTC 上架，Rowentree Report 同日報導，事件日期經三方核對、方案 B 通過。這是一款英德雙語推理 MoE，總參數 11.9B、每 token 啟用 0.65B，採 Apache 2.0 授權，釋出 Base／SFT／RL 各階段 checkpoint 與 GGUF 量化版，單張 GPU 可跑、RL 訓練需一台 8-GPU 節點，原生上下文 262,144 tokens；廠方自測 SWE-bench Verified 57.8%、AIME 2026 86.9%，未經獨立驗證。官方明言此模型僅供研究、不建議生產使用；完整釋出各訓練階段 checkpoint 對研究社群的價值高於分數本身，也為歐洲開源模型提供可複現的參照。</a></li>
+                <li><a href="#t7" data-en="The Nasdaq-100 annual reconstitution drives significant passive flows, and AI companies entering or leaving the index reflect the market repricing AI capital spending and profitability. Nasdaq announced the annual reshuffle at 20:00 Eastern on December 11, which is 09:00 Taipei time on December 12 — exactly this window&#x27;s start — with Bloomberg reporting at 01:43 UTC; changes take effect before the open on December 21. Joining are Anthropic (ANT), General Motors, Hilton, Kimberly-Clark and Medline; leaving are Alnylam, CoreWeave, DexCom, Microchip Technology and Old Dominion Freight Line. Anthropic enters under the Fast Entry rule already confirmed on December 3, so the new information is the full five-in, five-out list; CoreWeave joined only on June 22, 2026 and exits about six months later. Index inclusion brings passive buying and liquidity, while CoreWeave&#x27;s exit highlights the tension between AI cloud valuations and index eligibility; the announcement came on Friday evening US time and should not be described as a December 12 daytime announcement.">Nasdaq-100 年度重組是被動資金流向的重要事件，AI 公司進出指數也反映市場對 AI 資本開支與獲利能力的重新定價。Nasdaq 於美東時間 12 月 11 日 20:00 公布年度重組名單，換算為台北時間 12 月 12 日 09:00、恰在視窗起點，Bloomberg 於 01:43 UTC 報導；變動自 12 月 21 日開盤前生效。加入者為 Anthropic（ANT）、General Motors、Hilton、Kimberly-Clark 與 Medline，移除 Alnylam、CoreWeave、DexCom、Microchip Technology 與 Old Dominion Freight Line；Anthropic 依 Fast Entry 條款加入、Nasdaq 已於 12 月 3 日先行確認，本次新資訊主要是完整五進五出名單，CoreWeave 則是 2026 年 6 月 22 日才加入、約六個月後退出。指數納入將帶來被動買盤與流動性，CoreWeave 退出則凸顯 AI 雲端業者股價波動與指數資格之間的張力；宣布時間為美國週五晚間，不應誤稱為 12 月 12 日美國白天宣布。</a></li>
+                <li><a href="#t8" data-en="After Microsoft released patches on Tuesday, the related vulnerabilities were exploited at scale; the attacks themselves occurred earlier this week, before this window, and the new developments inside the window are the research publication and the official response. CNN updated its reporting on December 12, citing new research from UK security firm Infrawatch that Chinese-speaking hackers used an AI toolset called Artex to breach more than 80 US government websites within hours, with the Cybersecurity and Infrastructure Security Agency (CISA) responding on Saturday. The affected sites include seven federal agencies — three with national-security roles — multiple federal courts, ten state agencies and 45 municipal bodies, with web shells implanted and backup access paths established; whether intruders reached internal networks, or whether this connects to the unemployment-system attacks, remains unclear. Attribution is not established and no specific state actor should be asserted; but AI tooling compressing mass scanning and intrusion into hours puts new time pressure on government patching speed and exposure management.">微軟週二釋出修補後，相關漏洞遭大規模利用，攻擊本身發生在本週、視窗之前；視窗內的新發展是研究公布與官方回應。CNN 12 月 12 日更新報導，引述英國資安公司 Infrawatch 的新研究，稱中文使用者駭客使用名為 Artex 的 AI 工具組，在數小時內入侵 80 多個美國政府網站，美國網路安全暨基礎設施安全局（CISA）於週六作出回應。受影響範圍包括 7 個聯邦機構（其中 3 個具國家安全職責）、多個聯邦法院、10 個州機構與 45 個市政單位，攻擊者植入 web shell 並建立備援路徑；是否深入內網、與失業系統攻擊是否相關均未明。歸因尚未確定，不應斷言為特定國家行為；但 AI 工具把大規模掃描與入侵壓縮到數小時，顯示政府網站的修補速度與暴露面管理正面臨新的時間壓力。</a></li>
+                <li><a href="#t9" data-en="AI training and post-training depend heavily on external expert data, and compliance and provenance disputes in the data-labelling supply chain have become sensitive for frontier labs in recent months. Forbes reported on December 11 that Google had paused work with data-labelling company Mercor, and TechCrunch followed on December 12 at 20:50 UTC; Google declined to comment, the exact date and reason for any pause are unconfirmed, and sources said it was unrelated to Mercor&#x27;s China business. Mercor is valued at about US$20 billion and raised US$750 million roughly a month ago; rival Micro1 alleges Chinese AI companies are catching up by distilling US models and buying expert post-training data from US vendors, which Mercor denies, saying distillation is strictly prohibited, and it has told The Economist it is winding down its China business, put at under 1% of revenue. This is a single reporting chain from Forbes to TechCrunch, not two independent confirmations; if the pause is real, major labs are tightening vendor scrutiny, and expert-data flows and anti-distillation controls are becoming a new competitive front.">AI 訓練與後訓練高度依賴外部專家資料，資料標註供應鏈的合規與來源爭議，近月成為前沿實驗室的敏感議題。Forbes 先於 12 月 11 日報導 Google 暫停與資料標註公司 Mercor 的合作，TechCrunch 12 月 12 日 20:50 UTC 跟進；Google 拒絕評論，暫停的確切日期與原因未確認，知情人士稱與 Mercor 的中國業務無關。Mercor 估值約 200 億美元、約一個月前募資 7.5 億美元；競爭對手 Micro1 指控中國 AI 公司靠蒸餾美國模型與購買美國廠商的專家後訓練資料追趕，Mercor 否認並稱嚴禁蒸餾，且已向《經濟學人》表示逐步結束中國業務、稱中國銷售占營收不到 1%。這屬單一報導鏈（Forbes 到 TechCrunch），不可寫成雙獨立來源確認；若暫停屬實，顯示大型實驗室正收緊資料供應商審查，專家資料的流向與蒸餾防範將成為產業競爭的新戰場。</a></li>
+                <li><a href="#t10" data-en="Former safety staff at frontier labs have usually turned to open letters and interviews after leaving; this time two of them have joined a legislative advocacy nonprofit, shifting the ask from voluntary commitments to binding rules. TechCrunch reported on December 12 at 18:00 UTC that former Anthropic staffer Gavin Weinberg and former OpenAI safety staffer Jasmine Wang announced in the past week that they were joining the nonprofit Encode; exact announcement dates are unconfirmed, with one source putting Weinberg&#x27;s on December 7, outside this window, so this item rests on the December 12 reporting and bill progress. The bills they back include California SB 27, which could limit frontier AI research compute and require waiting periods after weight changes; California&#x27;s AB 1 ASSURE Act, with state-appointed independent safety assessors and emergency shutdown authority; New York&#x27;s RAISE Act 2.0; and federal FRONTIER, SAFE AI and AI whistleblower protection bills. Weinberg says Claude&#x27;s share of Anthropic&#x27;s research work rose from about 1% in February to about 26% in August, and Anthropic has trialled a 14-day waiting period and delayed next-generation pre-training by at least six weeks. Insider accounts turn AI-accelerated research from an abstract risk into concrete legislative rationale; passage is uncertain, but state-level compute limits and shutdown authority, if enacted, would directly change frontier labs&#x27; research cadence.">前沿實驗室內部安全人員離職後轉向倡議，過去多停留在公開信與訪談；這次兩人直接加入推動立法的非營利組織，訴求從自願承諾轉向強制規範。TechCrunch 12 月 12 日 18:00 UTC 報導，前 Anthropic 的 Gavin Weinberg 與前 OpenAI 的 Jasmine Wang 於過去一週宣布加入非營利組織 Encode；加入的確切日期未確認，其中 Weinberg 宣布加入有來源稱在 12 月 7 日、屬視窗外，本條以 12 日報導與法案進展為主。兩人推動的法案包括加州 SB 27（可限制前沿 AI 研發算力、要求權重變更後等待期）、加州 AB 1 ASSURE Act（州派獨立安全評估員、具緊急停機權）、紐約 RAISE Act 2.0，以及聯邦 FRONTIER Act、SAFE AI Act 與 AI 吹哨者保護法案；Weinberg 稱 Claude 參與 Anthropic 研發的比例由 2 月約 1% 升至 8 月約 26%，Anthropic 已試行 14 天等待期並延後下一代預訓練至少六週。內部人士的說法讓「AI 參與研發加速」從抽象風險變成具體立法理由；法案能否通過未定，但州層級的算力限制與停機權若落地，將直接改變前沿實驗室的研發節奏。</a></li>
+                <li><a href="#t11" data-en="Message fraud is among the most common entry points for online crime, with Kaspersky research attributing 43% of messaging scam cases to WhatsApp, while end-to-end encryption limits server-side interception. Wired reported on December 12 that WhatsApp is rolling out an on-device AI scam alert tool; the piece first appeared in WIRED&#x27;s Spanish edition, the actual start date is unconfirmed, and Wired is currently the only original source found, so this launch item is downgraded to an attributed report. When a message from an unknown sender shows scam characteristics, an on-device machine-learning model analyses it on the phone, shows a warning visible only to the recipient, pauses the conversation, and displays the sender&#x27;s location and shared groups; message content is not sent to Meta, encryption is preserved, the feature must be switched on manually, and it is in beta in English-speaking countries with other languages expected from next year. Moving detection on-device is the encrypted platforms&#x27; compromise against fraud; impact will depend on false-positive rates and whether users opt in, and the full rollout scope and timing still await Meta confirmation.">訊息詐騙是全球最常見的網路犯罪入口之一，Kaspersky 研究稱訊息詐騙案例有 43% 使用 WhatsApp；端到端加密也讓平台難以在伺服器端攔截。Wired 12 月 12 日報導 WhatsApp 開始推出裝置端 AI 詐騙警示工具；原文先刊於 WIRED 西班牙文版，實際啟動日期未確認，目前僅找到 Wired 一個原始來源，屬發布類單一來源，故標題降級為「據 Wired 報導」。未知傳送者的訊息若具詐騙特徵，裝置端機器學習模型會在手機上分析並顯示僅收件人可見的警告、暫停對話，同時顯示傳送者位置與共同群組；訊息內容不送交 Meta，維持端到端加密，功能須在設定中手動開啟，先於英語國家 beta、其他語言預計明年起支援。把偵測搬到裝置端是加密平台對抗詐騙的折衷路線；成效取決於誤報率與使用者是否願意手動開啟，正式推出範圍與時間仍待 Meta 官方確認。</a></li>
+                <li><a href="#t12" data-en="Ascend&#x27;s weakness has long been seen as software ecosystem rather than hardware specifications, making the openness of the CANN stack central to whether model companies adopt domestic compute. The 2026 Ascend open-source software conference was held on December 12 at Beijing&#x27;s Zhongguancun International Innovation Center, releasing an open intelligent-computing ecosystem report and launching a joint open-ecosystem initiative. The report says the CANN community has open-sourced more than 35 million lines of code with external contributions above 50%, and Ascend has integrated with more than 90 mainstream open-source communities; the event also disclosed MiniMax M4 at 2.74 trillion parameters with 1M context, claiming per-token KV capacity down fourfold and prefill and decoding throughput up 4.48x and 8x respectively with Ascend — vendor figures. If external contributions truly exceed half, the Ascend ecosystem is shifting from Huawei-only maintenance to community co-building; the two reports are highly similar and likely share a press-release source, so performance and contribution figures await independent verification.">華為昇騰的短板長期被認為在軟體生態而非硬體規格，CANN 軟體棧的開放程度因此成為本土算力能否被模型公司採用的關鍵。12 月 12 日 2026 昇騰開源軟體大會在北京中關村國際創新中心舉行，會上發布《開放智算生態發展報告》，並發起 AI 開源開放生態共建倡議。報告稱 CANN 社區已開源逾 3,500 萬行程式碼、外部貢獻占比逾 50%，昇騰已與 90 多個主流開源社區融合；會上並披露 MiniMax M4 總參數 2.74 兆、1M 上下文，聯合昇騰後單 token KV 容量降 4 倍，Prefilling 與 Decoding 吞吐分別提升 4.48 倍與 8 倍，以上為廠商口徑。外部貢獻逾半若屬實，顯示昇騰生態正從華為單方維護轉向社群共建；但兩篇報導內容高度相似、疑同源新聞稿，效能與貢獻數字仍待獨立核實。</a></li>
+                <li><a href="#t13" data-en="Anthropic updated Claude&#x27;s usage policy on Wednesday to bar answers to cryptography-related mathematics questions, with OpenAI applying similar limits; researchers worried legitimate cryptography work would be blocked too, and an open letter was issued on December 11, covered in the previous issue. By Saturday, December 12, signatories had grown to roughly 200 cryptography experts, reported by Chinese media on the morning of December 13 citing Business Insider; the growth in signatories is the new development inside this window. The letter asks for restored cryptography research access for qualified researchers rather than the general public, so defenders can use frontier models to audit cryptographic systems; neither company had commented as of the reports. The dispute centres on tiered access for dual-use capability: limits that are too broad weaken defensive research, while loose access invites misuse, and how labs design researcher verification will test their safety policies.">Anthropic 本週三更新 Claude 使用政策，禁止回答密碼學相關數學問題，OpenAI 亦有類似限制；研究人員擔心正當密碼學研究被一併封鎖，公開信已於 12 月 11 日發出、上一期曾報導。至 12 月 12 日週六，公開信簽署人增至約 200 名密碼學專家，中文媒體 12 月 13 日清晨轉述《商業內幕》報導；簽署人數成長是視窗內的新進展。公開信訴求恢復合格研究人員（而非一般公眾）的密碼學研究存取，讓防禦方能用前沿模型檢查密碼系統；兩家公司截至報導時均未置評。這場爭議的核心是雙用途能力的分級存取：限制太寬會削弱防禦研究，太鬆又可能被濫用；實驗室如何設計研究人員驗證機制，將成為後續安全政策的試金石。</a></li>
+                <li><a href="#t14" data-en="Jaan Tallinn is one of Anthropic&#x27;s earliest backers, leading its US$124 million Series A in May 2021, and a long-time AI safety advocate, so his dual role as investor and advocate draws particular attention. The Financial Times reported on December 12 that Tallinn called in an interview for a pause on training more powerful AI models; the interview date is unconfirmed, and Sina Finance and Cnyes relayed the same FT report the same day rather than conducting independent interviews. The report puts Anthropic&#x27;s market value at about US$1.5 trillion after listing last month, by its account, and the company declined to comment on Tallinn&#x27;s call; no detailed scope or duration for a pause was reported. An early investor publicly urging a halt just as Anthropic&#x27;s valuation peaks highlights the tension between safety advocacy and commercial expansion; for now this is public pressure, with no evidence it changes lab training schedules.">Jaan Tallinn 是 Anthropic 最早期的金主之一，2021 年 5 月領投其 1.24 億美元 A 輪；他同時長期倡議 AI 安全，投資與倡議的雙重身分使他的表態格外受關注。英國《金融時報》12 月 12 日報導 Tallinn 受訪呼籲暫停訓練更強的 AI 模型；受訪確切日期未確認，新浪財經與鉅亨網同日轉述，皆源自同一篇金融時報報導、非兩個獨立採訪。報導稱 Anthropic 上月上市、市值約 1.5 兆美元（報導口徑），公司對 Tallinn 的呼籲拒絕置評；暫停訓練的具體範圍與時長，報導未見完整方案。在 Anthropic 市值創新高之際，早期投資人公開喊停，凸顯安全倡議與商業擴張之間的張力；這類呼籲目前仍屬輿論壓力，是否影響實驗室訓練節奏，尚無證據。</a></li>
+                <li><a href="#t15" data-en="Australia saw a week of cyberattacks hitting Woolworths, Bunnings, Australia Post, health institutions and the Attorney-General&#x27;s department, with the government saying AI is accelerating the trend and attack attempts averaging one every six minutes; whether AI caused each incident is unproven. Prime Minister Albanese said on December 11 that he would meet Anthropic&#x27;s Dario Amodei, Alphabet&#x27;s Sundar Pichai and OpenAI&#x27;s Sam Altman on the sidelines of the G20 in Florida; Bloomberg published its report at 00:07 UTC on December 13, inside this window, but the meeting has not yet happened and no outcome is confirmed. The talks are to cover cyberattack threats and AI companies&#x27; responsibilities, with Canberra seeking more help from frontier labs on detection and defence; specific asks and commitments are not yet public. Following other governments pressing AI companies on safety responsibilities, Australia is taking the issue to the G20 sidelines, showing cyber defence becoming an immediate AI governance agenda; impact depends on verifiable cooperation after the meeting.">澳洲一週內接連傳出 Woolworths、Bunnings、Australia Post、醫療機構與檢察總長部門等遭網攻，政府稱 AI 正在加速此趨勢、平均每六分鐘就有一次攻擊嘗試；各案是否由 AI 造成未經證實。總理 Albanese 12 月 11 日表示，將在佛羅里達 G20 場邊會見 Anthropic 的 Dario Amodei、Alphabet 的 Sundar Pichai 與 OpenAI 的 Sam Altman；Bloomberg 於 12 月 13 日 00:07 UTC 刊出報導、屬視窗內，會面本身尚未發生、結果未確認，不可寫成已會面或已達成協議。會談主題為網攻威脅與 AI 公司的責任，澳洲政府希望前沿實驗室在偵測與防禦上提供更多協助；具體訴求與承諾尚未公布。繼多國政府要求 AI 公司承擔安全責任後，澳洲把議題帶上 G20 場邊，顯示網攻防禦正成為 AI 治理的即時議程；實際成效取決於會後是否有可核實的合作安排。</a></li>
+            </ol>
+          </div>
+        </section>
+
+        <section>
+          <div class="feed-head">
+            <h2>THE<br />FEED</h2>
+            <p data-en="Filter by topic. Each story is presented in full across three columns — number, body and sources — preserving the original summary, attribution and timing information.">按主題篩選。每條以編號、正文與來源三列完整呈現，保留原始摘要、出處與時間資訊。</p>
+          </div>
+          <nav class="filters" aria-label="資訊主題篩選" data-en-aria="Filter stories by topic">
+              <button type="button" class="filter active" data-filter="all" data-en-label="All" aria-pressed="true">全部 <b>15</b></button>
+              <button type="button" class="filter" data-filter="政策" data-en-label="Policy" aria-pressed="false">政策 <b>6</b></button>
+              <button type="button" class="filter" data-filter="其他" data-en-label="Other" aria-pressed="false">其他 <b>4</b></button>
+              <button type="button" class="filter" data-filter="開源" data-en-label="Open Source" aria-pressed="false">開源 <b>2</b></button>
+              <button type="button" class="filter" data-filter="研究" data-en-label="Research" aria-pressed="false">研究 <b>1</b></button>
+              <button type="button" class="filter" data-filter="模型" data-en-label="Models" aria-pressed="false">模型 <b>1</b></button>
+              <button type="button" class="filter" data-filter="應用" data-en-label="Apps" aria-pressed="false">應用 <b>1</b></button>
+          </nav>
+          <div class="stories">
+                <article class="story reveal" data-category="研究" id="t1" data-entry="1" data-en-aria="Story 1: 未確認" aria-label="第 1 條：OpenAI 公開 12 篇數學手稿，宣稱證明擴展黎曼與 abc 猜想，尚未經同行評審">
+                  <div class="story-row">
+                    <span class="index" aria-hidden="true">01</span>
+                    <div class="story-main">
+                      <span class="heading">
+                        <span class="story-meta"><em data-en="Research">研究</em><em class="lead-tag">LEAD</em></span>
+                        <span class="title" data-en="未確認">OpenAI 公開 12 篇數學手稿，宣稱證明擴展黎曼與 abc 猜想，尚未經同行評審</span>
+                        <span class="en" lang="en">未確認</span>
+                      </span>
+                      <div class="copy">
+                          <p data-en="The extended Riemann hypothesis, the abc conjecture and Schanuel&#x27;s conjecture are core problems that have remained open in mathematics for years, and any claimed proof requires line-by-line scrutiny by the mathematical community before it stands. Claims of AI-assisted proofs have surfaced repeatedly in recent days, putting the question of how to verify model-produced proofs in the spotlight.">擴展黎曼猜想、abc 猜想與 Schanuel 猜想都是數學中懸而未決多年的核心難題，任何證明宣稱都需要數學界逐行審查才能成立。過去數日，AI 輔助提出證明宣稱的消息接連出現，也讓「模型產出的證明如何驗證」成為焦點。</p>
+                          <p data-en="At around 16:59 UTC on December 12, OpenAI added 12 manuscripts to its public openai/math repository, totalling roughly 1,249 pages and claiming proofs of the extended Riemann hypothesis, the abc conjecture, Schanuel&#x27;s conjecture and other results; some manuscripts are dated December 11, while the batch was made public on December 12.">12 月 12 日約 16:59 UTC，OpenAI 將 12 篇手稿加入公開倉庫 openai/math，合計約 1,249 頁，宣稱證明擴展黎曼猜想、abc 猜想、Schanuel 猜想等結果；手稿本身有 12 月 11 日落款者，批次公開則在 12 日。</p>
+                          <p data-en="The extended Riemann manuscript runs 145 pages, the abc manuscript 82 pages and the Schanuel manuscript 21 pages, with roughly 4.45 million lines of Lean code in the repository; the main results of 8 of the 12 manuscripts have Lean formalisation coverage, while a third-party estimate puts formalised main results at about 42% — two different measures that should not be conflated.">其中擴展黎曼猜想手稿 145 頁、abc 猜想 82 頁、Schanuel 猜想 21 頁，倉庫約有 445 萬行 Lean 程式碼；12 篇中 8 篇的主結果有 Lean 形式化涵蓋，另有第三方估算約 42% 的主要結果已形式化，兩種口徑不同、不可混寫。</p>
+                          <p data-en="OpenAI describes the manuscripts as raw research data produced by an unnamed internal model, not yet peer-reviewed or independently verified by mathematicians, so for now they are claims rather than established breakthroughs. The formalisation coverage does let outside researchers check the work programmatically line by line, and if it withstands review it would mark a major milestone for AI in frontier mathematics.">OpenAI 自述這批手稿為原始研究資料、由未具名的內部模型產出，尚未經同行評審、也未經獨立數學界驗證，因此目前只能視為宣稱而非已證實的突破。不過形式化涵蓋讓外部研究者能以程式逐行檢查，若經得起審查，將是 AI 參與前沿數學研究的重大里程碑。</p>
+                      </div>
+                    </div>
+                    <div class="source">
+                      <span class="src-label" data-en="SOURCE">來源</span>
+                      <span><a href="https://i10x.ai/news/openai-riemann-hypothesis-abc-conjecture-schanuel-proofs-lean-check" target="_blank" rel="noopener">i10X News</a> · <a href="https://www.zeniteq.com/news/openai-posts-12-unverified-math-proof-manuscripts-xolaow" target="_blank" rel="noopener">Zeniteq</a> · <a href="https://officechai.com/ai/openai-releases-its-own-proofs-of-the-riemann-hypothesis-and-abc-conjecture-days-after-claude-assisted-claims/" target="_blank" rel="noopener">OfficeChai</a></span>
+                      <span data-en="Not peer-reviewed or independently verified; not an established breakthrough. The 8-of-12 and roughly 42% figures use different measures. The official repository has no news headline; the original English title is unconfirmed.">未經同行評審、未經獨立驗證，不可寫成已證實突破；8/12 篇與約 42% 為不同口徑。官方倉庫無新聞標題，英文原標題未確認。</span>
+                    </div>
+                  </div>
+                </article>
+                <article class="story reveal" data-category="其他" id="t2" data-entry="2" data-en-aria="Story 2: Huawei Says Ascend Shipments Topped 1 Million, Beat Expectations" aria-label="第 2 條：華為：昇騰 2026 年出貨突破 100 萬，未來五年拚成長 10 倍">
+                  <div class="story-row">
+                    <span class="index" aria-hidden="true">02</span>
+                    <div class="story-main">
+                      <span class="heading">
+                        <span class="story-meta"><em data-en="Other">其他</em><em class="lead-tag">LEAD</em></span>
+                        <span class="title" data-en="Huawei Says Ascend Shipments Topped 1 Million, Beat Expectations">華為：昇騰 2026 年出貨突破 100 萬，未來五年拚成長 10 倍</span>
+                        <span class="en" lang="en">Huawei Says Ascend Shipments Topped 1 Million, Beat Expectations</span>
+                      </span>
+                      <div class="copy">
+                          <p data-en="Under US export controls, Huawei&#x27;s Ascend line is the centrepiece of China&#x27;s push for self-sufficient AI compute, and its shipment volume is a key gauge of domestic compute supply.">在美國出口管制下，華為昇騰是中國 AI 算力自主化的核心產品，其出貨量一直是外界評估中國本土算力供給的關鍵指標。</p>
+                          <p data-en="Huawei&#x27;s official Xinsheng Community published rotating chairman Xu Zhijun&#x27;s speech to the 2026 Global Core Supplier Conference on the morning of December 12, saying Ascend AI computing product shipments topped 1 million in 2026, beating expectations set at the start of the year; the conference date itself is unconfirmed, with reports saying only that it was held recently.">華為官方「心聲社區」12 月 12 日早間刊登輪值董事長徐直軍在 2026 全球核心供應夥伴大會的講話，稱 2026 年昇騰 AI 運算產品出貨突破 100 萬、超出年初預期；大會本身日期未確認，報導僅稱「日前」，不得斷言大會就在 12 日。</p>
+                          <p data-en="Xu projected tenfold growth in Ascend sales or shipments over the next five years, acknowledged that insufficient supply remains the main bottleneck, and said Huawei&#x27;s overall business scale could exceed 1 trillion yuan this year. Reports differ on the unit behind the 1 million figure, and no product breakdown or counting method was disclosed.">徐直軍並預估未來五年昇騰銷售／出貨成長 10 倍，坦言供應不足仍是主要瓶頸；華為今年經營規模有望突破人民幣 1 兆元。各報導對「100 萬」的單位寫法不一（套／件／產品），且未披露產品型號與統計口徑。</p>
+                          <p data-en="This was an executive address to suppliers, not audited financial reporting, so the numbers should be read as company claims; if the shipment and growth figures hold, Chinese AI data centres are adopting domestic chips faster than previously estimated, with implications for Nvidia&#x27;s position in China.">這是公司高層對供應商的講話、非經審計財報，數字應以公司說法看待；但若出貨與成長目標屬實，中國 AI 資料中心對本土晶片的採用速度將明顯高於外界先前估計，也會牽動輝達在中國市場的競爭格局。</p>
+                      </div>
+                    </div>
+                    <div class="source">
+                      <span class="src-label" data-en="SOURCE">來源</span>
+                      <span><a href="https://www.bloomberg.com/news/articles/2026-12-12/huawei-says-ascend-shipments-topped-1-million-beat-expectations" target="_blank" rel="noopener">Bloomberg Technology RSS</a> · <a href="https://news.cts.com.tw/cna/international/202612/202612123111334.html" target="_blank" rel="noopener">中央社經華視</a> · <a href="https://global.chinadaily.com.cn/a/202612/12/WS6b1ce565e4b03ebf851a1d20.html" target="_blank" rel="noopener">China Daily</a></span>
+                      <span data-en="Executive remarks, unaudited; the unit and counting method behind the 1 million figure were not disclosed; the conference date is unconfirmed.">公司高層講話、未經審計；「100 萬」單位與統計口徑未披露；大會日期未確認。</span>
+                    </div>
+                  </div>
+                </article>
+                <article class="story reveal" data-category="政策" id="t3" data-entry="3" data-en-aria="Story 3: US lawmakers give Trump greater control over copyright office" aria-label="第 3 條：川普簽署臨時撥款法，取得美國版權局局長提名權，AI 訓練版權爭議添變數">
+                  <div class="story-row">
+                    <span class="index" aria-hidden="true">03</span>
+                    <div class="story-main">
+                      <span class="heading">
+                        <span class="story-meta"><em data-en="Policy">政策</em><em class="lead-tag">LEAD</em></span>
+                        <span class="title" data-en="US lawmakers give Trump greater control over copyright office">川普簽署臨時撥款法，取得美國版權局局長提名權，AI 訓練版權爭議添變數</span>
+                        <span class="en" lang="en">US lawmakers give Trump greater control over copyright office</span>
+                      </span>
+                      <div class="copy">
+                          <p data-en="The office of US Register of Copyrights Shira Perlmutter reported in May 2025 that training AI on copyrighted works is not always lawful, and the administration has spent roughly 19 months trying unsuccessfully to remove her.">美國版權局局長 Shira Perlmutter 的辦公室 2025 年 5 月曾發表報告，稱以受版權保護作品訓練 AI「未必總是合法」，行政部門近 19 個月來試圖將其免職未果。</p>
+                          <p data-en="The Senate passed the stopgap funding bill 82–14 on the evening of December 11, and President Trump signed it on the afternoon of December 12 US time; the law lets the president nominate the Register of Copyrights subject to Senate confirmation, replacing appointment by the Librarian of Congress, and funds the government through March 19, 2027.">參議院 12 月 11 日晚以 82 比 14 通過臨時撥款法，川普於 12 月 12 日下午（美國時間）簽署；法案讓總統提名版權局局長、經參議院確認，取代原由國會圖書館館長任命的方式，政府撥款則延續至 2027 年 3 月 19 日。</p>
+                          <p data-en="The change could be used to replace Perlmutter; in September 2026 the Justice Department already filed a brief supporting OpenAI in the New York Times case, and the fair-use side of the AI training debate has been gaining ground inside the administration.">新制可能被用來更換 Perlmutter；背景是 2026 年 9 月司法部已在紐約時報訴 OpenAI 案中提交支持 OpenAI 的意見，主張 AI 訓練屬合理使用的一方在行政部門聲勢漸強。</p>
+                          <p data-en="The Copyright Office&#x27;s stance shapes the legal framing of AI training data and future legislation; a new register could tilt the US government&#x27;s position in AI copyright suits further toward AI companies and shift licensing leverage for content industries.">版權局的立場會影響 AI 訓練資料的合法性論述與未來立法方向；局長人選若更換，美國政府在多起 AI 版權訴訟中的態度可能進一步倒向 AI 公司，內容產業的授權談判籌碼也將隨之變化。</p>
+                      </div>
+                    </div>
+                    <div class="source">
+                      <span class="src-label" data-en="SOURCE">來源</span>
+                      <span><a href="https://www.aljazeera.com/news/2026/12/12/us-lawmakers-give-trump-greater-control-over-copyright-office" target="_blank" rel="noopener">Al Jazeera</a> · <a href="https://capitolbriefnews.com/2026-12-12-government-shutdown-bill-copyright-office-trump-register-ai/" target="_blank" rel="noopener">Capitol Brief News</a> · <a href="https://goldsea.com/article_details/funding-bill-could-results-in-ai-firms-disregard-copyrights-on-content-used-for-training" target="_blank" rel="noopener">Reuters 經 Goldsea 轉載</a></span>
+                      <span data-en="The House vote count was not independently verified and is omitted; signing took place on the afternoon of December 12 US time, inside the window.">眾議院票數未獨立核實，故省略；簽署為 12 月 12 日美國下午，屬視窗內。</span>
+                    </div>
+                  </div>
+                </article>
+                <article class="story reveal" data-category="政策" id="t4" data-entry="4" data-en-aria="Story 4: 未確認" aria-label="第 4 條：卓榮泰說明台灣主權 AI 方案：10 年帶動 1,000 億美元、建置至少 2GW 算力">
+                  <div class="story-row">
+                    <span class="index" aria-hidden="true">04</span>
+                    <div class="story-main">
+                      <span class="heading">
+                        <span class="story-meta"><em data-en="Policy">政策</em></span>
+                        <span class="title" data-en="未確認">卓榮泰說明台灣主權 AI 方案：10 年帶動 1,000 億美元、建置至少 2GW 算力</span>
+                        <span class="en" lang="en">未確認</span>
+                      </span>
+                      <div class="copy">
+                          <p data-en="President Lai Ching-te announced the Taiwan Smart Nation Action Plan on December 11 at the groundbreaking of the Shalun Smart Innovation Computing Center in Tainan, elevating sovereign AI to a national programme; the announcement itself predates this window.">賴清德總統 12 月 11 日在台南沙崙智慧創新算力中心動土時宣布「台灣智慧國家行動方案」，把主權 AI 列為國家級建設，方案宣布日在視窗之前。</p>
+                          <p data-en="Premier Cho Jung-tai elaborated on the plan on the morning of December 12, reported by CNA at 12:19 Taipei time; this is the new development inside the window, and the plan&#x27;s announcement date should not be moved to December 12.">行政院長卓榮泰 12 月 12 日上午出席活動時進一步說明方案內容，中央社於當日 12:19（台北時間）刊出；這是視窗內的新說明，不可把方案宣布日寫成 12 月 12 日。</p>
+                          <p data-en="The plan rests on three pillars — sovereign AI infrastructure, stronger core technologies, and industrial transformation — targeting US$100 billion in public-private investment over ten years and at least 2GW of advanced computing capacity, alongside domestic AI models and application platforms; the US$100 billion is a mobilisation target, not a government-only appropriation, and formal submission remains in administrative process.">方案三大支柱為建構主權 AI 基礎建設、強化核心關鍵技術、促進產業轉型升級，規劃未來 10 年公私協力帶動 1,000 億美元投資、建置至少 2GW 先進算力，並同步發展主權 AI 模型與應用平台；1,000 億美元為公私協力動員目標、非政府單獨撥款，方案正式提出仍在行政程序中。</p>
+                          <p data-en="If the capacity is built on schedule and opened to traditional industries and smaller businesses, Taiwan could extend from semiconductor manufacturing into domestic models and applications; power supply, siting and access rules are not yet published, so delivery depends on administrative process and private investment.">算力若如期落地並開放傳統產業與中小企業使用，台灣可望從半導體製造延伸到本土模型與應用層；但電力供給、選址與使用規則尚未公布，實際進度仍待行政程序與民間投資落實。</p>
+                      </div>
+                    </div>
+                    <div class="source">
+                      <span class="src-label" data-en="SOURCE">來源</span>
+                      <span><a href="https://www.cna.com.tw/news/aall/202612120069.aspx" target="_blank" rel="noopener">中央社</a> · <a href="https://www.ctee.com.tw/news/20261212700485-430101" target="_blank" rel="noopener">工商時報</a></span>
+                      <span data-en="The plan was announced on December 11; December 12 brought Premier Cho&#x27;s elaboration. Original English title unconfirmed (CNA Chinese report).">方案 12 月 11 日宣布、12 日為卓榮泰進一步說明；英文原標題未確認（中央社中文稿）。</span>
+                    </div>
+                  </div>
+                </article>
+                <article class="story reveal" data-category="模型" id="t5" data-entry="5" data-en-aria="Story 5: 未確認" aria-label="第 5 條：Kimi K3.1 Pro 完成華為昇騰超節點訓推適配，128 卡驗證 LoRA 微調">
+                  <div class="story-row">
+                    <span class="index" aria-hidden="true">05</span>
+                    <div class="story-main">
+                      <span class="heading">
+                        <span class="story-meta"><em data-en="Models">模型</em></span>
+                        <span class="title" data-en="未確認">Kimi K3.1 Pro 完成華為昇騰超節點訓推適配，128 卡驗證 LoRA 微調</span>
+                        <span class="en" lang="en">未確認</span>
+                      </span>
+                      <div class="copy">
+                          <p data-en="Chinese frontier models have long trained and served on Nvidia&#x27;s ecosystem, and export controls have made domestic-chip adaptation a milestone model companies must publicly account for.">中國前沿模型長期在輝達生態上訓練與推論，出口管制使本土晶片適配成為模型公司必須公開交代的進度。</p>
+                          <p data-en="At the 2026 Ascend open-source software conference on December 12, Kimi and Huawei disclosed completed super-node training and inference adaptation for K3.1 Pro, a 2.8-trillion-parameter model with native vision understanding and a one-million-token context.">12 月 12 日 2026 昇騰開源軟體大會現場披露，Kimi 與華為昇騰完成 K3.1 Pro 的超節點訓推適配；該模型為 2.8 兆參數、原生視覺理解、百萬 token 上下文。</p>
+                          <p data-en="The work covers day-zero inference adaptation and LoRA fine-tuning validation on a 128-card Ascend Atlas 950 SuperPOD; LoRA fine-tuning is not full pre-training, so this does not show the model can be fully pre-trained on Ascend.">適配內容包括 0 Day 推理適配，以及在 128 卡昇騰 Atlas 950 SuperPOD 上完成 LoRA 訓練微調驗證；須注意 LoRA 微調不等於全量預訓練，不能據此推論模型已能在昇騰上完整預訓練。</p>
+                          <p data-en="If inference and fine-tuning run reliably on domestic super-nodes, Chinese model companies can gradually reduce dependence on Nvidia supply; both reports draw on the same conference coverage, however, and performance figures await independent verification.">若推理與微調能在本土超節點穩定運行，中國模型公司對輝達供應的依賴將逐步降低；但兩家報導皆引科創板日報／大會現場，屬同源轉載風險，效能數字仍待獨立驗證。</p>
+                      </div>
+                    </div>
+                    <div class="source">
+                      <span class="src-label" data-en="SOURCE">來源</span>
+                      <span><a href="https://www.ithome.com/1/040/929.htm" target="_blank" rel="noopener">IT之家</a> · <a href="https://finance.sina.com.cn/roll/2026-12-12/doc-inkcwkwc2886125.shtml" target="_blank" rel="noopener">新浪財經</a></span>
+                      <span data-en="Both sources cite the conference floor / STAR Market Daily, so independence is limited; LoRA fine-tuning is not full pre-training; original English title unconfirmed.">兩來源同引大會現場／科創板日報，獨立性有限；LoRA 微調不等於全量預訓練；英文原標題未確認。</span>
+                    </div>
+                  </div>
+                </article>
+                <article class="story reveal" data-category="開源" id="t6" data-entry="6" data-en-aria="Story 6: Bienenelfe-Mini: A Capable MoE for Research" aria-label="第 6 條：Aleph Alpha 開源 Bienenelfe-Mini：11.9B MoE 研究模型，官方明言不建議生產使用">
+                  <div class="story-row">
+                    <span class="index" aria-hidden="true">06</span>
+                    <div class="story-main">
+                      <span class="heading">
+                        <span class="story-meta"><em data-en="Open Source">開源</em></span>
+                        <span class="title" data-en="Bienenelfe-Mini: A Capable MoE for Research">Aleph Alpha 開源 Bienenelfe-Mini：11.9B MoE 研究模型，官方明言不建議生產使用</span>
+                        <span class="en" lang="en">Bienenelfe-Mini: A Capable MoE for Research</span>
+                      </span>
+                      <div class="copy">
+                          <p data-en="European sovereign-AI vendor Aleph Alpha has shifted toward open research, aiming to build trust through inspectable models and training pipelines rather than leaderboard scores alone.">歐洲主權 AI 廠商 Aleph Alpha 近年轉向開放研究路線，希望以可檢視的模型與訓練流程建立信任，而非只拚榜單分數。</p>
+                          <p data-en="Its official blog dates the Bienenelfe-Mini release to December 12, the Hugging Face GGUF repository was published the same day at 09:05 UTC, and Rowentree Report covered it the same day, so the event date is corroborated three ways.">官方部落格標示 12 月 12 日發布 Bienenelfe-Mini，Hugging Face GGUF 倉庫同日 09:05 UTC 上架，Rowentree Report 同日報導，事件日期經三方核對、方案 B 通過。</p>
+                          <p data-en="The English-German reasoning MoE has 11.9B total parameters with 0.65B active per token under Apache 2.0, releasing Base, SFT and RL checkpoints plus GGUF quantisations; it runs on a single GPU, RL training fits one 8-GPU node, and native context is 262,144 tokens. Vendor-reported scores are 57.8% on SWE-bench Verified and 86.9% on AIME 2026, not independently verified.">這是一款英德雙語推理 MoE，總參數 11.9B、每 token 啟用 0.65B，採 Apache 2.0 授權，釋出 Base／SFT／RL 各階段 checkpoint 與 GGUF 量化版，單張 GPU 可跑、RL 訓練需一台 8-GPU 節點，原生上下文 262,144 tokens；廠方自測 SWE-bench Verified 57.8%、AIME 2026 86.9%，未經獨立驗證。</p>
+                          <p data-en="The company states plainly that the model is for research and not recommended for production; releasing every training-stage checkpoint is worth more to researchers than the scores, and gives European open models a reproducible reference.">官方明言此模型僅供研究、不建議生產使用；完整釋出各訓練階段 checkpoint 對研究社群的價值高於分數本身，也為歐洲開源模型提供可複現的參照。</p>
+                      </div>
+                    </div>
+                    <div class="source">
+                      <span class="src-label" data-en="SOURCE">來源</span>
+                      <span><a href="https://aleph-alpha.com/en/blog/bienenelfe-mini/" target="_blank" rel="noopener">Aleph Alpha 官方</a> · <a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini-GGUF" target="_blank" rel="noopener">Hugging Face</a> · <a href="https://rowentreereport.com/stories/2026-12-12-aleph-alpha-releases-bienenelfe-mini-open-research-model/" target="_blank" rel="noopener">Rowentree Report</a></span>
+                      <span data-en="Plan B verified (official blog, Hugging Face repository timestamp, same-day reporting); scores are vendor-reported; the company states it is for research only.">方案 B 通過（官方部落格、HF 倉庫時間、同日報導）；跑分為廠方自測；官方明言僅供研究。</span>
+                    </div>
+                  </div>
+                </article>
+                <article class="story reveal" data-category="其他" id="t7" data-entry="7" data-en-aria="Story 7: Anthropic to Enter Nasdaq 100, CoreWeave Exit in Index Reshuffle" aria-label="第 7 條：Anthropic 將加入 Nasdaq-100、CoreWeave 被剔除，12 月 21 日生效">
+                  <div class="story-row">
+                    <span class="index" aria-hidden="true">07</span>
+                    <div class="story-main">
+                      <span class="heading">
+                        <span class="story-meta"><em data-en="Other">其他</em></span>
+                        <span class="title" data-en="Anthropic to Enter Nasdaq 100, CoreWeave Exit in Index Reshuffle">Anthropic 將加入 Nasdaq-100、CoreWeave 被剔除，12 月 21 日生效</span>
+                        <span class="en" lang="en">Anthropic to Enter Nasdaq 100, CoreWeave Exit in Index Reshuffle</span>
+                      </span>
+                      <div class="copy">
+                          <p data-en="The Nasdaq-100 annual reconstitution drives significant passive flows, and AI companies entering or leaving the index reflect the market repricing AI capital spending and profitability.">Nasdaq-100 年度重組是被動資金流向的重要事件，AI 公司進出指數也反映市場對 AI 資本開支與獲利能力的重新定價。</p>
+                          <p data-en="Nasdaq announced the annual reshuffle at 20:00 Eastern on December 11, which is 09:00 Taipei time on December 12 — exactly this window&#x27;s start — with Bloomberg reporting at 01:43 UTC; changes take effect before the open on December 21.">Nasdaq 於美東時間 12 月 11 日 20:00 公布年度重組名單，換算為台北時間 12 月 12 日 09:00、恰在視窗起點，Bloomberg 於 01:43 UTC 報導；變動自 12 月 21 日開盤前生效。</p>
+                          <p data-en="Joining are Anthropic (ANT), General Motors, Hilton, Kimberly-Clark and Medline; leaving are Alnylam, CoreWeave, DexCom, Microchip Technology and Old Dominion Freight Line. Anthropic enters under the Fast Entry rule already confirmed on December 3, so the new information is the full five-in, five-out list; CoreWeave joined only on June 22, 2026 and exits about six months later.">加入者為 Anthropic（ANT）、General Motors、Hilton、Kimberly-Clark 與 Medline，移除 Alnylam、CoreWeave、DexCom、Microchip Technology 與 Old Dominion Freight Line；Anthropic 依 Fast Entry 條款加入、Nasdaq 已於 12 月 3 日先行確認，本次新資訊主要是完整五進五出名單，CoreWeave 則是 2026 年 6 月 22 日才加入、約六個月後退出。</p>
+                          <p data-en="Index inclusion brings passive buying and liquidity, while CoreWeave&#x27;s exit highlights the tension between AI cloud valuations and index eligibility; the announcement came on Friday evening US time and should not be described as a December 12 daytime announcement.">指數納入將帶來被動買盤與流動性，CoreWeave 退出則凸顯 AI 雲端業者股價波動與指數資格之間的張力；宣布時間為美國週五晚間，不應誤稱為 12 月 12 日美國白天宣布。</p>
+                      </div>
+                    </div>
+                    <div class="source">
+                      <span class="src-label" data-en="SOURCE">來源</span>
+                      <span><a href="https://www.bloomberg.com/news/articles/2026-12-12/anthropic-to-enter-nasdaq-100-coreweave-exit-in-index-reshuffle" target="_blank" rel="noopener">Bloomberg</a> · <a href="https://www.moneycontrol.com/news/business/markets/anthropic-to-enter-nasdaq-100-coreweave-exit-in-index-reshuffle-14102141.html" target="_blank" rel="noopener">Moneycontrol</a> · <a href="https://www.manilatimes.net/2026/12/12/tmt-newswire/globenewswire/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index/2488833/amp" target="_blank" rel="noopener">GlobeNewswire 經 Manila Times</a></span>
+                      <span data-en="The announcement landed exactly at the window start (09:00 Taipei time, December 12); Anthropic&#x27;s entry had been pre-confirmed on December 3.">宣布時刻恰在視窗起點（台北 12 月 12 日 09:00）；Anthropic 加入已於 12 月 3 日先行確認。</span>
+                    </div>
+                  </div>
+                </article>
+                <article class="story reveal" data-category="其他" id="t8" data-entry="8" data-en-aria="Story 8: Chinese-speaking hackers used AI to breach 80 different US government websites in hours, researchers say" aria-label="第 8 條：研究稱 AI 工具助駭客數小時入侵 80 多個美國政府網站，CISA 週六回應">
+                  <div class="story-row">
+                    <span class="index" aria-hidden="true">08</span>
+                    <div class="story-main">
+                      <span class="heading">
+                        <span class="story-meta"><em data-en="Other">其他</em></span>
+                        <span class="title" data-en="Chinese-speaking hackers used AI to breach 80 different US government websites in hours, researchers say">研究稱 AI 工具助駭客數小時入侵 80 多個美國政府網站，CISA 週六回應</span>
+                        <span class="en" lang="en">Chinese-speaking hackers used AI to breach 80 different US government websites in hours, researchers say</span>
+                      </span>
+                      <div class="copy">
+                          <p data-en="After Microsoft released patches on Tuesday, the related vulnerabilities were exploited at scale; the attacks themselves occurred earlier this week, before this window, and the new developments inside the window are the research publication and the official response.">微軟週二釋出修補後，相關漏洞遭大規模利用，攻擊本身發生在本週、視窗之前；視窗內的新發展是研究公布與官方回應。</p>
+                          <p data-en="CNN updated its reporting on December 12, citing new research from UK security firm Infrawatch that Chinese-speaking hackers used an AI toolset called Artex to breach more than 80 US government websites within hours, with the Cybersecurity and Infrastructure Security Agency (CISA) responding on Saturday.">CNN 12 月 12 日更新報導，引述英國資安公司 Infrawatch 的新研究，稱中文使用者駭客使用名為 Artex 的 AI 工具組，在數小時內入侵 80 多個美國政府網站，美國網路安全暨基礎設施安全局（CISA）於週六作出回應。</p>
+                          <p data-en="The affected sites include seven federal agencies — three with national-security roles — multiple federal courts, ten state agencies and 45 municipal bodies, with web shells implanted and backup access paths established; whether intruders reached internal networks, or whether this connects to the unemployment-system attacks, remains unclear.">受影響範圍包括 7 個聯邦機構（其中 3 個具國家安全職責）、多個聯邦法院、10 個州機構與 45 個市政單位，攻擊者植入 web shell 並建立備援路徑；是否深入內網、與失業系統攻擊是否相關均未明。</p>
+                          <p data-en="Attribution is not established and no specific state actor should be asserted; but AI tooling compressing mass scanning and intrusion into hours puts new time pressure on government patching speed and exposure management.">歸因尚未確定，不應斷言為特定國家行為；但 AI 工具把大規模掃描與入侵壓縮到數小時，顯示政府網站的修補速度與暴露面管理正面臨新的時間壓力。</p>
+                      </div>
+                    </div>
+                    <div class="source">
+                      <span class="src-label" data-en="SOURCE">來源</span>
+                      <span><a href="https://www.cnn.com/2026/12/11/politics/chinese-speaking-hackers-ai-breach-80-us-government-websites?cid=external-feeds_iluminar_meta" target="_blank" rel="noopener">CNN</a> · <a href="https://whitefishbay.badgercurrent.com/article/chinese-speaking-hackers-used-ai-to-breach-80-different-us-government-websites-i-iu9ymj?site=whitefishbay" target="_blank" rel="noopener">CNN 轉載（Badger Current）</a></span>
+                      <span data-en="The attacks predate the window; inside it are the research publication and CISA&#x27;s Saturday response. Single research source chain (Infrawatch via CNN); attribution unresolved.">攻擊在視窗前，視窗內為研究公布與 CISA 週六回應；單一研究來源鏈（Infrawatch 經 CNN），歸因未定。</span>
+                    </div>
+                  </div>
+                </article>
+                <article class="story reveal" data-category="其他" id="t9" data-entry="9" data-en-aria="Story 9: Google may have paused its work with data labeling startup Mercor" aria-label="第 9 條：據報導 Google 暫停與資料標註商 Mercor 合作，原因與日期未確認">
+                  <div class="story-row">
+                    <span class="index" aria-hidden="true">09</span>
+                    <div class="story-main">
+                      <span class="heading">
+                        <span class="story-meta"><em data-en="Other">其他</em></span>
+                        <span class="title" data-en="Google may have paused its work with data labeling startup Mercor">據報導 Google 暫停與資料標註商 Mercor 合作，原因與日期未確認</span>
+                        <span class="en" lang="en">Google may have paused its work with data labeling startup Mercor</span>
+                      </span>
+                      <div class="copy">
+                          <p data-en="AI training and post-training depend heavily on external expert data, and compliance and provenance disputes in the data-labelling supply chain have become sensitive for frontier labs in recent months.">AI 訓練與後訓練高度依賴外部專家資料，資料標註供應鏈的合規與來源爭議，近月成為前沿實驗室的敏感議題。</p>
+                          <p data-en="Forbes reported on December 11 that Google had paused work with data-labelling company Mercor, and TechCrunch followed on December 12 at 20:50 UTC; Google declined to comment, the exact date and reason for any pause are unconfirmed, and sources said it was unrelated to Mercor&#x27;s China business.">Forbes 先於 12 月 11 日報導 Google 暫停與資料標註公司 Mercor 的合作，TechCrunch 12 月 12 日 20:50 UTC 跟進；Google 拒絕評論，暫停的確切日期與原因未確認，知情人士稱與 Mercor 的中國業務無關。</p>
+                          <p data-en="Mercor is valued at about US$20 billion and raised US$750 million roughly a month ago; rival Micro1 alleges Chinese AI companies are catching up by distilling US models and buying expert post-training data from US vendors, which Mercor denies, saying distillation is strictly prohibited, and it has told The Economist it is winding down its China business, put at under 1% of revenue.">Mercor 估值約 200 億美元、約一個月前募資 7.5 億美元；競爭對手 Micro1 指控中國 AI 公司靠蒸餾美國模型與購買美國廠商的專家後訓練資料追趕，Mercor 否認並稱嚴禁蒸餾，且已向《經濟學人》表示逐步結束中國業務、稱中國銷售占營收不到 1%。</p>
+                          <p data-en="This is a single reporting chain from Forbes to TechCrunch, not two independent confirmations; if the pause is real, major labs are tightening vendor scrutiny, and expert-data flows and anti-distillation controls are becoming a new competitive front.">這屬單一報導鏈（Forbes 到 TechCrunch），不可寫成雙獨立來源確認；若暫停屬實，顯示大型實驗室正收緊資料供應商審查，專家資料的流向與蒸餾防範將成為產業競爭的新戰場。</p>
+                      </div>
+                    </div>
+                    <div class="source">
+                      <span class="src-label" data-en="SOURCE">來源</span>
+                      <span><a href="https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/" target="_blank" rel="noopener">TechCrunch</a></span>
+                      <span data-en="Single reporting chain (Forbes to TechCrunch); Google declined to comment. Pause date and reason unconfirmed; headline downgraded to an attributed report.">單一報導鏈（Forbes→TechCrunch），Google 拒絕評論；暫停日期與原因未確認，標題已降級為「據報導」。</span>
+                    </div>
+                  </div>
+                </article>
+                <article class="story reveal" data-category="政策" id="t10" data-entry="10" data-en-aria="Story 10: Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers" aria-label="第 10 條：前 OpenAI 與 Anthropic 安全員工轉向推動立法，擬限制前沿 AI 研發算力">
+                  <div class="story-row">
+                    <span class="index" aria-hidden="true">10</span>
+                    <div class="story-main">
+                      <span class="heading">
+                        <span class="story-meta"><em data-en="Policy">政策</em></span>
+                        <span class="title" data-en="Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers">前 OpenAI 與 Anthropic 安全員工轉向推動立法，擬限制前沿 AI 研發算力</span>
+                        <span class="en" lang="en">Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers</span>
+                      </span>
+                      <div class="copy">
+                          <p data-en="Former safety staff at frontier labs have usually turned to open letters and interviews after leaving; this time two of them have joined a legislative advocacy nonprofit, shifting the ask from voluntary commitments to binding rules.">前沿實驗室內部安全人員離職後轉向倡議，過去多停留在公開信與訪談；這次兩人直接加入推動立法的非營利組織，訴求從自願承諾轉向強制規範。</p>
+                          <p data-en="TechCrunch reported on December 12 at 18:00 UTC that former Anthropic staffer Gavin Weinberg and former OpenAI safety staffer Jasmine Wang announced in the past week that they were joining the nonprofit Encode; exact announcement dates are unconfirmed, with one source putting Weinberg&#x27;s on December 7, outside this window, so this item rests on the December 12 reporting and bill progress.">TechCrunch 12 月 12 日 18:00 UTC 報導，前 Anthropic 的 Gavin Weinberg 與前 OpenAI 的 Jasmine Wang 於過去一週宣布加入非營利組織 Encode；加入的確切日期未確認，其中 Weinberg 宣布加入有來源稱在 12 月 7 日、屬視窗外，本條以 12 日報導與法案進展為主。</p>
+                          <p data-en="The bills they back include California SB 27, which could limit frontier AI research compute and require waiting periods after weight changes; California&#x27;s AB 1 ASSURE Act, with state-appointed independent safety assessors and emergency shutdown authority; New York&#x27;s RAISE Act 2.0; and federal FRONTIER, SAFE AI and AI whistleblower protection bills. Weinberg says Claude&#x27;s share of Anthropic&#x27;s research work rose from about 1% in February to about 26% in August, and Anthropic has trialled a 14-day waiting period and delayed next-generation pre-training by at least six weeks.">兩人推動的法案包括加州 SB 27（可限制前沿 AI 研發算力、要求權重變更後等待期）、加州 AB 1 ASSURE Act（州派獨立安全評估員、具緊急停機權）、紐約 RAISE Act 2.0，以及聯邦 FRONTIER Act、SAFE AI Act 與 AI 吹哨者保護法案；Weinberg 稱 Claude 參與 Anthropic 研發的比例由 2 月約 1% 升至 8 月約 26%，Anthropic 已試行 14 天等待期並延後下一代預訓練至少六週。</p>
+                          <p data-en="Insider accounts turn AI-accelerated research from an abstract risk into concrete legislative rationale; passage is uncertain, but state-level compute limits and shutdown authority, if enacted, would directly change frontier labs&#x27; research cadence.">內部人士的說法讓「AI 參與研發加速」從抽象風險變成具體立法理由；法案能否通過未定，但州層級的算力限制與停機權若落地，將直接改變前沿實驗室的研發節奏。</p>
+                      </div>
+                    </div>
+                    <div class="source">
+                      <span class="src-label" data-en="SOURCE">來源</span>
+                      <span><a href="https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/" target="_blank" rel="noopener">TechCrunch</a> · <a href="https://www.ithome.com/1/041/079.htm" target="_blank" rel="noopener">IT之家（轉 TechCrunch）</a></span>
+                      <span data-en="Single main source (TechCrunch, including on-record interviews and company responses); the joining announcement date is unconfirmed and flagged.">單一主要來源（TechCrunch，含當事人受訪與公司回應）；加入宣布日期未確認，已註明。</span>
+                    </div>
+                  </div>
+                </article>
+                <article class="story reveal" data-category="應用" id="t11" data-entry="11" data-en-aria="Story 11: WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works" aria-label="第 11 條：據 Wired 報導，WhatsApp 推出裝置端 AI 詐騙警示 beta">
+                  <div class="story-row">
+                    <span class="index" aria-hidden="true">11</span>
+                    <div class="story-main">
+                      <span class="heading">
+                        <span class="story-meta"><em data-en="Apps">應用</em></span>
+                        <span class="title" data-en="WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works">據 Wired 報導，WhatsApp 推出裝置端 AI 詐騙警示 beta</span>
+                        <span class="en" lang="en">WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works</span>
+                      </span>
+                      <div class="copy">
+                          <p data-en="Message fraud is among the most common entry points for online crime, with Kaspersky research attributing 43% of messaging scam cases to WhatsApp, while end-to-end encryption limits server-side interception.">訊息詐騙是全球最常見的網路犯罪入口之一，Kaspersky 研究稱訊息詐騙案例有 43% 使用 WhatsApp；端到端加密也讓平台難以在伺服器端攔截。</p>
+                          <p data-en="Wired reported on December 12 that WhatsApp is rolling out an on-device AI scam alert tool; the piece first appeared in WIRED&#x27;s Spanish edition, the actual start date is unconfirmed, and Wired is currently the only original source found, so this launch item is downgraded to an attributed report.">Wired 12 月 12 日報導 WhatsApp 開始推出裝置端 AI 詐騙警示工具；原文先刊於 WIRED 西班牙文版，實際啟動日期未確認，目前僅找到 Wired 一個原始來源，屬發布類單一來源，故標題降級為「據 Wired 報導」。</p>
+                          <p data-en="When a message from an unknown sender shows scam characteristics, an on-device machine-learning model analyses it on the phone, shows a warning visible only to the recipient, pauses the conversation, and displays the sender&#x27;s location and shared groups; message content is not sent to Meta, encryption is preserved, the feature must be switched on manually, and it is in beta in English-speaking countries with other languages expected from next year.">未知傳送者的訊息若具詐騙特徵，裝置端機器學習模型會在手機上分析並顯示僅收件人可見的警告、暫停對話，同時顯示傳送者位置與共同群組；訊息內容不送交 Meta，維持端到端加密，功能須在設定中手動開啟，先於英語國家 beta、其他語言預計明年起支援。</p>
+                          <p data-en="Moving detection on-device is the encrypted platforms&#x27; compromise against fraud; impact will depend on false-positive rates and whether users opt in, and the full rollout scope and timing still await Meta confirmation.">把偵測搬到裝置端是加密平台對抗詐騙的折衷路線；成效取決於誤報率與使用者是否願意手動開啟，正式推出範圍與時間仍待 Meta 官方確認。</p>
+                      </div>
+                    </div>
+                    <div class="source">
+                      <span class="src-label" data-en="SOURCE">來源</span>
+                      <span><a href="https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on" target="_blank" rel="noopener">Wired</a></span>
+                      <span data-en="Single source for a launch item, downgraded to an attributed Wired report; the actual start date is unconfirmed.">發布類單一來源，已降級為「據 Wired 報導」；實際啟動日期未確認。</span>
+                    </div>
+                  </div>
+                </article>
+                <article class="story reveal" data-category="開源" id="t12" data-entry="12" data-en-aria="Story 12: 未確認" aria-label="第 12 條：昇騰開源大會發布開放智算生態報告：CANN 開源逾 3,500 萬行、外部貢獻逾半">
+                  <div class="story-row">
+                    <span class="index" aria-hidden="true">12</span>
+                    <div class="story-main">
+                      <span class="heading">
+                        <span class="story-meta"><em data-en="Open Source">開源</em></span>
+                        <span class="title" data-en="未確認">昇騰開源大會發布開放智算生態報告：CANN 開源逾 3,500 萬行、外部貢獻逾半</span>
+                        <span class="en" lang="en">未確認</span>
+                      </span>
+                      <div class="copy">
+                          <p data-en="Ascend&#x27;s weakness has long been seen as software ecosystem rather than hardware specifications, making the openness of the CANN stack central to whether model companies adopt domestic compute.">華為昇騰的短板長期被認為在軟體生態而非硬體規格，CANN 軟體棧的開放程度因此成為本土算力能否被模型公司採用的關鍵。</p>
+                          <p data-en="The 2026 Ascend open-source software conference was held on December 12 at Beijing&#x27;s Zhongguancun International Innovation Center, releasing an open intelligent-computing ecosystem report and launching a joint open-ecosystem initiative.">12 月 12 日 2026 昇騰開源軟體大會在北京中關村國際創新中心舉行，會上發布《開放智算生態發展報告》，並發起 AI 開源開放生態共建倡議。</p>
+                          <p data-en="The report says the CANN community has open-sourced more than 35 million lines of code with external contributions above 50%, and Ascend has integrated with more than 90 mainstream open-source communities; the event also disclosed MiniMax M4 at 2.74 trillion parameters with 1M context, claiming per-token KV capacity down fourfold and prefill and decoding throughput up 4.48x and 8x respectively with Ascend — vendor figures.">報告稱 CANN 社區已開源逾 3,500 萬行程式碼、外部貢獻占比逾 50%，昇騰已與 90 多個主流開源社區融合；會上並披露 MiniMax M4 總參數 2.74 兆、1M 上下文，聯合昇騰後單 token KV 容量降 4 倍，Prefilling 與 Decoding 吞吐分別提升 4.48 倍與 8 倍，以上為廠商口徑。</p>
+                          <p data-en="If external contributions truly exceed half, the Ascend ecosystem is shifting from Huawei-only maintenance to community co-building; the two reports are highly similar and likely share a press-release source, so performance and contribution figures await independent verification.">外部貢獻逾半若屬實，顯示昇騰生態正從華為單方維護轉向社群共建；但兩篇報導內容高度相似、疑同源新聞稿，效能與貢獻數字仍待獨立核實。</p>
+                      </div>
+                    </div>
+                    <div class="source">
+                      <span class="src-label" data-en="SOURCE">來源</span>
+                      <span><a href="https://feng.ifeng.com/c/8ynma8qVdxk" target="_blank" rel="noopener">鳳凰網大風號</a> · <a href="https://www.tvcn.com.cn/tech/5277317.html" target="_blank" rel="noopener">中文視訊</a></span>
+                      <span data-en="The two sources may share one press release; performance figures are vendor-stated; original English title unconfirmed.">兩來源疑同源新聞稿；效能數字為廠商口徑；英文原標題未確認。</span>
+                    </div>
+                  </div>
+                </article>
+                <article class="story reveal" data-category="政策" id="t13" data-entry="13" data-en-aria="Story 13: 未確認" aria-label="第 13 條：密碼學公開信簽署增至約 200 人，要求 Anthropic 與 OpenAI 恢復研究存取">
+                  <div class="story-row">
+                    <span class="index" aria-hidden="true">13</span>
+                    <div class="story-main">
+                      <span class="heading">
+                        <span class="story-meta"><em data-en="Policy">政策</em></span>
+                        <span class="title" data-en="未確認">密碼學公開信簽署增至約 200 人，要求 Anthropic 與 OpenAI 恢復研究存取</span>
+                        <span class="en" lang="en">未確認</span>
+                      </span>
+                      <div class="copy">
+                          <p data-en="Anthropic updated Claude&#x27;s usage policy on Wednesday to bar answers to cryptography-related mathematics questions, with OpenAI applying similar limits; researchers worried legitimate cryptography work would be blocked too, and an open letter was issued on December 11, covered in the previous issue.">Anthropic 本週三更新 Claude 使用政策，禁止回答密碼學相關數學問題，OpenAI 亦有類似限制；研究人員擔心正當密碼學研究被一併封鎖，公開信已於 12 月 11 日發出、上一期曾報導。</p>
+                          <p data-en="By Saturday, December 12, signatories had grown to roughly 200 cryptography experts, reported by Chinese media on the morning of December 13 citing Business Insider; the growth in signatories is the new development inside this window.">至 12 月 12 日週六，公開信簽署人增至約 200 名密碼學專家，中文媒體 12 月 13 日清晨轉述《商業內幕》報導；簽署人數成長是視窗內的新進展。</p>
+                          <p data-en="The letter asks for restored cryptography research access for qualified researchers rather than the general public, so defenders can use frontier models to audit cryptographic systems; neither company had commented as of the reports.">公開信訴求恢復合格研究人員（而非一般公眾）的密碼學研究存取，讓防禦方能用前沿模型檢查密碼系統；兩家公司截至報導時均未置評。</p>
+                          <p data-en="The dispute centres on tiered access for dual-use capability: limits that are too broad weaken defensive research, while loose access invites misuse, and how labs design researcher verification will test their safety policies.">這場爭議的核心是雙用途能力的分級存取：限制太寬會削弱防禦研究，太鬆又可能被濫用；實驗室如何設計研究人員驗證機制，將成為後續安全政策的試金石。</p>
+                      </div>
+                    </div>
+                    <div class="source">
+                      <span class="src-label" data-en="SOURCE">來源</span>
+                      <span><a href="https://tech.ifeng.com/c/8yoahUT6W13" target="_blank" rel="noopener">鳳凰網科技</a> · <a href="https://www.ithome.com/1/041/077.htm" target="_blank" rel="noopener">IT之家</a></span>
+                      <span data-en="The letter was issued on December 11 (covered last issue); this item is the new development of signatories rising to about 200. Sources relay Business Insider.">公開信 12 月 11 日發出（上一期已報導），本條為簽署增至約 200 人的新進展；來源為轉述《商業內幕》。</span>
+                    </div>
+                  </div>
+                </article>
+                <article class="story reveal" data-category="政策" id="t14" data-entry="14" data-en-aria="Story 14: 未確認" aria-label="第 14 條：Anthropic 早期投資人 Jaan Tallinn 呼籲暫停訓練更強模型">
+                  <div class="story-row">
+                    <span class="index" aria-hidden="true">14</span>
+                    <div class="story-main">
+                      <span class="heading">
+                        <span class="story-meta"><em data-en="Policy">政策</em></span>
+                        <span class="title" data-en="未確認">Anthropic 早期投資人 Jaan Tallinn 呼籲暫停訓練更強模型</span>
+                        <span class="en" lang="en">未確認</span>
+                      </span>
+                      <div class="copy">
+                          <p data-en="Jaan Tallinn is one of Anthropic&#x27;s earliest backers, leading its US$124 million Series A in May 2021, and a long-time AI safety advocate, so his dual role as investor and advocate draws particular attention.">Jaan Tallinn 是 Anthropic 最早期的金主之一，2021 年 5 月領投其 1.24 億美元 A 輪；他同時長期倡議 AI 安全，投資與倡議的雙重身分使他的表態格外受關注。</p>
+                          <p data-en="The Financial Times reported on December 12 that Tallinn called in an interview for a pause on training more powerful AI models; the interview date is unconfirmed, and Sina Finance and Cnyes relayed the same FT report the same day rather than conducting independent interviews.">英國《金融時報》12 月 12 日報導 Tallinn 受訪呼籲暫停訓練更強的 AI 模型；受訪確切日期未確認，新浪財經與鉅亨網同日轉述，皆源自同一篇金融時報報導、非兩個獨立採訪。</p>
+                          <p data-en="The report puts Anthropic&#x27;s market value at about US$1.5 trillion after listing last month, by its account, and the company declined to comment on Tallinn&#x27;s call; no detailed scope or duration for a pause was reported.">報導稱 Anthropic 上月上市、市值約 1.5 兆美元（報導口徑），公司對 Tallinn 的呼籲拒絕置評；暫停訓練的具體範圍與時長，報導未見完整方案。</p>
+                          <p data-en="An early investor publicly urging a halt just as Anthropic&#x27;s valuation peaks highlights the tension between safety advocacy and commercial expansion; for now this is public pressure, with no evidence it changes lab training schedules.">在 Anthropic 市值創新高之際，早期投資人公開喊停，凸顯安全倡議與商業擴張之間的張力；這類呼籲目前仍屬輿論壓力，是否影響實驗室訓練節奏，尚無證據。</p>
+                      </div>
+                    </div>
+                    <div class="source">
+                      <span class="src-label" data-en="SOURCE">來源</span>
+                      <span><a href="https://finance.sina.cn/usstock/mggd/2026-12-12/detail-inkcweqr5826544.d.html" target="_blank" rel="noopener">新浪財經</a> · <a href="https://news.cnyes.com/news/id/6691685" target="_blank" rel="noopener">鉅亨網</a></span>
+                      <span data-en="Single reporting chain (Financial Times via Sina and Anue); interview date unconfirmed; market-cap figure as reported.">單一報導鏈（金融時報經新浪、鉅亨轉述）；受訪日期未確認；市值為報導口徑。</span>
+                    </div>
+                  </div>
+                </article>
+                <article class="story reveal" data-category="政策" id="t15" data-entry="15" data-en-aria="Story 15: Australia’s Albanese to Discuss Cyberattacks With AI Leaders" aria-label="第 15 條：澳洲總理將在 G20 場邊會見三大 AI 執行長，討論網攻威脅">
+                  <div class="story-row">
+                    <span class="index" aria-hidden="true">15</span>
+                    <div class="story-main">
+                      <span class="heading">
+                        <span class="story-meta"><em data-en="Policy">政策</em></span>
+                        <span class="title" data-en="Australia’s Albanese to Discuss Cyberattacks With AI Leaders">澳洲總理將在 G20 場邊會見三大 AI 執行長，討論網攻威脅</span>
+                        <span class="en" lang="en">Australia’s Albanese to Discuss Cyberattacks With AI Leaders</span>
+                      </span>
+                      <div class="copy">
+                          <p data-en="Australia saw a week of cyberattacks hitting Woolworths, Bunnings, Australia Post, health institutions and the Attorney-General&#x27;s department, with the government saying AI is accelerating the trend and attack attempts averaging one every six minutes; whether AI caused each incident is unproven.">澳洲一週內接連傳出 Woolworths、Bunnings、Australia Post、醫療機構與檢察總長部門等遭網攻，政府稱 AI 正在加速此趨勢、平均每六分鐘就有一次攻擊嘗試；各案是否由 AI 造成未經證實。</p>
+                          <p data-en="Prime Minister Albanese said on December 11 that he would meet Anthropic&#x27;s Dario Amodei, Alphabet&#x27;s Sundar Pichai and OpenAI&#x27;s Sam Altman on the sidelines of the G20 in Florida; Bloomberg published its report at 00:07 UTC on December 13, inside this window, but the meeting has not yet happened and no outcome is confirmed.">總理 Albanese 12 月 11 日表示，將在佛羅里達 G20 場邊會見 Anthropic 的 Dario Amodei、Alphabet 的 Sundar Pichai 與 OpenAI 的 Sam Altman；Bloomberg 於 12 月 13 日 00:07 UTC 刊出報導、屬視窗內，會面本身尚未發生、結果未確認，不可寫成已會面或已達成協議。</p>
+                          <p data-en="The talks are to cover cyberattack threats and AI companies&#x27; responsibilities, with Canberra seeking more help from frontier labs on detection and defence; specific asks and commitments are not yet public.">會談主題為網攻威脅與 AI 公司的責任，澳洲政府希望前沿實驗室在偵測與防禦上提供更多協助；具體訴求與承諾尚未公布。</p>
+                          <p data-en="Following other governments pressing AI companies on safety responsibilities, Australia is taking the issue to the G20 sidelines, showing cyber defence becoming an immediate AI governance agenda; impact depends on verifiable cooperation after the meeting.">繼多國政府要求 AI 公司承擔安全責任後，澳洲把議題帶上 G20 場邊，顯示網攻防禦正成為 AI 治理的即時議程；實際成效取決於會後是否有可核實的合作安排。</p>
+                      </div>
+                    </div>
+                    <div class="source">
+                      <span class="src-label" data-en="SOURCE">來源</span>
+                      <span><a href="https://www.bloomberg.com/news/articles/2026-12-13/australia-s-albanese-to-discuss-cyberattacks-with-ai-leaders" target="_blank" rel="noopener">Bloomberg</a> · <a href="https://www.channelnewsasia.com/business/australia-pm-meet-ai-ceos-cyberattacks-threatens-economy-6708931" target="_blank" rel="noopener">CNA／Reuters</a></span>
+                      <span data-en="Albanese said on December 11 that he would meet them, with Bloomberg reporting inside the window; the meetings have not yet happened and causation for each case is unproven.">Albanese 12 月 11 日表示將會面，Bloomberg 報導在視窗內；會面尚未發生，各案與 AI 的因果未證實。</span>
+                    </div>
+                  </div>
+                </article>
+            <p class="empty" id="emptyMsg34" data-en="No stories under the current filter.">當前篩選下沒有資訊。</p>
+          </div>
+        </section>
+
+        <footer class="source-notes">
+          <h2>SOURCE<br />NOTES</h2>
+          <div>
+            <details>
+              <summary data-en="View sourcing and verification notes for this issue">檢視本期採集與核驗說明</summary>
+              <ul>
+                  <li data-en="15 items; window 2026-12-12 09:00 to 2026-12-13 09:00 Taipei time. Plan B checks: Aleph Alpha&#x27;s Bienenelfe-Mini was verified against the official blog (Dec 12), the Hugging Face repository timestamp (Dec 12, 09:05 UTC) and same-day reporting; OpenAI&#x27;s math manuscripts against the public repository addition time (about 16:59 UTC on Dec 12) and multiple same-day reports, with peer review explicitly pending; WhatsApp&#x27;s scam alert rests on Wired alone with an unconfirmed start date and is downgraded to an attributed report; the Kimi Ascend adaptation and Ascend ecosystem report rely on same-source coverage, noted per item; Google–Mercor is a single Forbes-to-TechCrunch chain with a downgraded headline; the Tallinn and cryptographers&#x27; letter items are single-chain relays, noted as such.">本期 15 條，時間視窗為 2026-12-12 09:00 至 2026-12-13 09:00（台北時間）。方案 B：發布類條目核驗結果——Aleph Alpha Bienenelfe-Mini 以官方部落格（12 月 12 日）、Hugging Face 倉庫時間（12 月 12 日 09:05 UTC）與同日報導三方核對事件日期，通過；OpenAI 數學手稿以公開倉庫加入時間（12 月 12 日約 16:59 UTC）與多家同日報導核對，並註明未經同行評審；WhatsApp 詐騙警示僅 Wired 單一原始來源、啟動日未確認，已降級為「據 Wired 報導」；Kimi 昇騰適配與昇騰開源大會報告為同源轉載／疑同源新聞稿，已於條目備註說明；Google 與 Mercor 為 Forbes 到 TechCrunch 單一報導鏈、標題降級；Jaan Tallinn 與密碼學公開信皆為單一報導鏈轉述，已註明。</li>
+                  <li data-en="Boundary items (origin before the window, new development inside it, flagged per item): Taiwan&#x27;s sovereign AI plan was announced Dec 11 with Premier Cho&#x27;s elaboration on Dec 12; Anthropic&#x27;s Nasdaq-100 entry was announced 20:00 Eastern Dec 11, exactly 09:00 Taipei Dec 12, with eligibility pre-confirmed Dec 3; the 80-plus government-site breaches occurred earlier in the week, with research publication and CISA&#x27;s Saturday response inside the window; the cryptographers&#x27; letter was issued Dec 11 (covered last issue) and reached about 200 signatories on Dec 12; Australia&#x27;s prime minister announced planned AI CEO meetings on Dec 11 with Bloomberg reporting inside the window, meetings not yet held; the ex-safety staff Encode announcement date is unconfirmed and rests on TechCrunch&#x27;s Dec 12 report.">邊界條目說明（事件源頭在視窗前、視窗內有新進展，已逐條標明）：台灣主權 AI 方案 12 月 11 日宣布、12 日卓榮泰進一步說明；Anthropic 加入 Nasdaq-100 於美東 12 月 11 日 20:00 宣布、恰為台北 12 月 12 日 09:00 視窗起點，且加入資格已於 12 月 3 日先行確認；80 多個政府網站入侵攻擊發生在本週、視窗內為研究公布與 CISA 週六回應；密碼學公開信 12 月 11 日發出（上一期已報導）、12 日簽署增至約 200 人；澳洲總理 12 月 11 日表示將會面 AI 執行長、Bloomberg 報導在視窗內，會面尚未發生；前安全員工加入 Encode 的宣布日期未確認，以 12 日 TechCrunch 報導為準。</li>
+                  <li data-en="Excluded as outside the window or already covered: GPT-6.3 Astra launch and Artificial Analysis entry (Dec 11, 19:00 UTC, last issue&#x27;s lead); OpenAI&#x27;s fourth-quarter revenue miss (Dec 11, 23:53 UTC, last issue item 2); Anthropic&#x27;s risk-rating update and Claude Duet opening (Dec 10); Thinking Machines Inkling 2 Mini Base (about Dec 11, 22:39 UTC); Ai2 Molmo 3, officially dated Dec 3 and recycled on Dec 12; OpenMOSS ETA0-27B, already covered; Hitachi–Sakana AI (announced Dec 11); OpenAI consumer hardware delay (reported Dec 11); Skyhorse v. SpaceXSI (filed Dec 11); the Formosa Plastics-group 80MW centre (last issue item 15); Nex N3-Preview&#x27;s leaderboard claim, single-sourced and unverified against the board itself.">排除說明（事件日在視窗外或上一期已報導）：GPT-6.3 Astra 發布與 Artificial Analysis 上榜（12 月 11 日 19:00 UTC，上一期頭條）；OpenAI 第四季營收未達目標（12 月 11 日 23:53 UTC，上一期第 2 條，12 日跟進報導不重立）；Anthropic 風險評級與 Claude Duet 開放（12 月 10 日）；Thinking Machines Inkling 2 Mini Base 開源（12 月 11 日約 22:39 UTC）；Ai2 Molmo 3 官方日期 12 月 3 日、12 日報導為翻新；OpenMOSS ETA0-27B 上一期已收、倉庫時間不作事件日期；日立與 Sakana AI 合作（12 月 11 日宣布）；OpenAI 消費級硬體延後（12 月 11 日報導）；Skyhorse 訴 SpaceXSI（12 月 11 日提告）；台化等 80MW 運算中心（上一期第 15 條）；Nex N3-Preview 登榜僅新浪單一來源、未回榜單核實，不收。</li>
+                  <li data-en="Coverage: OpenAI News RSS and Bloomberg Technology RSS were read directly (no new OpenAI items in the window; latest was GPT-6.3 Astra on Dec 11); DeepMind, Anthropic, Microsoft and NVIDIA official channels were checked by search with no in-window releases found; MIT Technology Review and Ars Technica searches found no in-window AI news; VentureBeat&#x27;s feed was not read directly and site search showed no in-window launches; 36Kr originals hit a security check page, and several Chinese and Taiwan outlets had no in-window items or were verified via relays, with INSIDE originals opened. Leaderboards: LMArena, Artificial Analysis and LiveBench leaders unchanged; no verifiable new entries or overtakes on SWE-bench, Aider, HELM or the Hugging Face Open LLM Leaderboard; community heat mainly continued out-of-window GPT-6.3 Astra and Anthropic Model 7 stories.">未讀取與覆蓋說明：OpenAI 新聞 RSS 與 Bloomberg Technology RSS 直接讀取成功（OpenAI 視窗內無新條目，最新為 12 月 11 日 GPT-6.3 Astra）；DeepMind、Anthropic、Microsoft、NVIDIA 官方以搜尋核對，視窗內未發現新發布；MIT Technology Review、Ars Technica 搜尋未找到視窗內 AI 新聞；VentureBeat 未直接讀 feed、站內搜尋未見視窗內新發布；36氪原文遇安全檢測頁、僅讀快訊時間與摘要，機器之心、量子位、愛范兒、鈦媒體、雷鋒網、新智元、智東西、品玩、虎嗅、TechOrange、科技新報、數位時代、T客邦視窗內無新文證據或經轉載核實，INSIDE 已開啟原文核實。跑分榜：LMArena、Artificial Analysis、LiveBench 榜首未變，SWE-bench、Aider、HELM、Hugging Face Open LLM Leaderboard 視窗內無可證實的新登頂、超車或新上榜；社群熱度主要延續 GPT-6.3 Astra 與 Anthropic Model 7 等視窗外事件，不重複立條。</li>
+              </ul>
+            </details>
+            <div class="footer-actions">
+              <button type="button" class="btn-inv to-top-btn" id="toTop34" data-en="Back to top ↑">回到頂部 ↑</button>
+            </div>
+            <p class="end" data-en="AI Daily Briefing · Generated by Muse · For personal reading only">AI 每日早報 · 由 Muse 生成 · 僅供個人閱讀參考</p>
+          </div>
+        </footer>
+      </div>
+      <div class="issue" data-date="2026-12-12" hidden>
         <section class="hero" aria-labelledby="issue-title-12">
           <div class="hero-main">
             <div class="issue-line">
@@ -154,7 +631,8 @@
               <div class="mast-controls">
                 <span class="control date-control">
                   <select class="issue-picker" aria-label="選擇早報日期" data-en-aria="Choose an issue date">
-                    <option value="2026-12-12" selected data-en="2026.12.12 · LATEST">2026.12.12 · 最新</option>
+                    <option value="2026-12-13" selected data-en="2026.12.13 · LATEST">2026.12.13 · 最新</option>
+                    <option value="2026-12-12">2026.12.12</option>
                     <option value="2026-12-11">2026.12.11</option>
                     <option value="2026-12-10">2026.12.10</option>
                     <option value="2026-12-09">2026.12.09</option>
@@ -631,7 +1109,8 @@
               <div class="mast-controls">
                 <span class="control date-control">
                   <select class="issue-picker" aria-label="選擇早報日期" data-en-aria="Choose an issue date">
-                    <option value="2026-12-12" selected data-en="2026.12.12 · LATEST">2026.12.12 · 最新</option>
+                    <option value="2026-12-13" selected data-en="2026.12.13 · LATEST">2026.12.13 · 最新</option>
+                    <option value="2026-12-12">2026.12.12</option>
                     <option value="2026-12-11">2026.12.11</option>
                     <option value="2026-12-10">2026.12.10</option>
                     <option value="2026-12-09">2026.12.09</option>
@@ -1124,7 +1603,8 @@
               <div class="mast-controls">
                 <span class="control date-control">
                   <select class="issue-picker" aria-label="選擇早報日期" data-en-aria="Choose an issue date">
-                    <option value="2026-12-12" selected data-en="2026.12.12 · LATEST">2026.12.12 · 最新</option>
+                    <option value="2026-12-13" selected data-en="2026.12.13 · LATEST">2026.12.13 · 最新</option>
+                    <option value="2026-12-12">2026.12.12</option>
                     <option value="2026-12-11">2026.12.11</option>
                     <option value="2026-12-10">2026.12.10</option>
                     <option value="2026-12-09">2026.12.09</option>
@@ -1616,7 +2096,8 @@
               <div class="mast-controls">
                 <span class="control date-control">
                   <select class="issue-picker" aria-label="選擇早報日期" data-en-aria="Choose an issue date">
-                    <option value="2026-12-12" selected data-en="2026.12.12 · LATEST">2026.12.12 · 最新</option>
+                    <option value="2026-12-13" selected data-en="2026.12.13 · LATEST">2026.12.13 · 最新</option>
+                    <option value="2026-12-12">2026.12.12</option>
                     <option value="2026-12-11">2026.12.11</option>
                     <option value="2026-12-10">2026.12.10</option>
                     <option value="2026-12-09">2026.12.09</option>
@@ -2105,7 +2586,8 @@
               <div class="mast-controls">
                 <span class="control date-control">
                   <select class="issue-picker" aria-label="選擇早報日期" data-en-aria="Choose an issue date">
-                    <option value="2026-12-12" selected data-en="2026.12.12 · LATEST">2026.12.12 · 最新</option>
+                    <option value="2026-12-13" selected data-en="2026.12.13 · LATEST">2026.12.13 · 最新</option>
+                    <option value="2026-12-12">2026.12.12</option>
                     <option value="2026-12-11">2026.12.11</option>
                     <option value="2026-12-10">2026.12.10</option>
                     <option value="2026-12-09">2026.12.09</option>
@@ -2598,7 +3080,8 @@
               <div class="mast-controls">
                 <span class="control date-control">
                   <select class="issue-picker" aria-label="選擇早報日期" data-en-aria="Choose an issue date">
-                    <option value="2026-12-12" selected data-en="2026.12.12 · LATEST">2026.12.12 · 最新</option>
+                    <option value="2026-12-13" selected data-en="2026.12.13 · LATEST">2026.12.13 · 最新</option>
+                    <option value="2026-12-12">2026.12.12</option>
                     <option value="2026-12-11">2026.12.11</option>
                     <option value="2026-12-10">2026.12.10</option>
                     <option value="2026-12-09">2026.12.09</option>
@@ -2962,7 +3445,8 @@
               <div class="mast-controls">
                 <span class="control date-control">
                   <select class="issue-picker" aria-label="選擇早報日期" data-en-aria="Choose an issue date">
-                    <option value="2026-12-12" selected data-en="2026.12.12 · LATEST">2026.12.12 · 最新</option>
+                    <option value="2026-12-13" selected data-en="2026.12.13 · LATEST">2026.12.13 · 最新</option>
+                    <option value="2026-12-12">2026.12.12</option>
                     <option value="2026-12-11">2026.12.11</option>
                     <option value="2026-12-10">2026.12.10</option>
                     <option value="2026-12-09">2026.12.09</option>
@@ -3328,7 +3812,8 @@
               <div class="mast-controls">
                 <span class="control date-control">
                   <select class="issue-picker" aria-label="選擇早報日期" data-en-aria="Choose an issue date">
-                    <option value="2026-12-12" selected data-en="2026.12.12 · LATEST">2026.12.12 · 最新</option>
+                    <option value="2026-12-13" selected data-en="2026.12.13 · LATEST">2026.12.13 · 最新</option>
+                    <option value="2026-12-12">2026.12.12</option>
                     <option value="2026-12-11">2026.12.11</option>
                     <option value="2026-12-10">2026.12.10</option>
                     <option value="2026-12-09">2026.12.09</option>
@@ -3820,7 +4305,8 @@
               <div class="mast-controls">
                 <span class="control date-control">
                   <select class="issue-picker" aria-label="選擇早報日期" data-en-aria="Choose an issue date">
-                    <option value="2026-12-12" selected data-en="2026.12.12 · LATEST">2026.12.12 · 最新</option>
+                    <option value="2026-12-13" selected data-en="2026.12.13 · LATEST">2026.12.13 · 最新</option>
+                    <option value="2026-12-12">2026.12.12</option>
                     <option value="2026-12-11">2026.12.11</option>
                     <option value="2026-12-10">2026.12.10</option>
                     <option value="2026-12-09">2026.12.09</option>
@@ -4313,7 +4799,8 @@
               <div class="mast-controls">
                 <span class="control date-control">
                   <select class="issue-picker" aria-label="選擇早報日期" data-en-aria="Choose an issue date">
-                    <option value="2026-12-12" selected data-en="2026.12.12 · LATEST">2026.12.12 · 最新</option>
+                    <option value="2026-12-13" selected data-en="2026.12.13 · LATEST">2026.12.13 · 最新</option>
+                    <option value="2026-12-12">2026.12.12</option>
                     <option value="2026-12-11">2026.12.11</option>
                     <option value="2026-12-10">2026.12.10</option>
                     <option value="2026-12-09">2026.12.09</option>
@@ -4805,7 +5292,8 @@
               <div class="mast-controls">
                 <span class="control date-control">
                   <select class="issue-picker" aria-label="選擇早報日期" data-en-aria="Choose an issue date">
-                    <option value="2026-12-12" selected data-en="2026.12.12 · LATEST">2026.12.12 · 最新</option>
+                    <option value="2026-12-13" selected data-en="2026.12.13 · LATEST">2026.12.13 · 最新</option>
+                    <option value="2026-12-12">2026.12.12</option>
                     <option value="2026-12-11">2026.12.11</option>
                     <option value="2026-12-10">2026.12.10</option>
                     <option value="2026-12-09">2026.12.09</option>
@@ -5298,7 +5786,8 @@
               <div class="mast-controls">
                 <span class="control date-control">
                   <select class="issue-picker" aria-label="選擇早報日期" data-en-aria="Choose an issue date">
-                    <option value="2026-12-12" selected data-en="2026.12.12 · LATEST">2026.12.12 · 最新</option>
+                    <option value="2026-12-13" selected data-en="2026.12.13 · LATEST">2026.12.13 · 最新</option>
+                    <option value="2026-12-12">2026.12.12</option>
                     <option value="2026-12-11">2026.12.11</option>
                     <option value="2026-12-10">2026.12.10</option>
                     <option value="2026-12-09">2026.12.09</option>
@@ -5789,7 +6278,8 @@
               <div class="mast-controls">
                 <span class="control date-control">
                   <select class="issue-picker" aria-label="選擇早報日期" data-en-aria="Choose an issue date">
-                    <option value="2026-12-12" selected data-en="2026.12.12 · LATEST">2026.12.12 · 最新</option>
+                    <option value="2026-12-13" selected data-en="2026.12.13 · LATEST">2026.12.13 · 最新</option>
+                    <option value="2026-12-12">2026.12.12</option>
                     <option value="2026-12-11">2026.12.11</option>
                     <option value="2026-12-10">2026.12.10</option>
                     <option value="2026-12-09">2026.12.09</option>
@@ -6129,7 +6619,8 @@
               <div class="mast-controls">
                 <span class="control date-control">
                   <select class="issue-picker" aria-label="選擇早報日期" data-en-aria="Choose an issue date">
-                    <option value="2026-12-12" selected data-en="2026.12.12 · LATEST">2026.12.12 · 最新</option>
+                    <option value="2026-12-13" selected data-en="2026.12.13 · LATEST">2026.12.13 · 最新</option>
+                    <option value="2026-12-12">2026.12.12</option>
                     <option value="2026-12-11">2026.12.11</option>
                     <option value="2026-12-10">2026.12.10</option>
                     <option value="2026-12-09">2026.12.09</option>
@@ -6545,7 +7036,8 @@
               <div class="mast-controls">
                 <span class="control date-control">
                   <select class="issue-picker" aria-label="選擇早報日期" data-en-aria="Choose an issue date">
-                    <option value="2026-12-12" selected data-en="2026.12.12 · LATEST">2026.12.12 · 最新</option>
+                    <option value="2026-12-13" selected data-en="2026.12.13 · LATEST">2026.12.13 · 最新</option>
+                    <option value="2026-12-12">2026.12.12</option>
                     <option value="2026-12-11">2026.12.11</option>
                     <option value="2026-12-10">2026.12.10</option>
                     <option value="2026-12-09">2026.12.09</option>
@@ -7036,7 +7528,8 @@
               <div class="mast-controls">
                 <span class="control date-control">
                   <select class="issue-picker" aria-label="選擇早報日期" data-en-aria="Choose an issue date">
-                    <option value="2026-12-12" selected data-en="2026.12.12 · LATEST">2026.12.12 · 最新</option>
+                    <option value="2026-12-13" selected data-en="2026.12.13 · LATEST">2026.12.13 · 最新</option>
+                    <option value="2026-12-12">2026.12.12</option>
                     <option value="2026-12-11">2026.12.11</option>
                     <option value="2026-12-10">2026.12.10</option>
                     <option value="2026-12-09">2026.12.09</option>
@@ -7513,7 +8006,8 @@
               <div class="mast-controls">
                 <span class="control date-control">
                   <select class="issue-picker" aria-label="選擇早報日期" data-en-aria="Choose an issue date">
-                    <option value="2026-12-12" selected data-en="2026.12.12 · LATEST">2026.12.12 · 最新</option>
+                    <option value="2026-12-13" selected data-en="2026.12.13 · LATEST">2026.12.13 · 最新</option>
+                    <option value="2026-12-12">2026.12.12</option>
                     <option value="2026-12-11">2026.12.11</option>
                     <option value="2026-12-10">2026.12.10</option>
                     <option value="2026-12-09">2026.12.09</option>
@@ -7987,7 +8481,8 @@
               <div class="mast-controls">
                 <span class="control date-control">
                   <select class="issue-picker" aria-label="選擇早報日期" data-en-aria="Choose an issue date">
-                    <option value="2026-12-12" selected data-en="2026.12.12 · LATEST">2026.12.12 · 最新</option>
+                    <option value="2026-12-13" selected data-en="2026.12.13 · LATEST">2026.12.13 · 最新</option>
+                    <option value="2026-12-12">2026.12.12</option>
                     <option value="2026-12-11">2026.12.11</option>
                     <option value="2026-12-10">2026.12.10</option>
                     <option value="2026-12-09">2026.12.09</option>
@@ -8461,7 +8956,8 @@
               <div class="mast-controls">
                 <span class="control date-control">
                   <select class="issue-picker" aria-label="選擇早報日期" data-en-aria="Choose an issue date">
-                    <option value="2026-12-12" selected data-en="2026.12.12 · LATEST">2026.12.12 · 最新</option>
+                    <option value="2026-12-13" selected data-en="2026.12.13 · LATEST">2026.12.13 · 最新</option>
+                    <option value="2026-12-12">2026.12.12</option>
                     <option value="2026-12-11">2026.12.11</option>
                     <option value="2026-12-10">2026.12.10</option>
                     <option value="2026-12-09">2026.12.09</option>
@@ -8936,7 +9432,8 @@
               <div class="mast-controls">
                 <span class="control date-control">
                   <select class="issue-picker" aria-label="選擇早報日期" data-en-aria="Choose an issue date">
-                    <option value="2026-12-12" selected data-en="2026.12.12 · LATEST">2026.12.12 · 最新</option>
+                    <option value="2026-12-13" selected data-en="2026.12.13 · LATEST">2026.12.13 · 最新</option>
+                    <option value="2026-12-12">2026.12.12</option>
                     <option value="2026-12-11">2026.12.11</option>
                     <option value="2026-12-10">2026.12.10</option>
                     <option value="2026-12-09">2026.12.09</option>
@@ -9381,7 +9878,8 @@
               <div class="mast-controls">
                 <span class="control date-control">
                   <select class="issue-picker" aria-label="選擇早報日期" data-en-aria="Choose an issue date">
-                    <option value="2026-12-12" selected data-en="2026.12.12 · LATEST">2026.12.12 · 最新</option>
+                    <option value="2026-12-13" selected data-en="2026.12.13 · LATEST">2026.12.13 · 最新</option>
+                    <option value="2026-12-12">2026.12.12</option>
                     <option value="2026-12-11">2026.12.11</option>
                     <option value="2026-12-10">2026.12.10</option>
                     <option value="2026-12-09">2026.12.09</option>
@@ -9804,7 +10302,8 @@
               <div class="mast-controls">
                 <span class="control date-control">
                   <select class="issue-picker" aria-label="選擇早報日期" data-en-aria="Choose an issue date">
-                    <option value="2026-12-12" selected data-en="2026.12.12 · LATEST">2026.12.12 · 最新</option>
+                    <option value="2026-12-13" selected data-en="2026.12.13 · LATEST">2026.12.13 · 最新</option>
+                    <option value="2026-12-12">2026.12.12</option>
                     <option value="2026-12-11">2026.12.11</option>
                     <option value="2026-12-10">2026.12.10</option>
                     <option value="2026-12-09">2026.12.09</option>
@@ -10294,7 +10793,8 @@
               <div class="mast-controls">
                 <span class="control date-control">
                   <select class="issue-picker" aria-label="選擇早報日期" data-en-aria="Choose an issue date">
-                    <option value="2026-12-12" selected data-en="2026.12.12 · LATEST">2026.12.12 · 最新</option>
+                    <option value="2026-12-13" selected data-en="2026.12.13 · LATEST">2026.12.13 · 最新</option>
+                    <option value="2026-12-12">2026.12.12</option>
                     <option value="2026-12-11">2026.12.11</option>
                     <option value="2026-12-10">2026.12.10</option>
                     <option value="2026-12-09">2026.12.09</option>
@@ -10786,7 +11286,8 @@
               <div class="mast-controls">
                 <span class="control date-control">
                   <select class="issue-picker" aria-label="選擇早報日期" data-en-aria="Choose an issue date">
-                    <option value="2026-12-12" selected data-en="2026.12.12 · LATEST">2026.12.12 · 最新</option>
+                    <option value="2026-12-13" selected data-en="2026.12.13 · LATEST">2026.12.13 · 最新</option>
+                    <option value="2026-12-12">2026.12.12</option>
                     <option value="2026-12-11">2026.12.11</option>
                     <option value="2026-12-10">2026.12.10</option>
                     <option value="2026-12-09">2026.12.09</option>
@@ -11278,7 +11779,8 @@
               <div class="mast-controls">
                 <span class="control date-control">
                   <select class="issue-picker" aria-label="選擇早報日期" data-en-aria="Choose an issue date">
-                    <option value="2026-12-12" selected data-en="2026.12.12 · LATEST">2026.12.12 · 最新</option>
+                    <option value="2026-12-13" selected data-en="2026.12.13 · LATEST">2026.12.13 · 最新</option>
+                    <option value="2026-12-12">2026.12.12</option>
                     <option value="2026-12-11">2026.12.11</option>
                     <option value="2026-12-10">2026.12.10</option>
                     <option value="2026-12-09">2026.12.09</option>
@@ -11770,7 +12272,8 @@
               <div class="mast-controls">
                 <span class="control date-control">
                   <select class="issue-picker" aria-label="選擇早報日期" data-en-aria="Choose an issue date">
-                    <option value="2026-12-12" selected data-en="2026.12.12 · LATEST">2026.12.12 · 最新</option>
+                    <option value="2026-12-13" selected data-en="2026.12.13 · LATEST">2026.12.13 · 最新</option>
+                    <option value="2026-12-12">2026.12.12</option>
                     <option value="2026-12-11">2026.12.11</option>
                     <option value="2026-12-10">2026.12.10</option>
                     <option value="2026-12-09">2026.12.09</option>
@@ -12261,7 +12764,8 @@
               <div class="mast-controls">
                 <span class="control date-control">
                   <select class="issue-picker" aria-label="選擇早報日期" data-en-aria="Choose an issue date">
-                    <option value="2026-12-12" selected data-en="2026.12.12 · LATEST">2026.12.12 · 最新</option>
+                    <option value="2026-12-13" selected data-en="2026.12.13 · LATEST">2026.12.13 · 最新</option>
+                    <option value="2026-12-12">2026.12.12</option>
                     <option value="2026-12-11">2026.12.11</option>
                     <option value="2026-12-10">2026.12.10</option>
                     <option value="2026-12-09">2026.12.09</option>
@@ -12751,7 +13255,8 @@
               <div class="mast-controls">
                 <span class="control date-control">
                   <select class="issue-picker" aria-label="選擇早報日期" data-en-aria="Choose an issue date">
-                    <option value="2026-12-12" selected data-en="2026.12.12 · LATEST">2026.12.12 · 最新</option>
+                    <option value="2026-12-13" selected data-en="2026.12.13 · LATEST">2026.12.13 · 最新</option>
+                    <option value="2026-12-12">2026.12.12</option>
                     <option value="2026-12-11">2026.12.11</option>
                     <option value="2026-12-10">2026.12.10</option>
                     <option value="2026-12-09">2026.12.09</option>
@@ -13216,7 +13721,8 @@
               <div class="mast-controls">
                 <span class="control date-control">
                   <select class="issue-picker" aria-label="選擇早報日期" data-en-aria="Choose an issue date">
-                    <option value="2026-12-12" selected data-en="2026.12.12 · LATEST">2026.12.12 · 最新</option>
+                    <option value="2026-12-13" selected data-en="2026.12.13 · LATEST">2026.12.13 · 最新</option>
+                    <option value="2026-12-12">2026.12.12</option>
                     <option value="2026-12-11">2026.12.11</option>
                     <option value="2026-12-10">2026.12.10</option>
                     <option value="2026-12-09">2026.12.09</option>
@@ -13707,7 +14213,8 @@
               <div class="mast-controls">
                 <span class="control date-control">
                   <select class="issue-picker" aria-label="選擇早報日期" data-en-aria="Choose an issue date">
-                    <option value="2026-12-12" selected data-en="2026.12.12 · LATEST">2026.12.12 · 最新</option>
+                    <option value="2026-12-13" selected data-en="2026.12.13 · LATEST">2026.12.13 · 最新</option>
+                    <option value="2026-12-12">2026.12.12</option>
                     <option value="2026-12-11">2026.12.11</option>
                     <option value="2026-12-10">2026.12.10</option>
                     <option value="2026-12-09">2026.12.09</option>
@@ -14212,7 +14719,8 @@
               <div class="mast-controls">
                 <span class="control date-control">
                   <select class="issue-picker" aria-label="選擇早報日期" data-en-aria="Choose an issue date">
-                    <option value="2026-12-12" selected data-en="2026.12.12 · LATEST">2026.12.12 · 最新</option>
+                    <option value="2026-12-13" selected data-en="2026.12.13 · LATEST">2026.12.13 · 最新</option>
+                    <option value="2026-12-12">2026.12.12</option>
                     <option value="2026-12-11">2026.12.11</option>
                     <option value="2026-12-10">2026.12.10</option>
                     <option value="2026-12-09">2026.12.09</option>
@@ -14710,7 +15218,8 @@
               <div class="mast-controls">
                 <span class="control date-control">
                   <select class="issue-picker" aria-label="選擇早報日期" data-en-aria="Choose an issue date">
-                    <option value="2026-12-12" selected data-en="2026.12.12 · LATEST">2026.12.12 · 最新</option>
+                    <option value="2026-12-13" selected data-en="2026.12.13 · LATEST">2026.12.13 · 最新</option>
+                    <option value="2026-12-12">2026.12.12</option>
                     <option value="2026-12-11">2026.12.11</option>
                     <option value="2026-12-10">2026.12.10</option>
                     <option value="2026-12-09">2026.12.09</option>
@@ -15200,7 +15709,8 @@
               <div class="mast-controls">
                 <span class="control date-control">
                   <select class="issue-picker" aria-label="選擇早報日期" data-en-aria="Choose an issue date">
-                    <option value="2026-12-12" selected data-en="2026.12.12 · LATEST">2026.12.12 · 最新</option>
+                    <option value="2026-12-13" selected data-en="2026.12.13 · LATEST">2026.12.13 · 最新</option>
+                    <option value="2026-12-12">2026.12.12</option>
                     <option value="2026-12-11">2026.12.11</option>
                     <option value="2026-12-10">2026.12.10</option>
                     <option value="2026-12-09">2026.12.09</option>
