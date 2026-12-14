@@ -1,0 +1,1058 @@
+{
+  "_說明": "AI 每日早報 2026-12-14 第三十五期真實資料。時間視窗：2026-12-13 09:00 至 2026-12-14 09:00（台北時間）。本期 15 條；發布類條目依方案 B 以兩個獨立來源核對事件日期，單一來源者已降級為「據 X 報導」並於備註說明。",
+  "dateline": "2026 年 12 月 14 日 · 星期一",
+  "dayLine": "MONDAY · 台北時間",
+  "entries": [
+    {
+      "anchor": "card-1",
+      "category": "政策",
+      "en": "Australian prime minister urges human control of AI amid wave of cyberattacks",
+      "entryNo": 1,
+      "is_top3": true,
+      "n": 1,
+      "note": "上一期「將會面」之後續，會談確切時刻未確認；各起攻擊與 AI 的因果未證實，不可寫成 AI 駭客定論。",
+      "one_line_summary": "澳洲過去一週接連傳出大型企業遭網攻，政府與資安專家擔心 AI 正在放大攻擊能力；上一期報導的是總理表示將在 G20 場邊會見 AI 執行長，本期為會面後續與國內新進展。總理 Anthony Albanese 12 月 13 日週日表示，已在佛羅里達 G20 場邊與 OpenAI 的 Sam Altman、Anthropic 的 Dario Amodei、Alphabet 的 Sundar Pichai 會談，提出 AI 公司應與澳洲情報及網路安全機構加強合作，並強調人類必須掌控這項新技術；會談確切時刻未確認。OpenAI 表示，未發現其模型與澳洲近期攻擊有關的證據。國內攻擊潮同時擴大：Bloomberg 12 月 13 日 21:19 UTC 報導，Woolworths 線上購物恢復仍無時間表、累計銷售損失約 1.8 億澳元（約 1.17 億美元），生育診所 Monash IVF 病患資料被公開，能源商 Origin Energy 子公司 1Bill 遭未授權存取、調查中。一國政府在 G20 場邊直接要求三家前沿實驗室協助網攻防禦，顯示 AI 治理已從原則討論進入即時資安議程；但各起攻擊是否使用 AI 仍未證實，合作是否落實為可核實安排，仍待後續公布。",
+      "one_line_summary_en": "Australia has faced a week of cyberattacks on major companies, with the government and security experts concerned that AI is amplifying attack capability; the previous issue covered the prime minister's plan to meet AI chief executives on the G20 sidelines, and this item is the follow-up plus domestic developments. Prime Minister Anthony Albanese said on Sunday, December 13, that he had met OpenAI's Sam Altman, Anthropic's Dario Amodei and Alphabet's Sundar Pichai on the sidelines of the G20 in Florida, proposing closer cooperation between AI companies and Australia's intelligence and cybersecurity agencies and stressing that humans must remain in control of the technology; the exact meeting time is unconfirmed. OpenAI said it had found no evidence linking its models to the recent Australian attacks. The domestic wave widened meanwhile: Bloomberg reported at 21:19 UTC on December 13 that Woolworths still had no timeline for restoring online shopping, with cumulative sales losses of about A$180 million (about US$117 million), patient data from fertility clinic Monash IVF was published online, and Origin Energy subsidiary 1Bill suffered unauthorised access and is under investigation. A government directly asking three frontier labs for help with cyber defence on the G20 sidelines shows AI governance moving from principles to immediate security agendas; whether AI was used in each attack remains unproven, and whether cooperation becomes a verifiable arrangement awaits later announcements.",
+      "paras": [
+        "澳洲過去一週接連傳出大型企業遭網攻，政府與資安專家擔心 AI 正在放大攻擊能力；上一期報導的是總理表示將在 G20 場邊會見 AI 執行長，本期為會面後續與國內新進展。",
+        "總理 Anthony Albanese 12 月 13 日週日表示，已在佛羅里達 G20 場邊與 OpenAI 的 Sam Altman、Anthropic 的 Dario Amodei、Alphabet 的 Sundar Pichai 會談，提出 AI 公司應與澳洲情報及網路安全機構加強合作，並強調人類必須掌控這項新技術；會談確切時刻未確認。OpenAI 表示，未發現其模型與澳洲近期攻擊有關的證據。",
+        "國內攻擊潮同時擴大：Bloomberg 12 月 13 日 21:19 UTC 報導，Woolworths 線上購物恢復仍無時間表、累計銷售損失約 1.8 億澳元（約 1.17 億美元），生育診所 Monash IVF 病患資料被公開，能源商 Origin Energy 子公司 1Bill 遭未授權存取、調查中。",
+        "一國政府在 G20 場邊直接要求三家前沿實驗室協助網攻防禦，顯示 AI 治理已從原則討論進入即時資安議程；但各起攻擊是否使用 AI 仍未證實，合作是否落實為可核實安排，仍待後續公布。"
+      ],
+      "paras_en": [
+        "Australia has faced a week of cyberattacks on major companies, with the government and security experts concerned that AI is amplifying attack capability; the previous issue covered the prime minister's plan to meet AI chief executives on the G20 sidelines, and this item is the follow-up plus domestic developments.",
+        "Prime Minister Anthony Albanese said on Sunday, December 13, that he had met OpenAI's Sam Altman, Anthropic's Dario Amodei and Alphabet's Sundar Pichai on the sidelines of the G20 in Florida, proposing closer cooperation between AI companies and Australia's intelligence and cybersecurity agencies and stressing that humans must remain in control of the technology; the exact meeting time is unconfirmed. OpenAI said it had found no evidence linking its models to the recent Australian attacks.",
+        "The domestic wave widened meanwhile: Bloomberg reported at 21:19 UTC on December 13 that Woolworths still had no timeline for restoring online shopping, with cumulative sales losses of about A$180 million (about US$117 million), patient data from fertility clinic Monash IVF was published online, and Origin Energy subsidiary 1Bill suffered unauthorised access and is under investigation.",
+        "A government directly asking three frontier labs for help with cyber defence on the G20 sidelines shows AI governance moving from principles to immediate security agendas; whether AI was used in each attack remains unproven, and whether cooperation becomes a verifiable arrangement awaits later announcements."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/asia-pacific/australian-prime-minister-urges-human-control-ai-amid-wave-cyberattacks-2026-12-13/"
+        },
+        {
+          "label": "Bloomberg Technology RSS",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-13/albanese-meets-ai-chiefs-as-fallout-from-cyberattacks-lingers"
+        },
+        {
+          "label": "Arab News",
+          "url": "https://www.arabnews.com/world/australian-prime-minister-urges-human-control-of-ai-amid-wave-of-cyberattacks-3016375"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "Reuters",
+          "published_at": "2026-12-13",
+          "timezone": "未確認",
+          "url": "https://www.reuters.com/world/asia-pacific/australian-prime-minister-urges-human-control-ai-amid-wave-cyberattacks-2026-12-13/"
+        },
+        {
+          "name": "Bloomberg Technology RSS",
+          "published_at": "2026-12-13T21:19:50+00:00",
+          "timezone": "UTC",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-13/albanese-meets-ai-chiefs-as-fallout-from-cyberattacks-lingers"
+        },
+        {
+          "name": "Arab News",
+          "published_at": "2026-12-13",
+          "timezone": "未確認",
+          "url": "https://www.arabnews.com/world/australian-prime-minister-urges-human-control-of-ai-amid-wave-of-cyberattacks-3016375"
+        }
+      ],
+      "summary_zh": "澳洲過去一週接連傳出大型企業遭網攻，政府與資安專家擔心 AI 正在放大攻擊能力；上一期報導的是總理表示將在 G20 場邊會見 AI 執行長，本期為會面後續與國內新進展。總理 Anthony Albanese 12 月 13 日週日表示，已在佛羅里達 G20 場邊與 OpenAI 的 Sam Altman、Anthropic 的 Dario Amodei、Alphabet 的 Sundar Pichai 會談，提出 AI 公司應與澳洲情報及網路安全機構加強合作，並強調人類必須掌控這項新技術；會談確切時刻未確認。OpenAI 表示，未發現其模型與澳洲近期攻擊有關的證據。國內攻擊潮同時擴大：Bloomberg 12 月 13 日 21:19 UTC 報導，Woolworths 線上購物恢復仍無時間表、累計銷售損失約 1.8 億澳元（約 1.17 億美元），生育診所 Monash IVF 病患資料被公開，能源商 Origin Energy 子公司 1Bill 遭未授權存取、調查中。一國政府在 G20 場邊直接要求三家前沿實驗室協助網攻防禦，顯示 AI 治理已從原則討論進入即時資安議程；但各起攻擊是否使用 AI 仍未證實，合作是否落實為可核實安排，仍待後續公布。",
+      "summary_en": "Australia has faced a week of cyberattacks on major companies, with the government and security experts concerned that AI is amplifying attack capability; the previous issue covered the prime minister's plan to meet AI chief executives on the G20 sidelines, and this item is the follow-up plus domestic developments. Prime Minister Anthony Albanese said on Sunday, December 13, that he had met OpenAI's Sam Altman, Anthropic's Dario Amodei and Alphabet's Sundar Pichai on the sidelines of the G20 in Florida, proposing closer cooperation between AI companies and Australia's intelligence and cybersecurity agencies and stressing that humans must remain in control of the technology; the exact meeting time is unconfirmed. OpenAI said it had found no evidence linking its models to the recent Australian attacks. The domestic wave widened meanwhile: Bloomberg reported at 21:19 UTC on December 13 that Woolworths still had no timeline for restoring online shopping, with cumulative sales losses of about A$180 million (about US$117 million), patient data from fertility clinic Monash IVF was published online, and Origin Energy subsidiary 1Bill suffered unauthorised access and is under investigation. A government directly asking three frontier labs for help with cyber defence on the G20 sidelines shows AI governance moving from principles to immediate security agendas; whether AI was used in each attack remains unproven, and whether cooperation becomes a verifiable arrangement awaits later announcements.",
+      "tag": "policy",
+      "tagLabel": "政策",
+      "title": "澳洲總理已會見三大 AI 執行長，要求合作打擊網攻，國內攻擊潮再擴大",
+      "title_en": "Australian prime minister urges human control of AI amid wave of cyberattacks",
+      "title_zh": "澳洲總理已會見三大 AI 執行長，要求合作打擊網攻，國內攻擊潮再擴大"
+    },
+    {
+      "anchor": "card-2",
+      "category": "政策",
+      "en": "Anthropic CEO Dario Amodei says he seeks Claude's advice, but AI must not take away human agency",
+      "entryNo": 2,
+      "is_top3": true,
+      "n": 2,
+      "note": "播出在視窗尾段、錄製與預告在視窗前；20–30% 為口頭估計、無方法論，引用須註明。",
+      "one_line_summary": "Anthropic 執行長 Dario Amodei 近月多次公開警告前沿模型風險，早期投資人 Jaan Tallinn 上一期才呼籲暫停訓練更強模型，本次完整訪談播出讓他的立場有更完整的公開紀錄。CBS《60 Minutes》完整訪談於 12 月 13 日 19:00 美東時間播出（台北時間 12 月 14 日 08:00，視窗尾段），錄製於該週稍早的舊金山總部、訪問者為 Ross Douthat；預告片段 12 月 11 日已釋出，不可寫成 12 月 13 日受訪。Amodei 表示，若無法確保下一代模型不會失控，就不應打造；他會向 Claude 諮詢公司決策，但主張 AI 不應剝奪人的能動性。他估計 AI 對 Anthropic 自家模型開發的加速由兩年前約 5%、一年前約 10%，升至近半年約 20–30%，此為口頭估計、無公開方法論；他並否認同事所稱十年內災難機率逾一成的說法，稱機率低得多。前沿實驗室負責人公開把可控性設為繼續開發的前提，與同業加速擴張的節奏形成對照；但這仍是表態而非可稽核的承諾，是否反映在 Anthropic 後續訓練與發布決策，須看實際行動。",
+      "one_line_summary_en": "Anthropic chief executive Dario Amodei has repeatedly warned about frontier-model risk in recent months, and early investor Jaan Tallinn called in the previous issue for pausing training of stronger models; the full interview broadcast now puts Amodei's position on fuller public record. The full CBS 60 Minutes interview aired at 19:00 Eastern on December 13 (08:00 Taipei time on December 14, at the end of this window), recorded earlier that week at Anthropic's San Francisco headquarters with interviewer Ross Douthat; preview clips were released on December 11, so this should not be described as a December 13 interview. Amodei said that if the next generation of models cannot be ensured not to run out of control, it should not be built; he consults Claude on company decisions but argues AI must not take away human agency. He estimated AI's acceleration of Anthropic's own model development at about 5% two years ago, 10% a year ago and 20–30% in the past six months — a verbal estimate with no published methodology — and rejected a colleague's claim of a greater-than-10% catastrophe probability within a decade, saying the chance is far lower. A frontier-lab leader publicly making controllability a precondition for further development contrasts with peers' pace of expansion; it remains a statement rather than an auditable commitment, and whether it shows in Anthropic's later training and release decisions remains to be seen.",
+      "paras": [
+        "Anthropic 執行長 Dario Amodei 近月多次公開警告前沿模型風險，早期投資人 Jaan Tallinn 上一期才呼籲暫停訓練更強模型，本次完整訪談播出讓他的立場有更完整的公開紀錄。",
+        "CBS《60 Minutes》完整訪談於 12 月 13 日 19:00 美東時間播出（台北時間 12 月 14 日 08:00，視窗尾段），錄製於該週稍早的舊金山總部、訪問者為 Ross Douthat；預告片段 12 月 11 日已釋出，不可寫成 12 月 13 日受訪。",
+        "Amodei 表示，若無法確保下一代模型不會失控，就不應打造；他會向 Claude 諮詢公司決策，但主張 AI 不應剝奪人的能動性。他估計 AI 對 Anthropic 自家模型開發的加速由兩年前約 5%、一年前約 10%，升至近半年約 20–30%，此為口頭估計、無公開方法論；他並否認同事所稱十年內災難機率逾一成的說法，稱機率低得多。",
+        "前沿實驗室負責人公開把可控性設為繼續開發的前提，與同業加速擴張的節奏形成對照；但這仍是表態而非可稽核的承諾，是否反映在 Anthropic 後續訓練與發布決策，須看實際行動。"
+      ],
+      "paras_en": [
+        "Anthropic chief executive Dario Amodei has repeatedly warned about frontier-model risk in recent months, and early investor Jaan Tallinn called in the previous issue for pausing training of stronger models; the full interview broadcast now puts Amodei's position on fuller public record.",
+        "The full CBS 60 Minutes interview aired at 19:00 Eastern on December 13 (08:00 Taipei time on December 14, at the end of this window), recorded earlier that week at Anthropic's San Francisco headquarters with interviewer Ross Douthat; preview clips were released on December 11, so this should not be described as a December 13 interview.",
+        "Amodei said that if the next generation of models cannot be ensured not to run out of control, it should not be built; he consults Claude on company decisions but argues AI must not take away human agency. He estimated AI's acceleration of Anthropic's own model development at about 5% two years ago, 10% a year ago and 20–30% in the past six months — a verbal estimate with no published methodology — and rejected a colleague's claim of a greater-than-10% catastrophe probability within a decade, saying the chance is far lower.",
+        "A frontier-lab leader publicly making controllability a precondition for further development contrasts with peers' pace of expansion; it remains a statement rather than an auditable commitment, and whether it shows in Anthropic's later training and release decisions remains to be seen."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "Moneycontrol",
+          "url": "https://www.moneycontrol.com/technology/anthropic-ceo-dario-amodei-says-he-seeks-claude-s-advice-but-ai-must-not-take-away-human-agency-article-14102515.html"
+        },
+        {
+          "label": "Firstpost",
+          "url": "https://www.firstpost.com/tech/reckless-to-rush-ahead-jaan-tallinn-anthropics-first-major-investor-questions-ai-industrys-focus-on-growth-over-safety-14066382.html"
+        },
+        {
+          "label": "韓聯社",
+          "url": "https://www.yna.co.kr/view/AKR20261214026700009"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "Moneycontrol",
+          "published_at": "2026-12-13T09:27:00+05:30",
+          "timezone": "IST",
+          "url": "https://www.moneycontrol.com/technology/anthropic-ceo-dario-amodei-says-he-seeks-claude-s-advice-but-ai-must-not-take-away-human-agency-article-14102515.html"
+        },
+        {
+          "name": "Firstpost",
+          "published_at": "2026-12-13T14:52:01+05:30",
+          "timezone": "IST",
+          "url": "https://www.firstpost.com/tech/reckless-to-rush-ahead-jaan-tallinn-anthropics-first-major-investor-questions-ai-industrys-focus-on-growth-over-safety-14066382.html"
+        },
+        {
+          "name": "韓聯社",
+          "published_at": "2026-12-14T09:05:00+09:00",
+          "timezone": "韓國時間",
+          "url": "https://www.yna.co.kr/view/AKR20261214026700009"
+        }
+      ],
+      "summary_zh": "Anthropic 執行長 Dario Amodei 近月多次公開警告前沿模型風險，早期投資人 Jaan Tallinn 上一期才呼籲暫停訓練更強模型，本次完整訪談播出讓他的立場有更完整的公開紀錄。CBS《60 Minutes》完整訪談於 12 月 13 日 19:00 美東時間播出（台北時間 12 月 14 日 08:00，視窗尾段），錄製於該週稍早的舊金山總部、訪問者為 Ross Douthat；預告片段 12 月 11 日已釋出，不可寫成 12 月 13 日受訪。Amodei 表示，若無法確保下一代模型不會失控，就不應打造；他會向 Claude 諮詢公司決策，但主張 AI 不應剝奪人的能動性。他估計 AI 對 Anthropic 自家模型開發的加速由兩年前約 5%、一年前約 10%，升至近半年約 20–30%，此為口頭估計、無公開方法論；他並否認同事所稱十年內災難機率逾一成的說法，稱機率低得多。前沿實驗室負責人公開把可控性設為繼續開發的前提，與同業加速擴張的節奏形成對照；但這仍是表態而非可稽核的承諾，是否反映在 Anthropic 後續訓練與發布決策，須看實際行動。",
+      "summary_en": "Anthropic chief executive Dario Amodei has repeatedly warned about frontier-model risk in recent months, and early investor Jaan Tallinn called in the previous issue for pausing training of stronger models; the full interview broadcast now puts Amodei's position on fuller public record. The full CBS 60 Minutes interview aired at 19:00 Eastern on December 13 (08:00 Taipei time on December 14, at the end of this window), recorded earlier that week at Anthropic's San Francisco headquarters with interviewer Ross Douthat; preview clips were released on December 11, so this should not be described as a December 13 interview. Amodei said that if the next generation of models cannot be ensured not to run out of control, it should not be built; he consults Claude on company decisions but argues AI must not take away human agency. He estimated AI's acceleration of Anthropic's own model development at about 5% two years ago, 10% a year ago and 20–30% in the past six months — a verbal estimate with no published methodology — and rejected a colleague's claim of a greater-than-10% catastrophe probability within a decade, saying the chance is far lower. A frontier-lab leader publicly making controllability a precondition for further development contrasts with peers' pace of expansion; it remains a statement rather than an auditable commitment, and whether it shows in Anthropic's later training and release decisions remains to be seen.",
+      "tag": "policy",
+      "tagLabel": "政策",
+      "title": "Amodei 登上《60 Minutes》：不能確保不失控，就不應打造下一代模型",
+      "title_en": "Anthropic CEO Dario Amodei says he seeks Claude's advice, but AI must not take away human agency",
+      "title_zh": "Amodei 登上《60 Minutes》：不能確保不失控，就不應打造下一代模型"
+    },
+    {
+      "anchor": "card-3",
+      "category": "融資",
+      "en": "Borrowing Against AI Chips Reaches $232 Billion, Almost All of It Raised in 2026, Financial Times Calculates",
+      "entryNo": 3,
+      "is_top3": true,
+      "n": 3,
+      "note": "據金融時報估算、多家轉述同源；計算方法未公開；600 億美元為預期非已完成交易。",
+      "one_line_summary": "AI 基礎設施融資近年從股權與資料中心債務，擴展到以晶片本身為擔保的借款：出資方借錢買輝達或 Google 處理器，再出租給 AI 公司，抵押品是轉售價值尚未驗證的處理器。金融時報 12 月 13 日公布估算，截至 12 月這類晶片抵押債務總額達 2,320 億美元，幾乎全在 2026 年籌集；這是累計估計、不是單日完成的新融資，完整計算方法未公開，哪些交易類型納入仍未確認。大型交易包括 SpaceX 近期完成約 440 億美元同類融資，以及 Broadcom 協助籌集約 980 億美元債務購買晶片出租給 Anthropic，據報 2027 年可能再籌約 600 億美元（屬預期、非已完成交易）；摩根大通分析師預測 2031 年晶片採購融資需求將達資料中心融資的四倍，此為預測。晶片抵押把 AI 擴張的槓桿與硬體折舊綁在一起：若模型需求或晶片殘值不如預期，出資方與承租方的風險將同時放大。這是據金融時報估算的數字，未經獨立證實，應以估計看待。",
+      "one_line_summary_en": "AI infrastructure financing has expanded in recent years from equity and data-centre debt into borrowing secured by the chips themselves: lenders fund purchases of Nvidia or Google processors and lease them to AI companies, with collateral whose resale value is still unproven. The Financial Times published its calculation on December 13 putting such chip-backed debt at US$232 billion as of December, almost all raised in 2026; this is a cumulative estimate, not a single day's new financing, and the full methodology is unpublished, leaving which deal types are included unconfirmed. Large transactions include SpaceX's recently closed facility of about US$44 billion and about US$98 billion of debt Broadcom helped raise to buy chips leased to Anthropic, with a reported further US$60 billion possible in 2027 — an expectation, not a closed deal. JPMorgan analysts predict chip-procurement financing needs will reach four times data-centre financing by 2031, which is a forecast. Chip-backed borrowing ties AI expansion leverage to hardware depreciation: if model demand or chip residual values disappoint, lender and lessee risk rises together. The figure is a Financial Times estimate, not independently verified, and should be read as such.",
+      "paras": [
+        "AI 基礎設施融資近年從股權與資料中心債務，擴展到以晶片本身為擔保的借款：出資方借錢買輝達或 Google 處理器，再出租給 AI 公司，抵押品是轉售價值尚未驗證的處理器。",
+        "金融時報 12 月 13 日公布估算，截至 12 月這類晶片抵押債務總額達 2,320 億美元，幾乎全在 2026 年籌集；這是累計估計、不是單日完成的新融資，完整計算方法未公開，哪些交易類型納入仍未確認。",
+        "大型交易包括 SpaceX 近期完成約 440 億美元同類融資，以及 Broadcom 協助籌集約 980 億美元債務購買晶片出租給 Anthropic，據報 2027 年可能再籌約 600 億美元（屬預期、非已完成交易）；摩根大通分析師預測 2031 年晶片採購融資需求將達資料中心融資的四倍，此為預測。",
+        "晶片抵押把 AI 擴張的槓桿與硬體折舊綁在一起：若模型需求或晶片殘值不如預期，出資方與承租方的風險將同時放大。這是據金融時報估算的數字，未經獨立證實，應以估計看待。"
+      ],
+      "paras_en": [
+        "AI infrastructure financing has expanded in recent years from equity and data-centre debt into borrowing secured by the chips themselves: lenders fund purchases of Nvidia or Google processors and lease them to AI companies, with collateral whose resale value is still unproven.",
+        "The Financial Times published its calculation on December 13 putting such chip-backed debt at US$232 billion as of December, almost all raised in 2026; this is a cumulative estimate, not a single day's new financing, and the full methodology is unpublished, leaving which deal types are included unconfirmed.",
+        "Large transactions include SpaceX's recently closed facility of about US$44 billion and about US$98 billion of debt Broadcom helped raise to buy chips leased to Anthropic, with a reported further US$60 billion possible in 2027 — an expectation, not a closed deal. JPMorgan analysts predict chip-procurement financing needs will reach four times data-centre financing by 2031, which is a forecast.",
+        "Chip-backed borrowing ties AI expansion leverage to hardware depreciation: if model demand or chip residual values disappoint, lender and lessee risk rises together. The figure is a Financial Times estimate, not independently verified, and should be read as such."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "Unbiased Headlines（轉金融時報）",
+          "url": "https://unbiasedheadlines.com/article/borrowing-against-ai-chips-reaches-232-billion-almost-all-of-it-raised-in-2026"
+        },
+        {
+          "label": "LetsDataScience（轉金融時報）",
+          "url": "https://letsdatascience.com/news/chip-backed-ai-debt-deals-pass-200bn-ft-calculates-98eb2e5d"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "Unbiased Headlines（轉金融時報）",
+          "published_at": "2026-12-13T18:06:00-05:00",
+          "timezone": "EST",
+          "url": "https://unbiasedheadlines.com/article/borrowing-against-ai-chips-reaches-232-billion-almost-all-of-it-raised-in-2026"
+        },
+        {
+          "name": "LetsDataScience（轉金融時報）",
+          "published_at": "2026-12-13",
+          "timezone": "未確認",
+          "url": "https://letsdatascience.com/news/chip-backed-ai-debt-deals-pass-200bn-ft-calculates-98eb2e5d"
+        }
+      ],
+      "summary_zh": "AI 基礎設施融資近年從股權與資料中心債務，擴展到以晶片本身為擔保的借款：出資方借錢買輝達或 Google 處理器，再出租給 AI 公司，抵押品是轉售價值尚未驗證的處理器。金融時報 12 月 13 日公布估算，截至 12 月這類晶片抵押債務總額達 2,320 億美元，幾乎全在 2026 年籌集；這是累計估計、不是單日完成的新融資，完整計算方法未公開，哪些交易類型納入仍未確認。大型交易包括 SpaceX 近期完成約 440 億美元同類融資，以及 Broadcom 協助籌集約 980 億美元債務購買晶片出租給 Anthropic，據報 2027 年可能再籌約 600 億美元（屬預期、非已完成交易）；摩根大通分析師預測 2031 年晶片採購融資需求將達資料中心融資的四倍，此為預測。晶片抵押把 AI 擴張的槓桿與硬體折舊綁在一起：若模型需求或晶片殘值不如預期，出資方與承租方的風險將同時放大。這是據金融時報估算的數字，未經獨立證實，應以估計看待。",
+      "summary_en": "AI infrastructure financing has expanded in recent years from equity and data-centre debt into borrowing secured by the chips themselves: lenders fund purchases of Nvidia or Google processors and lease them to AI companies, with collateral whose resale value is still unproven. The Financial Times published its calculation on December 13 putting such chip-backed debt at US$232 billion as of December, almost all raised in 2026; this is a cumulative estimate, not a single day's new financing, and the full methodology is unpublished, leaving which deal types are included unconfirmed. Large transactions include SpaceX's recently closed facility of about US$44 billion and about US$98 billion of debt Broadcom helped raise to buy chips leased to Anthropic, with a reported further US$60 billion possible in 2027 — an expectation, not a closed deal. JPMorgan analysts predict chip-procurement financing needs will reach four times data-centre financing by 2031, which is a forecast. Chip-backed borrowing ties AI expansion leverage to hardware depreciation: if model demand or chip residual values disappoint, lender and lessee risk rises together. The figure is a Financial Times estimate, not independently verified, and should be read as such.",
+      "tag": "funding",
+      "tagLabel": "融資",
+      "title": "據金融時報估算，AI 晶片抵押融資達 2,320 億美元，幾乎全在 2026 年籌集",
+      "title_en": "Borrowing Against AI Chips Reaches $232 Billion, Almost All of It Raised in 2026, Financial Times Calculates",
+      "title_zh": "據金融時報估算，AI 晶片抵押融資達 2,320 億美元，幾乎全在 2026 年籌集"
+    },
+    {
+      "anchor": "card-4",
+      "category": "政策",
+      "en": "AI Crash Risk Gets Xi’s Attention as China Faces Off With US",
+      "entryNo": 4,
+      "is_top3": false,
+      "n": 4,
+      "note": "分析專題、無單一新事件；警告日期為 10 月至 12 月初；多家轉述同源 Bloomberg。",
+      "one_line_summary": "美國對 AI 的信心未因市場波動與資料中心反彈而動搖，中國領導層近月則連番示警，兩國對 AI 投資風險的訊號明顯分歧。Bloomberg 12 月 13 日 05:00 UTC 發布綜合報導：習近平 10 月視察內蒙古資料中心時警告無序發展，李強 12 月 2 日警告資本過度集中可能形成系統性風險，潘功勝 12 月 3 日指部分國家 AI 投資依賴高風險借貸與影子銀行。這些警告分布在過去數週，不可寫成 12 月 13 日新發言。報導引述海關數據稱電腦與半導體占中國今年出口成長逾 60%，中國三大科技指數成分股 6 月至 11 月市值蒸發約 1.7 兆美元；Bloomberg Intelligence 估中國主要網路公司至 2030 年 AI 基礎設施支出逾 3,430 億美元，對照美國 hyperscaler 2027 年單年估計約 1.2 兆美元。北京擔心的未必是自家泡沫，而是美國 AI 支出若急縮，將打擊中國出口最強的一環；這是分析專題而非單一新事件，數字多為引述與估計，應以據 Bloomberg 報導看待。",
+      "one_line_summary_en": "US faith in AI has held through market swings and data-centre backlash, while China's leadership has issued repeated warnings in recent months, a clear divergence in signals on AI investment risk. Bloomberg published its synthesis at 05:00 UTC on December 13: Xi Jinping warned against disorderly development during an October visit to an Inner Mongolia data centre, Li Qiang warned on December 2 that over-concentrated capital could create systemic risk, and Pan Gongsheng said on December 3 that AI investment in some countries relies on high-risk borrowing and shadow banking. These warnings span past weeks and should not be described as new December 13 statements. The report cites customs data putting computers and semiconductors at more than 60% of China's export growth this year, with constituents of three Chinese technology indices losing about US$1.7 trillion in market value from June to November; Bloomberg Intelligence estimates major Chinese internet companies will spend more than US$343 billion on AI infrastructure through 2030, against an estimated US$1.2 trillion for US hyperscalers in 2027 alone. Beijing's concern may be less its own bubble than a sharp US AI spending reversal hitting the strongest part of China's exports; this is an analytical feature rather than a single new event, with figures largely cited or estimated, and should be read as Bloomberg's reporting.",
+      "paras": [
+        "美國對 AI 的信心未因市場波動與資料中心反彈而動搖，中國領導層近月則連番示警，兩國對 AI 投資風險的訊號明顯分歧。",
+        "Bloomberg 12 月 13 日 05:00 UTC 發布綜合報導：習近平 10 月視察內蒙古資料中心時警告無序發展，李強 12 月 2 日警告資本過度集中可能形成系統性風險，潘功勝 12 月 3 日指部分國家 AI 投資依賴高風險借貸與影子銀行。這些警告分布在過去數週，不可寫成 12 月 13 日新發言。",
+        "報導引述海關數據稱電腦與半導體占中國今年出口成長逾 60%，中國三大科技指數成分股 6 月至 11 月市值蒸發約 1.7 兆美元；Bloomberg Intelligence 估中國主要網路公司至 2030 年 AI 基礎設施支出逾 3,430 億美元，對照美國 hyperscaler 2027 年單年估計約 1.2 兆美元。",
+        "北京擔心的未必是自家泡沫，而是美國 AI 支出若急縮，將打擊中國出口最強的一環；這是分析專題而非單一新事件，數字多為引述與估計，應以據 Bloomberg 報導看待。"
+      ],
+      "paras_en": [
+        "US faith in AI has held through market swings and data-centre backlash, while China's leadership has issued repeated warnings in recent months, a clear divergence in signals on AI investment risk.",
+        "Bloomberg published its synthesis at 05:00 UTC on December 13: Xi Jinping warned against disorderly development during an October visit to an Inner Mongolia data centre, Li Qiang warned on December 2 that over-concentrated capital could create systemic risk, and Pan Gongsheng said on December 3 that AI investment in some countries relies on high-risk borrowing and shadow banking. These warnings span past weeks and should not be described as new December 13 statements.",
+        "The report cites customs data putting computers and semiconductors at more than 60% of China's export growth this year, with constituents of three Chinese technology indices losing about US$1.7 trillion in market value from June to November; Bloomberg Intelligence estimates major Chinese internet companies will spend more than US$343 billion on AI infrastructure through 2030, against an estimated US$1.2 trillion for US hyperscalers in 2027 alone.",
+        "Beijing's concern may be less its own bubble than a sharp US AI spending reversal hitting the strongest part of China's exports; this is an analytical feature rather than a single new event, with figures largely cited or estimated, and should be read as Bloomberg's reporting."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "Bloomberg Technology RSS",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us"
+        },
+        {
+          "label": "Business Standard（轉 Bloomberg）",
+          "url": "https://www.business-standard.com/world-news/ai-bust-fears-grab-xi-s-attention-as-china-braces-for-us-spending-fallout-126121300328_1.html"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "Bloomberg Technology RSS",
+          "published_at": "2026-12-13T05:00:01+00:00",
+          "timezone": "UTC",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us"
+        },
+        {
+          "name": "Business Standard（轉 Bloomberg）",
+          "published_at": "2026-12-13",
+          "timezone": "未確認",
+          "url": "https://www.business-standard.com/world-news/ai-bust-fears-grab-xi-s-attention-as-china-braces-for-us-spending-fallout-126121300328_1.html"
+        }
+      ],
+      "summary_zh": "美國對 AI 的信心未因市場波動與資料中心反彈而動搖，中國領導層近月則連番示警，兩國對 AI 投資風險的訊號明顯分歧。Bloomberg 12 月 13 日 05:00 UTC 發布綜合報導：習近平 10 月視察內蒙古資料中心時警告無序發展，李強 12 月 2 日警告資本過度集中可能形成系統性風險，潘功勝 12 月 3 日指部分國家 AI 投資依賴高風險借貸與影子銀行。這些警告分布在過去數週，不可寫成 12 月 13 日新發言。報導引述海關數據稱電腦與半導體占中國今年出口成長逾 60%，中國三大科技指數成分股 6 月至 11 月市值蒸發約 1.7 兆美元；Bloomberg Intelligence 估中國主要網路公司至 2030 年 AI 基礎設施支出逾 3,430 億美元，對照美國 hyperscaler 2027 年單年估計約 1.2 兆美元。北京擔心的未必是自家泡沫，而是美國 AI 支出若急縮，將打擊中國出口最強的一環；這是分析專題而非單一新事件，數字多為引述與估計，應以據 Bloomberg 報導看待。",
+      "summary_en": "US faith in AI has held through market swings and data-centre backlash, while China's leadership has issued repeated warnings in recent months, a clear divergence in signals on AI investment risk. Bloomberg published its synthesis at 05:00 UTC on December 13: Xi Jinping warned against disorderly development during an October visit to an Inner Mongolia data centre, Li Qiang warned on December 2 that over-concentrated capital could create systemic risk, and Pan Gongsheng said on December 3 that AI investment in some countries relies on high-risk borrowing and shadow banking. These warnings span past weeks and should not be described as new December 13 statements. The report cites customs data putting computers and semiconductors at more than 60% of China's export growth this year, with constituents of three Chinese technology indices losing about US$1.7 trillion in market value from June to November; Bloomberg Intelligence estimates major Chinese internet companies will spend more than US$343 billion on AI infrastructure through 2030, against an estimated US$1.2 trillion for US hyperscalers in 2027 alone. Beijing's concern may be less its own bubble than a sharp US AI spending reversal hitting the strongest part of China's exports; this is an analytical feature rather than a single new event, with figures largely cited or estimated, and should be read as Bloomberg's reporting.",
+      "tag": "policy",
+      "tagLabel": "政策",
+      "title": "據 Bloomberg 報導，北京連番警告 AI 泡沫，最怕美國 AI 支出急縮衝擊出口",
+      "title_en": "AI Crash Risk Gets Xi’s Attention as China Faces Off With US",
+      "title_zh": "據 Bloomberg 報導，北京連番警告 AI 泡沫，最怕美國 AI 支出急縮衝擊出口"
+    },
+    {
+      "anchor": "card-5",
+      "category": "應用",
+      "en": "未確認",
+      "entryNo": 5,
+      "is_top3": false,
+      "n": 5,
+      "note": "方案 B 通過（三來源同日 12 月 13 日，皆源自同一公告）；數字皆廠商自報；英文原標題未確認。",
+      "one_line_summary": "中國模型公司的訂閱競爭從自家模型額度，延伸到把對手開源模型裝進自家套餐；MiniMax 使用者先前反映 M4 額度消耗太快，是這次調整的直接起因。MiniMax 12 月 13 日晚間公告，M Plan 訂閱全檔位開放自部署的 DeepSeek-V4.1-Flash，可在 MiniMax Code 及 Claude Code、Codex、Cursor 等代理工具直接使用，無須另配 API Key；新浪財經 18:03、鳳凰網科技 23:13（皆北京時間）同日報導，36氪隔日早晨彙整，事件日期三方一致、方案 B 通過，惟皆源自同一份公告。API 價格與 DeepSeek 官方刊例價一致並對齊峰谷分時，M Plan 另給數倍用量倍率；官方設計為 M4 當協調者、DeepSeek Flash 當執行者，MiniMax 自報常見基礎研發任務效果接近 M4 單獨執行、token 成本降 72%、任務量擴大約 3 倍，任務集未公開。推理層在 DeepSeek 開源引擎 DeepInfer 上優化，廠商自報同卡同負載 Prefill 吞吐提升 5%、Decode 提升 15%。把對手模型當執行層、自己當協調層，顯示中國模型競爭正從單模型性能轉向套餐與編排；但成本與吞吐數字皆廠商自報、未經獨立驗證，實際效果須看使用者實測。",
+      "one_line_summary_en": "Competition among Chinese model companies' subscriptions is extending from quotas for their own models to bundling a rival's open model into their plans; MiniMax users' complaints that M4 quota drained too fast were the direct trigger. MiniMax announced on the evening of December 13 that all M Plan tiers now include self-deployed DeepSeek-V4.1-Flash, usable directly in MiniMax Code and agent tools such as Claude Code, Codex and Cursor without a separate API key; Sina Finance at 18:03 and Phoenix Technology at 23:13 Beijing time reported it the same day, with 36Kr summarising the next morning — three sources agreeing on the event date, all drawing on the same announcement. API pricing matches DeepSeek's official list with peak and off-peak alignment, and M Plan adds a multiple usage allowance; the design uses M4 as coordinator and DeepSeek Flash as executor, with MiniMax reporting near-M4 results on common basic development tasks at 72% lower token cost and roughly triple the task volume, on an undisclosed task set. Inference is optimised on DeepSeek's open DeepInfer engine, with vendor-reported gains of 5% in prefill and 15% in decode throughput on the same cards and load. Using a rival model as the execution layer and its own as coordinator shows Chinese model competition shifting from single-model performance to plans and orchestration; the cost and throughput figures are vendor-reported and unverified, so real effect awaits user testing.",
+      "paras": [
+        "中國模型公司的訂閱競爭從自家模型額度，延伸到把對手開源模型裝進自家套餐；MiniMax 使用者先前反映 M4 額度消耗太快，是這次調整的直接起因。",
+        "MiniMax 12 月 13 日晚間公告，M Plan 訂閱全檔位開放自部署的 DeepSeek-V4.1-Flash，可在 MiniMax Code 及 Claude Code、Codex、Cursor 等代理工具直接使用，無須另配 API Key；新浪財經 18:03、鳳凰網科技 23:13（皆北京時間）同日報導，36氪隔日早晨彙整，事件日期三方一致、方案 B 通過，惟皆源自同一份公告。",
+        "API 價格與 DeepSeek 官方刊例價一致並對齊峰谷分時，M Plan 另給數倍用量倍率；官方設計為 M4 當協調者、DeepSeek Flash 當執行者，MiniMax 自報常見基礎研發任務效果接近 M4 單獨執行、token 成本降 72%、任務量擴大約 3 倍，任務集未公開。推理層在 DeepSeek 開源引擎 DeepInfer 上優化，廠商自報同卡同負載 Prefill 吞吐提升 5%、Decode 提升 15%。",
+        "把對手模型當執行層、自己當協調層，顯示中國模型競爭正從單模型性能轉向套餐與編排；但成本與吞吐數字皆廠商自報、未經獨立驗證，實際效果須看使用者實測。"
+      ],
+      "paras_en": [
+        "Competition among Chinese model companies' subscriptions is extending from quotas for their own models to bundling a rival's open model into their plans; MiniMax users' complaints that M4 quota drained too fast were the direct trigger.",
+        "MiniMax announced on the evening of December 13 that all M Plan tiers now include self-deployed DeepSeek-V4.1-Flash, usable directly in MiniMax Code and agent tools such as Claude Code, Codex and Cursor without a separate API key; Sina Finance at 18:03 and Phoenix Technology at 23:13 Beijing time reported it the same day, with 36Kr summarising the next morning — three sources agreeing on the event date, all drawing on the same announcement.",
+        "API pricing matches DeepSeek's official list with peak and off-peak alignment, and M Plan adds a multiple usage allowance; the design uses M4 as coordinator and DeepSeek Flash as executor, with MiniMax reporting near-M4 results on common basic development tasks at 72% lower token cost and roughly triple the task volume, on an undisclosed task set. Inference is optimised on DeepSeek's open DeepInfer engine, with vendor-reported gains of 5% in prefill and 15% in decode throughput on the same cards and load.",
+        "Using a rival model as the execution layer and its own as coordinator shows Chinese model competition shifting from single-model performance to plans and orchestration; the cost and throughput figures are vendor-reported and unverified, so real effect awaits user testing."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "新浪財經",
+          "url": "https://finance.sina.cn/stock/estate/2026-12-13/detail-inkcyuci3537461.d.html"
+        },
+        {
+          "label": "鳳凰網科技",
+          "url": "https://tech.ifeng.com/c/8ylTwZf2uYb"
+        },
+        {
+          "label": "36氪",
+          "url": "https://36kr.com/p/4111312497690112"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "新浪財經",
+          "published_at": "2026-12-13T18:03:00+08:00",
+          "timezone": "北京時間",
+          "url": "https://finance.sina.cn/stock/estate/2026-12-13/detail-inkcyuci3537461.d.html"
+        },
+        {
+          "name": "鳳凰網科技",
+          "published_at": "2026-12-13T23:13:00+08:00",
+          "timezone": "北京時間",
+          "url": "https://tech.ifeng.com/c/8ylTwZf2uYb"
+        },
+        {
+          "name": "36氪",
+          "published_at": "2026-12-14",
+          "timezone": "台北時間（早晨，時刻未確認）",
+          "url": "https://36kr.com/p/4111312497690112"
+        }
+      ],
+      "summary_zh": "中國模型公司的訂閱競爭從自家模型額度，延伸到把對手開源模型裝進自家套餐；MiniMax 使用者先前反映 M4 額度消耗太快，是這次調整的直接起因。MiniMax 12 月 13 日晚間公告，M Plan 訂閱全檔位開放自部署的 DeepSeek-V4.1-Flash，可在 MiniMax Code 及 Claude Code、Codex、Cursor 等代理工具直接使用，無須另配 API Key；新浪財經 18:03、鳳凰網科技 23:13（皆北京時間）同日報導，36氪隔日早晨彙整，事件日期三方一致、方案 B 通過，惟皆源自同一份公告。API 價格與 DeepSeek 官方刊例價一致並對齊峰谷分時，M Plan 另給數倍用量倍率；官方設計為 M4 當協調者、DeepSeek Flash 當執行者，MiniMax 自報常見基礎研發任務效果接近 M4 單獨執行、token 成本降 72%、任務量擴大約 3 倍，任務集未公開。推理層在 DeepSeek 開源引擎 DeepInfer 上優化，廠商自報同卡同負載 Prefill 吞吐提升 5%、Decode 提升 15%。把對手模型當執行層、自己當協調層，顯示中國模型競爭正從單模型性能轉向套餐與編排；但成本與吞吐數字皆廠商自報、未經獨立驗證，實際效果須看使用者實測。",
+      "summary_en": "Competition among Chinese model companies' subscriptions is extending from quotas for their own models to bundling a rival's open model into their plans; MiniMax users' complaints that M4 quota drained too fast were the direct trigger. MiniMax announced on the evening of December 13 that all M Plan tiers now include self-deployed DeepSeek-V4.1-Flash, usable directly in MiniMax Code and agent tools such as Claude Code, Codex and Cursor without a separate API key; Sina Finance at 18:03 and Phoenix Technology at 23:13 Beijing time reported it the same day, with 36Kr summarising the next morning — three sources agreeing on the event date, all drawing on the same announcement. API pricing matches DeepSeek's official list with peak and off-peak alignment, and M Plan adds a multiple usage allowance; the design uses M4 as coordinator and DeepSeek Flash as executor, with MiniMax reporting near-M4 results on common basic development tasks at 72% lower token cost and roughly triple the task volume, on an undisclosed task set. Inference is optimised on DeepSeek's open DeepInfer engine, with vendor-reported gains of 5% in prefill and 15% in decode throughput on the same cards and load. Using a rival model as the execution layer and its own as coordinator shows Chinese model competition shifting from single-model performance to plans and orchestration; the cost and throughput figures are vendor-reported and unverified, so real effect awaits user testing.",
+      "tag": "app",
+      "tagLabel": "應用",
+      "title": "MiniMax 訂閱套餐上線對手 DeepSeek Flash 模型，稱成本降 72%",
+      "title_en": "未確認",
+      "title_zh": "MiniMax 訂閱套餐上線對手 DeepSeek Flash 模型，稱成本降 72%"
+    },
+    {
+      "anchor": "card-6",
+      "category": "政策",
+      "en": "Britain's Burnham heads to G20 with ambitious AI aims",
+      "entryNo": 6,
+      "is_top3": false,
+      "n": 6,
+      "note": "多來源同引路透與英國政府說法，獨立性有限；草案未獲採納，峰會本身在視窗後開始。",
+      "one_line_summary": "G20 邁阿密峰會 12 月 14 至 15 日舉行，AI 列為三大工作會議之一；美國議程偏重成長與部署，英國則試圖把前沿 AI 風險推上議程，兩條路線同場對照。英國首相 Andy Burnham 12 月 13 日前往並抵達邁阿密，路透同日報導；英國將於 2027 年接任 G20 主席，Burnham 希望把前沿 AI 風險列為任期焦點，推動國際協議，盼於 2027 年 11 月曼徹斯特峰會宣布或批准。確切抵達時刻未確認。他攜帶英國 AI Security Institute 的前沿 AI 安全標準草案，原則包括知道 AI 何時出錯並能介入、揭露 AI 發展速度、檢查並記錄風險；標準仍為自願草案、未獲 G20 採納，且須爭取美國與中國支持。這是可能形成 2027 年國際 AI 規則主線的具體外交行動，而非單純口號；但在美國主導的峰會議程下，草案能否取得共識、以及自願標準的約束力，都是未定之數。",
+      "one_line_summary_en": "The G20 Miami summit runs December 14–15 with AI as one of three working sessions; the US agenda emphasises growth and deployment, while Britain is trying to put frontier AI risk on the agenda — two approaches side by side. British Prime Minister Andy Burnham travelled to and arrived in Miami on December 13, Reuters reported the same day; Britain takes the G20 presidency in 2027, and Burnham wants frontier AI risk as a focus of the term, pushing an international agreement he hopes to announce or approve at the November 2027 Manchester summit. The exact arrival time is unconfirmed. He brought a draft frontier AI safety standard from the UK AI Security Institute, with principles including knowing when AI goes wrong and being able to intervene, disclosing the pace of AI development, and checking and recording risks; the standard remains a voluntary draft, not adopted by the G20, and needs US and Chinese support. This is a concrete diplomatic move that could shape the main line of 2027 international AI rules rather than a mere slogan; under a US-led summit agenda, whether the draft wins consensus and what force a voluntary standard carries remain open.",
+      "paras": [
+        "G20 邁阿密峰會 12 月 14 至 15 日舉行，AI 列為三大工作會議之一；美國議程偏重成長與部署，英國則試圖把前沿 AI 風險推上議程，兩條路線同場對照。",
+        "英國首相 Andy Burnham 12 月 13 日前往並抵達邁阿密，路透同日報導；英國將於 2027 年接任 G20 主席，Burnham 希望把前沿 AI 風險列為任期焦點，推動國際協議，盼於 2027 年 11 月曼徹斯特峰會宣布或批准。確切抵達時刻未確認。",
+        "他攜帶英國 AI Security Institute 的前沿 AI 安全標準草案，原則包括知道 AI 何時出錯並能介入、揭露 AI 發展速度、檢查並記錄風險；標準仍為自願草案、未獲 G20 採納，且須爭取美國與中國支持。",
+        "這是可能形成 2027 年國際 AI 規則主線的具體外交行動，而非單純口號；但在美國主導的峰會議程下，草案能否取得共識、以及自願標準的約束力，都是未定之數。"
+      ],
+      "paras_en": [
+        "The G20 Miami summit runs December 14–15 with AI as one of three working sessions; the US agenda emphasises growth and deployment, while Britain is trying to put frontier AI risk on the agenda — two approaches side by side.",
+        "British Prime Minister Andy Burnham travelled to and arrived in Miami on December 13, Reuters reported the same day; Britain takes the G20 presidency in 2027, and Burnham wants frontier AI risk as a focus of the term, pushing an international agreement he hopes to announce or approve at the November 2027 Manchester summit. The exact arrival time is unconfirmed.",
+        "He brought a draft frontier AI safety standard from the UK AI Security Institute, with principles including knowing when AI goes wrong and being able to intervene, disclosing the pace of AI development, and checking and recording risks; the standard remains a voluntary draft, not adopted by the G20, and needs US and Chinese support.",
+        "This is a concrete diplomatic move that could shape the main line of 2027 international AI rules rather than a mere slogan; under a US-led summit agenda, whether the draft wins consensus and what force a voluntary standard carries remain open."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "LSE／Reuters",
+          "url": "https://www.lse.co.uk/news/britains-burnham-heads-to-g20-with-ambitious-ai-aims-ppqikgnsk86rxyb.html"
+        },
+        {
+          "label": "ThePrint",
+          "url": "https://theprint.in/world/uks-burnham-arrives-at-g20-with-ai-aims-challenge-to-putin/3125695/"
+        },
+        {
+          "label": "The Straits Times",
+          "url": "https://www.straitstimes.com/world/europe/britains-burnham-heads-to-g20-with-ambitious-ai-aims"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "LSE／Reuters",
+          "published_at": "2026-12-13T00:01:00+00:00",
+          "timezone": "UTC",
+          "url": "https://www.lse.co.uk/news/britains-burnham-heads-to-g20-with-ambitious-ai-aims-ppqikgnsk86rxyb.html"
+        },
+        {
+          "name": "ThePrint",
+          "published_at": "2026-12-13",
+          "timezone": "未確認",
+          "url": "https://theprint.in/world/uks-burnham-arrives-at-g20-with-ai-aims-challenge-to-putin/3125695/"
+        },
+        {
+          "name": "The Straits Times",
+          "published_at": "2026-12-13",
+          "timezone": "未確認",
+          "url": "https://www.straitstimes.com/world/europe/britains-burnham-heads-to-g20-with-ambitious-ai-aims"
+        }
+      ],
+      "summary_zh": "G20 邁阿密峰會 12 月 14 至 15 日舉行，AI 列為三大工作會議之一；美國議程偏重成長與部署，英國則試圖把前沿 AI 風險推上議程，兩條路線同場對照。英國首相 Andy Burnham 12 月 13 日前往並抵達邁阿密，路透同日報導；英國將於 2027 年接任 G20 主席，Burnham 希望把前沿 AI 風險列為任期焦點，推動國際協議，盼於 2027 年 11 月曼徹斯特峰會宣布或批准。確切抵達時刻未確認。他攜帶英國 AI Security Institute 的前沿 AI 安全標準草案，原則包括知道 AI 何時出錯並能介入、揭露 AI 發展速度、檢查並記錄風險；標準仍為自願草案、未獲 G20 採納，且須爭取美國與中國支持。這是可能形成 2027 年國際 AI 規則主線的具體外交行動，而非單純口號；但在美國主導的峰會議程下，草案能否取得共識、以及自願標準的約束力，都是未定之數。",
+      "summary_en": "The G20 Miami summit runs December 14–15 with AI as one of three working sessions; the US agenda emphasises growth and deployment, while Britain is trying to put frontier AI risk on the agenda — two approaches side by side. British Prime Minister Andy Burnham travelled to and arrived in Miami on December 13, Reuters reported the same day; Britain takes the G20 presidency in 2027, and Burnham wants frontier AI risk as a focus of the term, pushing an international agreement he hopes to announce or approve at the November 2027 Manchester summit. The exact arrival time is unconfirmed. He brought a draft frontier AI safety standard from the UK AI Security Institute, with principles including knowing when AI goes wrong and being able to intervene, disclosing the pace of AI development, and checking and recording risks; the standard remains a voluntary draft, not adopted by the G20, and needs US and Chinese support. This is a concrete diplomatic move that could shape the main line of 2027 international AI rules rather than a mere slogan; under a US-led summit agenda, whether the draft wins consensus and what force a voluntary standard carries remain open.",
+      "tag": "policy",
+      "tagLabel": "政策",
+      "title": "英國首相赴 G20 推動人類掌控 AI 的國際規則，攜 AI 安全標準草案",
+      "title_en": "Britain's Burnham heads to G20 with ambitious AI aims",
+      "title_zh": "英國首相赴 G20 推動人類掌控 AI 的國際規則，攜 AI 安全標準草案"
+    },
+    {
+      "anchor": "card-7",
+      "category": "政策",
+      "en": "Microsoft President Calls on Congress to Move Faster on AI Rules",
+      "entryNo": 7,
+      "is_top3": false,
+      "n": 7,
+      "note": "雙來源同日 12 月 13 日受訪；60 天數字僅二手彙整、未核原訪談，不採用。",
+      "one_line_summary": "微軟總裁 Brad Smith 12 月 8 日才發表部落格與 65 頁白皮書《AI Safety Can't Wait》，要求 2027 上半年通過兩黨 AI 安全法；本期新進展是他把訴求帶上週日政論節目。Smith 12 月 13 日週日在 Fox News《The Sunday Briefing》受訪，Bloomberg 18:25 UTC 發稿、TradingView 轉 Seeking Alpha 20:49 UTC 跟進，雙來源同一事件日期一致。他稱 AI 推進速度已超過企業與政府防護能力，是完美風暴，要求給行政部門法律的強制力，新國會應加速立法。他主張保護公眾與維持對中國的 AI 領先不衝突；另有二手彙整引述他警告 AI 網攻可能在 60 天內衝擊電網或供水，此數字未核對原訪談，本條不採用。大型科技公司主動催促立法，與過去產業抗拒監管的姿態不同，也呼應本期澳洲與英國的治理動態；但呼籲能否轉化為法案內容與表決時程，仍取決於新國會的優先順序。",
+      "one_line_summary_en": "Microsoft President Brad Smith published a blog post and 65-page white paper, AI Safety Can't Wait, on December 8, calling for bipartisan AI safety legislation in the first half of 2027; the new development is his taking the case to Sunday television. Smith appeared on Fox News' The Sunday Briefing on Sunday, December 13, with Bloomberg publishing at 18:25 UTC and TradingView relaying Seeking Alpha at 20:49 UTC — two sources agreeing on the event date. He said AI's pace has outrun companies' and governments' defences in a perfect storm, asked for legal enforcement power for the executive branch, and urged the incoming Congress to move faster. He argued protecting the public and maintaining an AI lead over China do not conflict; a secondary summary also quoted a warning that AI cyberattacks could hit power grids or water supplies within 60 days, a figure not checked against the original interview and not used here. A major technology company actively pressing for legislation differs from the industry's past resistance to regulation and echoes this issue's Australian and British governance moves; whether the call becomes bill text and a voting schedule depends on the new Congress's priorities.",
+      "paras": [
+        "微軟總裁 Brad Smith 12 月 8 日才發表部落格與 65 頁白皮書《AI Safety Can't Wait》，要求 2027 上半年通過兩黨 AI 安全法；本期新進展是他把訴求帶上週日政論節目。",
+        "Smith 12 月 13 日週日在 Fox News《The Sunday Briefing》受訪，Bloomberg 18:25 UTC 發稿、TradingView 轉 Seeking Alpha 20:49 UTC 跟進，雙來源同一事件日期一致。他稱 AI 推進速度已超過企業與政府防護能力，是完美風暴，要求給行政部門法律的強制力，新國會應加速立法。",
+        "他主張保護公眾與維持對中國的 AI 領先不衝突；另有二手彙整引述他警告 AI 網攻可能在 60 天內衝擊電網或供水，此數字未核對原訪談，本條不採用。",
+        "大型科技公司主動催促立法，與過去產業抗拒監管的姿態不同，也呼應本期澳洲與英國的治理動態；但呼籲能否轉化為法案內容與表決時程，仍取決於新國會的優先順序。"
+      ],
+      "paras_en": [
+        "Microsoft President Brad Smith published a blog post and 65-page white paper, AI Safety Can't Wait, on December 8, calling for bipartisan AI safety legislation in the first half of 2027; the new development is his taking the case to Sunday television.",
+        "Smith appeared on Fox News' The Sunday Briefing on Sunday, December 13, with Bloomberg publishing at 18:25 UTC and TradingView relaying Seeking Alpha at 20:49 UTC — two sources agreeing on the event date. He said AI's pace has outrun companies' and governments' defences in a perfect storm, asked for legal enforcement power for the executive branch, and urged the incoming Congress to move faster.",
+        "He argued protecting the public and maintaining an AI lead over China do not conflict; a secondary summary also quoted a warning that AI cyberattacks could hit power grids or water supplies within 60 days, a figure not checked against the original interview and not used here.",
+        "A major technology company actively pressing for legislation differs from the industry's past resistance to regulation and echoes this issue's Australian and British governance moves; whether the call becomes bill text and a voting schedule depends on the new Congress's priorities."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "Bloomberg Technology RSS",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-13/microsoft-president-calls-on-congress-to-move-faster-on-ai-rules"
+        },
+        {
+          "label": "TradingView（轉 Seeking Alpha）",
+          "url": "https://www.tradingview.com/news/seekingalpha:3e8631e54094b:0-microsoft-s-brad-smith-urges-congress-to-accelerate-ai-regulation-amid-threats/"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "Bloomberg Technology RSS",
+          "published_at": "2026-12-13T18:25:35+00:00",
+          "timezone": "UTC",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-13/microsoft-president-calls-on-congress-to-move-faster-on-ai-rules"
+        },
+        {
+          "name": "TradingView（轉 Seeking Alpha）",
+          "published_at": "2026-12-13T20:49:16+00:00",
+          "timezone": "UTC",
+          "url": "https://www.tradingview.com/news/seekingalpha:3e8631e54094b:0-microsoft-s-brad-smith-urges-congress-to-accelerate-ai-regulation-amid-threats/"
+        }
+      ],
+      "summary_zh": "微軟總裁 Brad Smith 12 月 8 日才發表部落格與 65 頁白皮書《AI Safety Can't Wait》，要求 2027 上半年通過兩黨 AI 安全法；本期新進展是他把訴求帶上週日政論節目。Smith 12 月 13 日週日在 Fox News《The Sunday Briefing》受訪，Bloomberg 18:25 UTC 發稿、TradingView 轉 Seeking Alpha 20:49 UTC 跟進，雙來源同一事件日期一致。他稱 AI 推進速度已超過企業與政府防護能力，是完美風暴，要求給行政部門法律的強制力，新國會應加速立法。他主張保護公眾與維持對中國的 AI 領先不衝突；另有二手彙整引述他警告 AI 網攻可能在 60 天內衝擊電網或供水，此數字未核對原訪談，本條不採用。大型科技公司主動催促立法，與過去產業抗拒監管的姿態不同，也呼應本期澳洲與英國的治理動態；但呼籲能否轉化為法案內容與表決時程，仍取決於新國會的優先順序。",
+      "summary_en": "Microsoft President Brad Smith published a blog post and 65-page white paper, AI Safety Can't Wait, on December 8, calling for bipartisan AI safety legislation in the first half of 2027; the new development is his taking the case to Sunday television. Smith appeared on Fox News' The Sunday Briefing on Sunday, December 13, with Bloomberg publishing at 18:25 UTC and TradingView relaying Seeking Alpha at 20:49 UTC — two sources agreeing on the event date. He said AI's pace has outrun companies' and governments' defences in a perfect storm, asked for legal enforcement power for the executive branch, and urged the incoming Congress to move faster. He argued protecting the public and maintaining an AI lead over China do not conflict; a secondary summary also quoted a warning that AI cyberattacks could hit power grids or water supplies within 60 days, a figure not checked against the original interview and not used here. A major technology company actively pressing for legislation differs from the industry's past resistance to regulation and echoes this issue's Australian and British governance moves; whether the call becomes bill text and a voting schedule depends on the new Congress's priorities.",
+      "tag": "policy",
+      "tagLabel": "政策",
+      "title": "微軟總裁上電視催國會：AI 法規要加速，別等事故發生",
+      "title_en": "Microsoft President Calls on Congress to Move Faster on AI Rules",
+      "title_zh": "微軟總裁上電視催國會：AI 法規要加速，別等事故發生"
+    },
+    {
+      "anchor": "card-8",
+      "category": "融資",
+      "en": "Samsung Eyes $226 Million Investment in Rebellions, Yonhap Says",
+      "entryNo": 8,
+      "is_top3": false,
+      "n": 8,
+      "note": "談判中未定案、三星拒絕證實；金額兩版本不一致，已並列註明。",
+      "one_line_summary": "韓國 AI 晶片新創 Rebellions 成立於 2020 年，做資料中心推論用 NPU，計畫明年 IPO；三星若入股，將是韓國本土 AI 晶片供應鏈的重要訊號。韓聯社 12 月 13 日 16:01 韓國時間報導，三星電子考慮投資約 3,000 億韓元（約 2.26 億美元），Bloomberg 06:45 UTC 與 Korea Times 06:34 UTC 同日報導；談判中、未定案，三星拒絕證實，Rebellions 未即時回應。交易若完成，投後估值約 5 兆韓元，較 2026 年 3 月 pre-IPO 輪的 3.4 兆韓元高約 47%，三星持股估約 5–6%，投資可能經美國子公司、結構未定。首爾經濟日報版本金額略低，稱三星約 2 億美元、另有創投約 1 億美元，兩版本不一致。這是尚未成交的談判消息，應以據報導看待；若估值與持股如報導，韓國 AI 晶片新創的定價將再上一個台階，也牽動三星自家晶片與代工布局。",
+      "one_line_summary_en": "Korean AI chip startup Rebellions, founded in 2020, makes NPUs for data-centre inference and plans an IPO next year; a Samsung stake would be a significant signal for Korea's domestic AI chip supply chain. Yonhap reported at 16:01 Korean time on December 13 that Samsung Electronics is considering an investment of about 300 billion won (about US$226 million), with Bloomberg at 06:45 UTC and the Korea Times at 06:34 UTC reporting the same day; talks are ongoing and undecided, Samsung declined to confirm, and Rebellions did not immediately respond. If completed, the post-money valuation would be about 5 trillion won, roughly 47% above the 3.4 trillion won of the March 2026 pre-IPO round, with Samsung holding an estimated 5–6%, possibly through a US subsidiary in an undecided structure. The Seoul Economic Daily version is slightly lower, putting Samsung at about US$200 million plus about US$100 million from venture firms — the two versions differ. This is an unclosed negotiation report and should be read as such; if the valuation and stake are as reported, Korean AI chip startup pricing steps up again, with implications for Samsung's own chip and foundry positioning.",
+      "paras": [
+        "韓國 AI 晶片新創 Rebellions 成立於 2020 年，做資料中心推論用 NPU，計畫明年 IPO；三星若入股，將是韓國本土 AI 晶片供應鏈的重要訊號。",
+        "韓聯社 12 月 13 日 16:01 韓國時間報導，三星電子考慮投資約 3,000 億韓元（約 2.26 億美元），Bloomberg 06:45 UTC 與 Korea Times 06:34 UTC 同日報導；談判中、未定案，三星拒絕證實，Rebellions 未即時回應。",
+        "交易若完成，投後估值約 5 兆韓元，較 2026 年 3 月 pre-IPO 輪的 3.4 兆韓元高約 47%，三星持股估約 5–6%，投資可能經美國子公司、結構未定。首爾經濟日報版本金額略低，稱三星約 2 億美元、另有創投約 1 億美元，兩版本不一致。",
+        "這是尚未成交的談判消息，應以據報導看待；若估值與持股如報導，韓國 AI 晶片新創的定價將再上一個台階，也牽動三星自家晶片與代工布局。"
+      ],
+      "paras_en": [
+        "Korean AI chip startup Rebellions, founded in 2020, makes NPUs for data-centre inference and plans an IPO next year; a Samsung stake would be a significant signal for Korea's domestic AI chip supply chain.",
+        "Yonhap reported at 16:01 Korean time on December 13 that Samsung Electronics is considering an investment of about 300 billion won (about US$226 million), with Bloomberg at 06:45 UTC and the Korea Times at 06:34 UTC reporting the same day; talks are ongoing and undecided, Samsung declined to confirm, and Rebellions did not immediately respond.",
+        "If completed, the post-money valuation would be about 5 trillion won, roughly 47% above the 3.4 trillion won of the March 2026 pre-IPO round, with Samsung holding an estimated 5–6%, possibly through a US subsidiary in an undecided structure. The Seoul Economic Daily version is slightly lower, putting Samsung at about US$200 million plus about US$100 million from venture firms — the two versions differ.",
+        "This is an unclosed negotiation report and should be read as such; if the valuation and stake are as reported, Korean AI chip startup pricing steps up again, with implications for Samsung's own chip and foundry positioning."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "韓聯社 Yonhap",
+          "url": "https://en.yna.co.kr/view/AEN20261213001800320"
+        },
+        {
+          "label": "Bloomberg Technology RSS",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-13/samsung-eyes-226-million-investment-in-rebellions-yonhap-says"
+        },
+        {
+          "label": "Korea Times",
+          "url": "https://www.koreatimes.co.kr/business/tech-science/20261213/samsung-considers-226-mil-investment-in-korean-chipmaker-rebellions"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "韓聯社 Yonhap",
+          "published_at": "2026-12-13T16:01:12+09:00",
+          "timezone": "韓國時間",
+          "url": "https://en.yna.co.kr/view/AEN20261213001800320"
+        },
+        {
+          "name": "Bloomberg Technology RSS",
+          "published_at": "2026-12-13T06:45:42+00:00",
+          "timezone": "UTC",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-13/samsung-eyes-226-million-investment-in-rebellions-yonhap-says"
+        },
+        {
+          "name": "Korea Times",
+          "published_at": "2026-12-13T06:34:03+00:00",
+          "timezone": "UTC",
+          "url": "https://www.koreatimes.co.kr/business/tech-science/20261213/samsung-considers-226-mil-investment-in-korean-chipmaker-rebellions"
+        }
+      ],
+      "summary_zh": "韓國 AI 晶片新創 Rebellions 成立於 2020 年，做資料中心推論用 NPU，計畫明年 IPO；三星若入股，將是韓國本土 AI 晶片供應鏈的重要訊號。韓聯社 12 月 13 日 16:01 韓國時間報導，三星電子考慮投資約 3,000 億韓元（約 2.26 億美元），Bloomberg 06:45 UTC 與 Korea Times 06:34 UTC 同日報導；談判中、未定案，三星拒絕證實，Rebellions 未即時回應。交易若完成，投後估值約 5 兆韓元，較 2026 年 3 月 pre-IPO 輪的 3.4 兆韓元高約 47%，三星持股估約 5–6%，投資可能經美國子公司、結構未定。首爾經濟日報版本金額略低，稱三星約 2 億美元、另有創投約 1 億美元，兩版本不一致。這是尚未成交的談判消息，應以據報導看待；若估值與持股如報導，韓國 AI 晶片新創的定價將再上一個台階，也牽動三星自家晶片與代工布局。",
+      "summary_en": "Korean AI chip startup Rebellions, founded in 2020, makes NPUs for data-centre inference and plans an IPO next year; a Samsung stake would be a significant signal for Korea's domestic AI chip supply chain. Yonhap reported at 16:01 Korean time on December 13 that Samsung Electronics is considering an investment of about 300 billion won (about US$226 million), with Bloomberg at 06:45 UTC and the Korea Times at 06:34 UTC reporting the same day; talks are ongoing and undecided, Samsung declined to confirm, and Rebellions did not immediately respond. If completed, the post-money valuation would be about 5 trillion won, roughly 47% above the 3.4 trillion won of the March 2026 pre-IPO round, with Samsung holding an estimated 5–6%, possibly through a US subsidiary in an undecided structure. The Seoul Economic Daily version is slightly lower, putting Samsung at about US$200 million plus about US$100 million from venture firms — the two versions differ. This is an unclosed negotiation report and should be read as such; if the valuation and stake are as reported, Korean AI chip startup pricing steps up again, with implications for Samsung's own chip and foundry positioning.",
+      "tag": "funding",
+      "tagLabel": "融資",
+      "title": "據報導三星考慮投資韓國 AI 晶片商 Rebellions 約 3,000 億韓元",
+      "title_en": "Samsung Eyes $226 Million Investment in Rebellions, Yonhap Says",
+      "title_zh": "據報導三星考慮投資韓國 AI 晶片商 Rebellions 約 3,000 億韓元"
+    },
+    {
+      "anchor": "card-9",
+      "category": "政策",
+      "en": "Rep Quigley Seeks Nvidia National Security Assessment",
+      "entryNo": 9,
+      "is_top3": false,
+      "n": 9,
+      "note": "僅要求評估、無新認定結論；第二來源為彙整跟進，獨立性有限。",
+      "one_line_summary": "輝達執行長黃仁勳 12 月 10 日赴眾院情報委員會閉門作證近 3 小時，是他本月第三次赴國會；晶片疑似轉運中國與出口管制執行，是聽證後的持續爭點。伊利諾州民主黨眾議員、眾院情報委員會成員 Mike Quigley 12 月 13 日在 Bloomberg This Weekend 受訪，要求獨立調查與情報評估，查輝達晶片疑似轉運中國，並質疑川普政府半導體出口管制執行；Bloomberg RSS 15:44 UTC 發布，EconoTimes 16:09 UTC 跟進。爭議背景包括新加坡 Megaspeed 於 11 月 23 日被列入實體清單；目前僅是要求評估，無新的政府認定結論證明轉運或輝達違規，不可寫成已證實違規或已啟動新調查。商務部長 Howard Lutnick 預定 12 月 17 日赴參院銀行委員會。國會壓力與下一條百度 B300 疑雲互相呼應，顯示出口管制執法正在升溫；評估是否啟動、以及情報界結論，將影響輝達對中銷售與區域雲端業者的合規成本。",
+      "one_line_summary_en": "Nvidia chief executive Jensen Huang testified behind closed doors to the House Intelligence Committee for nearly three hours on December 10, his third congressional appearance this month; alleged chip diversion to China and export-control enforcement remain the live dispute. Illinois Democratic Representative Mike Quigley, a House Intelligence Committee member, said on Bloomberg This Weekend on December 13 that he wants an independent investigation and intelligence assessment of alleged Nvidia chip diversion to China, questioning the Trump administration's semiconductor export-control enforcement; Bloomberg's RSS published at 15:44 UTC and EconoTimes followed at 16:09 UTC. The backdrop includes Singapore's Megaspeed being placed on the Entity List on November 23; this is a request for assessment, with no new government finding proving diversion or Nvidia violations, and should not be written as proven wrongdoing or a launched investigation. Commerce Secretary Howard Lutnick is due before the Senate Banking Committee on December 17. Congressional pressure echoes the next item's Baidu B300 questions, showing export-control enforcement heating up; whether an assessment starts and what intelligence concludes will affect Nvidia's China sales and regional cloud operators' compliance costs.",
+      "paras": [
+        "輝達執行長黃仁勳 12 月 10 日赴眾院情報委員會閉門作證近 3 小時，是他本月第三次赴國會；晶片疑似轉運中國與出口管制執行，是聽證後的持續爭點。",
+        "伊利諾州民主黨眾議員、眾院情報委員會成員 Mike Quigley 12 月 13 日在 Bloomberg This Weekend 受訪，要求獨立調查與情報評估，查輝達晶片疑似轉運中國，並質疑川普政府半導體出口管制執行；Bloomberg RSS 15:44 UTC 發布，EconoTimes 16:09 UTC 跟進。",
+        "爭議背景包括新加坡 Megaspeed 於 11 月 23 日被列入實體清單；目前僅是要求評估，無新的政府認定結論證明轉運或輝達違規，不可寫成已證實違規或已啟動新調查。商務部長 Howard Lutnick 預定 12 月 17 日赴參院銀行委員會。",
+        "國會壓力與下一條百度 B300 疑雲互相呼應，顯示出口管制執法正在升溫；評估是否啟動、以及情報界結論，將影響輝達對中銷售與區域雲端業者的合規成本。"
+      ],
+      "paras_en": [
+        "Nvidia chief executive Jensen Huang testified behind closed doors to the House Intelligence Committee for nearly three hours on December 10, his third congressional appearance this month; alleged chip diversion to China and export-control enforcement remain the live dispute.",
+        "Illinois Democratic Representative Mike Quigley, a House Intelligence Committee member, said on Bloomberg This Weekend on December 13 that he wants an independent investigation and intelligence assessment of alleged Nvidia chip diversion to China, questioning the Trump administration's semiconductor export-control enforcement; Bloomberg's RSS published at 15:44 UTC and EconoTimes followed at 16:09 UTC.",
+        "The backdrop includes Singapore's Megaspeed being placed on the Entity List on November 23; this is a request for assessment, with no new government finding proving diversion or Nvidia violations, and should not be written as proven wrongdoing or a launched investigation. Commerce Secretary Howard Lutnick is due before the Senate Banking Committee on December 17.",
+        "Congressional pressure echoes the next item's Baidu B300 questions, showing export-control enforcement heating up; whether an assessment starts and what intelligence concludes will affect Nvidia's China sales and regional cloud operators' compliance costs."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "Bloomberg Technology RSS",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-13/rep-quigley-seeks-nvidia-national-security-assessment-video"
+        },
+        {
+          "label": "EconoTimes",
+          "url": "https://econotimes.com/Quigley-calls-for-intelligence-assessment-of-Nvidia-chip-diversion-1786149"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "Bloomberg Technology RSS",
+          "published_at": "2026-12-13T15:44:44+00:00",
+          "timezone": "UTC",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-13/rep-quigley-seeks-nvidia-national-security-assessment-video"
+        },
+        {
+          "name": "EconoTimes",
+          "published_at": "2026-12-13T16:09:48+00:00",
+          "timezone": "UTC",
+          "url": "https://econotimes.com/Quigley-calls-for-intelligence-assessment-of-Nvidia-chip-diversion-1786149"
+        }
+      ],
+      "summary_zh": "輝達執行長黃仁勳 12 月 10 日赴眾院情報委員會閉門作證近 3 小時，是他本月第三次赴國會；晶片疑似轉運中國與出口管制執行，是聽證後的持續爭點。伊利諾州民主黨眾議員、眾院情報委員會成員 Mike Quigley 12 月 13 日在 Bloomberg This Weekend 受訪，要求獨立調查與情報評估，查輝達晶片疑似轉運中國，並質疑川普政府半導體出口管制執行；Bloomberg RSS 15:44 UTC 發布，EconoTimes 16:09 UTC 跟進。爭議背景包括新加坡 Megaspeed 於 11 月 23 日被列入實體清單；目前僅是要求評估，無新的政府認定結論證明轉運或輝達違規，不可寫成已證實違規或已啟動新調查。商務部長 Howard Lutnick 預定 12 月 17 日赴參院銀行委員會。國會壓力與下一條百度 B300 疑雲互相呼應，顯示出口管制執法正在升溫；評估是否啟動、以及情報界結論，將影響輝達對中銷售與區域雲端業者的合規成本。",
+      "summary_en": "Nvidia chief executive Jensen Huang testified behind closed doors to the House Intelligence Committee for nearly three hours on December 10, his third congressional appearance this month; alleged chip diversion to China and export-control enforcement remain the live dispute. Illinois Democratic Representative Mike Quigley, a House Intelligence Committee member, said on Bloomberg This Weekend on December 13 that he wants an independent investigation and intelligence assessment of alleged Nvidia chip diversion to China, questioning the Trump administration's semiconductor export-control enforcement; Bloomberg's RSS published at 15:44 UTC and EconoTimes followed at 16:09 UTC. The backdrop includes Singapore's Megaspeed being placed on the Entity List on November 23; this is a request for assessment, with no new government finding proving diversion or Nvidia violations, and should not be written as proven wrongdoing or a launched investigation. Commerce Secretary Howard Lutnick is due before the Senate Banking Committee on December 17. Congressional pressure echoes the next item's Baidu B300 questions, showing export-control enforcement heating up; whether an assessment starts and what intelligence concludes will affect Nvidia's China sales and regional cloud operators' compliance costs.",
+      "tag": "policy",
+      "tagLabel": "政策",
+      "title": "黃仁勳作證後餘波：眾議員 Quigley 要求情報單位評估輝達晶片外流中國",
+      "title_en": "Rep Quigley Seeks Nvidia National Security Assessment",
+      "title_zh": "黃仁勳作證後餘波：眾議員 Quigley 要求情報單位評估輝達晶片外流中國"
+    },
+    {
+      "anchor": "card-10",
+      "category": "模型",
+      "en": "Baidu Reportedly Trained AI on 6,144 Nvidia B300 GPUs",
+      "entryNo": 10,
+      "is_top3": false,
+      "n": 10,
+      "note": "邊界條目：截圖 12 月 11 日公開、媒體 12 月 13 日報導；推論證據、所在地與合法性未確認。",
+      "one_line_summary": "出口管制下中國取得高階算力的規模一直是外界焦點，被刪除的技術文件若屬實，將是少見的具體線索；但證據等級決定這條只能以據報導處理。OpenAI 研究員 Pavan 12 月 11 日公開截圖，指出已刪除的 PaddlePaddle GitHub 錯誤回報曾寫 768 節點 B30Z；若每節點 8 顆，推算約 6,144 顆。文件標示每顆 275GB 記憶體、接近 B300 的 288GB，另一被刪行標示 SM 10.3，報導稱對應 B300／GB300，涉及模型為 ERNIE-5.5-Omni-Flash。Tom's Hardware 等媒體 12 月 13 日報導，事件發現日在視窗前、報導在視窗內。晶片實際所在地未確認，海外合法租用算力仍是可能解釋，貼文已刪、僅剩截圖，屬推論證據，未經百度證實，不能直接斷言違法或晶片就在中國。若規模屬實，中國前沿模型訓練的算力供給高於外界估計，也會加劇上一條國會要求的調查壓力；後續關鍵在是否有可核實的採購或部署證據，而非截圖推論。",
+      "one_line_summary_en": "The scale of China's access to high-end compute under export controls is a standing focus, and deleted technical documents, if genuine, would be a rare concrete clue; the evidence level means this item must be treated as reported, not established. OpenAI researcher Pavan published screenshots on December 11 of a deleted PaddlePaddle GitHub bug report mentioning 768 nodes of B30Z; at eight GPUs per node that implies about 6,144 chips. The document listed 275GB of memory per chip, close to the B300's 288GB, and another deleted line read SM 10.3, reported to correspond to B300/GB300, with the model named as ERNIE-5.5-Omni-Flash. Tom's Hardware and others reported it on December 13; the discovery predates the window and the reporting falls inside it. The chips' actual location is unconfirmed, lawful overseas rented compute remains a possible explanation, and the posts are deleted with only screenshots remaining — inferential evidence not confirmed by Baidu, insufficient to assert illegality or that the chips are in China. If the scale is real, compute supply for Chinese frontier training exceeds outside estimates and adds to the congressional investigation pressure in the previous item; what matters next is verifiable procurement or deployment evidence, not screenshot inference.",
+      "paras": [
+        "出口管制下中國取得高階算力的規模一直是外界焦點，被刪除的技術文件若屬實，將是少見的具體線索；但證據等級決定這條只能以據報導處理。",
+        "OpenAI 研究員 Pavan 12 月 11 日公開截圖，指出已刪除的 PaddlePaddle GitHub 錯誤回報曾寫 768 節點 B30Z；若每節點 8 顆，推算約 6,144 顆。文件標示每顆 275GB 記憶體、接近 B300 的 288GB，另一被刪行標示 SM 10.3，報導稱對應 B300／GB300，涉及模型為 ERNIE-5.5-Omni-Flash。Tom's Hardware 等媒體 12 月 13 日報導，事件發現日在視窗前、報導在視窗內。",
+        "晶片實際所在地未確認，海外合法租用算力仍是可能解釋，貼文已刪、僅剩截圖，屬推論證據，未經百度證實，不能直接斷言違法或晶片就在中國。",
+        "若規模屬實，中國前沿模型訓練的算力供給高於外界估計，也會加劇上一條國會要求的調查壓力；後續關鍵在是否有可核實的採購或部署證據，而非截圖推論。"
+      ],
+      "paras_en": [
+        "The scale of China's access to high-end compute under export controls is a standing focus, and deleted technical documents, if genuine, would be a rare concrete clue; the evidence level means this item must be treated as reported, not established.",
+        "OpenAI researcher Pavan published screenshots on December 11 of a deleted PaddlePaddle GitHub bug report mentioning 768 nodes of B30Z; at eight GPUs per node that implies about 6,144 chips. The document listed 275GB of memory per chip, close to the B300's 288GB, and another deleted line read SM 10.3, reported to correspond to B300/GB300, with the model named as ERNIE-5.5-Omni-Flash. Tom's Hardware and others reported it on December 13; the discovery predates the window and the reporting falls inside it.",
+        "The chips' actual location is unconfirmed, lawful overseas rented compute remains a possible explanation, and the posts are deleted with only screenshots remaining — inferential evidence not confirmed by Baidu, insufficient to assert illegality or that the chips are in China.",
+        "If the scale is real, compute supply for Chinese frontier training exceeds outside estimates and adds to the congressional investigation pressure in the previous item; what matters next is verifiable procurement or deployment evidence, not screenshot inference."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "The Cryptonomist",
+          "url": "https://en.cryptonomist.ch/2026/12/13/baidu-nvidia-b300-gpus/"
+        },
+        {
+          "label": "The Revision",
+          "url": "https://www.therevision.co/articles/baidu-appears-to-have-trained-ernie-on-6144-banned-nvidia-gpus"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "The Cryptonomist",
+          "published_at": "2026-12-13T12:58:44+00:00",
+          "timezone": "UTC",
+          "url": "https://en.cryptonomist.ch/2026/12/13/baidu-nvidia-b300-gpus/"
+        },
+        {
+          "name": "The Revision",
+          "published_at": "2026-12-13T12:05:00+00:00",
+          "timezone": "UTC",
+          "url": "https://www.therevision.co/articles/baidu-appears-to-have-trained-ernie-on-6144-banned-nvidia-gpus"
+        }
+      ],
+      "summary_zh": "出口管制下中國取得高階算力的規模一直是外界焦點，被刪除的技術文件若屬實，將是少見的具體線索；但證據等級決定這條只能以據報導處理。OpenAI 研究員 Pavan 12 月 11 日公開截圖，指出已刪除的 PaddlePaddle GitHub 錯誤回報曾寫 768 節點 B30Z；若每節點 8 顆，推算約 6,144 顆。文件標示每顆 275GB 記憶體、接近 B300 的 288GB，另一被刪行標示 SM 10.3，報導稱對應 B300／GB300，涉及模型為 ERNIE-5.5-Omni-Flash。Tom's Hardware 等媒體 12 月 13 日報導，事件發現日在視窗前、報導在視窗內。晶片實際所在地未確認，海外合法租用算力仍是可能解釋，貼文已刪、僅剩截圖，屬推論證據，未經百度證實，不能直接斷言違法或晶片就在中國。若規模屬實，中國前沿模型訓練的算力供給高於外界估計，也會加劇上一條國會要求的調查壓力；後續關鍵在是否有可核實的採購或部署證據，而非截圖推論。",
+      "summary_en": "The scale of China's access to high-end compute under export controls is a standing focus, and deleted technical documents, if genuine, would be a rare concrete clue; the evidence level means this item must be treated as reported, not established. OpenAI researcher Pavan published screenshots on December 11 of a deleted PaddlePaddle GitHub bug report mentioning 768 nodes of B30Z; at eight GPUs per node that implies about 6,144 chips. The document listed 275GB of memory per chip, close to the B300's 288GB, and another deleted line read SM 10.3, reported to correspond to B300/GB300, with the model named as ERNIE-5.5-Omni-Flash. Tom's Hardware and others reported it on December 13; the discovery predates the window and the reporting falls inside it. The chips' actual location is unconfirmed, lawful overseas rented compute remains a possible explanation, and the posts are deleted with only screenshots remaining — inferential evidence not confirmed by Baidu, insufficient to assert illegality or that the chips are in China. If the scale is real, compute supply for Chinese frontier training exceeds outside estimates and adds to the congressional investigation pressure in the previous item; what matters next is verifiable procurement or deployment evidence, not screenshot inference.",
+      "tag": "model",
+      "tagLabel": "模型",
+      "title": "據報導百度疑用約 6,144 顆受限輝達 B300 訓練 ERNIE，晶片所在地未確認",
+      "title_en": "Baidu Reportedly Trained AI on 6,144 Nvidia B300 GPUs",
+      "title_zh": "據報導百度疑用約 6,144 顆受限輝達 B300 訓練 ERNIE，晶片所在地未確認"
+    },
+    {
+      "anchor": "card-11",
+      "category": "其他",
+      "en": "Microsoft Weighs Busan AI Data Center Grid Delay",
+      "entryNo": 11,
+      "is_top3": false,
+      "n": 11,
+      "note": "單一主要源頭（韓國經濟日報匿名消息經轉述）；微軟未評論、未宣布決策。",
+      "one_line_summary": "電力正成為 AI 擴張的硬瓶頸：韓國收緊首爾周邊資料中心准入後，需求南移釜山，變電與輸電容量快速耗盡，審查本身也因重複與投機申請而變慢。韓國經濟日報 12 月 13 日報導，微軟規劃中的第三座釜山資料中心為 125MW，未通過韓國電網影響評估，公司評估凍結在現有兩座、把後續成長移往日本或其他鄰近國家；微軟未評論，未宣布決策，消息來自匿名產業與政府來源，須寫據報評估、不可寫成已決定撤出。微軟在釜山已有兩座資料中心合計約 85MW，原先據報希望形成最高約 400MW 集群，第三座基礎設施成本傳逾 1 兆韓元；日本替代方案已有預算，微軟曾宣布 2026 至 2029 年在日本投資 100 億美元。這是電力決定 AI 布局的具體案例：有錢與晶片不保證能上線，電網審查正在重排跨國資料中心投資；後續看微軟是否正式表態，以及釜山審查是否補件通過。",
+      "one_line_summary_en": "Power is becoming AI expansion's hard bottleneck: after Korea tightened data-centre entry around Seoul, demand moved south to Busan, substation and transmission capacity was consumed quickly, and reviews themselves slowed under duplicate and speculative applications. The Korea Economic Daily reported on December 13 that Microsoft's planned third Busan data centre, at 125MW, has not passed Korea's grid impact assessment, and the company is weighing freezing its footprint at the current two sites and placing further growth in Japan or other neighbouring countries; Microsoft did not comment and has announced no decision, with the report citing unnamed industry and government sources — this is a reported assessment, not a decided withdrawal. Microsoft already operates two Busan data centres totalling about 85MW and had reportedly aimed for a cluster of up to 400MW, with the third site's infrastructure cost put above 1 trillion won; the Japan alternative already has a budget, with Microsoft having announced US$10 billion of investment in Japan from 2026 to 2029. This is a concrete case of power deciding AI geography: money and chips do not guarantee going live, and grid review is reshuffling cross-border data-centre investment; what matters next is any formal Microsoft statement and whether the Busan review passes on resubmission.",
+      "paras": [
+        "電力正成為 AI 擴張的硬瓶頸：韓國收緊首爾周邊資料中心准入後，需求南移釜山，變電與輸電容量快速耗盡，審查本身也因重複與投機申請而變慢。",
+        "韓國經濟日報 12 月 13 日報導，微軟規劃中的第三座釜山資料中心為 125MW，未通過韓國電網影響評估，公司評估凍結在現有兩座、把後續成長移往日本或其他鄰近國家；微軟未評論，未宣布決策，消息來自匿名產業與政府來源，須寫據報評估、不可寫成已決定撤出。",
+        "微軟在釜山已有兩座資料中心合計約 85MW，原先據報希望形成最高約 400MW 集群，第三座基礎設施成本傳逾 1 兆韓元；日本替代方案已有預算，微軟曾宣布 2026 至 2029 年在日本投資 100 億美元。",
+        "這是電力決定 AI 布局的具體案例：有錢與晶片不保證能上線，電網審查正在重排跨國資料中心投資；後續看微軟是否正式表態，以及釜山審查是否補件通過。"
+      ],
+      "paras_en": [
+        "Power is becoming AI expansion's hard bottleneck: after Korea tightened data-centre entry around Seoul, demand moved south to Busan, substation and transmission capacity was consumed quickly, and reviews themselves slowed under duplicate and speculative applications.",
+        "The Korea Economic Daily reported on December 13 that Microsoft's planned third Busan data centre, at 125MW, has not passed Korea's grid impact assessment, and the company is weighing freezing its footprint at the current two sites and placing further growth in Japan or other neighbouring countries; Microsoft did not comment and has announced no decision, with the report citing unnamed industry and government sources — this is a reported assessment, not a decided withdrawal.",
+        "Microsoft already operates two Busan data centres totalling about 85MW and had reportedly aimed for a cluster of up to 400MW, with the third site's infrastructure cost put above 1 trillion won; the Japan alternative already has a budget, with Microsoft having announced US$10 billion of investment in Japan from 2026 to 2029.",
+        "This is a concrete case of power deciding AI geography: money and chips do not guarantee going live, and grid review is reshuffling cross-border data-centre investment; what matters next is any formal Microsoft statement and whether the Busan review passes on resubmission."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "ChipDispatch（轉韓國經濟日報）",
+          "url": "https://chipdispatch.com/articles/microsoft-may-shelve-125-mw-busan-ai-site-as-grid-review-stalls"
+        },
+        {
+          "label": "Kivorent",
+          "url": "https://kivorent.news/stories/microsoft-busan-data-center-grid-review-japan"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "ChipDispatch（轉韓國經濟日報）",
+          "published_at": "2026-12-13T16:26:12+00:00",
+          "timezone": "UTC",
+          "url": "https://chipdispatch.com/articles/microsoft-may-shelve-125-mw-busan-ai-site-as-grid-review-stalls"
+        },
+        {
+          "name": "Kivorent",
+          "published_at": "2026-12-13",
+          "timezone": "未確認",
+          "url": "https://kivorent.news/stories/microsoft-busan-data-center-grid-review-japan"
+        }
+      ],
+      "summary_zh": "電力正成為 AI 擴張的硬瓶頸：韓國收緊首爾周邊資料中心准入後，需求南移釜山，變電與輸電容量快速耗盡，審查本身也因重複與投機申請而變慢。韓國經濟日報 12 月 13 日報導，微軟規劃中的第三座釜山資料中心為 125MW，未通過韓國電網影響評估，公司評估凍結在現有兩座、把後續成長移往日本或其他鄰近國家；微軟未評論，未宣布決策，消息來自匿名產業與政府來源，須寫據報評估、不可寫成已決定撤出。微軟在釜山已有兩座資料中心合計約 85MW，原先據報希望形成最高約 400MW 集群，第三座基礎設施成本傳逾 1 兆韓元；日本替代方案已有預算，微軟曾宣布 2026 至 2029 年在日本投資 100 億美元。這是電力決定 AI 布局的具體案例：有錢與晶片不保證能上線，電網審查正在重排跨國資料中心投資；後續看微軟是否正式表態，以及釜山審查是否補件通過。",
+      "summary_en": "Power is becoming AI expansion's hard bottleneck: after Korea tightened data-centre entry around Seoul, demand moved south to Busan, substation and transmission capacity was consumed quickly, and reviews themselves slowed under duplicate and speculative applications. The Korea Economic Daily reported on December 13 that Microsoft's planned third Busan data centre, at 125MW, has not passed Korea's grid impact assessment, and the company is weighing freezing its footprint at the current two sites and placing further growth in Japan or other neighbouring countries; Microsoft did not comment and has announced no decision, with the report citing unnamed industry and government sources — this is a reported assessment, not a decided withdrawal. Microsoft already operates two Busan data centres totalling about 85MW and had reportedly aimed for a cluster of up to 400MW, with the third site's infrastructure cost put above 1 trillion won; the Japan alternative already has a budget, with Microsoft having announced US$10 billion of investment in Japan from 2026 to 2029. This is a concrete case of power deciding AI geography: money and chips do not guarantee going live, and grid review is reshuffling cross-border data-centre investment; what matters next is any formal Microsoft statement and whether the Busan review passes on resubmission.",
+      "tag": "other",
+      "tagLabel": "其他",
+      "title": "據報導微軟釜山 125MW AI 資料中心電網審查受阻，評估轉往日本",
+      "title_en": "Microsoft Weighs Busan AI Data Center Grid Delay",
+      "title_zh": "據報導微軟釜山 125MW AI 資料中心電網審查受阻，評估轉往日本"
+    },
+    {
+      "anchor": "card-12",
+      "category": "應用",
+      "en": "OpenAI's Tibo Sottiaux says the 3x GPT-6.3 Astra usage is permanent; Google flags two High GKE privilege-escalation bulletins",
+      "entryNo": 12,
+      "is_top3": false,
+      "n": 12,
+      "note": "邊界條目：速度事件 12 月 12 日在視窗前，視窗內新事實僅三倍用量永久確認；X 原文經媒體轉述。",
+      "one_line_summary": "GPT-6.3 Astra 12 月 11 日發布後採用速度創紀錄，12 月 12 日因流量過了平常高峰仍持續成長，訂閱方案預設與快速速度一度略降，OpenAI 緊急調配算力後同日 15:50 美國中部時間恢復至目標水準，API 未受影響；速度事件本身在視窗之前。視窗內的新事實是 OpenAI Codex 與 ChatGPT 負責人 Tibo Sottiaux 12 月 12 日 23:18 美國中部時間（台北時間 12 月 13 日 13:18）在 X 回覆使用者，表示三倍用量在 GPT-6.3 Astra 上是永久安排；Fulcrum Insights 與 AI Roundup 12 月 13 日皆記載此確認，兩源一致。適用範圍為 Plus、Pro 付費方案，以及含 Work 與 Codex 用量的 Business 席位，標準速度下用量約為 GPT-6.2 Astra 的三倍。永久三倍用量等於把發布期的促銷額度變成定價的一部分，也反映前沿模型競爭正從單價轉向可用額度；但額度政策可再調整，使用者仍應以官方方案頁為準。",
+      "one_line_summary_en": "After GPT-6.3 Astra launched on December 11, adoption set records and on December 12 traffic kept growing past the usual peak, briefly lowering default and fast speeds on subscription plans before OpenAI reallocated compute and restored target levels at 15:50 Central the same day, with the API unaffected; the speed incident itself predates the window. The new fact inside the window is OpenAI's Codex and ChatGPT lead Tibo Sottiaux replying on X at 23:18 Central on December 12 (13:18 Taipei time on December 13) that the triple usage on GPT-6.3 Astra is permanent; Fulcrum Insights and AI Roundup both recorded the confirmation on December 13. It applies to Plus and Pro paid plans and Business seats including Work and Codex usage, at roughly triple GPT-6.2 Astra usage at standard speed. Making triple usage permanent turns a launch-period allowance into part of pricing, reflecting frontier competition shifting from unit price to usable quota; quota policy can still change, and users should rely on official plan pages.",
+      "paras": [
+        "GPT-6.3 Astra 12 月 11 日發布後採用速度創紀錄，12 月 12 日因流量過了平常高峰仍持續成長，訂閱方案預設與快速速度一度略降，OpenAI 緊急調配算力後同日 15:50 美國中部時間恢復至目標水準，API 未受影響；速度事件本身在視窗之前。",
+        "視窗內的新事實是 OpenAI Codex 與 ChatGPT 負責人 Tibo Sottiaux 12 月 12 日 23:18 美國中部時間（台北時間 12 月 13 日 13:18）在 X 回覆使用者，表示三倍用量在 GPT-6.3 Astra 上是永久安排；Fulcrum Insights 與 AI Roundup 12 月 13 日皆記載此確認，兩源一致。",
+        "適用範圍為 Plus、Pro 付費方案，以及含 Work 與 Codex 用量的 Business 席位，標準速度下用量約為 GPT-6.2 Astra 的三倍。",
+        "永久三倍用量等於把發布期的促銷額度變成定價的一部分，也反映前沿模型競爭正從單價轉向可用額度；但額度政策可再調整，使用者仍應以官方方案頁為準。"
+      ],
+      "paras_en": [
+        "After GPT-6.3 Astra launched on December 11, adoption set records and on December 12 traffic kept growing past the usual peak, briefly lowering default and fast speeds on subscription plans before OpenAI reallocated compute and restored target levels at 15:50 Central the same day, with the API unaffected; the speed incident itself predates the window.",
+        "The new fact inside the window is OpenAI's Codex and ChatGPT lead Tibo Sottiaux replying on X at 23:18 Central on December 12 (13:18 Taipei time on December 13) that the triple usage on GPT-6.3 Astra is permanent; Fulcrum Insights and AI Roundup both recorded the confirmation on December 13.",
+        "It applies to Plus and Pro paid plans and Business seats including Work and Codex usage, at roughly triple GPT-6.2 Astra usage at standard speed.",
+        "Making triple usage permanent turns a launch-period allowance into part of pricing, reflecting frontier competition shifting from unit price to usable quota; quota policy can still change, and users should rely on official plan pages."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "Fulcrum Insights",
+          "url": "https://www.fulcruminsights.io/ai-news/2026-12-13"
+        },
+        {
+          "label": "AI Roundup",
+          "url": "https://ai-roundup.rinti.se/issues/2026-12-13-gpt-6-3-astra-retakes-the-pareto-line-openai-drops-abc-and-the-riemann-hypothesis-the-trace-act-fight-t3-code-0-1-16.html"
+        },
+        {
+          "label": "NashNova",
+          "url": "https://www.nashnova.com/feed/special/gpt-6-3-astra-usage-surges-openai-scrambles-to-allocate-computing-power-20096"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "Fulcrum Insights",
+          "published_at": "2026-12-13",
+          "timezone": "未確認",
+          "url": "https://www.fulcruminsights.io/ai-news/2026-12-13"
+        },
+        {
+          "name": "AI Roundup",
+          "published_at": "2026-12-13",
+          "timezone": "未確認",
+          "url": "https://ai-roundup.rinti.se/issues/2026-12-13-gpt-6-3-astra-retakes-the-pareto-line-openai-drops-abc-and-the-riemann-hypothesis-the-trace-act-fight-t3-code-0-1-16.html"
+        },
+        {
+          "name": "NashNova",
+          "published_at": "2026-12-13T06:48:49+00:00",
+          "timezone": "UTC",
+          "url": "https://www.nashnova.com/feed/special/gpt-6-3-astra-usage-surges-openai-scrambles-to-allocate-computing-power-20096"
+        }
+      ],
+      "summary_zh": "GPT-6.3 Astra 12 月 11 日發布後採用速度創紀錄，12 月 12 日因流量過了平常高峰仍持續成長，訂閱方案預設與快速速度一度略降，OpenAI 緊急調配算力後同日 15:50 美國中部時間恢復至目標水準，API 未受影響；速度事件本身在視窗之前。視窗內的新事實是 OpenAI Codex 與 ChatGPT 負責人 Tibo Sottiaux 12 月 12 日 23:18 美國中部時間（台北時間 12 月 13 日 13:18）在 X 回覆使用者，表示三倍用量在 GPT-6.3 Astra 上是永久安排；Fulcrum Insights 與 AI Roundup 12 月 13 日皆記載此確認，兩源一致。適用範圍為 Plus、Pro 付費方案，以及含 Work 與 Codex 用量的 Business 席位，標準速度下用量約為 GPT-6.2 Astra 的三倍。永久三倍用量等於把發布期的促銷額度變成定價的一部分，也反映前沿模型競爭正從單價轉向可用額度；但額度政策可再調整，使用者仍應以官方方案頁為準。",
+      "summary_en": "After GPT-6.3 Astra launched on December 11, adoption set records and on December 12 traffic kept growing past the usual peak, briefly lowering default and fast speeds on subscription plans before OpenAI reallocated compute and restored target levels at 15:50 Central the same day, with the API unaffected; the speed incident itself predates the window. The new fact inside the window is OpenAI's Codex and ChatGPT lead Tibo Sottiaux replying on X at 23:18 Central on December 12 (13:18 Taipei time on December 13) that the triple usage on GPT-6.3 Astra is permanent; Fulcrum Insights and AI Roundup both recorded the confirmation on December 13. It applies to Plus and Pro paid plans and Business seats including Work and Codex usage, at roughly triple GPT-6.2 Astra usage at standard speed. Making triple usage permanent turns a launch-period allowance into part of pricing, reflecting frontier competition shifting from unit price to usable quota; quota policy can still change, and users should rely on official plan pages.",
+      "tag": "app",
+      "tagLabel": "應用",
+      "title": "GPT-6.3 Astra 流量暴增後速度已恢復，OpenAI 確認三倍用量永久保留",
+      "title_en": "OpenAI's Tibo Sottiaux says the 3x GPT-6.3 Astra usage is permanent; Google flags two High GKE privilege-escalation bulletins",
+      "title_zh": "GPT-6.3 Astra 流量暴增後速度已恢復，OpenAI 確認三倍用量永久保留"
+    },
+    {
+      "anchor": "card-13",
+      "category": "研究",
+      "en": "Integer Programming in Single-Exponential Time",
+      "entryNo": 13,
+      "is_top3": false,
+      "n": 13,
+      "note": "未經同儕審查、無形式化證明；以據草稿宣稱處理，公開日期雙來源一致。",
+      "one_line_summary": "上一期 OpenAI 數學手稿引發證明驗證討論，本期另一份草稿示範了較透明的揭露方式：作者在首頁明寫 AI 如何參與證明過程。華盛頓大學 Brayden Letwin、Thomas Rothvoss 與 Microsoft Research 的 Victor Reis 的草稿 12 月 13 日 04:45 UTC 在 Hexagon 公開（台北時間 12:45），草稿本身標示 12 月 12 日；Hexagon 版本紀錄與 Post-Cutoff 兩源一致。內容為兩個隨機演算法，在分離預言機給定凸體中找格點，運行時間為 2 的 O(n) 次方乘上多項式因子。AI 使用揭露指出，作者自 2026 年 8 月研究此題、10 月先證得較弱界；Astra 6.2 證得緊緻平坦度界但未能證明定理 1.3，Astra 6.3 先對立方體、再推廣至各向同性凸體證明定理 1.3，運行時間逐步改進至單指數級。此為未經同儕審查的研究草稿，尚無形式化證明，掃描未見公開專家反應，不得寫成已證實突破；但逐段揭露模型貢獻的做法，為 AI 輔助數學研究提供了可檢視的範例。",
+      "one_line_summary_en": "After the previous issue's OpenAI mathematics manuscripts raised proof-verification questions, another draft this issue models more transparent disclosure: the authors state on the first page how AI participated in the proof. The draft by the University of Washington's Brayden Letwin and Thomas Rothvoss with Microsoft Research's Victor Reis was posted on Hexagon at 04:45 UTC on December 13 (12:45 Taipei time), dated December 12; Hexagon's version record and Post-Cutoff agree. It presents two randomised algorithms finding lattice points in convex bodies given by a separation oracle, running in 2 to the O(n) times polynomial factors. The AI-use disclosure says the authors worked on the problem from August 2026 and proved a weaker bound in October; Astra 6.2 proved a tight flatness bound but not Theorem 1.3, while Astra 6.3 proved Theorem 1.3 first for cubes and then for isotropic convex bodies, with running time improving stepwise to single-exponential. This is an unreviewed research draft with no formal proof yet and no public expert reaction found in scanning, so it must not be written as an established breakthrough; but itemised disclosure of model contributions offers an inspectable example for AI-assisted mathematics.",
+      "paras": [
+        "上一期 OpenAI 數學手稿引發證明驗證討論，本期另一份草稿示範了較透明的揭露方式：作者在首頁明寫 AI 如何參與證明過程。",
+        "華盛頓大學 Brayden Letwin、Thomas Rothvoss 與 Microsoft Research 的 Victor Reis 的草稿 12 月 13 日 04:45 UTC 在 Hexagon 公開（台北時間 12:45），草稿本身標示 12 月 12 日；Hexagon 版本紀錄與 Post-Cutoff 兩源一致。內容為兩個隨機演算法，在分離預言機給定凸體中找格點，運行時間為 2 的 O(n) 次方乘上多項式因子。",
+        "AI 使用揭露指出，作者自 2026 年 8 月研究此題、10 月先證得較弱界；Astra 6.2 證得緊緻平坦度界但未能證明定理 1.3，Astra 6.3 先對立方體、再推廣至各向同性凸體證明定理 1.3，運行時間逐步改進至單指數級。",
+        "此為未經同儕審查的研究草稿，尚無形式化證明，掃描未見公開專家反應，不得寫成已證實突破；但逐段揭露模型貢獻的做法，為 AI 輔助數學研究提供了可檢視的範例。"
+      ],
+      "paras_en": [
+        "After the previous issue's OpenAI mathematics manuscripts raised proof-verification questions, another draft this issue models more transparent disclosure: the authors state on the first page how AI participated in the proof.",
+        "The draft by the University of Washington's Brayden Letwin and Thomas Rothvoss with Microsoft Research's Victor Reis was posted on Hexagon at 04:45 UTC on December 13 (12:45 Taipei time), dated December 12; Hexagon's version record and Post-Cutoff agree. It presents two randomised algorithms finding lattice points in convex bodies given by a separation oracle, running in 2 to the O(n) times polynomial factors.",
+        "The AI-use disclosure says the authors worked on the problem from August 2026 and proved a weaker bound in October; Astra 6.2 proved a tight flatness bound but not Theorem 1.3, while Astra 6.3 proved Theorem 1.3 first for cubes and then for isotropic convex bodies, with running time improving stepwise to single-exponential.",
+        "This is an unreviewed research draft with no formal proof yet and no public expert reaction found in scanning, so it must not be written as an established breakthrough; but itemised disclosure of model contributions offers an inspectable example for AI-assisted mathematics."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "Hexagon",
+          "url": "https://hexagonmath.org/2612.01564"
+        },
+        {
+          "label": "Post-Cutoff",
+          "url": "https://postcutoff.com/e/2026-12-13-integer-programming-single-exponential-time-reis-letwin-rothvoss-gpt-6-3-astra/"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "Hexagon",
+          "published_at": "2026-12-13",
+          "timezone": "未確認",
+          "url": "https://hexagonmath.org/2612.01564"
+        },
+        {
+          "name": "Post-Cutoff",
+          "published_at": "2026-12-13",
+          "timezone": "未確認",
+          "url": "https://postcutoff.com/e/2026-12-13-integer-programming-single-exponential-time-reis-letwin-rothvoss-gpt-6-3-astra/"
+        }
+      ],
+      "summary_zh": "上一期 OpenAI 數學手稿引發證明驗證討論，本期另一份草稿示範了較透明的揭露方式：作者在首頁明寫 AI 如何參與證明過程。華盛頓大學 Brayden Letwin、Thomas Rothvoss 與 Microsoft Research 的 Victor Reis 的草稿 12 月 13 日 04:45 UTC 在 Hexagon 公開（台北時間 12:45），草稿本身標示 12 月 12 日；Hexagon 版本紀錄與 Post-Cutoff 兩源一致。內容為兩個隨機演算法，在分離預言機給定凸體中找格點，運行時間為 2 的 O(n) 次方乘上多項式因子。AI 使用揭露指出，作者自 2026 年 8 月研究此題、10 月先證得較弱界；Astra 6.2 證得緊緻平坦度界但未能證明定理 1.3，Astra 6.3 先對立方體、再推廣至各向同性凸體證明定理 1.3，運行時間逐步改進至單指數級。此為未經同儕審查的研究草稿，尚無形式化證明，掃描未見公開專家反應，不得寫成已證實突破；但逐段揭露模型貢獻的做法，為 AI 輔助數學研究提供了可檢視的範例。",
+      "summary_en": "After the previous issue's OpenAI mathematics manuscripts raised proof-verification questions, another draft this issue models more transparent disclosure: the authors state on the first page how AI participated in the proof. The draft by the University of Washington's Brayden Letwin and Thomas Rothvoss with Microsoft Research's Victor Reis was posted on Hexagon at 04:45 UTC on December 13 (12:45 Taipei time), dated December 12; Hexagon's version record and Post-Cutoff agree. It presents two randomised algorithms finding lattice points in convex bodies given by a separation oracle, running in 2 to the O(n) times polynomial factors. The AI-use disclosure says the authors worked on the problem from August 2026 and proved a weaker bound in October; Astra 6.2 proved a tight flatness bound but not Theorem 1.3, while Astra 6.3 proved Theorem 1.3 first for cubes and then for isotropic convex bodies, with running time improving stepwise to single-exponential. This is an unreviewed research draft with no formal proof yet and no public expert reaction found in scanning, so it must not be written as an established breakthrough; but itemised disclosure of model contributions offers an inspectable example for AI-assisted mathematics.",
+      "tag": "research",
+      "tagLabel": "研究",
+      "title": "整數規劃單指數時間草稿公開，作者揭露 GPT-6.3 Astra 推進關鍵定理證明",
+      "title_en": "Integer Programming in Single-Exponential Time",
+      "title_zh": "整數規劃單指數時間草稿公開，作者揭露 GPT-6.3 Astra 推進關鍵定理證明"
+    },
+    {
+      "anchor": "card-14",
+      "category": "融資",
+      "en": "SailPoint in talks to acquire Israeli cyber startup Akeyless for up to $400 million",
+      "entryNo": 14,
+      "is_top3": false,
+      "n": 14,
+      "note": "單一主要源頭 Calcalist；談判中未宣布協議，可能不成交。",
+      "one_line_summary": "AI 代理普及後，非人類身分與數位祕密管理成為企業安全的新缺口，收購市場開始為這類能力定價。Calcalist 12 月 13 日 12:02 UTC 報導，身分治理公司 SailPoint 正在洽購以色列公司 Akeyless，交易估計約 3.5 億至 4 億美元；尚未宣布協議，交易結構、融資與完成時間未揭露，談判可能不成交，須寫據報導洽談、不可寫成已收購。Akeyless 專長為數位祕密管理及非人類身分安全，包括 AI 代理，累計募資約 8,000 萬美元；若以最高估計成交，價格約為累計募資的五倍。這顯示代理身分已從功能需求變成併購標的；但單一主要源頭的談判消息變數高，是否成交與最終價格須待正式宣布。",
+      "one_line_summary_en": "As AI agents spread, non-human identity and digital secrets management have become a new enterprise security gap, and the acquisition market is starting to price that capability. Calcalist reported at 12:02 UTC on December 13 that identity governance company SailPoint is in talks to acquire Israeli firm Akeyless for an estimated US$350–400 million; no agreement has been announced, structure, financing and timing are undisclosed, and talks may not close — this is reported negotiation, not a completed acquisition. Akeyless specialises in digital secrets management and non-human identity security, including AI agents, and has raised about US$80 million in total; at the top estimate, the price would be about five times total funding raised. Agent identity is becoming an acquisition target rather than a feature request; but single-source negotiation reports are volatile, and closing and final price await formal announcement.",
+      "paras": [
+        "AI 代理普及後，非人類身分與數位祕密管理成為企業安全的新缺口，收購市場開始為這類能力定價。",
+        "Calcalist 12 月 13 日 12:02 UTC 報導，身分治理公司 SailPoint 正在洽購以色列公司 Akeyless，交易估計約 3.5 億至 4 億美元；尚未宣布協議，交易結構、融資與完成時間未揭露，談判可能不成交，須寫據報導洽談、不可寫成已收購。",
+        "Akeyless 專長為數位祕密管理及非人類身分安全，包括 AI 代理，累計募資約 8,000 萬美元；若以最高估計成交，價格約為累計募資的五倍。",
+        "這顯示代理身分已從功能需求變成併購標的；但單一主要源頭的談判消息變數高，是否成交與最終價格須待正式宣布。"
+      ],
+      "paras_en": [
+        "As AI agents spread, non-human identity and digital secrets management have become a new enterprise security gap, and the acquisition market is starting to price that capability.",
+        "Calcalist reported at 12:02 UTC on December 13 that identity governance company SailPoint is in talks to acquire Israeli firm Akeyless for an estimated US$350–400 million; no agreement has been announced, structure, financing and timing are undisclosed, and talks may not close — this is reported negotiation, not a completed acquisition.",
+        "Akeyless specialises in digital secrets management and non-human identity security, including AI agents, and has raised about US$80 million in total; at the top estimate, the price would be about five times total funding raised.",
+        "Agent identity is becoming an acquisition target rather than a feature request; but single-source negotiation reports are volatile, and closing and final price await formal announcement."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "Calcalist／CTech",
+          "url": "https://www.calcalistech.com/ctechnews/article/bjr8ob2gxl"
+        },
+        {
+          "label": "WireIsrael",
+          "url": "https://www.wireisrael.com/news/sailpoint-akeyless-acquisition-talks-13"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "Calcalist／CTech",
+          "published_at": "2026-12-13T12:02:56+00:00",
+          "timezone": "UTC",
+          "url": "https://www.calcalistech.com/ctechnews/article/bjr8ob2gxl"
+        },
+        {
+          "name": "WireIsrael",
+          "published_at": "2026-12-13T11:40:18+00:00",
+          "timezone": "UTC",
+          "url": "https://www.wireisrael.com/news/sailpoint-akeyless-acquisition-talks-13"
+        }
+      ],
+      "summary_zh": "AI 代理普及後，非人類身分與數位祕密管理成為企業安全的新缺口，收購市場開始為這類能力定價。Calcalist 12 月 13 日 12:02 UTC 報導，身分治理公司 SailPoint 正在洽購以色列公司 Akeyless，交易估計約 3.5 億至 4 億美元；尚未宣布協議，交易結構、融資與完成時間未揭露，談判可能不成交，須寫據報導洽談、不可寫成已收購。Akeyless 專長為數位祕密管理及非人類身分安全，包括 AI 代理，累計募資約 8,000 萬美元；若以最高估計成交，價格約為累計募資的五倍。這顯示代理身分已從功能需求變成併購標的；但單一主要源頭的談判消息變數高，是否成交與最終價格須待正式宣布。",
+      "summary_en": "As AI agents spread, non-human identity and digital secrets management have become a new enterprise security gap, and the acquisition market is starting to price that capability. Calcalist reported at 12:02 UTC on December 13 that identity governance company SailPoint is in talks to acquire Israeli firm Akeyless for an estimated US$350–400 million; no agreement has been announced, structure, financing and timing are undisclosed, and talks may not close — this is reported negotiation, not a completed acquisition. Akeyless specialises in digital secrets management and non-human identity security, including AI agents, and has raised about US$80 million in total; at the top estimate, the price would be about five times total funding raised. Agent identity is becoming an acquisition target rather than a feature request; but single-source negotiation reports are volatile, and closing and final price await formal announcement.",
+      "tag": "funding",
+      "tagLabel": "融資",
+      "title": "據報導 SailPoint 洽購以色列身分安全公司 Akeyless，估計最高 4 億美元",
+      "title_en": "SailPoint in talks to acquire Israeli cyber startup Akeyless for up to $400 million",
+      "title_zh": "據報導 SailPoint 洽購以色列身分安全公司 Akeyless，估計最高 4 億美元"
+    },
+    {
+      "anchor": "card-15",
+      "category": "應用",
+      "en": "Israeli AI startup Wonderful grows ARR from $1 million to $125 million in just 15 months",
+      "entryNo": 15,
+      "is_top3": false,
+      "n": 15,
+      "note": "公司宣稱、未經審計；多來源同引創辦人貼文，發文時刻未確認。",
+      "one_line_summary": "企業客服中心 AI 代理是 2026 年商業化最快的應用之一，Wonderful 的數字若屬實，將是其中最醒目的個案；但證據等級是公司自述。共同創辦人兼技術長 Roey Lalazar 在 X 發文宣稱，Wonderful 的 ARR 在 15 個月內由 100 萬美元增至 1.25 億美元，Calcalist 12 月 13 日 19:44 UTC 報導，Dealroom 21:18 UTC 跟進；發文確切時刻未確認，多來源同引創辦人貼文。Wonderful 成立於 2025 年 1 月，產品為企業客服中心 AI 代理，2026 年 9 月曾稱年化營收約 7,000 萬美元，累計募資逾 8 億美元，9 月以約 50 億美元估值完成 5.5 億美元融資；ARR 未經審計，經常性合約占比未公開。這類自述數字顯示投資人願意為代理營收成長付高估值，也提醒讀者區分 ARR 宣稱與已審計營收；後續須看續約率與公開財報驗證。",
+      "one_line_summary_en": "Enterprise contact-centre AI agents are among 2026's fastest-commercialising applications, and Wonderful's figures, if accurate, would be among the most striking cases; the evidence level is company self-report. Co-founder and chief technology officer Roey Lalazar posted on X claiming Wonderful's ARR grew from US$1 million to US$125 million in 15 months, reported by Calcalist at 19:44 UTC on December 13 with Dealroom following at 21:18 UTC; the post's exact time is unconfirmed and multiple sources cite the same founder post. Wonderful was founded in January 2025, sells enterprise contact-centre AI agents, claimed about US$70 million in annualised revenue in September 2026, has raised more than US$800 million in total, and closed a US$550 million round at about a US$5 billion valuation in September; the ARR is unaudited and the recurring-contract share is undisclosed. Such self-reported figures show investors paying high valuations for agent revenue growth, and remind readers to distinguish ARR claims from audited revenue; renewal rates and public financials are the later test.",
+      "paras": [
+        "企業客服中心 AI 代理是 2026 年商業化最快的應用之一，Wonderful 的數字若屬實，將是其中最醒目的個案；但證據等級是公司自述。",
+        "共同創辦人兼技術長 Roey Lalazar 在 X 發文宣稱，Wonderful 的 ARR 在 15 個月內由 100 萬美元增至 1.25 億美元，Calcalist 12 月 13 日 19:44 UTC 報導，Dealroom 21:18 UTC 跟進；發文確切時刻未確認，多來源同引創辦人貼文。",
+        "Wonderful 成立於 2025 年 1 月，產品為企業客服中心 AI 代理，2026 年 9 月曾稱年化營收約 7,000 萬美元，累計募資逾 8 億美元，9 月以約 50 億美元估值完成 5.5 億美元融資；ARR 未經審計，經常性合約占比未公開。",
+        "這類自述數字顯示投資人願意為代理營收成長付高估值，也提醒讀者區分 ARR 宣稱與已審計營收；後續須看續約率與公開財報驗證。"
+      ],
+      "paras_en": [
+        "Enterprise contact-centre AI agents are among 2026's fastest-commercialising applications, and Wonderful's figures, if accurate, would be among the most striking cases; the evidence level is company self-report.",
+        "Co-founder and chief technology officer Roey Lalazar posted on X claiming Wonderful's ARR grew from US$1 million to US$125 million in 15 months, reported by Calcalist at 19:44 UTC on December 13 with Dealroom following at 21:18 UTC; the post's exact time is unconfirmed and multiple sources cite the same founder post.",
+        "Wonderful was founded in January 2025, sells enterprise contact-centre AI agents, claimed about US$70 million in annualised revenue in September 2026, has raised more than US$800 million in total, and closed a US$550 million round at about a US$5 billion valuation in September; the ARR is unaudited and the recurring-contract share is undisclosed.",
+        "Such self-reported figures show investors paying high valuations for agent revenue growth, and remind readers to distinguish ARR claims from audited revenue; renewal rates and public financials are the later test."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "Calcalist／CTech",
+          "url": "https://www.calcalistech.com/ctechnews/article/juo3n3xc7"
+        },
+        {
+          "label": "Dealroom",
+          "url": "https://dealroom.co/news/181420-wonderful-hits-125m-arr-in-15-months-up-from-70m-in-september/"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "Calcalist／CTech",
+          "published_at": "2026-12-13T19:44:01+00:00",
+          "timezone": "UTC",
+          "url": "https://www.calcalistech.com/ctechnews/article/juo3n3xc7"
+        },
+        {
+          "name": "Dealroom",
+          "published_at": "2026-12-13T21:18:39+00:00",
+          "timezone": "UTC",
+          "url": "https://dealroom.co/news/181420-wonderful-hits-125m-arr-in-15-months-up-from-70m-in-september/"
+        }
+      ],
+      "summary_zh": "企業客服中心 AI 代理是 2026 年商業化最快的應用之一，Wonderful 的數字若屬實，將是其中最醒目的個案；但證據等級是公司自述。共同創辦人兼技術長 Roey Lalazar 在 X 發文宣稱，Wonderful 的 ARR 在 15 個月內由 100 萬美元增至 1.25 億美元，Calcalist 12 月 13 日 19:44 UTC 報導，Dealroom 21:18 UTC 跟進；發文確切時刻未確認，多來源同引創辦人貼文。Wonderful 成立於 2025 年 1 月，產品為企業客服中心 AI 代理，2026 年 9 月曾稱年化營收約 7,000 萬美元，累計募資逾 8 億美元，9 月以約 50 億美元估值完成 5.5 億美元融資；ARR 未經審計，經常性合約占比未公開。這類自述數字顯示投資人願意為代理營收成長付高估值，也提醒讀者區分 ARR 宣稱與已審計營收；後續須看續約率與公開財報驗證。",
+      "summary_en": "Enterprise contact-centre AI agents are among 2026's fastest-commercialising applications, and Wonderful's figures, if accurate, would be among the most striking cases; the evidence level is company self-report. Co-founder and chief technology officer Roey Lalazar posted on X claiming Wonderful's ARR grew from US$1 million to US$125 million in 15 months, reported by Calcalist at 19:44 UTC on December 13 with Dealroom following at 21:18 UTC; the post's exact time is unconfirmed and multiple sources cite the same founder post. Wonderful was founded in January 2025, sells enterprise contact-centre AI agents, claimed about US$70 million in annualised revenue in September 2026, has raised more than US$800 million in total, and closed a US$550 million round at about a US$5 billion valuation in September; the ARR is unaudited and the recurring-contract share is undisclosed. Such self-reported figures show investors paying high valuations for agent revenue growth, and remind readers to distinguish ARR claims from audited revenue; renewal rates and public financials are the later test.",
+      "tag": "app",
+      "tagLabel": "應用",
+      "title": "以色列企業 AI 公司 Wonderful 宣稱 ARR 15 個月內由 100 萬增至 1.25 億美元",
+      "title_en": "Israeli AI startup Wonderful grows ARR from $1 million to $125 million in just 15 months",
+      "title_zh": "以色列企業 AI 公司 Wonderful 宣稱 ARR 15 個月內由 100 萬增至 1.25 億美元"
+    }
+  ],
+  "hero": "過去 24 小時，澳洲總理已在 G20 場邊會見 Altman、Amodei 與 Pichai，要求 AI 公司合作打擊網攻，國內攻擊潮再擴大；Amodei 登上《60 Minutes》，稱不能確保不失控就不應打造下一代模型；據金融時報估算，AI 晶片抵押融資達 2,320 億美元；MiniMax 把對手 DeepSeek Flash 裝進自家訂閱套餐。",
+  "hero_en": "In the past 24 hours, Australia's prime minister met Altman, Amodei and Pichai on the G20 sidelines, asking AI companies to help fight cyberattacks as the domestic wave widened; Amodei told 60 Minutes the next model generation should not be built if it cannot be kept under control; chip-backed AI borrowing reached an estimated US$232 billion by Financial Times calculations; and MiniMax bundled rival DeepSeek Flash into its own subscription plans.",
+  "is_latest": true,
+  "issue": "2026-12-14",
+  "label": "12-14",
+  "meta": "時間視窗：2026-12-13 09:00 至 2026-12-14 09:00（台北時間）· 共 15 條",
+  "notes": [
+    "本期 15 條，時間視窗為 2026-12-13 09:00 至 2026-12-14 09:00（台北時間），週日新聞偏少。方案 B：本期唯一發布類條目 MiniMax 訂閱套餐上線 DeepSeek Flash，以新浪財經（12 月 13 日 18:03 北京時間）、鳳凰網科技（同日 23:13）與 36氪隔日彙整三方核對事件日期，通過，惟皆源自同一公告、數字廠商自報；其餘條目非發布類，單一源頭或同源轉述者已降級為據報導並逐條註明（金融時報晶片抵押估算、Bloomberg 中國 AI 泡沫專題、微軟釜山、SailPoint 洽購、Wonderful ARR 宣稱）。",
+    "邊界條目說明（事件源頭在視窗前、視窗內有新進展，已逐條標明）：澳洲總理上一期表示將會面、本期為已會面後續與攻擊潮擴大；Amodei 訪談錄製與預告在視窗前、完整播出在視窗尾段（台北時間 12 月 14 日 08:00）；中國 AI 泡沫警告分布於 10 月至 12 月初；百度 B300 截圖 12 月 11 日公開、媒體 12 月 13 日報導；GPT-6.3 Astra 速度事件 12 月 12 日在視窗前，視窗內僅三倍用量永久確認。",
+    "排除說明（事件日在視窗外或上一期已報導）：Anthropic 49 萬用戶調查（12 月 10 日公布）、VentureBeat 專家跟隨 AI 偏好專欄（研究 10 月 27 日）、OpenAI 11 月營收未達標（12 月 11 日報導）、川普 NSPM-19（12 月 11 日簽署）、AlphaFold Kinome 與 Anthropic 風險報告（12 月 10 日）、輝達 Vera Rubin 只租不賣（12 月 10 日作證）、OpenAI 上海子公司（10 月 12 日註冊、12 月 11 日披露）、DeepSeek 上市傳聞（12 月 10 日源頭、視窗內僅市場發酵）、海南腦機介面（12 月 12 日手術）、Tracebit 遊戲誘餌實驗（研究公布日未確認、12 月 12 日已有報導）、Nano Banana 3 評測（模型發布在視窗前）、Claude Duet 擴大開放與 Cloudflare Clef 2（12 月 10–11 日）。",
+    "未讀取與覆蓋說明：OpenAI 新聞 RSS 與 Bloomberg Technology RSS 直接讀取成功（OpenAI 視窗內無新文，最新為 12 月 11 日 GPT-6.3 Astra；Bloomberg AI 相關條目已挑入本期）；DeepMind、Anthropic、Microsoft AI、NVIDIA 官方以搜尋核對，視窗內未見新公告；VentureBeat 未直接讀 feed（curl 限流），以搜尋核實；The Verge、Ars Technica、MIT Technology Review、Wired 以搜尋與彙整核實；中文與台灣媒體多以搜尋索引核實，機器之心、量子位、新智元、愛范兒、雷鋒網、品玩、虎嗅視窗內未檢索到可核實新稿，INSIDE、T客邦視窗內無新稿。跑分榜：LMArena、Artificial Analysis、Aider、SWE-bench、HELM、LiveBench 視窗內無登頂、超車或新模型上榜；Hugging Face Open LLM Leaderboard 官方榜未直接讀取、結論未核實。社群熱度多為舊聞轉載，未立條。"
+  ],
+  "notes_en": [
+    "15 items; window 2026-12-13 09:00 to 2026-12-14 09:00 Taipei time, a quiet Sunday for news. Plan B: the only launch item, MiniMax adding DeepSeek Flash to its subscription plans, was date-checked against Sina Finance (18:03 Beijing time, Dec 13), Phoenix Technology (23:13 the same day) and 36Kr's next-morning summary, all from the same announcement with vendor-reported figures; other items are not launches, and single-source or same-source items are downgraded to attributed reporting per item (the FT chip-backed debt estimate, Bloomberg's China AI-bust feature, Microsoft Busan, the SailPoint talks, Wonderful's ARR claim).",
+    "Boundary items (origin before the window, new development inside it, flagged per item): Australia's prime minister said last issue he would meet AI chiefs, with the meetings held and the attack wave widening this issue; the Amodei interview was recorded and previewed before the window and aired in full at its end (08:00 Taipei time, Dec 14); China's AI-bust warnings span October to early December; the Baidu B300 screenshots were published Dec 11 and reported Dec 13; the GPT-6.3 Astra speed incident was Dec 12, with only the permanent triple-usage confirmation inside the window.",
+    "Excluded as outside the window or already covered: Anthropic's 490,000-user survey (published Dec 10), VentureBeat's expert-follows-AI column (study dated Oct 27), OpenAI's November revenue miss (reported Dec 11), Trump's NSPM-19 (signed Dec 11), AlphaFold Kinome and Anthropic's risk report (Dec 10), Nvidia's Vera Rubin rental model (Dec 10 testimony), OpenAI's Shanghai subsidiary (registered Oct 12, disclosed Dec 11), the DeepSeek listing rumour (Dec 10 origin, only market reaction in-window), Hainan brain-computer implants (Dec 12 surgery), Tracebit's game-decoy experiment (publication date unconfirmed, reported Dec 12), the Nano Banana 3 review (model launched before the window), Claude Duet expansion and Cloudflare Clef 2 (Dec 10–11).",
+    "Coverage: OpenAI News RSS and Bloomberg Technology RSS were read directly (no new OpenAI items in-window, latest GPT-6.3 Astra on Dec 11; Bloomberg AI items are included); DeepMind, Anthropic, Microsoft AI and NVIDIA official channels were checked by search with no in-window announcements found; VentureBeat's feed was not read directly (curl rate-limited) and was checked by search; The Verge, Ars Technica, MIT Technology Review and Wired were checked by search and summaries; Chinese and Taiwan outlets were largely checked via search index, with no verifiable in-window items found for several and none for INSIDE or TechBang. Leaderboards: no new leaders, overtakes or entries in-window on LMArena, Artificial Analysis, Aider, SWE-bench, HELM or LiveBench; the Hugging Face Open LLM Leaderboard official board was not read directly and remains unverified. Community heat was mostly recycled older stories."
+  ],
+  "tldr": [
+    {
+      "n": 1,
+      "text": "澳洲過去一週接連傳出大型企業遭網攻，政府與資安專家擔心 AI 正在放大攻擊能力；上一期報導的是總理表示將在 G20 場邊會見 AI 執行長，本期為會面後續與國內新進展。總理 Anthony Albanese 12 月 13 日週日表示，已在佛羅里達 G20 場邊與 OpenAI 的 Sam Altman、Anthropic 的 Dario Amodei、Alphabet 的 Sundar Pichai 會談，提出 AI 公司應與澳洲情報及網路安全機構加強合作，並強調人類必須掌控這項新技術；會談確切時刻未確認。OpenAI 表示，未發現其模型與澳洲近期攻擊有關的證據。國內攻擊潮同時擴大：Bloomberg 12 月 13 日 21:19 UTC 報導，Woolworths 線上購物恢復仍無時間表、累計銷售損失約 1.8 億澳元（約 1.17 億美元），生育診所 Monash IVF 病患資料被公開，能源商 Origin Energy 子公司 1Bill 遭未授權存取、調查中。一國政府在 G20 場邊直接要求三家前沿實驗室協助網攻防禦，顯示 AI 治理已從原則討論進入即時資安議程；但各起攻擊是否使用 AI 仍未證實，合作是否落實為可核實安排，仍待後續公布。"
+    },
+    {
+      "n": 2,
+      "text": "Anthropic 執行長 Dario Amodei 近月多次公開警告前沿模型風險，早期投資人 Jaan Tallinn 上一期才呼籲暫停訓練更強模型，本次完整訪談播出讓他的立場有更完整的公開紀錄。CBS《60 Minutes》完整訪談於 12 月 13 日 19:00 美東時間播出（台北時間 12 月 14 日 08:00，視窗尾段），錄製於該週稍早的舊金山總部、訪問者為 Ross Douthat；預告片段 12 月 11 日已釋出，不可寫成 12 月 13 日受訪。Amodei 表示，若無法確保下一代模型不會失控，就不應打造；他會向 Claude 諮詢公司決策，但主張 AI 不應剝奪人的能動性。他估計 AI 對 Anthropic 自家模型開發的加速由兩年前約 5%、一年前約 10%，升至近半年約 20–30%，此為口頭估計、無公開方法論；他並否認同事所稱十年內災難機率逾一成的說法，稱機率低得多。前沿實驗室負責人公開把可控性設為繼續開發的前提，與同業加速擴張的節奏形成對照；但這仍是表態而非可稽核的承諾，是否反映在 Anthropic 後續訓練與發布決策，須看實際行動。"
+    },
+    {
+      "n": 3,
+      "text": "AI 基礎設施融資近年從股權與資料中心債務，擴展到以晶片本身為擔保的借款：出資方借錢買輝達或 Google 處理器，再出租給 AI 公司，抵押品是轉售價值尚未驗證的處理器。金融時報 12 月 13 日公布估算，截至 12 月這類晶片抵押債務總額達 2,320 億美元，幾乎全在 2026 年籌集；這是累計估計、不是單日完成的新融資，完整計算方法未公開，哪些交易類型納入仍未確認。大型交易包括 SpaceX 近期完成約 440 億美元同類融資，以及 Broadcom 協助籌集約 980 億美元債務購買晶片出租給 Anthropic，據報 2027 年可能再籌約 600 億美元（屬預期、非已完成交易）；摩根大通分析師預測 2031 年晶片採購融資需求將達資料中心融資的四倍，此為預測。晶片抵押把 AI 擴張的槓桿與硬體折舊綁在一起：若模型需求或晶片殘值不如預期，出資方與承租方的風險將同時放大。這是據金融時報估算的數字，未經獨立證實，應以估計看待。"
+    },
+    {
+      "n": 4,
+      "text": "美國對 AI 的信心未因市場波動與資料中心反彈而動搖，中國領導層近月則連番示警，兩國對 AI 投資風險的訊號明顯分歧。Bloomberg 12 月 13 日 05:00 UTC 發布綜合報導：習近平 10 月視察內蒙古資料中心時警告無序發展，李強 12 月 2 日警告資本過度集中可能形成系統性風險，潘功勝 12 月 3 日指部分國家 AI 投資依賴高風險借貸與影子銀行。這些警告分布在過去數週，不可寫成 12 月 13 日新發言。報導引述海關數據稱電腦與半導體占中國今年出口成長逾 60%，中國三大科技指數成分股 6 月至 11 月市值蒸發約 1.7 兆美元；Bloomberg Intelligence 估中國主要網路公司至 2030 年 AI 基礎設施支出逾 3,430 億美元，對照美國 hyperscaler 2027 年單年估計約 1.2 兆美元。北京擔心的未必是自家泡沫，而是美國 AI 支出若急縮，將打擊中國出口最強的一環；這是分析專題而非單一新事件，數字多為引述與估計，應以據 Bloomberg 報導看待。"
+    },
+    {
+      "n": 5,
+      "text": "中國模型公司的訂閱競爭從自家模型額度，延伸到把對手開源模型裝進自家套餐；MiniMax 使用者先前反映 M4 額度消耗太快，是這次調整的直接起因。MiniMax 12 月 13 日晚間公告，M Plan 訂閱全檔位開放自部署的 DeepSeek-V4.1-Flash，可在 MiniMax Code 及 Claude Code、Codex、Cursor 等代理工具直接使用，無須另配 API Key；新浪財經 18:03、鳳凰網科技 23:13（皆北京時間）同日報導，36氪隔日早晨彙整，事件日期三方一致、方案 B 通過，惟皆源自同一份公告。API 價格與 DeepSeek 官方刊例價一致並對齊峰谷分時，M Plan 另給數倍用量倍率；官方設計為 M4 當協調者、DeepSeek Flash 當執行者，MiniMax 自報常見基礎研發任務效果接近 M4 單獨執行、token 成本降 72%、任務量擴大約 3 倍，任務集未公開。推理層在 DeepSeek 開源引擎 DeepInfer 上優化，廠商自報同卡同負載 Prefill 吞吐提升 5%、Decode 提升 15%。把對手模型當執行層、自己當協調層，顯示中國模型競爭正從單模型性能轉向套餐與編排；但成本與吞吐數字皆廠商自報、未經獨立驗證，實際效果須看使用者實測。"
+    },
+    {
+      "n": 6,
+      "text": "G20 邁阿密峰會 12 月 14 至 15 日舉行，AI 列為三大工作會議之一；美國議程偏重成長與部署，英國則試圖把前沿 AI 風險推上議程，兩條路線同場對照。英國首相 Andy Burnham 12 月 13 日前往並抵達邁阿密，路透同日報導；英國將於 2027 年接任 G20 主席，Burnham 希望把前沿 AI 風險列為任期焦點，推動國際協議，盼於 2027 年 11 月曼徹斯特峰會宣布或批准。確切抵達時刻未確認。他攜帶英國 AI Security Institute 的前沿 AI 安全標準草案，原則包括知道 AI 何時出錯並能介入、揭露 AI 發展速度、檢查並記錄風險；標準仍為自願草案、未獲 G20 採納，且須爭取美國與中國支持。這是可能形成 2027 年國際 AI 規則主線的具體外交行動，而非單純口號；但在美國主導的峰會議程下，草案能否取得共識、以及自願標準的約束力，都是未定之數。"
+    },
+    {
+      "n": 7,
+      "text": "微軟總裁 Brad Smith 12 月 8 日才發表部落格與 65 頁白皮書《AI Safety Can't Wait》，要求 2027 上半年通過兩黨 AI 安全法；本期新進展是他把訴求帶上週日政論節目。Smith 12 月 13 日週日在 Fox News《The Sunday Briefing》受訪，Bloomberg 18:25 UTC 發稿、TradingView 轉 Seeking Alpha 20:49 UTC 跟進，雙來源同一事件日期一致。他稱 AI 推進速度已超過企業與政府防護能力，是完美風暴，要求給行政部門法律的強制力，新國會應加速立法。他主張保護公眾與維持對中國的 AI 領先不衝突；另有二手彙整引述他警告 AI 網攻可能在 60 天內衝擊電網或供水，此數字未核對原訪談，本條不採用。大型科技公司主動催促立法，與過去產業抗拒監管的姿態不同，也呼應本期澳洲與英國的治理動態；但呼籲能否轉化為法案內容與表決時程，仍取決於新國會的優先順序。"
+    },
+    {
+      "n": 8,
+      "text": "韓國 AI 晶片新創 Rebellions 成立於 2020 年，做資料中心推論用 NPU，計畫明年 IPO；三星若入股，將是韓國本土 AI 晶片供應鏈的重要訊號。韓聯社 12 月 13 日 16:01 韓國時間報導，三星電子考慮投資約 3,000 億韓元（約 2.26 億美元），Bloomberg 06:45 UTC 與 Korea Times 06:34 UTC 同日報導；談判中、未定案，三星拒絕證實，Rebellions 未即時回應。交易若完成，投後估值約 5 兆韓元，較 2026 年 3 月 pre-IPO 輪的 3.4 兆韓元高約 47%，三星持股估約 5–6%，投資可能經美國子公司、結構未定。首爾經濟日報版本金額略低，稱三星約 2 億美元、另有創投約 1 億美元，兩版本不一致。這是尚未成交的談判消息，應以據報導看待；若估值與持股如報導，韓國 AI 晶片新創的定價將再上一個台階，也牽動三星自家晶片與代工布局。"
+    },
+    {
+      "n": 9,
+      "text": "輝達執行長黃仁勳 12 月 10 日赴眾院情報委員會閉門作證近 3 小時，是他本月第三次赴國會；晶片疑似轉運中國與出口管制執行，是聽證後的持續爭點。伊利諾州民主黨眾議員、眾院情報委員會成員 Mike Quigley 12 月 13 日在 Bloomberg This Weekend 受訪，要求獨立調查與情報評估，查輝達晶片疑似轉運中國，並質疑川普政府半導體出口管制執行；Bloomberg RSS 15:44 UTC 發布，EconoTimes 16:09 UTC 跟進。爭議背景包括新加坡 Megaspeed 於 11 月 23 日被列入實體清單；目前僅是要求評估，無新的政府認定結論證明轉運或輝達違規，不可寫成已證實違規或已啟動新調查。商務部長 Howard Lutnick 預定 12 月 17 日赴參院銀行委員會。國會壓力與下一條百度 B300 疑雲互相呼應，顯示出口管制執法正在升溫；評估是否啟動、以及情報界結論，將影響輝達對中銷售與區域雲端業者的合規成本。"
+    },
+    {
+      "n": 10,
+      "text": "出口管制下中國取得高階算力的規模一直是外界焦點，被刪除的技術文件若屬實，將是少見的具體線索；但證據等級決定這條只能以據報導處理。OpenAI 研究員 Pavan 12 月 11 日公開截圖，指出已刪除的 PaddlePaddle GitHub 錯誤回報曾寫 768 節點 B30Z；若每節點 8 顆，推算約 6,144 顆。文件標示每顆 275GB 記憶體、接近 B300 的 288GB，另一被刪行標示 SM 10.3，報導稱對應 B300／GB300，涉及模型為 ERNIE-5.5-Omni-Flash。Tom's Hardware 等媒體 12 月 13 日報導，事件發現日在視窗前、報導在視窗內。晶片實際所在地未確認，海外合法租用算力仍是可能解釋，貼文已刪、僅剩截圖，屬推論證據，未經百度證實，不能直接斷言違法或晶片就在中國。若規模屬實，中國前沿模型訓練的算力供給高於外界估計，也會加劇上一條國會要求的調查壓力；後續關鍵在是否有可核實的採購或部署證據，而非截圖推論。"
+    },
+    {
+      "n": 11,
+      "text": "電力正成為 AI 擴張的硬瓶頸：韓國收緊首爾周邊資料中心准入後，需求南移釜山，變電與輸電容量快速耗盡，審查本身也因重複與投機申請而變慢。韓國經濟日報 12 月 13 日報導，微軟規劃中的第三座釜山資料中心為 125MW，未通過韓國電網影響評估，公司評估凍結在現有兩座、把後續成長移往日本或其他鄰近國家；微軟未評論，未宣布決策，消息來自匿名產業與政府來源，須寫據報評估、不可寫成已決定撤出。微軟在釜山已有兩座資料中心合計約 85MW，原先據報希望形成最高約 400MW 集群，第三座基礎設施成本傳逾 1 兆韓元；日本替代方案已有預算，微軟曾宣布 2026 至 2029 年在日本投資 100 億美元。這是電力決定 AI 布局的具體案例：有錢與晶片不保證能上線，電網審查正在重排跨國資料中心投資；後續看微軟是否正式表態，以及釜山審查是否補件通過。"
+    },
+    {
+      "n": 12,
+      "text": "GPT-6.3 Astra 12 月 11 日發布後採用速度創紀錄，12 月 12 日因流量過了平常高峰仍持續成長，訂閱方案預設與快速速度一度略降，OpenAI 緊急調配算力後同日 15:50 美國中部時間恢復至目標水準，API 未受影響；速度事件本身在視窗之前。視窗內的新事實是 OpenAI Codex 與 ChatGPT 負責人 Tibo Sottiaux 12 月 12 日 23:18 美國中部時間（台北時間 12 月 13 日 13:18）在 X 回覆使用者，表示三倍用量在 GPT-6.3 Astra 上是永久安排；Fulcrum Insights 與 AI Roundup 12 月 13 日皆記載此確認，兩源一致。適用範圍為 Plus、Pro 付費方案，以及含 Work 與 Codex 用量的 Business 席位，標準速度下用量約為 GPT-6.2 Astra 的三倍。永久三倍用量等於把發布期的促銷額度變成定價的一部分，也反映前沿模型競爭正從單價轉向可用額度；但額度政策可再調整，使用者仍應以官方方案頁為準。"
+    },
+    {
+      "n": 13,
+      "text": "上一期 OpenAI 數學手稿引發證明驗證討論，本期另一份草稿示範了較透明的揭露方式：作者在首頁明寫 AI 如何參與證明過程。華盛頓大學 Brayden Letwin、Thomas Rothvoss 與 Microsoft Research 的 Victor Reis 的草稿 12 月 13 日 04:45 UTC 在 Hexagon 公開（台北時間 12:45），草稿本身標示 12 月 12 日；Hexagon 版本紀錄與 Post-Cutoff 兩源一致。內容為兩個隨機演算法，在分離預言機給定凸體中找格點，運行時間為 2 的 O(n) 次方乘上多項式因子。AI 使用揭露指出，作者自 2026 年 8 月研究此題、10 月先證得較弱界；Astra 6.2 證得緊緻平坦度界但未能證明定理 1.3，Astra 6.3 先對立方體、再推廣至各向同性凸體證明定理 1.3，運行時間逐步改進至單指數級。此為未經同儕審查的研究草稿，尚無形式化證明，掃描未見公開專家反應，不得寫成已證實突破；但逐段揭露模型貢獻的做法，為 AI 輔助數學研究提供了可檢視的範例。"
+    },
+    {
+      "n": 14,
+      "text": "AI 代理普及後，非人類身分與數位祕密管理成為企業安全的新缺口，收購市場開始為這類能力定價。Calcalist 12 月 13 日 12:02 UTC 報導，身分治理公司 SailPoint 正在洽購以色列公司 Akeyless，交易估計約 3.5 億至 4 億美元；尚未宣布協議，交易結構、融資與完成時間未揭露，談判可能不成交，須寫據報導洽談、不可寫成已收購。Akeyless 專長為數位祕密管理及非人類身分安全，包括 AI 代理，累計募資約 8,000 萬美元；若以最高估計成交，價格約為累計募資的五倍。這顯示代理身分已從功能需求變成併購標的；但單一主要源頭的談判消息變數高，是否成交與最終價格須待正式宣布。"
+    },
+    {
+      "n": 15,
+      "text": "企業客服中心 AI 代理是 2026 年商業化最快的應用之一，Wonderful 的數字若屬實，將是其中最醒目的個案；但證據等級是公司自述。共同創辦人兼技術長 Roey Lalazar 在 X 發文宣稱，Wonderful 的 ARR 在 15 個月內由 100 萬美元增至 1.25 億美元，Calcalist 12 月 13 日 19:44 UTC 報導，Dealroom 21:18 UTC 跟進；發文確切時刻未確認，多來源同引創辦人貼文。Wonderful 成立於 2025 年 1 月，產品為企業客服中心 AI 代理，2026 年 9 月曾稱年化營收約 7,000 萬美元，累計募資逾 8 億美元，9 月以約 50 億美元估值完成 5.5 億美元融資；ARR 未經審計，經常性合約占比未公開。這類自述數字顯示投資人願意為代理營收成長付高估值，也提醒讀者區分 ARR 宣稱與已審計營收；後續須看續約率與公開財報驗證。"
+    }
+  ],
+  "tldr_en": [
+    {
+      "n": 1,
+      "text": "Australia has faced a week of cyberattacks on major companies, with the government and security experts concerned that AI is amplifying attack capability; the previous issue covered the prime minister's plan to meet AI chief executives on the G20 sidelines, and this item is the follow-up plus domestic developments. Prime Minister Anthony Albanese said on Sunday, December 13, that he had met OpenAI's Sam Altman, Anthropic's Dario Amodei and Alphabet's Sundar Pichai on the sidelines of the G20 in Florida, proposing closer cooperation between AI companies and Australia's intelligence and cybersecurity agencies and stressing that humans must remain in control of the technology; the exact meeting time is unconfirmed. OpenAI said it had found no evidence linking its models to the recent Australian attacks. The domestic wave widened meanwhile: Bloomberg reported at 21:19 UTC on December 13 that Woolworths still had no timeline for restoring online shopping, with cumulative sales losses of about A$180 million (about US$117 million), patient data from fertility clinic Monash IVF was published online, and Origin Energy subsidiary 1Bill suffered unauthorised access and is under investigation. A government directly asking three frontier labs for help with cyber defence on the G20 sidelines shows AI governance moving from principles to immediate security agendas; whether AI was used in each attack remains unproven, and whether cooperation becomes a verifiable arrangement awaits later announcements."
+    },
+    {
+      "n": 2,
+      "text": "Anthropic chief executive Dario Amodei has repeatedly warned about frontier-model risk in recent months, and early investor Jaan Tallinn called in the previous issue for pausing training of stronger models; the full interview broadcast now puts Amodei's position on fuller public record. The full CBS 60 Minutes interview aired at 19:00 Eastern on December 13 (08:00 Taipei time on December 14, at the end of this window), recorded earlier that week at Anthropic's San Francisco headquarters with interviewer Ross Douthat; preview clips were released on December 11, so this should not be described as a December 13 interview. Amodei said that if the next generation of models cannot be ensured not to run out of control, it should not be built; he consults Claude on company decisions but argues AI must not take away human agency. He estimated AI's acceleration of Anthropic's own model development at about 5% two years ago, 10% a year ago and 20–30% in the past six months — a verbal estimate with no published methodology — and rejected a colleague's claim of a greater-than-10% catastrophe probability within a decade, saying the chance is far lower. A frontier-lab leader publicly making controllability a precondition for further development contrasts with peers' pace of expansion; it remains a statement rather than an auditable commitment, and whether it shows in Anthropic's later training and release decisions remains to be seen."
+    },
+    {
+      "n": 3,
+      "text": "AI infrastructure financing has expanded in recent years from equity and data-centre debt into borrowing secured by the chips themselves: lenders fund purchases of Nvidia or Google processors and lease them to AI companies, with collateral whose resale value is still unproven. The Financial Times published its calculation on December 13 putting such chip-backed debt at US$232 billion as of December, almost all raised in 2026; this is a cumulative estimate, not a single day's new financing, and the full methodology is unpublished, leaving which deal types are included unconfirmed. Large transactions include SpaceX's recently closed facility of about US$44 billion and about US$98 billion of debt Broadcom helped raise to buy chips leased to Anthropic, with a reported further US$60 billion possible in 2027 — an expectation, not a closed deal. JPMorgan analysts predict chip-procurement financing needs will reach four times data-centre financing by 2031, which is a forecast. Chip-backed borrowing ties AI expansion leverage to hardware depreciation: if model demand or chip residual values disappoint, lender and lessee risk rises together. The figure is a Financial Times estimate, not independently verified, and should be read as such."
+    },
+    {
+      "n": 4,
+      "text": "US faith in AI has held through market swings and data-centre backlash, while China's leadership has issued repeated warnings in recent months, a clear divergence in signals on AI investment risk. Bloomberg published its synthesis at 05:00 UTC on December 13: Xi Jinping warned against disorderly development during an October visit to an Inner Mongolia data centre, Li Qiang warned on December 2 that over-concentrated capital could create systemic risk, and Pan Gongsheng said on December 3 that AI investment in some countries relies on high-risk borrowing and shadow banking. These warnings span past weeks and should not be described as new December 13 statements. The report cites customs data putting computers and semiconductors at more than 60% of China's export growth this year, with constituents of three Chinese technology indices losing about US$1.7 trillion in market value from June to November; Bloomberg Intelligence estimates major Chinese internet companies will spend more than US$343 billion on AI infrastructure through 2030, against an estimated US$1.2 trillion for US hyperscalers in 2027 alone. Beijing's concern may be less its own bubble than a sharp US AI spending reversal hitting the strongest part of China's exports; this is an analytical feature rather than a single new event, with figures largely cited or estimated, and should be read as Bloomberg's reporting."
+    },
+    {
+      "n": 5,
+      "text": "Competition among Chinese model companies' subscriptions is extending from quotas for their own models to bundling a rival's open model into their plans; MiniMax users' complaints that M4 quota drained too fast were the direct trigger. MiniMax announced on the evening of December 13 that all M Plan tiers now include self-deployed DeepSeek-V4.1-Flash, usable directly in MiniMax Code and agent tools such as Claude Code, Codex and Cursor without a separate API key; Sina Finance at 18:03 and Phoenix Technology at 23:13 Beijing time reported it the same day, with 36Kr summarising the next morning — three sources agreeing on the event date, all drawing on the same announcement. API pricing matches DeepSeek's official list with peak and off-peak alignment, and M Plan adds a multiple usage allowance; the design uses M4 as coordinator and DeepSeek Flash as executor, with MiniMax reporting near-M4 results on common basic development tasks at 72% lower token cost and roughly triple the task volume, on an undisclosed task set. Inference is optimised on DeepSeek's open DeepInfer engine, with vendor-reported gains of 5% in prefill and 15% in decode throughput on the same cards and load. Using a rival model as the execution layer and its own as coordinator shows Chinese model competition shifting from single-model performance to plans and orchestration; the cost and throughput figures are vendor-reported and unverified, so real effect awaits user testing."
+    },
+    {
+      "n": 6,
+      "text": "The G20 Miami summit runs December 14–15 with AI as one of three working sessions; the US agenda emphasises growth and deployment, while Britain is trying to put frontier AI risk on the agenda — two approaches side by side. British Prime Minister Andy Burnham travelled to and arrived in Miami on December 13, Reuters reported the same day; Britain takes the G20 presidency in 2027, and Burnham wants frontier AI risk as a focus of the term, pushing an international agreement he hopes to announce or approve at the November 2027 Manchester summit. The exact arrival time is unconfirmed. He brought a draft frontier AI safety standard from the UK AI Security Institute, with principles including knowing when AI goes wrong and being able to intervene, disclosing the pace of AI development, and checking and recording risks; the standard remains a voluntary draft, not adopted by the G20, and needs US and Chinese support. This is a concrete diplomatic move that could shape the main line of 2027 international AI rules rather than a mere slogan; under a US-led summit agenda, whether the draft wins consensus and what force a voluntary standard carries remain open."
+    },
+    {
+      "n": 7,
+      "text": "Microsoft President Brad Smith published a blog post and 65-page white paper, AI Safety Can't Wait, on December 8, calling for bipartisan AI safety legislation in the first half of 2027; the new development is his taking the case to Sunday television. Smith appeared on Fox News' The Sunday Briefing on Sunday, December 13, with Bloomberg publishing at 18:25 UTC and TradingView relaying Seeking Alpha at 20:49 UTC — two sources agreeing on the event date. He said AI's pace has outrun companies' and governments' defences in a perfect storm, asked for legal enforcement power for the executive branch, and urged the incoming Congress to move faster. He argued protecting the public and maintaining an AI lead over China do not conflict; a secondary summary also quoted a warning that AI cyberattacks could hit power grids or water supplies within 60 days, a figure not checked against the original interview and not used here. A major technology company actively pressing for legislation differs from the industry's past resistance to regulation and echoes this issue's Australian and British governance moves; whether the call becomes bill text and a voting schedule depends on the new Congress's priorities."
+    },
+    {
+      "n": 8,
+      "text": "Korean AI chip startup Rebellions, founded in 2020, makes NPUs for data-centre inference and plans an IPO next year; a Samsung stake would be a significant signal for Korea's domestic AI chip supply chain. Yonhap reported at 16:01 Korean time on December 13 that Samsung Electronics is considering an investment of about 300 billion won (about US$226 million), with Bloomberg at 06:45 UTC and the Korea Times at 06:34 UTC reporting the same day; talks are ongoing and undecided, Samsung declined to confirm, and Rebellions did not immediately respond. If completed, the post-money valuation would be about 5 trillion won, roughly 47% above the 3.4 trillion won of the March 2026 pre-IPO round, with Samsung holding an estimated 5–6%, possibly through a US subsidiary in an undecided structure. The Seoul Economic Daily version is slightly lower, putting Samsung at about US$200 million plus about US$100 million from venture firms — the two versions differ. This is an unclosed negotiation report and should be read as such; if the valuation and stake are as reported, Korean AI chip startup pricing steps up again, with implications for Samsung's own chip and foundry positioning."
+    },
+    {
+      "n": 9,
+      "text": "Nvidia chief executive Jensen Huang testified behind closed doors to the House Intelligence Committee for nearly three hours on December 10, his third congressional appearance this month; alleged chip diversion to China and export-control enforcement remain the live dispute. Illinois Democratic Representative Mike Quigley, a House Intelligence Committee member, said on Bloomberg This Weekend on December 13 that he wants an independent investigation and intelligence assessment of alleged Nvidia chip diversion to China, questioning the Trump administration's semiconductor export-control enforcement; Bloomberg's RSS published at 15:44 UTC and EconoTimes followed at 16:09 UTC. The backdrop includes Singapore's Megaspeed being placed on the Entity List on November 23; this is a request for assessment, with no new government finding proving diversion or Nvidia violations, and should not be written as proven wrongdoing or a launched investigation. Commerce Secretary Howard Lutnick is due before the Senate Banking Committee on December 17. Congressional pressure echoes the next item's Baidu B300 questions, showing export-control enforcement heating up; whether an assessment starts and what intelligence concludes will affect Nvidia's China sales and regional cloud operators' compliance costs."
+    },
+    {
+      "n": 10,
+      "text": "The scale of China's access to high-end compute under export controls is a standing focus, and deleted technical documents, if genuine, would be a rare concrete clue; the evidence level means this item must be treated as reported, not established. OpenAI researcher Pavan published screenshots on December 11 of a deleted PaddlePaddle GitHub bug report mentioning 768 nodes of B30Z; at eight GPUs per node that implies about 6,144 chips. The document listed 275GB of memory per chip, close to the B300's 288GB, and another deleted line read SM 10.3, reported to correspond to B300/GB300, with the model named as ERNIE-5.5-Omni-Flash. Tom's Hardware and others reported it on December 13; the discovery predates the window and the reporting falls inside it. The chips' actual location is unconfirmed, lawful overseas rented compute remains a possible explanation, and the posts are deleted with only screenshots remaining — inferential evidence not confirmed by Baidu, insufficient to assert illegality or that the chips are in China. If the scale is real, compute supply for Chinese frontier training exceeds outside estimates and adds to the congressional investigation pressure in the previous item; what matters next is verifiable procurement or deployment evidence, not screenshot inference."
+    },
+    {
+      "n": 11,
+      "text": "Power is becoming AI expansion's hard bottleneck: after Korea tightened data-centre entry around Seoul, demand moved south to Busan, substation and transmission capacity was consumed quickly, and reviews themselves slowed under duplicate and speculative applications. The Korea Economic Daily reported on December 13 that Microsoft's planned third Busan data centre, at 125MW, has not passed Korea's grid impact assessment, and the company is weighing freezing its footprint at the current two sites and placing further growth in Japan or other neighbouring countries; Microsoft did not comment and has announced no decision, with the report citing unnamed industry and government sources — this is a reported assessment, not a decided withdrawal. Microsoft already operates two Busan data centres totalling about 85MW and had reportedly aimed for a cluster of up to 400MW, with the third site's infrastructure cost put above 1 trillion won; the Japan alternative already has a budget, with Microsoft having announced US$10 billion of investment in Japan from 2026 to 2029. This is a concrete case of power deciding AI geography: money and chips do not guarantee going live, and grid review is reshuffling cross-border data-centre investment; what matters next is any formal Microsoft statement and whether the Busan review passes on resubmission."
+    },
+    {
+      "n": 12,
+      "text": "After GPT-6.3 Astra launched on December 11, adoption set records and on December 12 traffic kept growing past the usual peak, briefly lowering default and fast speeds on subscription plans before OpenAI reallocated compute and restored target levels at 15:50 Central the same day, with the API unaffected; the speed incident itself predates the window. The new fact inside the window is OpenAI's Codex and ChatGPT lead Tibo Sottiaux replying on X at 23:18 Central on December 12 (13:18 Taipei time on December 13) that the triple usage on GPT-6.3 Astra is permanent; Fulcrum Insights and AI Roundup both recorded the confirmation on December 13. It applies to Plus and Pro paid plans and Business seats including Work and Codex usage, at roughly triple GPT-6.2 Astra usage at standard speed. Making triple usage permanent turns a launch-period allowance into part of pricing, reflecting frontier competition shifting from unit price to usable quota; quota policy can still change, and users should rely on official plan pages."
+    },
+    {
+      "n": 13,
+      "text": "After the previous issue's OpenAI mathematics manuscripts raised proof-verification questions, another draft this issue models more transparent disclosure: the authors state on the first page how AI participated in the proof. The draft by the University of Washington's Brayden Letwin and Thomas Rothvoss with Microsoft Research's Victor Reis was posted on Hexagon at 04:45 UTC on December 13 (12:45 Taipei time), dated December 12; Hexagon's version record and Post-Cutoff agree. It presents two randomised algorithms finding lattice points in convex bodies given by a separation oracle, running in 2 to the O(n) times polynomial factors. The AI-use disclosure says the authors worked on the problem from August 2026 and proved a weaker bound in October; Astra 6.2 proved a tight flatness bound but not Theorem 1.3, while Astra 6.3 proved Theorem 1.3 first for cubes and then for isotropic convex bodies, with running time improving stepwise to single-exponential. This is an unreviewed research draft with no formal proof yet and no public expert reaction found in scanning, so it must not be written as an established breakthrough; but itemised disclosure of model contributions offers an inspectable example for AI-assisted mathematics."
+    },
+    {
+      "n": 14,
+      "text": "As AI agents spread, non-human identity and digital secrets management have become a new enterprise security gap, and the acquisition market is starting to price that capability. Calcalist reported at 12:02 UTC on December 13 that identity governance company SailPoint is in talks to acquire Israeli firm Akeyless for an estimated US$350–400 million; no agreement has been announced, structure, financing and timing are undisclosed, and talks may not close — this is reported negotiation, not a completed acquisition. Akeyless specialises in digital secrets management and non-human identity security, including AI agents, and has raised about US$80 million in total; at the top estimate, the price would be about five times total funding raised. Agent identity is becoming an acquisition target rather than a feature request; but single-source negotiation reports are volatile, and closing and final price await formal announcement."
+    },
+    {
+      "n": 15,
+      "text": "Enterprise contact-centre AI agents are among 2026's fastest-commercialising applications, and Wonderful's figures, if accurate, would be among the most striking cases; the evidence level is company self-report. Co-founder and chief technology officer Roey Lalazar posted on X claiming Wonderful's ARR grew from US$1 million to US$125 million in 15 months, reported by Calcalist at 19:44 UTC on December 13 with Dealroom following at 21:18 UTC; the post's exact time is unconfirmed and multiple sources cite the same founder post. Wonderful was founded in January 2025, sells enterprise contact-centre AI agents, claimed about US$70 million in annualised revenue in September 2026, has raised more than US$800 million in total, and closed a US$550 million round at about a US$5 billion valuation in September; the ARR is unaudited and the recurring-contract share is undisclosed. Such self-reported figures show investors paying high valuations for agent revenue growth, and remind readers to distinguish ARR claims from audited revenue; renewal rates and public financials are the later test."
+    }
+  ],
+  "top3": [
+    {
+      "n": 1,
+      "rank": 1,
+      "title": "澳洲總理已會見三大 AI 執行長，要求合作打擊網攻，國內攻擊潮再擴大",
+      "blurb": "澳洲過去一週接連傳出大型企業遭網攻，政府與資安專家擔心 AI 正在放大攻擊能力；上一期報導的是總理表示將在 G20 場邊會見 AI 執行長，本期為會面後續與國內新進展。總理 Anthony Albanese 12 月 13 日週日表示，已在佛羅里達 G20 場邊與 OpenAI 的 Sam Altman、Anthropic 的 Dario Amodei、Alphabet 的 Sundar Pichai 會談，提出 AI 公司應與澳洲情報及網路安全機構加強合作，並強調人類必須掌控這項新技術；會談確切時刻未確認。OpenAI 表示，未發現其模型與澳洲近期攻擊有關的證據。國內攻擊潮同時擴大：Bloomberg 12 月 13 日 21:19 UTC 報導，Woolworths 線上購物恢復仍無時間表、累計銷售損失約 1.8 億澳元（約 1.17 億美元），生育診所 Monash IVF 病患資料被公開，能源商 Origin Energy 子公司 1Bill 遭未授權存取、調查中。一國政府在 G20 場邊直接要求三家前沿實驗室協助網攻防禦，顯示 AI 治理已從原則討論進入即時資安議程；但各起攻擊是否使用 AI 仍未證實，合作是否落實為可核實安排，仍待後續公布。",
+      "blurb_en": "Australia has faced a week of cyberattacks on major companies, with the government and security experts concerned that AI is amplifying attack capability; the previous issue covered the prime minister's plan to meet AI chief executives on the G20 sidelines, and this item is the follow-up plus domestic developments. Prime Minister Anthony Albanese said on Sunday, December 13, that he had met OpenAI's Sam Altman, Anthropic's Dario Amodei and Alphabet's Sundar Pichai on the sidelines of the G20 in Florida, proposing closer cooperation between AI companies and Australia's intelligence and cybersecurity agencies and stressing that humans must remain in control of the technology; the exact meeting time is unconfirmed. OpenAI said it had found no evidence linking its models to the recent Australian attacks. The domestic wave widened meanwhile: Bloomberg reported at 21:19 UTC on December 13 that Woolworths still had no timeline for restoring online shopping, with cumulative sales losses of about A$180 million (about US$117 million), patient data from fertility clinic Monash IVF was published online, and Origin Energy subsidiary 1Bill suffered unauthorised access and is under investigation. A government directly asking three frontier labs for help with cyber defence on the G20 sidelines shows AI governance moving from principles to immediate security agendas; whether AI was used in each attack remains unproven, and whether cooperation becomes a verifiable arrangement awaits later announcements."
+    },
+    {
+      "n": 2,
+      "rank": 2,
+      "title": "Amodei 登上《60 Minutes》：不能確保不失控，就不應打造下一代模型",
+      "blurb": "Anthropic 執行長 Dario Amodei 近月多次公開警告前沿模型風險，早期投資人 Jaan Tallinn 上一期才呼籲暫停訓練更強模型，本次完整訪談播出讓他的立場有更完整的公開紀錄。CBS《60 Minutes》完整訪談於 12 月 13 日 19:00 美東時間播出（台北時間 12 月 14 日 08:00，視窗尾段），錄製於該週稍早的舊金山總部、訪問者為 Ross Douthat；預告片段 12 月 11 日已釋出，不可寫成 12 月 13 日受訪。Amodei 表示，若無法確保下一代模型不會失控，就不應打造；他會向 Claude 諮詢公司決策，但主張 AI 不應剝奪人的能動性。他估計 AI 對 Anthropic 自家模型開發的加速由兩年前約 5%、一年前約 10%，升至近半年約 20–30%，此為口頭估計、無公開方法論；他並否認同事所稱十年內災難機率逾一成的說法，稱機率低得多。前沿實驗室負責人公開把可控性設為繼續開發的前提，與同業加速擴張的節奏形成對照；但這仍是表態而非可稽核的承諾，是否反映在 Anthropic 後續訓練與發布決策，須看實際行動。",
+      "blurb_en": "Anthropic chief executive Dario Amodei has repeatedly warned about frontier-model risk in recent months, and early investor Jaan Tallinn called in the previous issue for pausing training of stronger models; the full interview broadcast now puts Amodei's position on fuller public record. The full CBS 60 Minutes interview aired at 19:00 Eastern on December 13 (08:00 Taipei time on December 14, at the end of this window), recorded earlier that week at Anthropic's San Francisco headquarters with interviewer Ross Douthat; preview clips were released on December 11, so this should not be described as a December 13 interview. Amodei said that if the next generation of models cannot be ensured not to run out of control, it should not be built; he consults Claude on company decisions but argues AI must not take away human agency. He estimated AI's acceleration of Anthropic's own model development at about 5% two years ago, 10% a year ago and 20–30% in the past six months — a verbal estimate with no published methodology — and rejected a colleague's claim of a greater-than-10% catastrophe probability within a decade, saying the chance is far lower. A frontier-lab leader publicly making controllability a precondition for further development contrasts with peers' pace of expansion; it remains a statement rather than an auditable commitment, and whether it shows in Anthropic's later training and release decisions remains to be seen."
+    },
+    {
+      "n": 3,
+      "rank": 3,
+      "title": "據金融時報估算，AI 晶片抵押融資達 2,320 億美元，幾乎全在 2026 年籌集",
+      "blurb": "AI 基礎設施融資近年從股權與資料中心債務，擴展到以晶片本身為擔保的借款：出資方借錢買輝達或 Google 處理器，再出租給 AI 公司，抵押品是轉售價值尚未驗證的處理器。金融時報 12 月 13 日公布估算，截至 12 月這類晶片抵押債務總額達 2,320 億美元，幾乎全在 2026 年籌集；這是累計估計、不是單日完成的新融資，完整計算方法未公開，哪些交易類型納入仍未確認。大型交易包括 SpaceX 近期完成約 440 億美元同類融資，以及 Broadcom 協助籌集約 980 億美元債務購買晶片出租給 Anthropic，據報 2027 年可能再籌約 600 億美元（屬預期、非已完成交易）；摩根大通分析師預測 2031 年晶片採購融資需求將達資料中心融資的四倍，此為預測。晶片抵押把 AI 擴張的槓桿與硬體折舊綁在一起：若模型需求或晶片殘值不如預期，出資方與承租方的風險將同時放大。這是據金融時報估算的數字，未經獨立證實，應以估計看待。",
+      "blurb_en": "AI infrastructure financing has expanded in recent years from equity and data-centre debt into borrowing secured by the chips themselves: lenders fund purchases of Nvidia or Google processors and lease them to AI companies, with collateral whose resale value is still unproven. The Financial Times published its calculation on December 13 putting such chip-backed debt at US$232 billion as of December, almost all raised in 2026; this is a cumulative estimate, not a single day's new financing, and the full methodology is unpublished, leaving which deal types are included unconfirmed. Large transactions include SpaceX's recently closed facility of about US$44 billion and about US$98 billion of debt Broadcom helped raise to buy chips leased to Anthropic, with a reported further US$60 billion possible in 2027 — an expectation, not a closed deal. JPMorgan analysts predict chip-procurement financing needs will reach four times data-centre financing by 2031, which is a forecast. Chip-backed borrowing ties AI expansion leverage to hardware depreciation: if model demand or chip residual values disappoint, lender and lessee risk rises together. The figure is a Financial Times estimate, not independently verified, and should be read as such."
+    }
+  ],
+  "weekday": "星期一"
+}
