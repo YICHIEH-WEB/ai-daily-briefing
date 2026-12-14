@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 每日早報 · 2026-12-14</title>
+<style>
+  :root{
+    --bg:#faf8f4; --card:#fffdf9; --ink:#1d1915; --muted:#71685b; --faint:#a39a8a;
+    --hairline:#e9e0d0; --border:#ece3d2;
+    --ember:#b45309; --ember-deep:#8a3d05; --gold:#d9a441;
+    --serif:ui-serif,"Songti TC","STSong","Noto Serif TC","Noto Serif CJK TC",serif;
+    --mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace;
+    --dot-model:#b45309; --dot-funding:#3f7a4e; --dot-policy:#8a5a83;
+    --dot-app:#2f7d7a; --dot-oss:#5b6470; --dot-research:#7a6a9a; --dot-other:#a89f90;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#14110d; --card:#1d1814; --ink:#f1ebe0; --muted:#a79d8c; --faint:#6f665a;
+      --hairline:#2b251e; --border:#372d21;
+      --ember:#e5a05c; --ember-deep:#f2bc7d; --gold:#d9a441;
+      --dot-model:#e5a05c; --dot-funding:#82bd8d; --dot-policy:#c69dc2;
+      --dot-app:#82c6c1; --dot-oss:#9aa3ad; --dot-research:#b3a1d6; --dot-other:#8d8474;
+    }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","PingFang SC","Hiragino Sans GB","Microsoft JhengHei","Noto Sans TC",sans-serif;
+    line-height:1.75;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:680px;margin:0 auto;padding:36px 16px 72px}
+  .masthead{margin-bottom:30px}
+  .brand{display:flex;align-items:center;gap:9px;margin-bottom:14px}
+  .brand .mark{width:9px;height:9px;background:var(--ember);border-radius:2px;flex-shrink:0}
+  .brand .bt{font-family:var(--mono);font-size:11px;letter-spacing:.3em;color:var(--muted)}
+  .masthead h1{font-family:var(--serif);font-size:36px;font-weight:700;margin:0 0 8px;letter-spacing:.08em}
+  .dateline{font-size:14.5px;color:var(--muted);margin:0 0 4px}
+  .dayline{font-family:var(--mono);font-size:11px;letter-spacing:.22em;color:var(--faint);margin:0 0 4px}
+  .meta{font-size:12.5px;color:var(--faint);margin:0}
+  .signal{height:3px;margin-top:20px;border-radius:2px;
+    background:linear-gradient(90deg,var(--ember) 0%,var(--gold) 45%,transparent 100%)}
+  .hero{font-family:var(--serif);font-size:15.5px;line-height:1.85;margin:0 0 30px}
+  section{margin-bottom:38px}
+  .sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:16px}
+  .sec-num{font-family:var(--mono);font-size:12px;color:var(--ember);letter-spacing:.1em;flex-shrink:0}
+  .sec-head h2{font-size:15px;margin:0;letter-spacing:.14em;font-weight:700;flex-shrink:0}
+  .sec-head .rule{flex:1;height:1px;background:var(--hairline);transform:translateY(-4px)}
+  .tldr{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:20px 20px 20px 12px}
+  .tldr ol{margin:0;padding-left:26px}
+  .tldr li{margin:8px 0;font-size:14px}
+  .tldr li::marker{font-family:var(--mono);font-size:12px;color:var(--ember)}
+  .tldr a{color:var(--ink);text-decoration:none;border-bottom:1px dotted var(--faint)}
+  .tldr a:hover{color:var(--ember);border-bottom-color:var(--ember)}
+  .top3{display:grid;gap:10px}
+  .mini{position:relative;background:var(--card);border:1px solid var(--border);border-radius:12px;
+    padding:15px 18px 15px 20px;overflow:hidden}
+  .mini::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;
+    background:linear-gradient(var(--ember),var(--gold))}
+  .mini .rank{font-family:var(--mono);font-size:11px;letter-spacing:.18em;color:var(--ember);display:block;margin-bottom:6px}
+  .mini a{color:var(--ink);text-decoration:none;font-weight:700;font-size:15px}
+  .mini a:hover{color:var(--ember)}
+  .mini p{margin:7px 0 0;font-size:13.5px;color:var(--muted)}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:14px;
+    padding:22px 20px;margin-bottom:14px;scroll-margin-top:16px}
+  .card .head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+  .num{font-family:var(--mono);font-size:12px;color:var(--faint);letter-spacing:.08em}
+  .card.is-top .num{color:var(--ember);font-weight:700}
+  .tag{display:inline-flex;align-items:center;font-size:11.5px;padding:2px 10px;border-radius:999px;
+    border:1px solid var(--border);color:var(--muted)}
+  .tag::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--dot,var(--faint));margin-right:7px;flex-shrink:0}
+  .tag-model{--dot:var(--dot-model)}
+  .tag-funding{--dot:var(--dot-funding)}
+  .tag-policy{--dot:var(--dot-policy)}
+  .tag-app{--dot:var(--dot-app)}
+  .tag-oss{--dot:var(--dot-oss)}
+  .tag-research{--dot:var(--dot-research)}
+  .tag-other{--dot:var(--dot-other)}
+  .card h3{font-family:var(--serif);font-size:19px;margin:2px 0 5px;line-height:1.55;font-weight:700}
+  .card .en{font-size:12.5px;color:var(--faint);margin:0 0 10px;font-style:italic}
+  .card .lede{font-size:14px;color:var(--muted);margin:0 0 12px;padding-left:10px;border-left:2px solid var(--ember)}
+  .card p.body{font-size:14.5px;margin:0 0 10px;text-align:justify}
+  .card .foot{margin-top:14px;padding-top:12px;border-top:1px dashed var(--hairline);
+    font-size:12.5px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 14px}
+  .card .foot a{color:var(--ember);text-decoration:none}
+  .card .foot a:hover{text-decoration:underline}
+  .card .foot .note{flex-basis:100%}
+  .src-label{font-weight:700;color:var(--muted)}
+  footer{border-top:1px solid var(--hairline);padding-top:20px;color:var(--muted);font-size:13px}
+  footer p{margin:0}
+  @media (max-width:560px){
+    .masthead h1{font-size:29px}
+    .card{padding:18px 16px}
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header class="masthead">
+    <div class="brand"><span class="mark"></span><span class="bt">AI DAILY BRIEFING</span></div>
+    <h1>AI 每日早報</h1>
+    <p class="dateline">2026 年 12 月 14 日 · 星期一</p>
+    <p class="dayline">MONDAY · 台北時間</p>
+    <p class="meta">時間視窗：2026-12-13 09:00 至 2026-12-14 09:00（台北時間）· 共 15 條</p>
+    <div class="signal"></div>
+  </header>
+  <p class="hero">過去 24 小時，澳洲總理已在 G20 場邊會見 Altman、Amodei 與 Pichai，要求 AI 公司合作打擊網攻，國內攻擊潮再擴大；Amodei 登上《60 Minutes》，稱不能確保不失控就不應打造下一代模型；據金融時報估算，AI 晶片抵押融資達 2,320 億美元；MiniMax 把對手 DeepSeek Flash 裝進自家訂閱套餐。</p>
+  <section>
+    <div class="sec-head"><span class="sec-num">01</span><h2>一句話速覽</h2><span class="rule"></span></div>
+    <div class="tldr"><ol>
+      <li><a href="#card-1">澳洲過去一週接連傳出大型企業遭網攻，政府與資安專家擔心 AI 正在放大攻擊能力；上一期報導的是總理表示將在 G20 場邊會見 AI 執行長，本期為會面後續與國內新進展。總理 Anthony Albanese 12 月 13 日週日表示，已在佛羅里達 G20 場邊與 OpenAI 的 Sam Altman、Anthropic 的 Dario Amodei、Alphabet 的 Sundar Pichai 會談，提出 AI 公司應與澳洲情報及網路安全機構加強合作，並強調人類必須掌控這項新技術；會談確切時刻未確認。OpenAI 表示，未發現其模型與澳洲近期攻擊有關的證據。國內攻擊潮同時擴大：Bloomberg 12 月 13 日 21:19 UTC 報導，Woolworths 線上購物恢復仍無時間表、累計銷售損失約 1.8 億澳元（約 1.17 億美元），生育診所 Monash IVF 病患資料被公開，能源商 Origin Energy 子公司 1Bill 遭未授權存取、調查中。一國政府在 G20 場邊直接要求三家前沿實驗室協助網攻防禦，顯示 AI 治理已從原則討論進入即時資安議程；但各起攻擊是否使用 AI 仍未證實，合作是否落實為可核實安排，仍待後續公布。</a></li>
+      <li><a href="#card-2">Anthropic 執行長 Dario Amodei 近月多次公開警告前沿模型風險，早期投資人 Jaan Tallinn 上一期才呼籲暫停訓練更強模型，本次完整訪談播出讓他的立場有更完整的公開紀錄。CBS《60 Minutes》完整訪談於 12 月 13 日 19:00 美東時間播出（台北時間 12 月 14 日 08:00，視窗尾段），錄製於該週稍早的舊金山總部、訪問者為 Ross Douthat；預告片段 12 月 11 日已釋出，不可寫成 12 月 13 日受訪。Amodei 表示，若無法確保下一代模型不會失控，就不應打造；他會向 Claude 諮詢公司決策，但主張 AI 不應剝奪人的能動性。他估計 AI 對 Anthropic 自家模型開發的加速由兩年前約 5%、一年前約 10%，升至近半年約 20–30%，此為口頭估計、無公開方法論；他並否認同事所稱十年內災難機率逾一成的說法，稱機率低得多。前沿實驗室負責人公開把可控性設為繼續開發的前提，與同業加速擴張的節奏形成對照；但這仍是表態而非可稽核的承諾，是否反映在 Anthropic 後續訓練與發布決策，須看實際行動。</a></li>
+      <li><a href="#card-3">AI 基礎設施融資近年從股權與資料中心債務，擴展到以晶片本身為擔保的借款：出資方借錢買輝達或 Google 處理器，再出租給 AI 公司，抵押品是轉售價值尚未驗證的處理器。金融時報 12 月 13 日公布估算，截至 12 月這類晶片抵押債務總額達 2,320 億美元，幾乎全在 2026 年籌集；這是累計估計、不是單日完成的新融資，完整計算方法未公開，哪些交易類型納入仍未確認。大型交易包括 SpaceX 近期完成約 440 億美元同類融資，以及 Broadcom 協助籌集約 980 億美元債務購買晶片出租給 Anthropic，據報 2027 年可能再籌約 600 億美元（屬預期、非已完成交易）；摩根大通分析師預測 2031 年晶片採購融資需求將達資料中心融資的四倍，此為預測。晶片抵押把 AI 擴張的槓桿與硬體折舊綁在一起：若模型需求或晶片殘值不如預期，出資方與承租方的風險將同時放大。這是據金融時報估算的數字，未經獨立證實，應以估計看待。</a></li>
+      <li><a href="#card-4">美國對 AI 的信心未因市場波動與資料中心反彈而動搖，中國領導層近月則連番示警，兩國對 AI 投資風險的訊號明顯分歧。Bloomberg 12 月 13 日 05:00 UTC 發布綜合報導：習近平 10 月視察內蒙古資料中心時警告無序發展，李強 12 月 2 日警告資本過度集中可能形成系統性風險，潘功勝 12 月 3 日指部分國家 AI 投資依賴高風險借貸與影子銀行。這些警告分布在過去數週，不可寫成 12 月 13 日新發言。報導引述海關數據稱電腦與半導體占中國今年出口成長逾 60%，中國三大科技指數成分股 6 月至 11 月市值蒸發約 1.7 兆美元；Bloomberg Intelligence 估中國主要網路公司至 2030 年 AI 基礎設施支出逾 3,430 億美元，對照美國 hyperscaler 2027 年單年估計約 1.2 兆美元。北京擔心的未必是自家泡沫，而是美國 AI 支出若急縮，將打擊中國出口最強的一環；這是分析專題而非單一新事件，數字多為引述與估計，應以據 Bloomberg 報導看待。</a></li>
+      <li><a href="#card-5">中國模型公司的訂閱競爭從自家模型額度，延伸到把對手開源模型裝進自家套餐；MiniMax 使用者先前反映 M4 額度消耗太快，是這次調整的直接起因。MiniMax 12 月 13 日晚間公告，M Plan 訂閱全檔位開放自部署的 DeepSeek-V4.1-Flash，可在 MiniMax Code 及 Claude Code、Codex、Cursor 等代理工具直接使用，無須另配 API Key；新浪財經 18:03、鳳凰網科技 23:13（皆北京時間）同日報導，36氪隔日早晨彙整，事件日期三方一致、方案 B 通過，惟皆源自同一份公告。API 價格與 DeepSeek 官方刊例價一致並對齊峰谷分時，M Plan 另給數倍用量倍率；官方設計為 M4 當協調者、DeepSeek Flash 當執行者，MiniMax 自報常見基礎研發任務效果接近 M4 單獨執行、token 成本降 72%、任務量擴大約 3 倍，任務集未公開。推理層在 DeepSeek 開源引擎 DeepInfer 上優化，廠商自報同卡同負載 Prefill 吞吐提升 5%、Decode 提升 15%。把對手模型當執行層、自己當協調層，顯示中國模型競爭正從單模型性能轉向套餐與編排；但成本與吞吐數字皆廠商自報、未經獨立驗證，實際效果須看使用者實測。</a></li>
+      <li><a href="#card-6">G20 邁阿密峰會 12 月 14 至 15 日舉行，AI 列為三大工作會議之一；美國議程偏重成長與部署，英國則試圖把前沿 AI 風險推上議程，兩條路線同場對照。英國首相 Andy Burnham 12 月 13 日前往並抵達邁阿密，路透同日報導；英國將於 2027 年接任 G20 主席，Burnham 希望把前沿 AI 風險列為任期焦點，推動國際協議，盼於 2027 年 11 月曼徹斯特峰會宣布或批准。確切抵達時刻未確認。他攜帶英國 AI Security Institute 的前沿 AI 安全標準草案，原則包括知道 AI 何時出錯並能介入、揭露 AI 發展速度、檢查並記錄風險；標準仍為自願草案、未獲 G20 採納，且須爭取美國與中國支持。這是可能形成 2027 年國際 AI 規則主線的具體外交行動，而非單純口號；但在美國主導的峰會議程下，草案能否取得共識、以及自願標準的約束力，都是未定之數。</a></li>
+      <li><a href="#card-7">微軟總裁 Brad Smith 12 月 8 日才發表部落格與 65 頁白皮書《AI Safety Can&#x27;t Wait》，要求 2027 上半年通過兩黨 AI 安全法；本期新進展是他把訴求帶上週日政論節目。Smith 12 月 13 日週日在 Fox News《The Sunday Briefing》受訪，Bloomberg 18:25 UTC 發稿、TradingView 轉 Seeking Alpha 20:49 UTC 跟進，雙來源同一事件日期一致。他稱 AI 推進速度已超過企業與政府防護能力，是完美風暴，要求給行政部門法律的強制力，新國會應加速立法。他主張保護公眾與維持對中國的 AI 領先不衝突；另有二手彙整引述他警告 AI 網攻可能在 60 天內衝擊電網或供水，此數字未核對原訪談，本條不採用。大型科技公司主動催促立法，與過去產業抗拒監管的姿態不同，也呼應本期澳洲與英國的治理動態；但呼籲能否轉化為法案內容與表決時程，仍取決於新國會的優先順序。</a></li>
+      <li><a href="#card-8">韓國 AI 晶片新創 Rebellions 成立於 2020 年，做資料中心推論用 NPU，計畫明年 IPO；三星若入股，將是韓國本土 AI 晶片供應鏈的重要訊號。韓聯社 12 月 13 日 16:01 韓國時間報導，三星電子考慮投資約 3,000 億韓元（約 2.26 億美元），Bloomberg 06:45 UTC 與 Korea Times 06:34 UTC 同日報導；談判中、未定案，三星拒絕證實，Rebellions 未即時回應。交易若完成，投後估值約 5 兆韓元，較 2026 年 3 月 pre-IPO 輪的 3.4 兆韓元高約 47%，三星持股估約 5–6%，投資可能經美國子公司、結構未定。首爾經濟日報版本金額略低，稱三星約 2 億美元、另有創投約 1 億美元，兩版本不一致。這是尚未成交的談判消息，應以據報導看待；若估值與持股如報導，韓國 AI 晶片新創的定價將再上一個台階，也牽動三星自家晶片與代工布局。</a></li>
+      <li><a href="#card-9">輝達執行長黃仁勳 12 月 10 日赴眾院情報委員會閉門作證近 3 小時，是他本月第三次赴國會；晶片疑似轉運中國與出口管制執行，是聽證後的持續爭點。伊利諾州民主黨眾議員、眾院情報委員會成員 Mike Quigley 12 月 13 日在 Bloomberg This Weekend 受訪，要求獨立調查與情報評估，查輝達晶片疑似轉運中國，並質疑川普政府半導體出口管制執行；Bloomberg RSS 15:44 UTC 發布，EconoTimes 16:09 UTC 跟進。爭議背景包括新加坡 Megaspeed 於 11 月 23 日被列入實體清單；目前僅是要求評估，無新的政府認定結論證明轉運或輝達違規，不可寫成已證實違規或已啟動新調查。商務部長 Howard Lutnick 預定 12 月 17 日赴參院銀行委員會。國會壓力與下一條百度 B300 疑雲互相呼應，顯示出口管制執法正在升溫；評估是否啟動、以及情報界結論，將影響輝達對中銷售與區域雲端業者的合規成本。</a></li>
+      <li><a href="#card-10">出口管制下中國取得高階算力的規模一直是外界焦點，被刪除的技術文件若屬實，將是少見的具體線索；但證據等級決定這條只能以據報導處理。OpenAI 研究員 Pavan 12 月 11 日公開截圖，指出已刪除的 PaddlePaddle GitHub 錯誤回報曾寫 768 節點 B30Z；若每節點 8 顆，推算約 6,144 顆。文件標示每顆 275GB 記憶體、接近 B300 的 288GB，另一被刪行標示 SM 10.3，報導稱對應 B300／GB300，涉及模型為 ERNIE-5.5-Omni-Flash。Tom&#x27;s Hardware 等媒體 12 月 13 日報導，事件發現日在視窗前、報導在視窗內。晶片實際所在地未確認，海外合法租用算力仍是可能解釋，貼文已刪、僅剩截圖，屬推論證據，未經百度證實，不能直接斷言違法或晶片就在中國。若規模屬實，中國前沿模型訓練的算力供給高於外界估計，也會加劇上一條國會要求的調查壓力；後續關鍵在是否有可核實的採購或部署證據，而非截圖推論。</a></li>
+      <li><a href="#card-11">電力正成為 AI 擴張的硬瓶頸：韓國收緊首爾周邊資料中心准入後，需求南移釜山，變電與輸電容量快速耗盡，審查本身也因重複與投機申請而變慢。韓國經濟日報 12 月 13 日報導，微軟規劃中的第三座釜山資料中心為 125MW，未通過韓國電網影響評估，公司評估凍結在現有兩座、把後續成長移往日本或其他鄰近國家；微軟未評論，未宣布決策，消息來自匿名產業與政府來源，須寫據報評估、不可寫成已決定撤出。微軟在釜山已有兩座資料中心合計約 85MW，原先據報希望形成最高約 400MW 集群，第三座基礎設施成本傳逾 1 兆韓元；日本替代方案已有預算，微軟曾宣布 2026 至 2029 年在日本投資 100 億美元。這是電力決定 AI 布局的具體案例：有錢與晶片不保證能上線，電網審查正在重排跨國資料中心投資；後續看微軟是否正式表態，以及釜山審查是否補件通過。</a></li>
+      <li><a href="#card-12">GPT-6.3 Astra 12 月 11 日發布後採用速度創紀錄，12 月 12 日因流量過了平常高峰仍持續成長，訂閱方案預設與快速速度一度略降，OpenAI 緊急調配算力後同日 15:50 美國中部時間恢復至目標水準，API 未受影響；速度事件本身在視窗之前。視窗內的新事實是 OpenAI Codex 與 ChatGPT 負責人 Tibo Sottiaux 12 月 12 日 23:18 美國中部時間（台北時間 12 月 13 日 13:18）在 X 回覆使用者，表示三倍用量在 GPT-6.3 Astra 上是永久安排；Fulcrum Insights 與 AI Roundup 12 月 13 日皆記載此確認，兩源一致。適用範圍為 Plus、Pro 付費方案，以及含 Work 與 Codex 用量的 Business 席位，標準速度下用量約為 GPT-6.2 Astra 的三倍。永久三倍用量等於把發布期的促銷額度變成定價的一部分，也反映前沿模型競爭正從單價轉向可用額度；但額度政策可再調整，使用者仍應以官方方案頁為準。</a></li>
+      <li><a href="#card-13">上一期 OpenAI 數學手稿引發證明驗證討論，本期另一份草稿示範了較透明的揭露方式：作者在首頁明寫 AI 如何參與證明過程。華盛頓大學 Brayden Letwin、Thomas Rothvoss 與 Microsoft Research 的 Victor Reis 的草稿 12 月 13 日 04:45 UTC 在 Hexagon 公開（台北時間 12:45），草稿本身標示 12 月 12 日；Hexagon 版本紀錄與 Post-Cutoff 兩源一致。內容為兩個隨機演算法，在分離預言機給定凸體中找格點，運行時間為 2 的 O(n) 次方乘上多項式因子。AI 使用揭露指出，作者自 2026 年 8 月研究此題、10 月先證得較弱界；Astra 6.2 證得緊緻平坦度界但未能證明定理 1.3，Astra 6.3 先對立方體、再推廣至各向同性凸體證明定理 1.3，運行時間逐步改進至單指數級。此為未經同儕審查的研究草稿，尚無形式化證明，掃描未見公開專家反應，不得寫成已證實突破；但逐段揭露模型貢獻的做法，為 AI 輔助數學研究提供了可檢視的範例。</a></li>
+      <li><a href="#card-14">AI 代理普及後，非人類身分與數位祕密管理成為企業安全的新缺口，收購市場開始為這類能力定價。Calcalist 12 月 13 日 12:02 UTC 報導，身分治理公司 SailPoint 正在洽購以色列公司 Akeyless，交易估計約 3.5 億至 4 億美元；尚未宣布協議，交易結構、融資與完成時間未揭露，談判可能不成交，須寫據報導洽談、不可寫成已收購。Akeyless 專長為數位祕密管理及非人類身分安全，包括 AI 代理，累計募資約 8,000 萬美元；若以最高估計成交，價格約為累計募資的五倍。這顯示代理身分已從功能需求變成併購標的；但單一主要源頭的談判消息變數高，是否成交與最終價格須待正式宣布。</a></li>
+      <li><a href="#card-15">企業客服中心 AI 代理是 2026 年商業化最快的應用之一，Wonderful 的數字若屬實，將是其中最醒目的個案；但證據等級是公司自述。共同創辦人兼技術長 Roey Lalazar 在 X 發文宣稱，Wonderful 的 ARR 在 15 個月內由 100 萬美元增至 1.25 億美元，Calcalist 12 月 13 日 19:44 UTC 報導，Dealroom 21:18 UTC 跟進；發文確切時刻未確認，多來源同引創辦人貼文。Wonderful 成立於 2025 年 1 月，產品為企業客服中心 AI 代理，2026 年 9 月曾稱年化營收約 7,000 萬美元，累計募資逾 8 億美元，9 月以約 50 億美元估值完成 5.5 億美元融資；ARR 未經審計，經常性合約占比未公開。這類自述數字顯示投資人願意為代理營收成長付高估值，也提醒讀者區分 ARR 宣稱與已審計營收；後續須看續約率與公開財報驗證。</a></li>
+    </ol></div>
+  </section>
+  <section>
+    <div class="sec-head"><span class="sec-num">02</span><h2>今日頭條</h2><span class="rule"></span></div>
+    <div class="top3">
+      <div class="mini"><span class="rank">01</span><a href="#card-1">澳洲總理已會見三大 AI 執行長，要求合作打擊網攻，國內攻擊潮再擴大</a><p>澳洲過去一週接連傳出大型企業遭網攻，政府與資安專家擔心 AI 正在放大攻擊能力；上一期報導的是總理表示將在 G20 場邊會見 AI 執行長，本期為會面後續與國內新進展。總理 Anthony Albanese 12 月 13 日週日表示，已在佛羅里達 G20 場邊與 OpenAI 的 Sam Altman、Anthropic 的 Dario Amodei、Alphabet 的 Sundar Pichai 會談，提出 AI 公司應與澳洲情報及網路安全機構加強合作，並強調人類必須掌控這項新技術；會談確切時刻未確認。OpenAI 表示，未發現其模型與澳洲近期攻擊有關的證據。國內攻擊潮同時擴大：Bloomberg 12 月 13 日 21:19 UTC 報導，Woolworths 線上購物恢復仍無時間表、累計銷售損失約 1.8 億澳元（約 1.17 億美元），生育診所 Monash IVF 病患資料被公開，能源商 Origin Energy 子公司 1Bill 遭未授權存取、調查中。一國政府在 G20 場邊直接要求三家前沿實驗室協助網攻防禦，顯示 AI 治理已從原則討論進入即時資安議程；但各起攻擊是否使用 AI 仍未證實，合作是否落實為可核實安排，仍待後續公布。</p></div>
+      <div class="mini"><span class="rank">02</span><a href="#card-2">Amodei 登上《60 Minutes》：不能確保不失控，就不應打造下一代模型</a><p>Anthropic 執行長 Dario Amodei 近月多次公開警告前沿模型風險，早期投資人 Jaan Tallinn 上一期才呼籲暫停訓練更強模型，本次完整訪談播出讓他的立場有更完整的公開紀錄。CBS《60 Minutes》完整訪談於 12 月 13 日 19:00 美東時間播出（台北時間 12 月 14 日 08:00，視窗尾段），錄製於該週稍早的舊金山總部、訪問者為 Ross Douthat；預告片段 12 月 11 日已釋出，不可寫成 12 月 13 日受訪。Amodei 表示，若無法確保下一代模型不會失控，就不應打造；他會向 Claude 諮詢公司決策，但主張 AI 不應剝奪人的能動性。他估計 AI 對 Anthropic 自家模型開發的加速由兩年前約 5%、一年前約 10%，升至近半年約 20–30%，此為口頭估計、無公開方法論；他並否認同事所稱十年內災難機率逾一成的說法，稱機率低得多。前沿實驗室負責人公開把可控性設為繼續開發的前提，與同業加速擴張的節奏形成對照；但這仍是表態而非可稽核的承諾，是否反映在 Anthropic 後續訓練與發布決策，須看實際行動。</p></div>
+      <div class="mini"><span class="rank">03</span><a href="#card-3">據金融時報估算，AI 晶片抵押融資達 2,320 億美元，幾乎全在 2026 年籌集</a><p>AI 基礎設施融資近年從股權與資料中心債務，擴展到以晶片本身為擔保的借款：出資方借錢買輝達或 Google 處理器，再出租給 AI 公司，抵押品是轉售價值尚未驗證的處理器。金融時報 12 月 13 日公布估算，截至 12 月這類晶片抵押債務總額達 2,320 億美元，幾乎全在 2026 年籌集；這是累計估計、不是單日完成的新融資，完整計算方法未公開，哪些交易類型納入仍未確認。大型交易包括 SpaceX 近期完成約 440 億美元同類融資，以及 Broadcom 協助籌集約 980 億美元債務購買晶片出租給 Anthropic，據報 2027 年可能再籌約 600 億美元（屬預期、非已完成交易）；摩根大通分析師預測 2031 年晶片採購融資需求將達資料中心融資的四倍，此為預測。晶片抵押把 AI 擴張的槓桿與硬體折舊綁在一起：若模型需求或晶片殘值不如預期，出資方與承租方的風險將同時放大。這是據金融時報估算的數字，未經獨立證實，應以估計看待。</p></div>
+    </div>
+  </section>
+  <section>
+    <div class="sec-head"><span class="sec-num">03</span><h2>全部資訊</h2><span class="rule"></span></div>
+    <article class="card is-top" id="card-1">
+      <div class="head"><span class="num">01</span><span class="tag tag-policy">政策</span></div>
+      <h3>澳洲總理已會見三大 AI 執行長，要求合作打擊網攻，國內攻擊潮再擴大</h3>
+      <p class="en">Australian prime minister urges human control of AI amid wave of cyberattacks</p>
+      <p class="lede">澳洲過去一週接連傳出大型企業遭網攻，政府與資安專家擔心 AI 正在放大攻擊能力；上一期報導的是總理表示將在 G20 場邊會見 AI 執行長，本期為會面後續與國內新進展。總理 Anthony Albanese 12 月 13 日週日表示，已在佛羅里達 G20 場邊與 OpenAI 的 Sam Altman、Anthropic 的 Dario Amodei、Alphabet 的 Sundar Pichai 會談，提出 AI 公司應與澳洲情報及網路安全機構加強合作，並強調人類必須掌控這項新技術；會談確切時刻未確認。OpenAI 表示，未發現其模型與澳洲近期攻擊有關的證據。國內攻擊潮同時擴大：Bloomberg 12 月 13 日 21:19 UTC 報導，Woolworths 線上購物恢復仍無時間表、累計銷售損失約 1.8 億澳元（約 1.17 億美元），生育診所 Monash IVF 病患資料被公開，能源商 Origin Energy 子公司 1Bill 遭未授權存取、調查中。一國政府在 G20 場邊直接要求三家前沿實驗室協助網攻防禦，顯示 AI 治理已從原則討論進入即時資安議程；但各起攻擊是否使用 AI 仍未證實，合作是否落實為可核實安排，仍待後續公布。</p>
+      <p class="body">澳洲過去一週接連傳出大型企業遭網攻，政府與資安專家擔心 AI 正在放大攻擊能力；上一期報導的是總理表示將在 G20 場邊會見 AI 執行長，本期為會面後續與國內新進展。</p>
+      <p class="body">總理 Anthony Albanese 12 月 13 日週日表示，已在佛羅里達 G20 場邊與 OpenAI 的 Sam Altman、Anthropic 的 Dario Amodei、Alphabet 的 Sundar Pichai 會談，提出 AI 公司應與澳洲情報及網路安全機構加強合作，並強調人類必須掌控這項新技術；會談確切時刻未確認。OpenAI 表示，未發現其模型與澳洲近期攻擊有關的證據。</p>
+      <p class="body">國內攻擊潮同時擴大：Bloomberg 12 月 13 日 21:19 UTC 報導，Woolworths 線上購物恢復仍無時間表、累計銷售損失約 1.8 億澳元（約 1.17 億美元），生育診所 Monash IVF 病患資料被公開，能源商 Origin Energy 子公司 1Bill 遭未授權存取、調查中。</p>
+      <p class="body">一國政府在 G20 場邊直接要求三家前沿實驗室協助網攻防禦，顯示 AI 治理已從原則討論進入即時資安議程；但各起攻擊是否使用 AI 仍未證實，合作是否落實為可核實安排，仍待後續公布。註：上一期「將會面」之後續，會談確切時刻未確認；各起攻擊與 AI 的因果未證實，不可寫成 AI 駭客定論。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.reuters.com/world/asia-pacific/australian-prime-minister-urges-human-control-ai-amid-wave-cyberattacks-2026-12-13/" target="_blank" rel="noopener">Reuters</a><a href="https://www.bloomberg.com/news/articles/2026-12-13/albanese-meets-ai-chiefs-as-fallout-from-cyberattacks-lingers" target="_blank" rel="noopener">Bloomberg Technology RSS</a><a href="https://www.arabnews.com/world/australian-prime-minister-urges-human-control-of-ai-amid-wave-of-cyberattacks-3016375" target="_blank" rel="noopener">Arab News</a><span class="note">上一期「將會面」之後續，會談確切時刻未確認；各起攻擊與 AI 的因果未證實，不可寫成 AI 駭客定論。</span></div>
+    </article>
+    <article class="card is-top" id="card-2">
+      <div class="head"><span class="num">02</span><span class="tag tag-policy">政策</span></div>
+      <h3>Amodei 登上《60 Minutes》：不能確保不失控，就不應打造下一代模型</h3>
+      <p class="en">Anthropic CEO Dario Amodei says he seeks Claude&#x27;s advice, but AI must not take away human agency</p>
+      <p class="lede">Anthropic 執行長 Dario Amodei 近月多次公開警告前沿模型風險，早期投資人 Jaan Tallinn 上一期才呼籲暫停訓練更強模型，本次完整訪談播出讓他的立場有更完整的公開紀錄。CBS《60 Minutes》完整訪談於 12 月 13 日 19:00 美東時間播出（台北時間 12 月 14 日 08:00，視窗尾段），錄製於該週稍早的舊金山總部、訪問者為 Ross Douthat；預告片段 12 月 11 日已釋出，不可寫成 12 月 13 日受訪。Amodei 表示，若無法確保下一代模型不會失控，就不應打造；他會向 Claude 諮詢公司決策，但主張 AI 不應剝奪人的能動性。他估計 AI 對 Anthropic 自家模型開發的加速由兩年前約 5%、一年前約 10%，升至近半年約 20–30%，此為口頭估計、無公開方法論；他並否認同事所稱十年內災難機率逾一成的說法，稱機率低得多。前沿實驗室負責人公開把可控性設為繼續開發的前提，與同業加速擴張的節奏形成對照；但這仍是表態而非可稽核的承諾，是否反映在 Anthropic 後續訓練與發布決策，須看實際行動。</p>
+      <p class="body">Anthropic 執行長 Dario Amodei 近月多次公開警告前沿模型風險，早期投資人 Jaan Tallinn 上一期才呼籲暫停訓練更強模型，本次完整訪談播出讓他的立場有更完整的公開紀錄。</p>
+      <p class="body">CBS《60 Minutes》完整訪談於 12 月 13 日 19:00 美東時間播出（台北時間 12 月 14 日 08:00，視窗尾段），錄製於該週稍早的舊金山總部、訪問者為 Ross Douthat；預告片段 12 月 11 日已釋出，不可寫成 12 月 13 日受訪。</p>
+      <p class="body">Amodei 表示，若無法確保下一代模型不會失控，就不應打造；他會向 Claude 諮詢公司決策，但主張 AI 不應剝奪人的能動性。他估計 AI 對 Anthropic 自家模型開發的加速由兩年前約 5%、一年前約 10%，升至近半年約 20–30%，此為口頭估計、無公開方法論；他並否認同事所稱十年內災難機率逾一成的說法，稱機率低得多。</p>
+      <p class="body">前沿實驗室負責人公開把可控性設為繼續開發的前提，與同業加速擴張的節奏形成對照；但這仍是表態而非可稽核的承諾，是否反映在 Anthropic 後續訓練與發布決策，須看實際行動。註：播出在視窗尾段、錄製與預告在視窗前；20–30% 為口頭估計、無方法論，引用須註明。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.moneycontrol.com/technology/anthropic-ceo-dario-amodei-says-he-seeks-claude-s-advice-but-ai-must-not-take-away-human-agency-article-14102515.html" target="_blank" rel="noopener">Moneycontrol</a><a href="https://www.firstpost.com/tech/reckless-to-rush-ahead-jaan-tallinn-anthropics-first-major-investor-questions-ai-industrys-focus-on-growth-over-safety-14066382.html" target="_blank" rel="noopener">Firstpost</a><a href="https://www.yna.co.kr/view/AKR20261214026700009" target="_blank" rel="noopener">韓聯社</a><span class="note">播出在視窗尾段、錄製與預告在視窗前；20–30% 為口頭估計、無方法論，引用須註明。</span></div>
+    </article>
+    <article class="card is-top" id="card-3">
+      <div class="head"><span class="num">03</span><span class="tag tag-funding">融資</span></div>
+      <h3>據金融時報估算，AI 晶片抵押融資達 2,320 億美元，幾乎全在 2026 年籌集</h3>
+      <p class="en">Borrowing Against AI Chips Reaches $232 Billion, Almost All of It Raised in 2026, Financial Times Calculates</p>
+      <p class="lede">AI 基礎設施融資近年從股權與資料中心債務，擴展到以晶片本身為擔保的借款：出資方借錢買輝達或 Google 處理器，再出租給 AI 公司，抵押品是轉售價值尚未驗證的處理器。金融時報 12 月 13 日公布估算，截至 12 月這類晶片抵押債務總額達 2,320 億美元，幾乎全在 2026 年籌集；這是累計估計、不是單日完成的新融資，完整計算方法未公開，哪些交易類型納入仍未確認。大型交易包括 SpaceX 近期完成約 440 億美元同類融資，以及 Broadcom 協助籌集約 980 億美元債務購買晶片出租給 Anthropic，據報 2027 年可能再籌約 600 億美元（屬預期、非已完成交易）；摩根大通分析師預測 2031 年晶片採購融資需求將達資料中心融資的四倍，此為預測。晶片抵押把 AI 擴張的槓桿與硬體折舊綁在一起：若模型需求或晶片殘值不如預期，出資方與承租方的風險將同時放大。這是據金融時報估算的數字，未經獨立證實，應以估計看待。</p>
+      <p class="body">AI 基礎設施融資近年從股權與資料中心債務，擴展到以晶片本身為擔保的借款：出資方借錢買輝達或 Google 處理器，再出租給 AI 公司，抵押品是轉售價值尚未驗證的處理器。</p>
+      <p class="body">金融時報 12 月 13 日公布估算，截至 12 月這類晶片抵押債務總額達 2,320 億美元，幾乎全在 2026 年籌集；這是累計估計、不是單日完成的新融資，完整計算方法未公開，哪些交易類型納入仍未確認。</p>
+      <p class="body">大型交易包括 SpaceX 近期完成約 440 億美元同類融資，以及 Broadcom 協助籌集約 980 億美元債務購買晶片出租給 Anthropic，據報 2027 年可能再籌約 600 億美元（屬預期、非已完成交易）；摩根大通分析師預測 2031 年晶片採購融資需求將達資料中心融資的四倍，此為預測。</p>
+      <p class="body">晶片抵押把 AI 擴張的槓桿與硬體折舊綁在一起：若模型需求或晶片殘值不如預期，出資方與承租方的風險將同時放大。這是據金融時報估算的數字，未經獨立證實，應以估計看待。註：據金融時報估算、多家轉述同源；計算方法未公開；600 億美元為預期非已完成交易。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://unbiasedheadlines.com/article/borrowing-against-ai-chips-reaches-232-billion-almost-all-of-it-raised-in-2026" target="_blank" rel="noopener">Unbiased Headlines（轉金融時報）</a><a href="https://letsdatascience.com/news/chip-backed-ai-debt-deals-pass-200bn-ft-calculates-98eb2e5d" target="_blank" rel="noopener">LetsDataScience（轉金融時報）</a><span class="note">據金融時報估算、多家轉述同源；計算方法未公開；600 億美元為預期非已完成交易。</span></div>
+    </article>
+    <article class="card" id="card-4">
+      <div class="head"><span class="num">04</span><span class="tag tag-policy">政策</span></div>
+      <h3>據 Bloomberg 報導，北京連番警告 AI 泡沫，最怕美國 AI 支出急縮衝擊出口</h3>
+      <p class="en">AI Crash Risk Gets Xi’s Attention as China Faces Off With US</p>
+      <p class="lede">美國對 AI 的信心未因市場波動與資料中心反彈而動搖，中國領導層近月則連番示警，兩國對 AI 投資風險的訊號明顯分歧。Bloomberg 12 月 13 日 05:00 UTC 發布綜合報導：習近平 10 月視察內蒙古資料中心時警告無序發展，李強 12 月 2 日警告資本過度集中可能形成系統性風險，潘功勝 12 月 3 日指部分國家 AI 投資依賴高風險借貸與影子銀行。這些警告分布在過去數週，不可寫成 12 月 13 日新發言。報導引述海關數據稱電腦與半導體占中國今年出口成長逾 60%，中國三大科技指數成分股 6 月至 11 月市值蒸發約 1.7 兆美元；Bloomberg Intelligence 估中國主要網路公司至 2030 年 AI 基礎設施支出逾 3,430 億美元，對照美國 hyperscaler 2027 年單年估計約 1.2 兆美元。北京擔心的未必是自家泡沫，而是美國 AI 支出若急縮，將打擊中國出口最強的一環；這是分析專題而非單一新事件，數字多為引述與估計，應以據 Bloomberg 報導看待。</p>
+      <p class="body">美國對 AI 的信心未因市場波動與資料中心反彈而動搖，中國領導層近月則連番示警，兩國對 AI 投資風險的訊號明顯分歧。</p>
+      <p class="body">Bloomberg 12 月 13 日 05:00 UTC 發布綜合報導：習近平 10 月視察內蒙古資料中心時警告無序發展，李強 12 月 2 日警告資本過度集中可能形成系統性風險，潘功勝 12 月 3 日指部分國家 AI 投資依賴高風險借貸與影子銀行。這些警告分布在過去數週，不可寫成 12 月 13 日新發言。</p>
+      <p class="body">報導引述海關數據稱電腦與半導體占中國今年出口成長逾 60%，中國三大科技指數成分股 6 月至 11 月市值蒸發約 1.7 兆美元；Bloomberg Intelligence 估中國主要網路公司至 2030 年 AI 基礎設施支出逾 3,430 億美元，對照美國 hyperscaler 2027 年單年估計約 1.2 兆美元。</p>
+      <p class="body">北京擔心的未必是自家泡沫，而是美國 AI 支出若急縮，將打擊中國出口最強的一環；這是分析專題而非單一新事件，數字多為引述與估計，應以據 Bloomberg 報導看待。註：分析專題、無單一新事件；警告日期為 10 月至 12 月初；多家轉述同源 Bloomberg。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us" target="_blank" rel="noopener">Bloomberg Technology RSS</a><a href="https://www.business-standard.com/world-news/ai-bust-fears-grab-xi-s-attention-as-china-braces-for-us-spending-fallout-126121300328_1.html" target="_blank" rel="noopener">Business Standard（轉 Bloomberg）</a><span class="note">分析專題、無單一新事件；警告日期為 10 月至 12 月初；多家轉述同源 Bloomberg。</span></div>
+    </article>
+    <article class="card" id="card-5">
+      <div class="head"><span class="num">05</span><span class="tag tag-app">應用</span></div>
+      <h3>MiniMax 訂閱套餐上線對手 DeepSeek Flash 模型，稱成本降 72%</h3>
+      <p class="en">未確認</p>
+      <p class="lede">中國模型公司的訂閱競爭從自家模型額度，延伸到把對手開源模型裝進自家套餐；MiniMax 使用者先前反映 M4 額度消耗太快，是這次調整的直接起因。MiniMax 12 月 13 日晚間公告，M Plan 訂閱全檔位開放自部署的 DeepSeek-V4.1-Flash，可在 MiniMax Code 及 Claude Code、Codex、Cursor 等代理工具直接使用，無須另配 API Key；新浪財經 18:03、鳳凰網科技 23:13（皆北京時間）同日報導，36氪隔日早晨彙整，事件日期三方一致、方案 B 通過，惟皆源自同一份公告。API 價格與 DeepSeek 官方刊例價一致並對齊峰谷分時，M Plan 另給數倍用量倍率；官方設計為 M4 當協調者、DeepSeek Flash 當執行者，MiniMax 自報常見基礎研發任務效果接近 M4 單獨執行、token 成本降 72%、任務量擴大約 3 倍，任務集未公開。推理層在 DeepSeek 開源引擎 DeepInfer 上優化，廠商自報同卡同負載 Prefill 吞吐提升 5%、Decode 提升 15%。把對手模型當執行層、自己當協調層，顯示中國模型競爭正從單模型性能轉向套餐與編排；但成本與吞吐數字皆廠商自報、未經獨立驗證，實際效果須看使用者實測。</p>
+      <p class="body">中國模型公司的訂閱競爭從自家模型額度，延伸到把對手開源模型裝進自家套餐；MiniMax 使用者先前反映 M4 額度消耗太快，是這次調整的直接起因。</p>
+      <p class="body">MiniMax 12 月 13 日晚間公告，M Plan 訂閱全檔位開放自部署的 DeepSeek-V4.1-Flash，可在 MiniMax Code 及 Claude Code、Codex、Cursor 等代理工具直接使用，無須另配 API Key；新浪財經 18:03、鳳凰網科技 23:13（皆北京時間）同日報導，36氪隔日早晨彙整，事件日期三方一致、方案 B 通過，惟皆源自同一份公告。</p>
+      <p class="body">API 價格與 DeepSeek 官方刊例價一致並對齊峰谷分時，M Plan 另給數倍用量倍率；官方設計為 M4 當協調者、DeepSeek Flash 當執行者，MiniMax 自報常見基礎研發任務效果接近 M4 單獨執行、token 成本降 72%、任務量擴大約 3 倍，任務集未公開。推理層在 DeepSeek 開源引擎 DeepInfer 上優化，廠商自報同卡同負載 Prefill 吞吐提升 5%、Decode 提升 15%。</p>
+      <p class="body">把對手模型當執行層、自己當協調層，顯示中國模型競爭正從單模型性能轉向套餐與編排；但成本與吞吐數字皆廠商自報、未經獨立驗證，實際效果須看使用者實測。註：方案 B 通過（三來源同日 12 月 13 日，皆源自同一公告）；數字皆廠商自報；英文原標題未確認。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://finance.sina.cn/stock/estate/2026-12-13/detail-inkcyuci3537461.d.html" target="_blank" rel="noopener">新浪財經</a><a href="https://tech.ifeng.com/c/8ylTwZf2uYb" target="_blank" rel="noopener">鳳凰網科技</a><a href="https://36kr.com/p/4111312497690112" target="_blank" rel="noopener">36氪</a><span class="note">方案 B 通過（三來源同日 12 月 13 日，皆源自同一公告）；數字皆廠商自報；英文原標題未確認。</span></div>
+    </article>
+    <article class="card" id="card-6">
+      <div class="head"><span class="num">06</span><span class="tag tag-policy">政策</span></div>
+      <h3>英國首相赴 G20 推動人類掌控 AI 的國際規則，攜 AI 安全標準草案</h3>
+      <p class="en">Britain&#x27;s Burnham heads to G20 with ambitious AI aims</p>
+      <p class="lede">G20 邁阿密峰會 12 月 14 至 15 日舉行，AI 列為三大工作會議之一；美國議程偏重成長與部署，英國則試圖把前沿 AI 風險推上議程，兩條路線同場對照。英國首相 Andy Burnham 12 月 13 日前往並抵達邁阿密，路透同日報導；英國將於 2027 年接任 G20 主席，Burnham 希望把前沿 AI 風險列為任期焦點，推動國際協議，盼於 2027 年 11 月曼徹斯特峰會宣布或批准。確切抵達時刻未確認。他攜帶英國 AI Security Institute 的前沿 AI 安全標準草案，原則包括知道 AI 何時出錯並能介入、揭露 AI 發展速度、檢查並記錄風險；標準仍為自願草案、未獲 G20 採納，且須爭取美國與中國支持。這是可能形成 2027 年國際 AI 規則主線的具體外交行動，而非單純口號；但在美國主導的峰會議程下，草案能否取得共識、以及自願標準的約束力，都是未定之數。</p>
+      <p class="body">G20 邁阿密峰會 12 月 14 至 15 日舉行，AI 列為三大工作會議之一；美國議程偏重成長與部署，英國則試圖把前沿 AI 風險推上議程，兩條路線同場對照。</p>
+      <p class="body">英國首相 Andy Burnham 12 月 13 日前往並抵達邁阿密，路透同日報導；英國將於 2027 年接任 G20 主席，Burnham 希望把前沿 AI 風險列為任期焦點，推動國際協議，盼於 2027 年 11 月曼徹斯特峰會宣布或批准。確切抵達時刻未確認。</p>
+      <p class="body">他攜帶英國 AI Security Institute 的前沿 AI 安全標準草案，原則包括知道 AI 何時出錯並能介入、揭露 AI 發展速度、檢查並記錄風險；標準仍為自願草案、未獲 G20 採納，且須爭取美國與中國支持。</p>
+      <p class="body">這是可能形成 2027 年國際 AI 規則主線的具體外交行動，而非單純口號；但在美國主導的峰會議程下，草案能否取得共識、以及自願標準的約束力，都是未定之數。註：多來源同引路透與英國政府說法，獨立性有限；草案未獲採納，峰會本身在視窗後開始。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.lse.co.uk/news/britains-burnham-heads-to-g20-with-ambitious-ai-aims-ppqikgnsk86rxyb.html" target="_blank" rel="noopener">LSE／Reuters</a><a href="https://theprint.in/world/uks-burnham-arrives-at-g20-with-ai-aims-challenge-to-putin/3125695/" target="_blank" rel="noopener">ThePrint</a><a href="https://www.straitstimes.com/world/europe/britains-burnham-heads-to-g20-with-ambitious-ai-aims" target="_blank" rel="noopener">The Straits Times</a><span class="note">多來源同引路透與英國政府說法，獨立性有限；草案未獲採納，峰會本身在視窗後開始。</span></div>
+    </article>
+    <article class="card" id="card-7">
+      <div class="head"><span class="num">07</span><span class="tag tag-policy">政策</span></div>
+      <h3>微軟總裁上電視催國會：AI 法規要加速，別等事故發生</h3>
+      <p class="en">Microsoft President Calls on Congress to Move Faster on AI Rules</p>
+      <p class="lede">微軟總裁 Brad Smith 12 月 8 日才發表部落格與 65 頁白皮書《AI Safety Can&#x27;t Wait》，要求 2027 上半年通過兩黨 AI 安全法；本期新進展是他把訴求帶上週日政論節目。Smith 12 月 13 日週日在 Fox News《The Sunday Briefing》受訪，Bloomberg 18:25 UTC 發稿、TradingView 轉 Seeking Alpha 20:49 UTC 跟進，雙來源同一事件日期一致。他稱 AI 推進速度已超過企業與政府防護能力，是完美風暴，要求給行政部門法律的強制力，新國會應加速立法。他主張保護公眾與維持對中國的 AI 領先不衝突；另有二手彙整引述他警告 AI 網攻可能在 60 天內衝擊電網或供水，此數字未核對原訪談，本條不採用。大型科技公司主動催促立法，與過去產業抗拒監管的姿態不同，也呼應本期澳洲與英國的治理動態；但呼籲能否轉化為法案內容與表決時程，仍取決於新國會的優先順序。</p>
+      <p class="body">微軟總裁 Brad Smith 12 月 8 日才發表部落格與 65 頁白皮書《AI Safety Can&#x27;t Wait》，要求 2027 上半年通過兩黨 AI 安全法；本期新進展是他把訴求帶上週日政論節目。</p>
+      <p class="body">Smith 12 月 13 日週日在 Fox News《The Sunday Briefing》受訪，Bloomberg 18:25 UTC 發稿、TradingView 轉 Seeking Alpha 20:49 UTC 跟進，雙來源同一事件日期一致。他稱 AI 推進速度已超過企業與政府防護能力，是完美風暴，要求給行政部門法律的強制力，新國會應加速立法。</p>
+      <p class="body">他主張保護公眾與維持對中國的 AI 領先不衝突；另有二手彙整引述他警告 AI 網攻可能在 60 天內衝擊電網或供水，此數字未核對原訪談，本條不採用。</p>
+      <p class="body">大型科技公司主動催促立法，與過去產業抗拒監管的姿態不同，也呼應本期澳洲與英國的治理動態；但呼籲能否轉化為法案內容與表決時程，仍取決於新國會的優先順序。註：雙來源同日 12 月 13 日受訪；60 天數字僅二手彙整、未核原訪談，不採用。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.bloomberg.com/news/articles/2026-12-13/microsoft-president-calls-on-congress-to-move-faster-on-ai-rules" target="_blank" rel="noopener">Bloomberg Technology RSS</a><a href="https://www.tradingview.com/news/seekingalpha:3e8631e54094b:0-microsoft-s-brad-smith-urges-congress-to-accelerate-ai-regulation-amid-threats/" target="_blank" rel="noopener">TradingView（轉 Seeking Alpha）</a><span class="note">雙來源同日 12 月 13 日受訪；60 天數字僅二手彙整、未核原訪談，不採用。</span></div>
+    </article>
+    <article class="card" id="card-8">
+      <div class="head"><span class="num">08</span><span class="tag tag-funding">融資</span></div>
+      <h3>據報導三星考慮投資韓國 AI 晶片商 Rebellions 約 3,000 億韓元</h3>
+      <p class="en">Samsung Eyes $226 Million Investment in Rebellions, Yonhap Says</p>
+      <p class="lede">韓國 AI 晶片新創 Rebellions 成立於 2020 年，做資料中心推論用 NPU，計畫明年 IPO；三星若入股，將是韓國本土 AI 晶片供應鏈的重要訊號。韓聯社 12 月 13 日 16:01 韓國時間報導，三星電子考慮投資約 3,000 億韓元（約 2.26 億美元），Bloomberg 06:45 UTC 與 Korea Times 06:34 UTC 同日報導；談判中、未定案，三星拒絕證實，Rebellions 未即時回應。交易若完成，投後估值約 5 兆韓元，較 2026 年 3 月 pre-IPO 輪的 3.4 兆韓元高約 47%，三星持股估約 5–6%，投資可能經美國子公司、結構未定。首爾經濟日報版本金額略低，稱三星約 2 億美元、另有創投約 1 億美元，兩版本不一致。這是尚未成交的談判消息，應以據報導看待；若估值與持股如報導，韓國 AI 晶片新創的定價將再上一個台階，也牽動三星自家晶片與代工布局。</p>
+      <p class="body">韓國 AI 晶片新創 Rebellions 成立於 2020 年，做資料中心推論用 NPU，計畫明年 IPO；三星若入股，將是韓國本土 AI 晶片供應鏈的重要訊號。</p>
+      <p class="body">韓聯社 12 月 13 日 16:01 韓國時間報導，三星電子考慮投資約 3,000 億韓元（約 2.26 億美元），Bloomberg 06:45 UTC 與 Korea Times 06:34 UTC 同日報導；談判中、未定案，三星拒絕證實，Rebellions 未即時回應。</p>
+      <p class="body">交易若完成，投後估值約 5 兆韓元，較 2026 年 3 月 pre-IPO 輪的 3.4 兆韓元高約 47%，三星持股估約 5–6%，投資可能經美國子公司、結構未定。首爾經濟日報版本金額略低，稱三星約 2 億美元、另有創投約 1 億美元，兩版本不一致。</p>
+      <p class="body">這是尚未成交的談判消息，應以據報導看待；若估值與持股如報導，韓國 AI 晶片新創的定價將再上一個台階，也牽動三星自家晶片與代工布局。註：談判中未定案、三星拒絕證實；金額兩版本不一致，已並列註明。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://en.yna.co.kr/view/AEN20261213001800320" target="_blank" rel="noopener">韓聯社 Yonhap</a><a href="https://www.bloomberg.com/news/articles/2026-12-13/samsung-eyes-226-million-investment-in-rebellions-yonhap-says" target="_blank" rel="noopener">Bloomberg Technology RSS</a><a href="https://www.koreatimes.co.kr/business/tech-science/20261213/samsung-considers-226-mil-investment-in-korean-chipmaker-rebellions" target="_blank" rel="noopener">Korea Times</a><span class="note">談判中未定案、三星拒絕證實；金額兩版本不一致，已並列註明。</span></div>
+    </article>
+    <article class="card" id="card-9">
+      <div class="head"><span class="num">09</span><span class="tag tag-policy">政策</span></div>
+      <h3>黃仁勳作證後餘波：眾議員 Quigley 要求情報單位評估輝達晶片外流中國</h3>
+      <p class="en">Rep Quigley Seeks Nvidia National Security Assessment</p>
+      <p class="lede">輝達執行長黃仁勳 12 月 10 日赴眾院情報委員會閉門作證近 3 小時，是他本月第三次赴國會；晶片疑似轉運中國與出口管制執行，是聽證後的持續爭點。伊利諾州民主黨眾議員、眾院情報委員會成員 Mike Quigley 12 月 13 日在 Bloomberg This Weekend 受訪，要求獨立調查與情報評估，查輝達晶片疑似轉運中國，並質疑川普政府半導體出口管制執行；Bloomberg RSS 15:44 UTC 發布，EconoTimes 16:09 UTC 跟進。爭議背景包括新加坡 Megaspeed 於 11 月 23 日被列入實體清單；目前僅是要求評估，無新的政府認定結論證明轉運或輝達違規，不可寫成已證實違規或已啟動新調查。商務部長 Howard Lutnick 預定 12 月 17 日赴參院銀行委員會。國會壓力與下一條百度 B300 疑雲互相呼應，顯示出口管制執法正在升溫；評估是否啟動、以及情報界結論，將影響輝達對中銷售與區域雲端業者的合規成本。</p>
+      <p class="body">輝達執行長黃仁勳 12 月 10 日赴眾院情報委員會閉門作證近 3 小時，是他本月第三次赴國會；晶片疑似轉運中國與出口管制執行，是聽證後的持續爭點。</p>
+      <p class="body">伊利諾州民主黨眾議員、眾院情報委員會成員 Mike Quigley 12 月 13 日在 Bloomberg This Weekend 受訪，要求獨立調查與情報評估，查輝達晶片疑似轉運中國，並質疑川普政府半導體出口管制執行；Bloomberg RSS 15:44 UTC 發布，EconoTimes 16:09 UTC 跟進。</p>
+      <p class="body">爭議背景包括新加坡 Megaspeed 於 11 月 23 日被列入實體清單；目前僅是要求評估，無新的政府認定結論證明轉運或輝達違規，不可寫成已證實違規或已啟動新調查。商務部長 Howard Lutnick 預定 12 月 17 日赴參院銀行委員會。</p>
+      <p class="body">國會壓力與下一條百度 B300 疑雲互相呼應，顯示出口管制執法正在升溫；評估是否啟動、以及情報界結論，將影響輝達對中銷售與區域雲端業者的合規成本。註：僅要求評估、無新認定結論；第二來源為彙整跟進，獨立性有限。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.bloomberg.com/news/videos/2026-12-13/rep-quigley-seeks-nvidia-national-security-assessment-video" target="_blank" rel="noopener">Bloomberg Technology RSS</a><a href="https://econotimes.com/Quigley-calls-for-intelligence-assessment-of-Nvidia-chip-diversion-1786149" target="_blank" rel="noopener">EconoTimes</a><span class="note">僅要求評估、無新認定結論；第二來源為彙整跟進，獨立性有限。</span></div>
+    </article>
+    <article class="card" id="card-10">
+      <div class="head"><span class="num">10</span><span class="tag tag-model">模型</span></div>
+      <h3>據報導百度疑用約 6,144 顆受限輝達 B300 訓練 ERNIE，晶片所在地未確認</h3>
+      <p class="en">Baidu Reportedly Trained AI on 6,144 Nvidia B300 GPUs</p>
+      <p class="lede">出口管制下中國取得高階算力的規模一直是外界焦點，被刪除的技術文件若屬實，將是少見的具體線索；但證據等級決定這條只能以據報導處理。OpenAI 研究員 Pavan 12 月 11 日公開截圖，指出已刪除的 PaddlePaddle GitHub 錯誤回報曾寫 768 節點 B30Z；若每節點 8 顆，推算約 6,144 顆。文件標示每顆 275GB 記憶體、接近 B300 的 288GB，另一被刪行標示 SM 10.3，報導稱對應 B300／GB300，涉及模型為 ERNIE-5.5-Omni-Flash。Tom&#x27;s Hardware 等媒體 12 月 13 日報導，事件發現日在視窗前、報導在視窗內。晶片實際所在地未確認，海外合法租用算力仍是可能解釋，貼文已刪、僅剩截圖，屬推論證據，未經百度證實，不能直接斷言違法或晶片就在中國。若規模屬實，中國前沿模型訓練的算力供給高於外界估計，也會加劇上一條國會要求的調查壓力；後續關鍵在是否有可核實的採購或部署證據，而非截圖推論。</p>
+      <p class="body">出口管制下中國取得高階算力的規模一直是外界焦點，被刪除的技術文件若屬實，將是少見的具體線索；但證據等級決定這條只能以據報導處理。</p>
+      <p class="body">OpenAI 研究員 Pavan 12 月 11 日公開截圖，指出已刪除的 PaddlePaddle GitHub 錯誤回報曾寫 768 節點 B30Z；若每節點 8 顆，推算約 6,144 顆。文件標示每顆 275GB 記憶體、接近 B300 的 288GB，另一被刪行標示 SM 10.3，報導稱對應 B300／GB300，涉及模型為 ERNIE-5.5-Omni-Flash。Tom&#x27;s Hardware 等媒體 12 月 13 日報導，事件發現日在視窗前、報導在視窗內。</p>
+      <p class="body">晶片實際所在地未確認，海外合法租用算力仍是可能解釋，貼文已刪、僅剩截圖，屬推論證據，未經百度證實，不能直接斷言違法或晶片就在中國。</p>
+      <p class="body">若規模屬實，中國前沿模型訓練的算力供給高於外界估計，也會加劇上一條國會要求的調查壓力；後續關鍵在是否有可核實的採購或部署證據，而非截圖推論。註：邊界條目：截圖 12 月 11 日公開、媒體 12 月 13 日報導；推論證據、所在地與合法性未確認。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://en.cryptonomist.ch/2026/12/13/baidu-nvidia-b300-gpus/" target="_blank" rel="noopener">The Cryptonomist</a><a href="https://www.therevision.co/articles/baidu-appears-to-have-trained-ernie-on-6144-banned-nvidia-gpus" target="_blank" rel="noopener">The Revision</a><span class="note">邊界條目：截圖 12 月 11 日公開、媒體 12 月 13 日報導；推論證據、所在地與合法性未確認。</span></div>
+    </article>
+    <article class="card" id="card-11">
+      <div class="head"><span class="num">11</span><span class="tag tag-other">其他</span></div>
+      <h3>據報導微軟釜山 125MW AI 資料中心電網審查受阻，評估轉往日本</h3>
+      <p class="en">Microsoft Weighs Busan AI Data Center Grid Delay</p>
+      <p class="lede">電力正成為 AI 擴張的硬瓶頸：韓國收緊首爾周邊資料中心准入後，需求南移釜山，變電與輸電容量快速耗盡，審查本身也因重複與投機申請而變慢。韓國經濟日報 12 月 13 日報導，微軟規劃中的第三座釜山資料中心為 125MW，未通過韓國電網影響評估，公司評估凍結在現有兩座、把後續成長移往日本或其他鄰近國家；微軟未評論，未宣布決策，消息來自匿名產業與政府來源，須寫據報評估、不可寫成已決定撤出。微軟在釜山已有兩座資料中心合計約 85MW，原先據報希望形成最高約 400MW 集群，第三座基礎設施成本傳逾 1 兆韓元；日本替代方案已有預算，微軟曾宣布 2026 至 2029 年在日本投資 100 億美元。這是電力決定 AI 布局的具體案例：有錢與晶片不保證能上線，電網審查正在重排跨國資料中心投資；後續看微軟是否正式表態，以及釜山審查是否補件通過。</p>
+      <p class="body">電力正成為 AI 擴張的硬瓶頸：韓國收緊首爾周邊資料中心准入後，需求南移釜山，變電與輸電容量快速耗盡，審查本身也因重複與投機申請而變慢。</p>
+      <p class="body">韓國經濟日報 12 月 13 日報導，微軟規劃中的第三座釜山資料中心為 125MW，未通過韓國電網影響評估，公司評估凍結在現有兩座、把後續成長移往日本或其他鄰近國家；微軟未評論，未宣布決策，消息來自匿名產業與政府來源，須寫據報評估、不可寫成已決定撤出。</p>
+      <p class="body">微軟在釜山已有兩座資料中心合計約 85MW，原先據報希望形成最高約 400MW 集群，第三座基礎設施成本傳逾 1 兆韓元；日本替代方案已有預算，微軟曾宣布 2026 至 2029 年在日本投資 100 億美元。</p>
+      <p class="body">這是電力決定 AI 布局的具體案例：有錢與晶片不保證能上線，電網審查正在重排跨國資料中心投資；後續看微軟是否正式表態，以及釜山審查是否補件通過。註：單一主要源頭（韓國經濟日報匿名消息經轉述）；微軟未評論、未宣布決策。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://chipdispatch.com/articles/microsoft-may-shelve-125-mw-busan-ai-site-as-grid-review-stalls" target="_blank" rel="noopener">ChipDispatch（轉韓國經濟日報）</a><a href="https://kivorent.news/stories/microsoft-busan-data-center-grid-review-japan" target="_blank" rel="noopener">Kivorent</a><span class="note">單一主要源頭（韓國經濟日報匿名消息經轉述）；微軟未評論、未宣布決策。</span></div>
+    </article>
+    <article class="card" id="card-12">
+      <div class="head"><span class="num">12</span><span class="tag tag-app">應用</span></div>
+      <h3>GPT-6.3 Astra 流量暴增後速度已恢復，OpenAI 確認三倍用量永久保留</h3>
+      <p class="en">OpenAI&#x27;s Tibo Sottiaux says the 3x GPT-6.3 Astra usage is permanent; Google flags two High GKE privilege-escalation bulletins</p>
+      <p class="lede">GPT-6.3 Astra 12 月 11 日發布後採用速度創紀錄，12 月 12 日因流量過了平常高峰仍持續成長，訂閱方案預設與快速速度一度略降，OpenAI 緊急調配算力後同日 15:50 美國中部時間恢復至目標水準，API 未受影響；速度事件本身在視窗之前。視窗內的新事實是 OpenAI Codex 與 ChatGPT 負責人 Tibo Sottiaux 12 月 12 日 23:18 美國中部時間（台北時間 12 月 13 日 13:18）在 X 回覆使用者，表示三倍用量在 GPT-6.3 Astra 上是永久安排；Fulcrum Insights 與 AI Roundup 12 月 13 日皆記載此確認，兩源一致。適用範圍為 Plus、Pro 付費方案，以及含 Work 與 Codex 用量的 Business 席位，標準速度下用量約為 GPT-6.2 Astra 的三倍。永久三倍用量等於把發布期的促銷額度變成定價的一部分，也反映前沿模型競爭正從單價轉向可用額度；但額度政策可再調整，使用者仍應以官方方案頁為準。</p>
+      <p class="body">GPT-6.3 Astra 12 月 11 日發布後採用速度創紀錄，12 月 12 日因流量過了平常高峰仍持續成長，訂閱方案預設與快速速度一度略降，OpenAI 緊急調配算力後同日 15:50 美國中部時間恢復至目標水準，API 未受影響；速度事件本身在視窗之前。</p>
+      <p class="body">視窗內的新事實是 OpenAI Codex 與 ChatGPT 負責人 Tibo Sottiaux 12 月 12 日 23:18 美國中部時間（台北時間 12 月 13 日 13:18）在 X 回覆使用者，表示三倍用量在 GPT-6.3 Astra 上是永久安排；Fulcrum Insights 與 AI Roundup 12 月 13 日皆記載此確認，兩源一致。</p>
+      <p class="body">適用範圍為 Plus、Pro 付費方案，以及含 Work 與 Codex 用量的 Business 席位，標準速度下用量約為 GPT-6.2 Astra 的三倍。</p>
+      <p class="body">永久三倍用量等於把發布期的促銷額度變成定價的一部分，也反映前沿模型競爭正從單價轉向可用額度；但額度政策可再調整，使用者仍應以官方方案頁為準。註：邊界條目：速度事件 12 月 12 日在視窗前，視窗內新事實僅三倍用量永久確認；X 原文經媒體轉述。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.fulcruminsights.io/ai-news/2026-12-13" target="_blank" rel="noopener">Fulcrum Insights</a><a href="https://ai-roundup.rinti.se/issues/2026-12-13-gpt-6-3-astra-retakes-the-pareto-line-openai-drops-abc-and-the-riemann-hypothesis-the-trace-act-fight-t3-code-0-1-16.html" target="_blank" rel="noopener">AI Roundup</a><a href="https://www.nashnova.com/feed/special/gpt-6-3-astra-usage-surges-openai-scrambles-to-allocate-computing-power-20096" target="_blank" rel="noopener">NashNova</a><span class="note">邊界條目：速度事件 12 月 12 日在視窗前，視窗內新事實僅三倍用量永久確認；X 原文經媒體轉述。</span></div>
+    </article>
+    <article class="card" id="card-13">
+      <div class="head"><span class="num">13</span><span class="tag tag-research">研究</span></div>
+      <h3>整數規劃單指數時間草稿公開，作者揭露 GPT-6.3 Astra 推進關鍵定理證明</h3>
+      <p class="en">Integer Programming in Single-Exponential Time</p>
+      <p class="lede">上一期 OpenAI 數學手稿引發證明驗證討論，本期另一份草稿示範了較透明的揭露方式：作者在首頁明寫 AI 如何參與證明過程。華盛頓大學 Brayden Letwin、Thomas Rothvoss 與 Microsoft Research 的 Victor Reis 的草稿 12 月 13 日 04:45 UTC 在 Hexagon 公開（台北時間 12:45），草稿本身標示 12 月 12 日；Hexagon 版本紀錄與 Post-Cutoff 兩源一致。內容為兩個隨機演算法，在分離預言機給定凸體中找格點，運行時間為 2 的 O(n) 次方乘上多項式因子。AI 使用揭露指出，作者自 2026 年 8 月研究此題、10 月先證得較弱界；Astra 6.2 證得緊緻平坦度界但未能證明定理 1.3，Astra 6.3 先對立方體、再推廣至各向同性凸體證明定理 1.3，運行時間逐步改進至單指數級。此為未經同儕審查的研究草稿，尚無形式化證明，掃描未見公開專家反應，不得寫成已證實突破；但逐段揭露模型貢獻的做法，為 AI 輔助數學研究提供了可檢視的範例。</p>
+      <p class="body">上一期 OpenAI 數學手稿引發證明驗證討論，本期另一份草稿示範了較透明的揭露方式：作者在首頁明寫 AI 如何參與證明過程。</p>
+      <p class="body">華盛頓大學 Brayden Letwin、Thomas Rothvoss 與 Microsoft Research 的 Victor Reis 的草稿 12 月 13 日 04:45 UTC 在 Hexagon 公開（台北時間 12:45），草稿本身標示 12 月 12 日；Hexagon 版本紀錄與 Post-Cutoff 兩源一致。內容為兩個隨機演算法，在分離預言機給定凸體中找格點，運行時間為 2 的 O(n) 次方乘上多項式因子。</p>
+      <p class="body">AI 使用揭露指出，作者自 2026 年 8 月研究此題、10 月先證得較弱界；Astra 6.2 證得緊緻平坦度界但未能證明定理 1.3，Astra 6.3 先對立方體、再推廣至各向同性凸體證明定理 1.3，運行時間逐步改進至單指數級。</p>
+      <p class="body">此為未經同儕審查的研究草稿，尚無形式化證明，掃描未見公開專家反應，不得寫成已證實突破；但逐段揭露模型貢獻的做法，為 AI 輔助數學研究提供了可檢視的範例。註：未經同儕審查、無形式化證明；以據草稿宣稱處理，公開日期雙來源一致。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://hexagonmath.org/2612.01564" target="_blank" rel="noopener">Hexagon</a><a href="https://postcutoff.com/e/2026-12-13-integer-programming-single-exponential-time-reis-letwin-rothvoss-gpt-6-3-astra/" target="_blank" rel="noopener">Post-Cutoff</a><span class="note">未經同儕審查、無形式化證明；以據草稿宣稱處理，公開日期雙來源一致。</span></div>
+    </article>
+    <article class="card" id="card-14">
+      <div class="head"><span class="num">14</span><span class="tag tag-funding">融資</span></div>
+      <h3>據報導 SailPoint 洽購以色列身分安全公司 Akeyless，估計最高 4 億美元</h3>
+      <p class="en">SailPoint in talks to acquire Israeli cyber startup Akeyless for up to $400 million</p>
+      <p class="lede">AI 代理普及後，非人類身分與數位祕密管理成為企業安全的新缺口，收購市場開始為這類能力定價。Calcalist 12 月 13 日 12:02 UTC 報導，身分治理公司 SailPoint 正在洽購以色列公司 Akeyless，交易估計約 3.5 億至 4 億美元；尚未宣布協議，交易結構、融資與完成時間未揭露，談判可能不成交，須寫據報導洽談、不可寫成已收購。Akeyless 專長為數位祕密管理及非人類身分安全，包括 AI 代理，累計募資約 8,000 萬美元；若以最高估計成交，價格約為累計募資的五倍。這顯示代理身分已從功能需求變成併購標的；但單一主要源頭的談判消息變數高，是否成交與最終價格須待正式宣布。</p>
+      <p class="body">AI 代理普及後，非人類身分與數位祕密管理成為企業安全的新缺口，收購市場開始為這類能力定價。</p>
+      <p class="body">Calcalist 12 月 13 日 12:02 UTC 報導，身分治理公司 SailPoint 正在洽購以色列公司 Akeyless，交易估計約 3.5 億至 4 億美元；尚未宣布協議，交易結構、融資與完成時間未揭露，談判可能不成交，須寫據報導洽談、不可寫成已收購。</p>
+      <p class="body">Akeyless 專長為數位祕密管理及非人類身分安全，包括 AI 代理，累計募資約 8,000 萬美元；若以最高估計成交，價格約為累計募資的五倍。</p>
+      <p class="body">這顯示代理身分已從功能需求變成併購標的；但單一主要源頭的談判消息變數高，是否成交與最終價格須待正式宣布。註：單一主要源頭 Calcalist；談判中未宣布協議，可能不成交。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.calcalistech.com/ctechnews/article/bjr8ob2gxl" target="_blank" rel="noopener">Calcalist／CTech</a><a href="https://www.wireisrael.com/news/sailpoint-akeyless-acquisition-talks-13" target="_blank" rel="noopener">WireIsrael</a><span class="note">單一主要源頭 Calcalist；談判中未宣布協議，可能不成交。</span></div>
+    </article>
+    <article class="card" id="card-15">
+      <div class="head"><span class="num">15</span><span class="tag tag-app">應用</span></div>
+      <h3>以色列企業 AI 公司 Wonderful 宣稱 ARR 15 個月內由 100 萬增至 1.25 億美元</h3>
+      <p class="en">Israeli AI startup Wonderful grows ARR from $1 million to $125 million in just 15 months</p>
+      <p class="lede">企業客服中心 AI 代理是 2026 年商業化最快的應用之一，Wonderful 的數字若屬實，將是其中最醒目的個案；但證據等級是公司自述。共同創辦人兼技術長 Roey Lalazar 在 X 發文宣稱，Wonderful 的 ARR 在 15 個月內由 100 萬美元增至 1.25 億美元，Calcalist 12 月 13 日 19:44 UTC 報導，Dealroom 21:18 UTC 跟進；發文確切時刻未確認，多來源同引創辦人貼文。Wonderful 成立於 2025 年 1 月，產品為企業客服中心 AI 代理，2026 年 9 月曾稱年化營收約 7,000 萬美元，累計募資逾 8 億美元，9 月以約 50 億美元估值完成 5.5 億美元融資；ARR 未經審計，經常性合約占比未公開。這類自述數字顯示投資人願意為代理營收成長付高估值，也提醒讀者區分 ARR 宣稱與已審計營收；後續須看續約率與公開財報驗證。</p>
+      <p class="body">企業客服中心 AI 代理是 2026 年商業化最快的應用之一，Wonderful 的數字若屬實，將是其中最醒目的個案；但證據等級是公司自述。</p>
+      <p class="body">共同創辦人兼技術長 Roey Lalazar 在 X 發文宣稱，Wonderful 的 ARR 在 15 個月內由 100 萬美元增至 1.25 億美元，Calcalist 12 月 13 日 19:44 UTC 報導，Dealroom 21:18 UTC 跟進；發文確切時刻未確認，多來源同引創辦人貼文。</p>
+      <p class="body">Wonderful 成立於 2025 年 1 月，產品為企業客服中心 AI 代理，2026 年 9 月曾稱年化營收約 7,000 萬美元，累計募資逾 8 億美元，9 月以約 50 億美元估值完成 5.5 億美元融資；ARR 未經審計，經常性合約占比未公開。</p>
+      <p class="body">這類自述數字顯示投資人願意為代理營收成長付高估值，也提醒讀者區分 ARR 宣稱與已審計營收；後續須看續約率與公開財報驗證。註：公司宣稱、未經審計；多來源同引創辦人貼文，發文時刻未確認。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.calcalistech.com/ctechnews/article/juo3n3xc7" target="_blank" rel="noopener">Calcalist／CTech</a><a href="https://dealroom.co/news/181420-wonderful-hits-125m-arr-in-15-months-up-from-70m-in-september/" target="_blank" rel="noopener">Dealroom</a><span class="note">公司宣稱、未經審計；多來源同引創辦人貼文，發文時刻未確認。</span></div>
+    </article>
+  </section>
+  <footer>
+  <p>本期 15 條，時間視窗為 2026-12-13 09:00 至 2026-12-14 09:00（台北時間），週日新聞偏少。方案 B：本期唯一發布類條目 MiniMax 訂閱套餐上線 DeepSeek Flash，以新浪財經（12 月 13 日 18:03 北京時間）、鳳凰網科技（同日 23:13）與 36氪隔日彙整三方核對事件日期，通過，惟皆源自同一公告、數字廠商自報；其餘條目非發布類，單一源頭或同源轉述者已降級為據報導並逐條註明（金融時報晶片抵押估算、Bloomberg 中國 AI 泡沫專題、微軟釜山、SailPoint 洽購、Wonderful ARR 宣稱）。</p>
+  <p>邊界條目說明（事件源頭在視窗前、視窗內有新進展，已逐條標明）：澳洲總理上一期表示將會面、本期為已會面後續與攻擊潮擴大；Amodei 訪談錄製與預告在視窗前、完整播出在視窗尾段（台北時間 12 月 14 日 08:00）；中國 AI 泡沫警告分布於 10 月至 12 月初；百度 B300 截圖 12 月 11 日公開、媒體 12 月 13 日報導；GPT-6.3 Astra 速度事件 12 月 12 日在視窗前，視窗內僅三倍用量永久確認。</p>
+  <p>排除說明（事件日在視窗外或上一期已報導）：Anthropic 49 萬用戶調查（12 月 10 日公布）、VentureBeat 專家跟隨 AI 偏好專欄（研究 10 月 27 日）、OpenAI 11 月營收未達標（12 月 11 日報導）、川普 NSPM-19（12 月 11 日簽署）、AlphaFold Kinome 與 Anthropic 風險報告（12 月 10 日）、輝達 Vera Rubin 只租不賣（12 月 10 日作證）、OpenAI 上海子公司（10 月 12 日註冊、12 月 11 日披露）、DeepSeek 上市傳聞（12 月 10 日源頭、視窗內僅市場發酵）、海南腦機介面（12 月 12 日手術）、Tracebit 遊戲誘餌實驗（研究公布日未確認、12 月 12 日已有報導）、Nano Banana 3 評測（模型發布在視窗前）、Claude Duet 擴大開放與 Cloudflare Clef 2（12 月 10–11 日）。</p>
+  <p>未讀取與覆蓋說明：OpenAI 新聞 RSS 與 Bloomberg Technology RSS 直接讀取成功（OpenAI 視窗內無新文，最新為 12 月 11 日 GPT-6.3 Astra；Bloomberg AI 相關條目已挑入本期）；DeepMind、Anthropic、Microsoft AI、NVIDIA 官方以搜尋核對，視窗內未見新公告；VentureBeat 未直接讀 feed（curl 限流），以搜尋核實；The Verge、Ars Technica、MIT Technology Review、Wired 以搜尋與彙整核實；中文與台灣媒體多以搜尋索引核實，機器之心、量子位、新智元、愛范兒、雷鋒網、品玩、虎嗅視窗內未檢索到可核實新稿，INSIDE、T客邦視窗內無新稿。跑分榜：LMArena、Artificial Analysis、Aider、SWE-bench、HELM、LiveBench 視窗內無登頂、超車或新模型上榜；Hugging Face Open LLM Leaderboard 官方榜未直接讀取、結論未核實。社群熱度多為舊聞轉載，未立條。</p>
+  </footer>
+</div>
+</body>
+</html>
