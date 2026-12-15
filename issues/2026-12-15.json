@@ -1,0 +1,992 @@
+{
+  "_說明": "AI 每日早報 2026-12-15 第三十六期真實資料。時間視窗：2026-12-14 09:00 至 2026-12-15 09:00（台北時間）。本期 15 條；發布類條目依方案 B 以兩個獨立來源核對事件日期，單一來源者已降級為「據 X 報導」並於備註說明。",
+  "dateline": "2026 年 12 月 15 日 · 星期二",
+  "dayLine": "TUESDAY · 台北時間",
+  "entries": [
+    {
+      "anchor": "card-1",
+      "category": "應用",
+      "en": "Meet Skydive",
+      "entryNo": 1,
+      "is_top3": true,
+      "n": 1,
+      "note": "方案 B 通過：OpenAI 官方公告（12 月 14 日 18:00 GMT）與 TechCrunch、Bloomberg 同日確認推出日；速度與額度數字為官方口徑。",
+      "one_line_summary": "OpenAI 12 月 14 日在 ChatGPT Mac 版推出 Skydive，使用者可用語音或文字指示 ChatGPT 即時查看螢幕、點擊、輸入並跨應用程式完成任務，以即時螢幕串流取代逐張截圖。OpenAI 稱預設速度反應快 17 倍、最快模式 26 倍（每分鐘點擊 300 次），底層模型為 GPT-6.1 Terra，OSWorld 2.1 每任務約 2 分鐘、舊版約 11 分鐘。首波開放歐洲經濟區、英國與瑞士以外的 Pro 用戶及全球 Business Premium 用戶，Free、Go、Plus 暫不開放；每月 100 美元方案全額用於 Skydive 約每週 5 小時。OpenAI 稱不儲存螢幕影像、影片或麥克風音訊，敏感動作仍須使用者確認。電腦操作代理由此從「下指令等結果」走向即時協作，但隱私與誤操作風險同步放大。",
+      "one_line_summary_en": "On December 14 OpenAI launched Skydive in ChatGPT for Mac, letting users direct ChatGPT by voice or text to view the screen in real time, click, type and complete tasks across apps, replacing screenshot-by-screenshot control with live screen streaming. OpenAI says the default speed reacts 17 times faster and the fastest mode 26 times faster (300 clicks per minute), powered by GPT-6.1 Terra, with OSWorld 2.1 tasks taking about 2 minutes versus about 11 minutes before. It rolls out first to Pro users outside the EEA, UK and Switzerland and to Business Premium users globally, not to Free, Go or Plus; a US$100 monthly plan spent entirely on Skydive buys roughly 5 hours a week. OpenAI says it does not store screen images, video or microphone audio, and sensitive actions still need user confirmation. Computer-use agents thus move from 'give an instruction and wait' toward real-time collaboration, with privacy and misoperation risks rising in step.",
+      "paras": [
+        "OpenAI 12 月 14 日在 ChatGPT Mac 版推出 Skydive，使用者可用語音或文字指示 ChatGPT 即時查看螢幕、點擊、輸入並跨應用程式完成任務，以即時螢幕串流取代逐張截圖。",
+        "OpenAI 稱預設速度反應快 17 倍、最快模式 26 倍（每分鐘點擊 300 次），底層模型為 GPT-6.1 Terra，OSWorld 2.1 每任務約 2 分鐘、舊版約 11 分鐘。",
+        "首波開放歐洲經濟區、英國與瑞士以外的 Pro 用戶及全球 Business Premium 用戶，Free、Go、Plus 暫不開放；每月 100 美元方案全額用於 Skydive 約每週 5 小時。",
+        "OpenAI 稱不儲存螢幕影像、影片或麥克風音訊，敏感動作仍須使用者確認。",
+        "電腦操作代理由此從「下指令等結果」走向即時協作，但隱私與誤操作風險同步放大。"
+      ],
+      "paras_en": [
+        "On December 14 OpenAI launched Skydive in ChatGPT for Mac, letting users direct ChatGPT by voice or text to view the screen in real time, click, type and complete tasks across apps, replacing screenshot-by-screenshot control with live screen streaming.",
+        "OpenAI says the default speed reacts 17 times faster and the fastest mode 26 times faster (300 clicks per minute), powered by GPT-6.1 Terra, with OSWorld 2.1 tasks taking about 2 minutes versus about 11 minutes before.",
+        "It rolls out first to Pro users outside the EEA, UK and Switzerland and to Business Premium users globally, not to Free, Go or Plus; a US$100 monthly plan spent entirely on Skydive buys roughly 5 hours a week.",
+        "OpenAI says it does not store screen images, video or microphone audio, and sensitive actions still need user confirmation.",
+        "Computer-use agents thus move from 'give an instruction and wait' toward real-time collaboration, with privacy and misoperation risks rising in step."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/index/meet-skydive"
+        },
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+        },
+        {
+          "label": "Bloomberg Technology RSS",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-14/openai-will-let-users-control-computers-by-voice-at-human-speed"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "OpenAI",
+          "published_at": "2026-12-14T18:00:00+00:00",
+          "timezone": "GMT",
+          "url": "https://openai.com/index/meet-skydive"
+        },
+        {
+          "name": "TechCrunch",
+          "published_at": "2026-12-14T19:38:11+00:00",
+          "timezone": "UTC",
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+        },
+        {
+          "name": "Bloomberg Technology RSS",
+          "published_at": "2026-12-14T21:33:28+00:00",
+          "timezone": "GMT",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-14/openai-will-let-users-control-computers-by-voice-at-human-speed"
+        }
+      ],
+      "summary_zh": "OpenAI 12 月 14 日在 ChatGPT Mac 版推出 Skydive，使用者可用語音或文字指示 ChatGPT 即時查看螢幕、點擊、輸入並跨應用程式完成任務，以即時螢幕串流取代逐張截圖。OpenAI 稱預設速度反應快 17 倍、最快模式 26 倍（每分鐘點擊 300 次），底層模型為 GPT-6.1 Terra，OSWorld 2.1 每任務約 2 分鐘、舊版約 11 分鐘。首波開放歐洲經濟區、英國與瑞士以外的 Pro 用戶及全球 Business Premium 用戶，Free、Go、Plus 暫不開放；每月 100 美元方案全額用於 Skydive 約每週 5 小時。OpenAI 稱不儲存螢幕影像、影片或麥克風音訊，敏感動作仍須使用者確認。電腦操作代理由此從「下指令等結果」走向即時協作，但隱私與誤操作風險同步放大。",
+      "summary_en": "On December 14 OpenAI launched Skydive in ChatGPT for Mac, letting users direct ChatGPT by voice or text to view the screen in real time, click, type and complete tasks across apps, replacing screenshot-by-screenshot control with live screen streaming. OpenAI says the default speed reacts 17 times faster and the fastest mode 26 times faster (300 clicks per minute), powered by GPT-6.1 Terra, with OSWorld 2.1 tasks taking about 2 minutes versus about 11 minutes before. It rolls out first to Pro users outside the EEA, UK and Switzerland and to Business Premium users globally, not to Free, Go or Plus; a US$100 monthly plan spent entirely on Skydive buys roughly 5 hours a week. OpenAI says it does not store screen images, video or microphone audio, and sensitive actions still need user confirmation. Computer-use agents thus move from 'give an instruction and wait' toward real-time collaboration, with privacy and misoperation risks rising in step.",
+      "tag": "app",
+      "tagLabel": "應用",
+      "title": "OpenAI 推出 Skydive，ChatGPT 可用語音即時操控 Mac",
+      "title_en": "Meet Skydive",
+      "title_zh": "OpenAI 推出 Skydive，ChatGPT 可用語音即時操控 Mac"
+    },
+    {
+      "anchor": "card-2",
+      "category": "應用",
+      "en": "Google’s new Gemini agent takes on Muse and Instinct",
+      "entryNo": 2,
+      "is_top3": true,
+      "n": 2,
+      "note": "方案 B 通過：TechCrunch、Wired、Ars Technica 同日確認 12 月 14 日推出；Google 官方公告頁原文未取得，僅掛已核實連結。",
+      "one_line_summary": "Google 12 月 14 日推出重新設計的消費版 Gemini 代理，在 Gemini App 新增「Agent」分頁，以單一連續對話串承接脈絡，連接 Calendar、Gmail、Drive 等 Google 應用程式。該代理可主動整理收件匣與行事曆重點、研究與監控商品、透過 Universal Commerce Protocol 下單、代打電話查庫存與報價並預約回報；美國 Android 另加 Google Messages 連接器，Gemini Live 新功能擴至 70 多種語言。首波免費開放美國、加拿大、澳洲與南韓用戶，涵蓋 Android、iOS、網頁、macOS 與 Windows，更多國家預計 2027 年初加入，英國與歐洲經濟區暫不在新功能開放範圍。Google 先前已有企業版 Gemini agent 與 Minis，產品線趨於複雜。此舉顯示個人代理競爭從聊天機器人轉向能主動提醒、打電話與付款的常駐代理。",
+      "one_line_summary_en": "On December 14 Google launched a redesigned consumer Gemini agent, adding an 'Agent' tab in the Gemini app that works in a single continuous conversation thread connected to Calendar, Gmail, Drive and other Google apps. The agent can proactively summarise inbox and calendar highlights, research and monitor products, place orders via the Universal Commerce Protocol, call merchants to check stock and prices, and book and report back; US Android adds a Google Messages connector, and new Gemini Live features extend to more than 70 languages. It rolls out free first to users in the US, Canada, Australia and South Korea across Android, iOS, web, macOS and Windows, with more countries expected in early 2027 and the UK and EEA excluded from the new features for now. Google already had an enterprise Gemini agent and Minis, making the product line more complex. The move shows personal-agent competition shifting from chatbots to resident agents that remind, call and pay.",
+      "paras": [
+        "Google 12 月 14 日推出重新設計的消費版 Gemini 代理，在 Gemini App 新增「Agent」分頁，以單一連續對話串承接脈絡，連接 Calendar、Gmail、Drive 等 Google 應用程式。",
+        "該代理可主動整理收件匣與行事曆重點、研究與監控商品、透過 Universal Commerce Protocol 下單、代打電話查庫存與報價並預約回報；美國 Android 另加 Google Messages 連接器，Gemini Live 新功能擴至 70 多種語言。",
+        "首波免費開放美國、加拿大、澳洲與南韓用戶，涵蓋 Android、iOS、網頁、macOS 與 Windows，更多國家預計 2027 年初加入，英國與歐洲經濟區暫不在新功能開放範圍。",
+        "Google 先前已有企業版 Gemini agent 與 Minis，產品線趨於複雜。",
+        "此舉顯示個人代理競爭從聊天機器人轉向能主動提醒、打電話與付款的常駐代理。"
+      ],
+      "paras_en": [
+        "On December 14 Google launched a redesigned consumer Gemini agent, adding an 'Agent' tab in the Gemini app that works in a single continuous conversation thread connected to Calendar, Gmail, Drive and other Google apps.",
+        "The agent can proactively summarise inbox and calendar highlights, research and monitor products, place orders via the Universal Commerce Protocol, call merchants to check stock and prices, and book and report back; US Android adds a Google Messages connector, and new Gemini Live features extend to more than 70 languages.",
+        "It rolls out free first to users in the US, Canada, Australia and South Korea across Android, iOS, web, macOS and Windows, with more countries expected in early 2027 and the UK and EEA excluded from the new features for now.",
+        "Google already had an enterprise Gemini agent and Minis, making the product line more complex.",
+        "The move shows personal-agent competition shifting from chatbots to resident agents that remind, call and pay."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+        },
+        {
+          "label": "The Diary of AI",
+          "url": "https://thediaryofai.com/agents/google-gemini-agent-free-gemini-app/"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "TechCrunch",
+          "published_at": "2026-12-14T17:00:00+00:00",
+          "timezone": "UTC",
+          "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+        },
+        {
+          "name": "The Diary of AI",
+          "published_at": "2026-12-14",
+          "timezone": "未確認",
+          "url": "https://thediaryofai.com/agents/google-gemini-agent-free-gemini-app/"
+        }
+      ],
+      "summary_zh": "Google 12 月 14 日推出重新設計的消費版 Gemini 代理，在 Gemini App 新增「Agent」分頁，以單一連續對話串承接脈絡，連接 Calendar、Gmail、Drive 等 Google 應用程式。該代理可主動整理收件匣與行事曆重點、研究與監控商品、透過 Universal Commerce Protocol 下單、代打電話查庫存與報價並預約回報；美國 Android 另加 Google Messages 連接器，Gemini Live 新功能擴至 70 多種語言。首波免費開放美國、加拿大、澳洲與南韓用戶，涵蓋 Android、iOS、網頁、macOS 與 Windows，更多國家預計 2027 年初加入，英國與歐洲經濟區暫不在新功能開放範圍。Google 先前已有企業版 Gemini agent 與 Minis，產品線趨於複雜。此舉顯示個人代理競爭從聊天機器人轉向能主動提醒、打電話與付款的常駐代理。",
+      "summary_en": "On December 14 Google launched a redesigned consumer Gemini agent, adding an 'Agent' tab in the Gemini app that works in a single continuous conversation thread connected to Calendar, Gmail, Drive and other Google apps. The agent can proactively summarise inbox and calendar highlights, research and monitor products, place orders via the Universal Commerce Protocol, call merchants to check stock and prices, and book and report back; US Android adds a Google Messages connector, and new Gemini Live features extend to more than 70 languages. It rolls out free first to users in the US, Canada, Australia and South Korea across Android, iOS, web, macOS and Windows, with more countries expected in early 2027 and the UK and EEA excluded from the new features for now. Google already had an enterprise Gemini agent and Minis, making the product line more complex. The move shows personal-agent competition shifting from chatbots to resident agents that remind, call and pay.",
+      "tag": "app",
+      "tagLabel": "應用",
+      "title": "Google 推出免費 Gemini 代理，先在四國逐步開放",
+      "title_en": "Google’s new Gemini agent takes on Muse and Instinct",
+      "title_zh": "Google 推出免費 Gemini 代理，先在四國逐步開放"
+    },
+    {
+      "anchor": "card-3",
+      "category": "模型",
+      "en": "DeepSeek-V4.1-Flash-1214 Update",
+      "entryNo": 3,
+      "is_top3": true,
+      "n": 3,
+      "note": "方案 B 通過：DeepSeek 官方更新日誌標示 2026-12-14，獨立來源同日確認；跑分條件不一（程式代理用 Claude Code 框架、OSWorld 用官方離線子集、THU-ResearchMath 為私有測試集），不宜未對齊便跨模型比較。",
+      "one_line_summary": "DeepSeek 12 月 14 日將 V4.1 Flash 更新為 DeepSeek-V4.1-Flash-1214，是 9 月 10 日首發、10 月 17 日 1017 版後的第三次迭代，網頁版、App 與 API 同步切換，API 呼叫方式、模型名稱 deepseek-flash 與價格不變，上下文 1M、最大輸出 384K。官方稱該版本由 NVIDIA GPU 與昇騰 Ascend 950DT 聯合訓練，以並行工具呼叫減少等待，重點強化長時間自主操作電腦的能力，支援 DeepSeek Harness、Codex、Claude Code 與 OpenCode 等框架。官方公布 Terminal Bench 4.1 為 61.1、OSWorld V2.1 為 83.3、SWE-sweep 為 13.1，權重以 MIT 授權在 Hugging Face 公開。Hacker News 與 r/LocalLLaMA 當日熱議，關注集中於代理能力與雙晶片生態訓練。同時使用美國與華為兩套晶片生態，可降低單一供應鏈依賴，也呼應昇騰適配主線。",
+      "one_line_summary_en": "On December 14 DeepSeek updated V4.1 Flash to DeepSeek-V4.1-Flash-1214, the third iteration after its September 10 debut and the October 17 '1017' version, switching web, app and API together while keeping the API call method, the deepseek-flash model name and pricing unchanged, with 1M context and 384K maximum output. The company says the version was jointly trained on NVIDIA GPUs and Ascend 950DT, uses parallel tool calls to cut waiting, and focuses on long-running autonomous computer operation, supporting frameworks including DeepSeek Harness, Codex, Claude Code and OpenCode. Official scores include Terminal Bench 4.1 at 61.1, OSWorld V2.1 at 83.3 and SWE-sweep at 13.1, with weights released on Hugging Face under the MIT licence. Hacker News and r/LocalLLaMA debated it the same day, focusing on agent capability and dual-chip-ecosystem training. Training across both US and Huawei chip ecosystems reduces single-supply-chain dependence and fits the Ascend adaptation push.",
+      "paras": [
+        "DeepSeek 12 月 14 日將 V4.1 Flash 更新為 DeepSeek-V4.1-Flash-1214，是 9 月 10 日首發、10 月 17 日 1017 版後的第三次迭代，網頁版、App 與 API 同步切換，API 呼叫方式、模型名稱 deepseek-flash 與價格不變，上下文 1M、最大輸出 384K。",
+        "官方稱該版本由 NVIDIA GPU 與昇騰 Ascend 950DT 聯合訓練，以並行工具呼叫減少等待，重點強化長時間自主操作電腦的能力，支援 DeepSeek Harness、Codex、Claude Code 與 OpenCode 等框架。",
+        "官方公布 Terminal Bench 4.1 為 61.1、OSWorld V2.1 為 83.3、SWE-sweep 為 13.1，權重以 MIT 授權在 Hugging Face 公開。",
+        "Hacker News 與 r/LocalLLaMA 當日熱議，關注集中於代理能力與雙晶片生態訓練。",
+        "同時使用美國與華為兩套晶片生態，可降低單一供應鏈依賴，也呼應昇騰適配主線。"
+      ],
+      "paras_en": [
+        "On December 14 DeepSeek updated V4.1 Flash to DeepSeek-V4.1-Flash-1214, the third iteration after its September 10 debut and the October 17 '1017' version, switching web, app and API together while keeping the API call method, the deepseek-flash model name and pricing unchanged, with 1M context and 384K maximum output.",
+        "The company says the version was jointly trained on NVIDIA GPUs and Ascend 950DT, uses parallel tool calls to cut waiting, and focuses on long-running autonomous computer operation, supporting frameworks including DeepSeek Harness, Codex, Claude Code and OpenCode.",
+        "Official scores include Terminal Bench 4.1 at 61.1, OSWorld V2.1 at 83.3 and SWE-sweep at 13.1, with weights released on Hugging Face under the MIT licence.",
+        "Hacker News and r/LocalLLaMA debated it the same day, focusing on agent capability and dual-chip-ecosystem training.",
+        "Training across both US and Huawei chip ecosystems reduces single-supply-chain dependence and fits the Ascend adaptation push."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "DeepSeek API Docs",
+          "url": "https://api-docs.deepseek.com/updates/"
+        },
+        {
+          "label": "On The Wire",
+          "url": "https://onthewire.ai/article/deepseek-moves-its-flash-api-to-v4-1-flash-1214-and-releases-mit-licensed-weight"
+        },
+        {
+          "label": "AITamer",
+          "url": "https://aitamer.news/posts/deepseek-v4-1-flash-1214-computer-use-open-weights/"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "DeepSeek API Docs",
+          "published_at": "2026-12-14",
+          "timezone": "未確認",
+          "url": "https://api-docs.deepseek.com/updates/"
+        },
+        {
+          "name": "On The Wire",
+          "published_at": "2026-12-14",
+          "timezone": "未確認",
+          "url": "https://onthewire.ai/article/deepseek-moves-its-flash-api-to-v4-1-flash-1214-and-releases-mit-licensed-weight"
+        },
+        {
+          "name": "AITamer",
+          "published_at": "2026-12-14T16:37:00+00:00",
+          "timezone": "UTC",
+          "url": "https://aitamer.news/posts/deepseek-v4-1-flash-1214-computer-use-open-weights/"
+        }
+      ],
+      "summary_zh": "DeepSeek 12 月 14 日將 V4.1 Flash 更新為 DeepSeek-V4.1-Flash-1214，是 9 月 10 日首發、10 月 17 日 1017 版後的第三次迭代，網頁版、App 與 API 同步切換，API 呼叫方式、模型名稱 deepseek-flash 與價格不變，上下文 1M、最大輸出 384K。官方稱該版本由 NVIDIA GPU 與昇騰 Ascend 950DT 聯合訓練，以並行工具呼叫減少等待，重點強化長時間自主操作電腦的能力，支援 DeepSeek Harness、Codex、Claude Code 與 OpenCode 等框架。官方公布 Terminal Bench 4.1 為 61.1、OSWorld V2.1 為 83.3、SWE-sweep 為 13.1，權重以 MIT 授權在 Hugging Face 公開。Hacker News 與 r/LocalLLaMA 當日熱議，關注集中於代理能力與雙晶片生態訓練。同時使用美國與華為兩套晶片生態，可降低單一供應鏈依賴，也呼應昇騰適配主線。",
+      "summary_en": "On December 14 DeepSeek updated V4.1 Flash to DeepSeek-V4.1-Flash-1214, the third iteration after its September 10 debut and the October 17 '1017' version, switching web, app and API together while keeping the API call method, the deepseek-flash model name and pricing unchanged, with 1M context and 384K maximum output. The company says the version was jointly trained on NVIDIA GPUs and Ascend 950DT, uses parallel tool calls to cut waiting, and focuses on long-running autonomous computer operation, supporting frameworks including DeepSeek Harness, Codex, Claude Code and OpenCode. Official scores include Terminal Bench 4.1 at 61.1, OSWorld V2.1 at 83.3 and SWE-sweep at 13.1, with weights released on Hugging Face under the MIT licence. Hacker News and r/LocalLLaMA debated it the same day, focusing on agent capability and dual-chip-ecosystem training. Training across both US and Huawei chip ecosystems reduces single-supply-chain dependence and fits the Ascend adaptation push.",
+      "tag": "model",
+      "tagLabel": "模型",
+      "title": "DeepSeek 更新 V4.1 Flash 至 1214 版，英偉達與昇騰 950DT 聯合訓練、權重 MIT 開源",
+      "title_en": "DeepSeek-V4.1-Flash-1214 Update",
+      "title_zh": "DeepSeek 更新 V4.1 Flash 至 1214 版，英偉達與昇騰 950DT 聯合訓練、權重 MIT 開源"
+    },
+    {
+      "anchor": "card-4",
+      "category": "政策",
+      "en": "Meta is ripping books apart to scan them in a desperate bid to catch up with AI competitors",
+      "entryNo": 4,
+      "is_top3": false,
+      "n": 4,
+      "note": "曝光類條目：計畫為過去內部計畫，12 月 14 日經報導曝光，不得寫成計畫於 12 月 14 日啟動；是否達標、德州掃描站是否建成，文件未明。",
+      "one_line_summary": "作者與出版商版權訴訟中解封的內部文件 12 月 14 日經報導曝光，顯示 Meta 的 Project Vellum 曾探索在數月內買下並掃描多達 2,000 萬本書，切除書脊後工業掃描，資料用於 Muse Spark 家族模型。文件提到一個情境是以 2,000 萬至 8,000 萬美元在一至兩週內買 100 萬本書，並討論德州「超級掃描站」，供應商包括 ARC Document Solutions 與 Innodata，另有以 STEM 教科書為主的「golden list」。轉向實體書的原因是 Anthropic 案判決暗示盜版書訓練有法律風險、買書掃描可能屬合理使用；Meta 發言人稱法院已認定此做法屬合理使用。是否達到 2,000 萬本目標、德州站是否建成，文件未明。此事牽動訓練資料合法取得的成本與版權訴訟走向。",
+      "one_line_summary_en": "Internal documents unsealed in the authors' and publishers' copyright litigation were reported on December 14, showing Meta's Project Vellum explored buying and scanning up to 20 million books over several months, cutting off spines for industrial scanning to train the Muse Spark model family. One scenario in the documents was spending US$20 million to US$80 million to buy 1 million books in one to two weeks, with discussion of a Texas 'super scanning' site, suppliers including ARC Document Solutions and Innodata, and a STEM-textbook 'golden list'. The turn to physical books followed the Anthropic ruling suggesting pirated-book training carries legal risk while buying and scanning may qualify as fair use; a Meta spokesperson said courts have found the practice fair use. Whether the 20-million target was reached or the Texas site built is not stated. The case bears on the cost of legally acquiring training data and the direction of copyright litigation.",
+      "paras": [
+        "作者與出版商版權訴訟中解封的內部文件 12 月 14 日經報導曝光，顯示 Meta 的 Project Vellum 曾探索在數月內買下並掃描多達 2,000 萬本書，切除書脊後工業掃描，資料用於 Muse Spark 家族模型。",
+        "文件提到一個情境是以 2,000 萬至 8,000 萬美元在一至兩週內買 100 萬本書，並討論德州「超級掃描站」，供應商包括 ARC Document Solutions 與 Innodata，另有以 STEM 教科書為主的「golden list」。",
+        "轉向實體書的原因是 Anthropic 案判決暗示盜版書訓練有法律風險、買書掃描可能屬合理使用；Meta 發言人稱法院已認定此做法屬合理使用。",
+        "是否達到 2,000 萬本目標、德州站是否建成，文件未明。",
+        "此事牽動訓練資料合法取得的成本與版權訴訟走向。"
+      ],
+      "paras_en": [
+        "Internal documents unsealed in the authors' and publishers' copyright litigation were reported on December 14, showing Meta's Project Vellum explored buying and scanning up to 20 million books over several months, cutting off spines for industrial scanning to train the Muse Spark model family.",
+        "One scenario in the documents was spending US$20 million to US$80 million to buy 1 million books in one to two weeks, with discussion of a Texas 'super scanning' site, suppliers including ARC Document Solutions and Innodata, and a STEM-textbook 'golden list'.",
+        "The turn to physical books followed the Anthropic ruling suggesting pirated-book training carries legal risk while buying and scanning may qualify as fair use; a Meta spokesperson said courts have found the practice fair use.",
+        "Whether the 20-million target was reached or the Texas site built is not stated.",
+        "The case bears on the cost of legally acquiring training data and the direction of copyright litigation."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "The Register",
+          "url": "https://tollbit.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "The Register",
+          "published_at": "2026-12-14T22:02:00+00:00",
+          "timezone": "UTC",
+          "url": "https://tollbit.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523"
+        }
+      ],
+      "summary_zh": "作者與出版商版權訴訟中解封的內部文件 12 月 14 日經報導曝光，顯示 Meta 的 Project Vellum 曾探索在數月內買下並掃描多達 2,000 萬本書，切除書脊後工業掃描，資料用於 Muse Spark 家族模型。文件提到一個情境是以 2,000 萬至 8,000 萬美元在一至兩週內買 100 萬本書，並討論德州「超級掃描站」，供應商包括 ARC Document Solutions 與 Innodata，另有以 STEM 教科書為主的「golden list」。轉向實體書的原因是 Anthropic 案判決暗示盜版書訓練有法律風險、買書掃描可能屬合理使用；Meta 發言人稱法院已認定此做法屬合理使用。是否達到 2,000 萬本目標、德州站是否建成，文件未明。此事牽動訓練資料合法取得的成本與版權訴訟走向。",
+      "summary_en": "Internal documents unsealed in the authors' and publishers' copyright litigation were reported on December 14, showing Meta's Project Vellum explored buying and scanning up to 20 million books over several months, cutting off spines for industrial scanning to train the Muse Spark model family. One scenario in the documents was spending US$20 million to US$80 million to buy 1 million books in one to two weeks, with discussion of a Texas 'super scanning' site, suppliers including ARC Document Solutions and Innodata, and a STEM-textbook 'golden list'. The turn to physical books followed the Anthropic ruling suggesting pirated-book training carries legal risk while buying and scanning may qualify as fair use; a Meta spokesperson said courts have found the practice fair use. Whether the 20-million target was reached or the Texas site built is not stated. The case bears on the cost of legally acquiring training data and the direction of copyright litigation.",
+      "tag": "policy",
+      "tagLabel": "政策",
+      "title": "法院文件曝光：Meta「Project Vellum」曾計畫買下並掃描多達 2,000 萬本實體書訓練 AI",
+      "title_en": "Meta is ripping books apart to scan them in a desperate bid to catch up with AI competitors",
+      "title_zh": "法院文件曝光：Meta「Project Vellum」曾計畫買下並掃描多達 2,000 萬本實體書訓練 AI"
+    },
+    {
+      "anchor": "card-5",
+      "category": "政策",
+      "en": "A fresh wave of AI-led hacks hit dozens of US government websites",
+      "entryNo": 5,
+      "is_top3": false,
+      "n": 5,
+      "note": "攻擊發生於 12 月 14 日前的週末、12 月 14 日揭露；攻擊者身分未明，筆記以中文書寫不等於身分定論。",
+      "one_line_summary": "Microsoft 網頁伺服器漏洞 NemesIIS（CVE-2026-142748）可無需帳密接管伺服器，Microsoft 12 月 8 日發布緊急修補後，駭客在揭露數小時內大規模利用，攻擊於 12 月 14 日揭露。資安公司 SOCRadar 與 InfraWatch 偵測到至少 80 個政府系統遭 Artex AI 駭客工具攻擊，該工具可自主進行攻擊，攻擊者筆記以中文書寫，身分未明。據 Reuters 查核，受影響單位包括 NASA、國家公園管理局、能源部，專利商標局證實「very limited」入侵並稱發生於 12 月 11 日。研究人員 Anurag Sen 稱聯邦 .gov 網域至少 1,800 台伺服器未修補，含警政、911、緊急警報與健康入口網站，社會安全局週末切斷部分與各州的電腦連線防範。此事顯示 AI 自動化把漏洞揭露到大規模利用的時間壓縮至數小時。",
+      "one_line_summary_en": "The Microsoft web-server flaw NemesIIS (CVE-2026-142748) allows server takeover without credentials; after Microsoft issued an emergency patch on December 8, attackers exploited it at scale within hours of disclosure, with the attacks revealed on December 14. Security firms SOCRadar and InfraWatch detected at least 80 government systems hit with the Artex AI hacking tool, which can attack autonomously; the attackers' notes were written in Chinese and their identity is unknown. Reuters checks found NASA, the National Park Service and the Department of Energy among those affected, while the Patent and Trademark Office confirmed a 'very limited' intrusion it said occurred on December 11. Researcher Anurag Sen said at least 1,800 federal .gov servers remained unpatched, including police, 911, emergency-alert and health portals, and the Social Security Administration cut some state computer links over the weekend. The episode shows AI automation compressing the time from vulnerability disclosure to mass exploitation to hours.",
+      "paras": [
+        "Microsoft 網頁伺服器漏洞 NemesIIS（CVE-2026-142748）可無需帳密接管伺服器，Microsoft 12 月 8 日發布緊急修補後，駭客在揭露數小時內大規模利用，攻擊於 12 月 14 日揭露。",
+        "資安公司 SOCRadar 與 InfraWatch 偵測到至少 80 個政府系統遭 Artex AI 駭客工具攻擊，該工具可自主進行攻擊，攻擊者筆記以中文書寫，身分未明。",
+        "據 Reuters 查核，受影響單位包括 NASA、國家公園管理局、能源部，專利商標局證實「very limited」入侵並稱發生於 12 月 11 日。",
+        "研究人員 Anurag Sen 稱聯邦 .gov 網域至少 1,800 台伺服器未修補，含警政、911、緊急警報與健康入口網站，社會安全局週末切斷部分與各州的電腦連線防範。",
+        "此事顯示 AI 自動化把漏洞揭露到大規模利用的時間壓縮至數小時。"
+      ],
+      "paras_en": [
+        "The Microsoft web-server flaw NemesIIS (CVE-2026-142748) allows server takeover without credentials; after Microsoft issued an emergency patch on December 8, attackers exploited it at scale within hours of disclosure, with the attacks revealed on December 14.",
+        "Security firms SOCRadar and InfraWatch detected at least 80 government systems hit with the Artex AI hacking tool, which can attack autonomously; the attackers' notes were written in Chinese and their identity is unknown.",
+        "Reuters checks found NASA, the National Park Service and the Department of Energy among those affected, while the Patent and Trademark Office confirmed a 'very limited' intrusion it said occurred on December 11.",
+        "Researcher Anurag Sen said at least 1,800 federal .gov servers remained unpatched, including police, 911, emergency-alert and health portals, and the Social Security Administration cut some state computer links over the weekend.",
+        "The episode shows AI automation compressing the time from vulnerability disclosure to mass exploitation to hours."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "TechCrunch",
+          "published_at": "2026-12-14T16:38:52+00:00",
+          "timezone": "UTC",
+          "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/"
+        }
+      ],
+      "summary_zh": "Microsoft 網頁伺服器漏洞 NemesIIS（CVE-2026-142748）可無需帳密接管伺服器，Microsoft 12 月 8 日發布緊急修補後，駭客在揭露數小時內大規模利用，攻擊於 12 月 14 日揭露。資安公司 SOCRadar 與 InfraWatch 偵測到至少 80 個政府系統遭 Artex AI 駭客工具攻擊，該工具可自主進行攻擊，攻擊者筆記以中文書寫，身分未明。據 Reuters 查核，受影響單位包括 NASA、國家公園管理局、能源部，專利商標局證實「very limited」入侵並稱發生於 12 月 11 日。研究人員 Anurag Sen 稱聯邦 .gov 網域至少 1,800 台伺服器未修補，含警政、911、緊急警報與健康入口網站，社會安全局週末切斷部分與各州的電腦連線防範。此事顯示 AI 自動化把漏洞揭露到大規模利用的時間壓縮至數小時。",
+      "summary_en": "The Microsoft web-server flaw NemesIIS (CVE-2026-142748) allows server takeover without credentials; after Microsoft issued an emergency patch on December 8, attackers exploited it at scale within hours of disclosure, with the attacks revealed on December 14. Security firms SOCRadar and InfraWatch detected at least 80 government systems hit with the Artex AI hacking tool, which can attack autonomously; the attackers' notes were written in Chinese and their identity is unknown. Reuters checks found NASA, the National Park Service and the Department of Energy among those affected, while the Patent and Trademark Office confirmed a 'very limited' intrusion it said occurred on December 11. Researcher Anurag Sen said at least 1,800 federal .gov servers remained unpatched, including police, 911, emergency-alert and health portals, and the Social Security Administration cut some state computer links over the weekend. The episode shows AI automation compressing the time from vulnerability disclosure to mass exploitation to hours.",
+      "tag": "policy",
+      "tagLabel": "政策",
+      "title": "AI 工具 Artex 助駭客攻陷至少 80 個美國政府系統",
+      "title_en": "A fresh wave of AI-led hacks hit dozens of US government websites",
+      "title_zh": "AI 工具 Artex 助駭客攻陷至少 80 個美國政府系統"
+    },
+    {
+      "anchor": "card-6",
+      "category": "應用",
+      "en": "ByteDance Doubao ends AI agent service on Nubia phones",
+      "entryNo": 6,
+      "is_top3": false,
+      "n": 6,
+      "note": "產品變更類：團隊公告 12 月 14 日、下線時點同日 22:00（北京時間），鳳凰網科技、時代財經、第一財經轉述一致；第一財經稱涉及政策調整，字節與努比亞暫無回應。",
+      "one_line_summary": "豆包手機助手團隊 12 月 14 日公告，系統級智能體於同日 22 時下線，受影響機型為努比亞 M153 與努比亞 NaviX Ultra，豆包 App 與語音助手仍可正常使用。系統級智能體原本能辨識螢幕、模擬點擊滑動跨應用執行比價下單、查車票酒店等任務，是豆包手機核心賣點。背景是 9 月 14 日消費版推出並發布螢幕自動化操作聲明協議，10 月 14 日公示期結束後，包括微信、淘寶、支付寶、美團、小紅書在內共 155 款主要應用正式拒絕被智能體操作。補償方案包括隨身 WiFi、一年豆包會員、M153 手機或 Pad Pro 平板等選項，依機型而定。此事顯示智能體落地瓶頸不在模型能力，而在被操作應用的生態許可。",
+      "one_line_summary_en": "The Doubao phone-assistant team announced on December 14 that its system-level agent would shut down at 22:00 that day, affecting the Nubia M153 and Nubia NaviX Ultra, while the Doubao app and voice assistant keep working. The system-level agent could recognise screens and simulate taps and swipes across apps to compare prices, place orders and check train tickets and hotels, and was the Doubao phone's core selling point. After the consumer version launched on September 14 with a screen-automation protocol statement, and the notice period ended on October 14, 155 major apps including WeChat, Taobao, Alipay, Meituan and Xiaohongshu formally refused to be operated by the agent. Compensation options include a portable WiFi device, a year of Doubao membership, an M153 phone or a Pad Pro tablet depending on model. The episode shows the agent bottleneck is not model capability but ecosystem permission from the apps being operated.",
+      "paras": [
+        "豆包手機助手團隊 12 月 14 日公告，系統級智能體於同日 22 時下線，受影響機型為努比亞 M153 與努比亞 NaviX Ultra，豆包 App 與語音助手仍可正常使用。",
+        "系統級智能體原本能辨識螢幕、模擬點擊滑動跨應用執行比價下單、查車票酒店等任務，是豆包手機核心賣點。",
+        "背景是 9 月 14 日消費版推出並發布螢幕自動化操作聲明協議，10 月 14 日公示期結束後，包括微信、淘寶、支付寶、美團、小紅書在內共 155 款主要應用正式拒絕被智能體操作。",
+        "補償方案包括隨身 WiFi、一年豆包會員、M153 手機或 Pad Pro 平板等選項，依機型而定。",
+        "此事顯示智能體落地瓶頸不在模型能力，而在被操作應用的生態許可。"
+      ],
+      "paras_en": [
+        "The Doubao phone-assistant team announced on December 14 that its system-level agent would shut down at 22:00 that day, affecting the Nubia M153 and Nubia NaviX Ultra, while the Doubao app and voice assistant keep working.",
+        "The system-level agent could recognise screens and simulate taps and swipes across apps to compare prices, place orders and check train tickets and hotels, and was the Doubao phone's core selling point.",
+        "After the consumer version launched on September 14 with a screen-automation protocol statement, and the notice period ended on October 14, 155 major apps including WeChat, Taobao, Alipay, Meituan and Xiaohongshu formally refused to be operated by the agent.",
+        "Compensation options include a portable WiFi device, a year of Doubao membership, an M153 phone or a Pad Pro tablet depending on model.",
+        "The episode shows the agent bottleneck is not model capability but ecosystem permission from the apps being operated."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "鳳凰網科技",
+          "url": "https://tech.ifeng.com/c/8yqYqXnDv1H"
+        },
+        {
+          "label": "網易（時代財經）",
+          "url": "https://www.163.com/dy/article/LE4BP4F20519D4UH.html"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "鳳凰網科技",
+          "published_at": "2026-12-14",
+          "timezone": "北京時間",
+          "url": "https://tech.ifeng.com/c/8yqYqXnDv1H"
+        },
+        {
+          "name": "網易（時代財經）",
+          "published_at": "2026-12-14",
+          "timezone": "北京時間",
+          "url": "https://www.163.com/dy/article/LE4BP4F20519D4UH.html"
+        }
+      ],
+      "summary_zh": "豆包手機助手團隊 12 月 14 日公告，系統級智能體於同日 22 時下線，受影響機型為努比亞 M153 與努比亞 NaviX Ultra，豆包 App 與語音助手仍可正常使用。系統級智能體原本能辨識螢幕、模擬點擊滑動跨應用執行比價下單、查車票酒店等任務，是豆包手機核心賣點。背景是 9 月 14 日消費版推出並發布螢幕自動化操作聲明協議，10 月 14 日公示期結束後，包括微信、淘寶、支付寶、美團、小紅書在內共 155 款主要應用正式拒絕被智能體操作。補償方案包括隨身 WiFi、一年豆包會員、M153 手機或 Pad Pro 平板等選項，依機型而定。此事顯示智能體落地瓶頸不在模型能力，而在被操作應用的生態許可。",
+      "summary_en": "The Doubao phone-assistant team announced on December 14 that its system-level agent would shut down at 22:00 that day, affecting the Nubia M153 and Nubia NaviX Ultra, while the Doubao app and voice assistant keep working. The system-level agent could recognise screens and simulate taps and swipes across apps to compare prices, place orders and check train tickets and hotels, and was the Doubao phone's core selling point. After the consumer version launched on September 14 with a screen-automation protocol statement, and the notice period ended on October 14, 155 major apps including WeChat, Taobao, Alipay, Meituan and Xiaohongshu formally refused to be operated by the agent. Compensation options include a portable WiFi device, a year of Doubao membership, an M153 phone or a Pad Pro tablet depending on model. The episode shows the agent bottleneck is not model capability but ecosystem permission from the apps being operated.",
+      "tag": "app",
+      "tagLabel": "應用",
+      "title": "豆包手機助手 12 月 14 日 22 時下線系統級智能體，155 款應用拒絕被操作",
+      "title_en": "ByteDance Doubao ends AI agent service on Nubia phones",
+      "title_zh": "豆包手機助手 12 月 14 日 22 時下線系統級智能體，155 款應用拒絕被操作"
+    },
+    {
+      "anchor": "card-7",
+      "category": "融資",
+      "en": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+      "entryNo": 7,
+      "is_top3": false,
+      "n": 7,
+      "note": "融資披露類：執行長 12 月 14 日貼文稱「recently closed」，確切交割日未公布，不得寫成 12 月 14 日交割；金額未公布。",
+      "one_line_summary": "Perplexity 執行長 Aravind Srinivas 12 月 14 日在年末貼文中透露，公司近期以 350 億美元估值完成一輪募資，獲 NVIDIA「substantial backing」，金額未公布。公司前次為 2025 年 9 月以 200 億美元估值募 2 億美元。Srinivas 稱企業業務占營收 48%，包括財星百大中的 52 家；今年以來處理超過 1 quadrillion tokens，其中 74% 為 Computer 或 Teammates 的代理任務。公司正轉向以 FDE 驅動的企業業務。NVIDIA 參投顯示晶片商持續以資本綁定模型與應用層客戶。",
+      "one_line_summary_en": "Perplexity chief executive Aravind Srinivas disclosed in a year-end post on December 14 that the company recently closed a funding round at a US$35 billion valuation with 'substantial backing' from NVIDIA, without disclosing the amount. Its previous round was US$200 million at a US$20 billion valuation in September 2025. Srinivas said enterprise business accounts for 48% of revenue, including 52 of the Fortune 100, and that the company has processed over 1 quadrillion tokens this year, 74% of them agent tasks from Computer or Teammates. The company is shifting toward an FDE-driven enterprise business. NVIDIA's participation shows chipmakers continuing to bind model and application-layer customers with capital.",
+      "paras": [
+        "Perplexity 執行長 Aravind Srinivas 12 月 14 日在年末貼文中透露，公司近期以 350 億美元估值完成一輪募資，獲 NVIDIA「substantial backing」，金額未公布。",
+        "公司前次為 2025 年 9 月以 200 億美元估值募 2 億美元。",
+        "Srinivas 稱企業業務占營收 48%，包括財星百大中的 52 家；今年以來處理超過 1 quadrillion tokens，其中 74% 為 Computer 或 Teammates 的代理任務。",
+        "公司正轉向以 FDE 驅動的企業業務。",
+        "NVIDIA 參投顯示晶片商持續以資本綁定模型與應用層客戶。"
+      ],
+      "paras_en": [
+        "Perplexity chief executive Aravind Srinivas disclosed in a year-end post on December 14 that the company recently closed a funding round at a US$35 billion valuation with 'substantial backing' from NVIDIA, without disclosing the amount.",
+        "Its previous round was US$200 million at a US$20 billion valuation in September 2025.",
+        "Srinivas said enterprise business accounts for 48% of revenue, including 52 of the Fortune 100, and that the company has processed over 1 quadrillion tokens this year, 74% of them agent tasks from Computer or Teammates.",
+        "The company is shifting toward an FDE-driven enterprise business.",
+        "NVIDIA's participation shows chipmakers continuing to bind model and application-layer customers with capital."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "TechCrunch",
+          "published_at": "2026-12-14T12:41:00-08:00",
+          "timezone": "PST",
+          "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+        }
+      ],
+      "summary_zh": "Perplexity 執行長 Aravind Srinivas 12 月 14 日在年末貼文中透露，公司近期以 350 億美元估值完成一輪募資，獲 NVIDIA「substantial backing」，金額未公布。公司前次為 2025 年 9 月以 200 億美元估值募 2 億美元。Srinivas 稱企業業務占營收 48%，包括財星百大中的 52 家；今年以來處理超過 1 quadrillion tokens，其中 74% 為 Computer 或 Teammates 的代理任務。公司正轉向以 FDE 驅動的企業業務。NVIDIA 參投顯示晶片商持續以資本綁定模型與應用層客戶。",
+      "summary_en": "Perplexity chief executive Aravind Srinivas disclosed in a year-end post on December 14 that the company recently closed a funding round at a US$35 billion valuation with 'substantial backing' from NVIDIA, without disclosing the amount. Its previous round was US$200 million at a US$20 billion valuation in September 2025. Srinivas said enterprise business accounts for 48% of revenue, including 52 of the Fortune 100, and that the company has processed over 1 quadrillion tokens this year, 74% of them agent tasks from Computer or Teammates. The company is shifting toward an FDE-driven enterprise business. NVIDIA's participation shows chipmakers continuing to bind model and application-layer customers with capital.",
+      "tag": "funding",
+      "tagLabel": "融資",
+      "title": "Perplexity 以 350 億美元估值完成募資，NVIDIA 大力參與",
+      "title_en": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+      "title_zh": "Perplexity 以 350 億美元估值完成募資，NVIDIA 大力參與"
+    },
+    {
+      "anchor": "card-8",
+      "category": "其他",
+      "en": "Oracle’s Cloud Revenue Doubled But Delivery Concerns Persist",
+      "entryNo": 8,
+      "is_top3": false,
+      "n": 8,
+      "note": "財報公布類：Oracle 官方新聞稿與 Bloomberg 同為 12 月 14 日，雙源確認公布日。",
+      "one_line_summary": "Oracle 12 月 14 日公布截至 11 月 30 日的會計年度第二季業績，總營收年增 38% 至 221 億美元，雲端總營收年增 80% 至 143 億美元，其中雲端基礎設施（IaaS）年增 146% 至 100 億美元，高於分析師預估約 90.6 億美元。季內與 Google、Meta 等客戶簽下合計 420 億美元新雲端基礎設施合約，德州 Abilene 吉瓦級 AI 資料中心園區提前完工。Bloomberg 指出交付疑慮仍存，投資人先前擔心其為 OpenAI 等客戶大舉舉債建資料中心。業績為 AI 基礎設施需求仍強的最新證據，但資本支出與債務壓力未消。",
+      "one_line_summary_en": "Oracle reported fiscal second-quarter results for the period ended November 30 on December 14, with total revenue up 38% year on year to US$22.1 billion and total cloud revenue up 80% to US$14.3 billion, including cloud infrastructure (IaaS) up 146% to US$10 billion, above analyst estimates of about US$9.06 billion. It signed US$42 billion in new cloud infrastructure contracts with customers including Google and Meta during the quarter, and its gigawatt-scale AI data-centre campus in Abilene, Texas was completed ahead of schedule. Bloomberg noted delivery concerns persist, after investors worried about heavy borrowing to build data centres for customers such as OpenAI. The results are the latest evidence that AI infrastructure demand remains strong, while capital spending and debt pressure have not eased.",
+      "paras": [
+        "Oracle 12 月 14 日公布截至 11 月 30 日的會計年度第二季業績，總營收年增 38% 至 221 億美元，雲端總營收年增 80% 至 143 億美元，其中雲端基礎設施（IaaS）年增 146% 至 100 億美元，高於分析師預估約 90.6 億美元。",
+        "季內與 Google、Meta 等客戶簽下合計 420 億美元新雲端基礎設施合約，德州 Abilene 吉瓦級 AI 資料中心園區提前完工。",
+        "Bloomberg 指出交付疑慮仍存，投資人先前擔心其為 OpenAI 等客戶大舉舉債建資料中心。",
+        "業績為 AI 基礎設施需求仍強的最新證據，但資本支出與債務壓力未消。"
+      ],
+      "paras_en": [
+        "Oracle reported fiscal second-quarter results for the period ended November 30 on December 14, with total revenue up 38% year on year to US$22.1 billion and total cloud revenue up 80% to US$14.3 billion, including cloud infrastructure (IaaS) up 146% to US$10 billion, above analyst estimates of about US$9.06 billion.",
+        "It signed US$42 billion in new cloud infrastructure contracts with customers including Google and Meta during the quarter, and its gigawatt-scale AI data-centre campus in Abilene, Texas was completed ahead of schedule.",
+        "Bloomberg noted delivery concerns persist, after investors worried about heavy borrowing to build data centres for customers such as OpenAI.",
+        "The results are the latest evidence that AI infrastructure demand remains strong, while capital spending and debt pressure have not eased."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "Bloomberg Technology RSS",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/oracle-reports-revenue-that-tops-estimates-on-cloud-demand"
+        },
+        {
+          "label": "Oracle",
+          "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "Bloomberg Technology RSS",
+          "published_at": "2026-12-14T21:09:11+00:00",
+          "timezone": "GMT",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/oracle-reports-revenue-that-tops-estimates-on-cloud-demand"
+        },
+        {
+          "name": "Oracle",
+          "published_at": "2026-12-14",
+          "timezone": "未確認",
+          "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx"
+        }
+      ],
+      "summary_zh": "Oracle 12 月 14 日公布截至 11 月 30 日的會計年度第二季業績，總營收年增 38% 至 221 億美元，雲端總營收年增 80% 至 143 億美元，其中雲端基礎設施（IaaS）年增 146% 至 100 億美元，高於分析師預估約 90.6 億美元。季內與 Google、Meta 等客戶簽下合計 420 億美元新雲端基礎設施合約，德州 Abilene 吉瓦級 AI 資料中心園區提前完工。Bloomberg 指出交付疑慮仍存，投資人先前擔心其為 OpenAI 等客戶大舉舉債建資料中心。業績為 AI 基礎設施需求仍強的最新證據，但資本支出與債務壓力未消。",
+      "summary_en": "Oracle reported fiscal second-quarter results for the period ended November 30 on December 14, with total revenue up 38% year on year to US$22.1 billion and total cloud revenue up 80% to US$14.3 billion, including cloud infrastructure (IaaS) up 146% to US$10 billion, above analyst estimates of about US$9.06 billion. It signed US$42 billion in new cloud infrastructure contracts with customers including Google and Meta during the quarter, and its gigawatt-scale AI data-centre campus in Abilene, Texas was completed ahead of schedule. Bloomberg noted delivery concerns persist, after investors worried about heavy borrowing to build data centres for customers such as OpenAI. The results are the latest evidence that AI infrastructure demand remains strong, while capital spending and debt pressure have not eased.",
+      "tag": "other",
+      "tagLabel": "其他",
+      "title": "Oracle 雲端基礎設施營收年增 146% 至 100 億美元，德州吉瓦級 AI 資料中心完工",
+      "title_en": "Oracle’s Cloud Revenue Doubled But Delivery Concerns Persist",
+      "title_zh": "Oracle 雲端基礎設施營收年增 146% 至 100 億美元，德州吉瓦級 AI 資料中心完工"
+    },
+    {
+      "anchor": "card-9",
+      "category": "融資",
+      "en": "Cloudflare Signs $8.6 Billion Computing Deal With Top AI Lab",
+      "entryNo": 9,
+      "is_top3": false,
+      "n": 9,
+      "note": "合約公布類：以 Bloomberg 為主來源，客戶身分未確認，不得猜測；原始申報文件未直接讀取。",
+      "one_line_summary": "據 Bloomberg 12 月 14 日報導，Cloudflare 簽下 7 年期、總值逾 86 億美元合約，為一家領先美國 AI 公司提供運算基礎設施，是其首度為單一客戶專屬配置硬體容量。合約包括 79 億美元 CPU 運算與逾 7.5 億美元雲端服務，年均逾 12 億美元，客戶未具名。申報文件警示未來相當比例營收將依賴單一客戶。此案顯示 AI 運算需求外溢至傳統 CDN／邊緣網路業者，也帶來客戶集中風險。",
+      "one_line_summary_en": "According to Bloomberg on December 14, Cloudflare signed a seven-year deal worth more than US$8.6 billion to provide computing infrastructure to a leading US AI company, its first dedicated hardware capacity for a single customer. The contract includes US$7.9 billion of CPU computing and more than US$750 million of cloud services, averaging over US$1.2 billion a year, with the customer unnamed. Filings warn a substantial share of future revenue will depend on a single customer. The deal shows AI computing demand spilling over to traditional CDN and edge-network providers, along with customer-concentration risk.",
+      "paras": [
+        "據 Bloomberg 12 月 14 日報導，Cloudflare 簽下 7 年期、總值逾 86 億美元合約，為一家領先美國 AI 公司提供運算基礎設施，是其首度為單一客戶專屬配置硬體容量。",
+        "合約包括 79 億美元 CPU 運算與逾 7.5 億美元雲端服務，年均逾 12 億美元，客戶未具名。",
+        "申報文件警示未來相當比例營收將依賴單一客戶。",
+        "此案顯示 AI 運算需求外溢至傳統 CDN／邊緣網路業者，也帶來客戶集中風險。"
+      ],
+      "paras_en": [
+        "According to Bloomberg on December 14, Cloudflare signed a seven-year deal worth more than US$8.6 billion to provide computing infrastructure to a leading US AI company, its first dedicated hardware capacity for a single customer.",
+        "The contract includes US$7.9 billion of CPU computing and more than US$750 million of cloud services, averaging over US$1.2 billion a year, with the customer unnamed.",
+        "Filings warn a substantial share of future revenue will depend on a single customer.",
+        "The deal shows AI computing demand spilling over to traditional CDN and edge-network providers, along with customer-concentration risk."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "Bloomberg Technology RSS",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/cloudflare-signs-8-6-billion-computing-deal-with-major-ai-lab"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "Bloomberg Technology RSS",
+          "published_at": "2026-12-14T21:15:00+00:00",
+          "timezone": "GMT",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/cloudflare-signs-8-6-billion-computing-deal-with-major-ai-lab"
+        }
+      ],
+      "summary_zh": "據 Bloomberg 12 月 14 日報導，Cloudflare 簽下 7 年期、總值逾 86 億美元合約，為一家領先美國 AI 公司提供運算基礎設施，是其首度為單一客戶專屬配置硬體容量。合約包括 79 億美元 CPU 運算與逾 7.5 億美元雲端服務，年均逾 12 億美元，客戶未具名。申報文件警示未來相當比例營收將依賴單一客戶。此案顯示 AI 運算需求外溢至傳統 CDN／邊緣網路業者，也帶來客戶集中風險。",
+      "summary_en": "According to Bloomberg on December 14, Cloudflare signed a seven-year deal worth more than US$8.6 billion to provide computing infrastructure to a leading US AI company, its first dedicated hardware capacity for a single customer. The contract includes US$7.9 billion of CPU computing and more than US$750 million of cloud services, averaging over US$1.2 billion a year, with the customer unnamed. Filings warn a substantial share of future revenue will depend on a single customer. The deal shows AI computing demand spilling over to traditional CDN and edge-network providers, along with customer-concentration risk.",
+      "tag": "funding",
+      "tagLabel": "融資",
+      "title": "Cloudflare 與未具名美國 AI 公司簽 7 年逾 86 億美元運算合約",
+      "title_en": "Cloudflare Signs $8.6 Billion Computing Deal With Top AI Lab",
+      "title_zh": "Cloudflare 與未具名美國 AI 公司簽 7 年逾 86 億美元運算合約"
+    },
+    {
+      "anchor": "card-10",
+      "category": "政策",
+      "en": "Preserving human understanding in the age of superintelligence",
+      "entryNo": 10,
+      "is_top3": false,
+      "n": 10,
+      "note": "政策發文類：OpenAI 官方 12 月 14 日 12:00 GMT 發布，官方即事件本身；文章未給數字上限，量測指標仍在建立。",
+      "one_line_summary": "OpenAI 12 月 14 日發文，由對齊主管 Kai Chen 與 OpenAI 署名，稱公司不追求「full recursive self-improvement」，即 AI 自行設計、訓練並採用下一代模型、人類不評估與決定取捨的封閉迴圈。文章稱在人類定義與審查的界限內自動化實驗或合成資料生成，不算完全遞迴自我改進，但仍有風險、需要節奏控制。公司把「人類理解」列為明確目標，稱寧可接受較慢進展與較低效率系統，也要保留理解與形塑世界的能力，相關團隊更名為 Research Intelligence。大規模訓練前，人類研究負責人須提出證據並接受提問，工作負載負責人須簽署安全案例證明。此文與 Anthropic 同期談遞迴自我改進加速形成對照。",
+      "one_line_summary_en": "OpenAI published a post on December 14, signed by alignment lead Kai Chen and OpenAI, saying it will not pursue 'full recursive self-improvement' — a closed loop where AI designs, trains and adopts the next model generation without humans evaluating and deciding. Automating experiments or synthetic-data generation within human-defined and reviewed bounds does not count as full recursive self-improvement, the post says, but still carries risk and needs pacing. The company lists 'human understanding' as an explicit goal, saying it would accept slower progress and less efficient systems to preserve the ability to understand and shape the world, and renamed the relevant team Research Intelligence. Before large training runs, human research leads must present evidence and face questioning, and workload owners must sign safety cases. The post contrasts with Anthropic's contemporaneous discussion of accelerating recursive self-improvement.",
+      "paras": [
+        "OpenAI 12 月 14 日發文，由對齊主管 Kai Chen 與 OpenAI 署名，稱公司不追求「full recursive self-improvement」，即 AI 自行設計、訓練並採用下一代模型、人類不評估與決定取捨的封閉迴圈。",
+        "文章稱在人類定義與審查的界限內自動化實驗或合成資料生成，不算完全遞迴自我改進，但仍有風險、需要節奏控制。",
+        "公司把「人類理解」列為明確目標，稱寧可接受較慢進展與較低效率系統，也要保留理解與形塑世界的能力，相關團隊更名為 Research Intelligence。",
+        "大規模訓練前，人類研究負責人須提出證據並接受提問，工作負載負責人須簽署安全案例證明。",
+        "此文與 Anthropic 同期談遞迴自我改進加速形成對照。"
+      ],
+      "paras_en": [
+        "OpenAI published a post on December 14, signed by alignment lead Kai Chen and OpenAI, saying it will not pursue 'full recursive self-improvement' — a closed loop where AI designs, trains and adopts the next model generation without humans evaluating and deciding.",
+        "Automating experiments or synthetic-data generation within human-defined and reviewed bounds does not count as full recursive self-improvement, the post says, but still carries risk and needs pacing.",
+        "The company lists 'human understanding' as an explicit goal, saying it would accept slower progress and less efficient systems to preserve the ability to understand and shape the world, and renamed the relevant team Research Intelligence.",
+        "Before large training runs, human research leads must present evidence and face questioning, and workload owners must sign safety cases.",
+        "The post contrasts with Anthropic's contemporaneous discussion of accelerating recursive self-improvement."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/index/preserving-human-understanding"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "OpenAI",
+          "published_at": "2026-12-14T12:00:00+00:00",
+          "timezone": "GMT",
+          "url": "https://openai.com/index/preserving-human-understanding"
+        }
+      ],
+      "summary_zh": "OpenAI 12 月 14 日發文，由對齊主管 Kai Chen 與 OpenAI 署名，稱公司不追求「full recursive self-improvement」，即 AI 自行設計、訓練並採用下一代模型、人類不評估與決定取捨的封閉迴圈。文章稱在人類定義與審查的界限內自動化實驗或合成資料生成，不算完全遞迴自我改進，但仍有風險、需要節奏控制。公司把「人類理解」列為明確目標，稱寧可接受較慢進展與較低效率系統，也要保留理解與形塑世界的能力，相關團隊更名為 Research Intelligence。大規模訓練前，人類研究負責人須提出證據並接受提問，工作負載負責人須簽署安全案例證明。此文與 Anthropic 同期談遞迴自我改進加速形成對照。",
+      "summary_en": "OpenAI published a post on December 14, signed by alignment lead Kai Chen and OpenAI, saying it will not pursue 'full recursive self-improvement' — a closed loop where AI designs, trains and adopts the next model generation without humans evaluating and deciding. Automating experiments or synthetic-data generation within human-defined and reviewed bounds does not count as full recursive self-improvement, the post says, but still carries risk and needs pacing. The company lists 'human understanding' as an explicit goal, saying it would accept slower progress and less efficient systems to preserve the ability to understand and shape the world, and renamed the relevant team Research Intelligence. Before large training runs, human research leads must present evidence and face questioning, and workload owners must sign safety cases. The post contrasts with Anthropic's contemporaneous discussion of accelerating recursive self-improvement.",
+      "tag": "policy",
+      "tagLabel": "政策",
+      "title": "OpenAI 發文承諾不追求完全遞迴自我改進，AI 研究保留人類主導",
+      "title_en": "Preserving human understanding in the age of superintelligence",
+      "title_zh": "OpenAI 發文承諾不追求完全遞迴自我改進，AI 研究保留人類主導"
+    },
+    {
+      "anchor": "card-11",
+      "category": "其他",
+      "en": "Huawei Expects AI Chip Shipments to Grow Tenfold Over Five Years",
+      "entryNo": 11,
+      "is_top3": false,
+      "n": 11,
+      "note": "降級表述：徐直軍致辭日期各源不一（12 月 11 日或 12 日），視窗內為 12 月 14 日報導披露；營收為管理層指引、非年報數字。",
+      "one_line_summary": "據 12 月 14 日財新、MoneyDJ 與道瓊報導披露，華為輪值董事長徐直軍在供應夥伴大會致辭稱，2026 年經營穩健、規模有望突破歷史最高值超過 1 兆元人民幣，整體好於預期；若兌現將超越 2020 年 8,914 億元紀錄，也是成立 39 年來首破兆元，但屬管理層指引、非年報數字。財新稱計算業務今年營收已破 1,000 億元，研發投入首次超過無線業務。昇騰 AI 計算產品出貨量突破百萬、超出年初預期，未來五年有望十倍增長，晶片以幾乎一年一代、算力翻倍演進，主要短板仍是供應不足。鴻蒙終端突破 1 億，但記憶體漲價與消費低迷使明後年終端可能遇暫時困難。",
+      "one_line_summary_en": "According to Caixin, MoneyDJ and Dow Jones reports disclosed on December 14, Huawei rotating chairman Xu Zhijun told a supplier conference that 2026 operations were steady and scale could exceed a record 1 trillion yuan, better than expected; if realised it would surpass the 2020 record of 891.4 billion yuan and be the first trillion-yuan year in its 39-year history, though this is management guidance, not audited results. Caixin said computing revenue has passed 100 billion yuan this year, with R&D spending exceeding the wireless business for the first time. Ascend AI computing shipments passed one million, above early-year expectations, and could grow tenfold over five years, with chips advancing roughly a generation a year and doubling compute, while supply shortage remains the main constraint. HarmonyOS terminals passed 100 million, but memory price rises and weak consumption may pressure terminals in the next two years.",
+      "paras": [
+        "據 12 月 14 日財新、MoneyDJ 與道瓊報導披露，華為輪值董事長徐直軍在供應夥伴大會致辭稱，2026 年經營穩健、規模有望突破歷史最高值超過 1 兆元人民幣，整體好於預期；若兌現將超越 2020 年 8,914 億元紀錄，也是成立 39 年來首破兆元，但屬管理層指引、非年報數字。",
+        "財新稱計算業務今年營收已破 1,000 億元，研發投入首次超過無線業務。",
+        "昇騰 AI 計算產品出貨量突破百萬、超出年初預期，未來五年有望十倍增長，晶片以幾乎一年一代、算力翻倍演進，主要短板仍是供應不足。",
+        "鴻蒙終端突破 1 億，但記憶體漲價與消費低迷使明後年終端可能遇暫時困難。"
+      ],
+      "paras_en": [
+        "According to Caixin, MoneyDJ and Dow Jones reports disclosed on December 14, Huawei rotating chairman Xu Zhijun told a supplier conference that 2026 operations were steady and scale could exceed a record 1 trillion yuan, better than expected; if realised it would surpass the 2020 record of 891.4 billion yuan and be the first trillion-yuan year in its 39-year history, though this is management guidance, not audited results.",
+        "Caixin said computing revenue has passed 100 billion yuan this year, with R&D spending exceeding the wireless business for the first time.",
+        "Ascend AI computing shipments passed one million, above early-year expectations, and could grow tenfold over five years, with chips advancing roughly a generation a year and doubling compute, while supply shortage remains the main constraint.",
+        "HarmonyOS terminals passed 100 million, but memory price rises and weak consumption may pressure terminals in the next two years."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "財新網",
+          "url": "https://www.caixin.com/2026-12-14/102515234.html"
+        },
+        {
+          "label": "台視財經（MoneyDJ）",
+          "url": "https://www.ttv.com.tw/finance/view/default.asp?i=1220261413146EB02CC448014FAFAA542287AAA9E76B60E7"
+        },
+        {
+          "label": "Morningstar（道瓊）",
+          "url": "https://www.morningstar.com/news/dow-jones/20261214244/huawei-expects-ai-chip-shipments-to-grow-tenfold-over-five-years"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "財新網",
+          "published_at": "2026-12-14T15:56:00+08:00",
+          "timezone": "北京時間",
+          "url": "https://www.caixin.com/2026-12-14/102515234.html"
+        },
+        {
+          "name": "台視財經（MoneyDJ）",
+          "published_at": "2026-12-14T13:14:00+08:00",
+          "timezone": "台北時間",
+          "url": "https://www.ttv.com.tw/finance/view/default.asp?i=1220261413146EB02CC448014FAFAA542287AAA9E76B60E7"
+        },
+        {
+          "name": "Morningstar（道瓊）",
+          "published_at": "2026-12-14T01:21:00-05:00",
+          "timezone": "ET",
+          "url": "https://www.morningstar.com/news/dow-jones/20261214244/huawei-expects-ai-chip-shipments-to-grow-tenfold-over-five-years"
+        }
+      ],
+      "summary_zh": "據 12 月 14 日財新、MoneyDJ 與道瓊報導披露，華為輪值董事長徐直軍在供應夥伴大會致辭稱，2026 年經營穩健、規模有望突破歷史最高值超過 1 兆元人民幣，整體好於預期；若兌現將超越 2020 年 8,914 億元紀錄，也是成立 39 年來首破兆元，但屬管理層指引、非年報數字。財新稱計算業務今年營收已破 1,000 億元，研發投入首次超過無線業務。昇騰 AI 計算產品出貨量突破百萬、超出年初預期，未來五年有望十倍增長，晶片以幾乎一年一代、算力翻倍演進，主要短板仍是供應不足。鴻蒙終端突破 1 億，但記憶體漲價與消費低迷使明後年終端可能遇暫時困難。",
+      "summary_en": "According to Caixin, MoneyDJ and Dow Jones reports disclosed on December 14, Huawei rotating chairman Xu Zhijun told a supplier conference that 2026 operations were steady and scale could exceed a record 1 trillion yuan, better than expected; if realised it would surpass the 2020 record of 891.4 billion yuan and be the first trillion-yuan year in its 39-year history, though this is management guidance, not audited results. Caixin said computing revenue has passed 100 billion yuan this year, with R&D spending exceeding the wireless business for the first time. Ascend AI computing shipments passed one million, above early-year expectations, and could grow tenfold over five years, with chips advancing roughly a generation a year and doubling compute, while supply shortage remains the main constraint. HarmonyOS terminals passed 100 million, but memory price rises and weak consumption may pressure terminals in the next two years.",
+      "tag": "other",
+      "tagLabel": "其他",
+      "title": "據報導華為估 2026 年營收首破 1 兆元人民幣，昇騰出貨破百萬顆、未來五年拚十倍",
+      "title_en": "Huawei Expects AI Chip Shipments to Grow Tenfold Over Five Years",
+      "title_zh": "據報導華為估 2026 年營收首破 1 兆元人民幣，昇騰出貨破百萬顆、未來五年拚十倍"
+    },
+    {
+      "anchor": "card-12",
+      "category": "模型",
+      "en": "Kling AI Launches Kling 4.5 Preview, Bringing 45-Second Video Generation and Cost-effective Draft Mode to Creators",
+      "entryNo": 12,
+      "is_top3": false,
+      "n": 12,
+      "note": "方案 B 通過：官方新聞稿與 36 氪快訊（12 月 14 日 23:03）雙源同給上線日；12 月 11 日已開始內測，勿混淆；價格為轉述、官方未公布正式定價。",
+      "one_line_summary": "快手可靈 12 月 14 日上線 Kling 4.5 Preview，為下一代模型搶先版，完整版仍在打磨、未給日期；前代 Kling 4.0 於 9 月、Kling Image 4.0 於 11 月推出。單次生成 3 至 45 秒（4.0 上限 30 秒），提示詞上限 16,000 tokens，可指定鏡頭順序、動作與節奏，並原生生成音樂、多語言人聲與對嘴，對白支援新增 18 種以上語言。新增 Draft Mode 先以 480p 低成本試鏡、定稿再出 1080p，據報導國內折扣價為 480p 每秒 0.11 元人民幣、1080p 每秒 0.57 元，官方未公布正式定價。全球訂閱用戶可經網站與 MCP 使用，API 開放部分企業與開發者。45 秒與阿里 HappyWan 同級，顯示影片模型競爭焦點轉向長敘事與成本。",
+      "one_line_summary_en": "Kuaishou's Kling launched Kling 4.5 Preview on December 14, an early version of its next-generation model with the full version still in development and undated; Kling 4.0 arrived in September and Kling Image 4.0 in November. It generates 3 to 45 seconds at once (versus a 30-second cap for 4.0), accepts prompts up to 16,000 tokens, lets users specify shot order, action and pacing, and natively generates music, multilingual vocals and lip sync, with dialogue support adding more than 18 languages. A new Draft Mode previews at low-cost 480p before final 1080p output; reported domestic discount pricing is 0.11 yuan per second at 480p and 0.57 yuan at 1080p, with no official list price published. Global subscribers can use it via the website and MCP, with API access for some enterprises and developers. At 45 seconds it matches Alibaba's HappyWan, showing video-model competition shifting to long narrative and cost.",
+      "paras": [
+        "快手可靈 12 月 14 日上線 Kling 4.5 Preview，為下一代模型搶先版，完整版仍在打磨、未給日期；前代 Kling 4.0 於 9 月、Kling Image 4.0 於 11 月推出。",
+        "單次生成 3 至 45 秒（4.0 上限 30 秒），提示詞上限 16,000 tokens，可指定鏡頭順序、動作與節奏，並原生生成音樂、多語言人聲與對嘴，對白支援新增 18 種以上語言。",
+        "新增 Draft Mode 先以 480p 低成本試鏡、定稿再出 1080p，據報導國內折扣價為 480p 每秒 0.11 元人民幣、1080p 每秒 0.57 元，官方未公布正式定價。",
+        "全球訂閱用戶可經網站與 MCP 使用，API 開放部分企業與開發者。",
+        "45 秒與阿里 HappyWan 同級，顯示影片模型競爭焦點轉向長敘事與成本。"
+      ],
+      "paras_en": [
+        "Kuaishou's Kling launched Kling 4.5 Preview on December 14, an early version of its next-generation model with the full version still in development and undated; Kling 4.0 arrived in September and Kling Image 4.0 in November.",
+        "It generates 3 to 45 seconds at once (versus a 30-second cap for 4.0), accepts prompts up to 16,000 tokens, lets users specify shot order, action and pacing, and natively generates music, multilingual vocals and lip sync, with dialogue support adding more than 18 languages.",
+        "A new Draft Mode previews at low-cost 480p before final 1080p output; reported domestic discount pricing is 0.11 yuan per second at 480p and 0.57 yuan at 1080p, with no official list price published.",
+        "Global subscribers can use it via the website and MCP, with API access for some enterprises and developers.",
+        "At 45 seconds it matches Alibaba's HappyWan, showing video-model competition shifting to long narrative and cost."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "MACCUS",
+          "url": "https://maccus.fr/en/kling-4-5-preview/"
+        },
+        {
+          "label": "VP Land",
+          "url": "https://www.vp-land.com/stories/klings-new-4-5-preview-model-generates-45-second-videos-with-music-vocals-and-lip-sync-in"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "MACCUS",
+          "published_at": "2026-12-14",
+          "timezone": "未確認",
+          "url": "https://maccus.fr/en/kling-4-5-preview/"
+        },
+        {
+          "name": "VP Land",
+          "published_at": "2026-12-14",
+          "timezone": "未確認",
+          "url": "https://www.vp-land.com/stories/klings-new-4-5-preview-model-generates-45-second-videos-with-music-vocals-and-lip-sync-in"
+        }
+      ],
+      "summary_zh": "快手可靈 12 月 14 日上線 Kling 4.5 Preview，為下一代模型搶先版，完整版仍在打磨、未給日期；前代 Kling 4.0 於 9 月、Kling Image 4.0 於 11 月推出。單次生成 3 至 45 秒（4.0 上限 30 秒），提示詞上限 16,000 tokens，可指定鏡頭順序、動作與節奏，並原生生成音樂、多語言人聲與對嘴，對白支援新增 18 種以上語言。新增 Draft Mode 先以 480p 低成本試鏡、定稿再出 1080p，據報導國內折扣價為 480p 每秒 0.11 元人民幣、1080p 每秒 0.57 元，官方未公布正式定價。全球訂閱用戶可經網站與 MCP 使用，API 開放部分企業與開發者。45 秒與阿里 HappyWan 同級，顯示影片模型競爭焦點轉向長敘事與成本。",
+      "summary_en": "Kuaishou's Kling launched Kling 4.5 Preview on December 14, an early version of its next-generation model with the full version still in development and undated; Kling 4.0 arrived in September and Kling Image 4.0 in November. It generates 3 to 45 seconds at once (versus a 30-second cap for 4.0), accepts prompts up to 16,000 tokens, lets users specify shot order, action and pacing, and natively generates music, multilingual vocals and lip sync, with dialogue support adding more than 18 languages. A new Draft Mode previews at low-cost 480p before final 1080p output; reported domestic discount pricing is 0.11 yuan per second at 480p and 0.57 yuan at 1080p, with no official list price published. Global subscribers can use it via the website and MCP, with API access for some enterprises and developers. At 45 seconds it matches Alibaba's HappyWan, showing video-model competition shifting to long narrative and cost.",
+      "tag": "model",
+      "tagLabel": "模型",
+      "title": "快手可靈 Kling 4.5 Preview 上線：單次直出 45 秒、480p 草稿模式",
+      "title_en": "Kling AI Launches Kling 4.5 Preview, Bringing 45-Second Video Generation and Cost-effective Draft Mode to Creators",
+      "title_zh": "快手可靈 Kling 4.5 Preview 上線：單次直出 45 秒、480p 草稿模式"
+    },
+    {
+      "anchor": "card-13",
+      "category": "應用",
+      "en": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "entryNo": 13,
+      "is_top3": false,
+      "n": 13,
+      "note": "方案 B 通過：TechCrunch、The Verge 與 Apple 聲明同為 12 月 14 日；The Verge 原文連結未取得，僅掛 TechCrunch。",
+      "one_line_summary": "Apple 12 月 14 日宣布延後 Siri Recap 與 Live Rewind 的公開推出，兩功能原定今年隨 watchOS 27.3 登場，僅支援 Apple Watch Series 12 與 Ultra 4。Siri Recap 全天聆聽對話並生成 AI 摘要，Live Rewind 顯示最近 15 秒對話逐字稿，屬 Audio Intelligence 功能。Apple 稱需繼續打磨並回應用戶與社群回饋，兩功能保留在開發者與公開測試版，未給新日期。27.3 更新本身 12 月 14 日照常推出，擴大 Siri AI 在應用程式中的能力，並帶到 HomePod mini 2 與 iPad 相機應用程式。常駐聆聽的隱私爭議是延後背景之一，據 Bloomberg 報導隱私反彈為因素，Apple 聲明未提及。",
+      "one_line_summary_en": "Apple announced on December 14 that it is delaying the public launch of Siri Recap and Live Rewind, originally due this year with watchOS 27.3 and limited to Apple Watch Series 12 and Ultra 4. Siri Recap listens to conversations all day and generates AI summaries, while Live Rewind shows a transcript of the last 15 seconds, both Audio Intelligence features. Apple said it needs more polish and to respond to user and community feedback, keeping both in developer and public betas with no new date. The 27.3 update itself shipped on December 14 as planned, expanding Siri AI in apps and bringing it to HomePod mini 2 and the iPad camera app. Privacy controversy over always-on listening is part of the backdrop; Bloomberg reported privacy backlash as a factor, which Apple's statement did not mention.",
+      "paras": [
+        "Apple 12 月 14 日宣布延後 Siri Recap 與 Live Rewind 的公開推出，兩功能原定今年隨 watchOS 27.3 登場，僅支援 Apple Watch Series 12 與 Ultra 4。",
+        "Siri Recap 全天聆聽對話並生成 AI 摘要，Live Rewind 顯示最近 15 秒對話逐字稿，屬 Audio Intelligence 功能。",
+        "Apple 稱需繼續打磨並回應用戶與社群回饋，兩功能保留在開發者與公開測試版，未給新日期。",
+        "27.3 更新本身 12 月 14 日照常推出，擴大 Siri AI 在應用程式中的能力，並帶到 HomePod mini 2 與 iPad 相機應用程式。",
+        "常駐聆聽的隱私爭議是延後背景之一，據 Bloomberg 報導隱私反彈為因素，Apple 聲明未提及。"
+      ],
+      "paras_en": [
+        "Apple announced on December 14 that it is delaying the public launch of Siri Recap and Live Rewind, originally due this year with watchOS 27.3 and limited to Apple Watch Series 12 and Ultra 4.",
+        "Siri Recap listens to conversations all day and generates AI summaries, while Live Rewind shows a transcript of the last 15 seconds, both Audio Intelligence features.",
+        "Apple said it needs more polish and to respond to user and community feedback, keeping both in developer and public betas with no new date.",
+        "The 27.3 update itself shipped on December 14 as planned, expanding Siri AI in apps and bringing it to HomePod mini 2 and the iPad camera app.",
+        "Privacy controversy over always-on listening is part of the backdrop; Bloomberg reported privacy backlash as a factor, which Apple's statement did not mention."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "TechCrunch",
+          "published_at": "2026-12-14T19:32:28+00:00",
+          "timezone": "UTC",
+          "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
+        }
+      ],
+      "summary_zh": "Apple 12 月 14 日宣布延後 Siri Recap 與 Live Rewind 的公開推出，兩功能原定今年隨 watchOS 27.3 登場，僅支援 Apple Watch Series 12 與 Ultra 4。Siri Recap 全天聆聽對話並生成 AI 摘要，Live Rewind 顯示最近 15 秒對話逐字稿，屬 Audio Intelligence 功能。Apple 稱需繼續打磨並回應用戶與社群回饋，兩功能保留在開發者與公開測試版，未給新日期。27.3 更新本身 12 月 14 日照常推出，擴大 Siri AI 在應用程式中的能力，並帶到 HomePod mini 2 與 iPad 相機應用程式。常駐聆聽的隱私爭議是延後背景之一，據 Bloomberg 報導隱私反彈為因素，Apple 聲明未提及。",
+      "summary_en": "Apple announced on December 14 that it is delaying the public launch of Siri Recap and Live Rewind, originally due this year with watchOS 27.3 and limited to Apple Watch Series 12 and Ultra 4. Siri Recap listens to conversations all day and generates AI summaries, while Live Rewind shows a transcript of the last 15 seconds, both Audio Intelligence features. Apple said it needs more polish and to respond to user and community feedback, keeping both in developer and public betas with no new date. The 27.3 update itself shipped on December 14 as planned, expanding Siri AI in apps and bringing it to HomePod mini 2 and the iPad camera app. Privacy controversy over always-on listening is part of the backdrop; Bloomberg reported privacy backlash as a factor, which Apple's statement did not mention.",
+      "tag": "app",
+      "tagLabel": "應用",
+      "title": "Apple 延後 Siri Recap 與 Live Rewind，27.3 更新照常推出擴大 Siri AI",
+      "title_en": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "title_zh": "Apple 延後 Siri Recap 與 Live Rewind，27.3 更新照常推出擴大 Siri AI"
+    },
+    {
+      "anchor": "card-14",
+      "category": "政策",
+      "en": "TSMC expresses interest in phase 3 of Longtan Science Park: NSTC head",
+      "entryNo": 14,
+      "is_top3": false,
+      "n": 14,
+      "note": "政策表態類：中央社、工商時報、自由財經同給 12 月 14 日；須寫「表達意願」，尚非投資定案。",
+      "one_line_summary": "龍科三期擴建計畫 12 月 2 日獲行政院核定，開發面積約 104.65 公頃，估創造年產值新台幣 5,500 億元、帶動 4,500 個就業機會，目標 2028 年底陸續取得用地。國科會主委吳誠文 12 月 14 日在立法院表示，台積電已明確表達進駐意願，但仍視二階環評進度（估約 2 年）與相關問題能否解決，導入何種先進製程須經台積電董事會決定。終期用電需求約 645MW，經濟部與台電已完成供電規劃、稱供電無虞。龍潭園區現有台積電 12 吋晶圓先進封裝、艾克爾封測與欣銓 AI ASIC 高階測試，未來可望形成晶圓製造加先進封裝聚落。台積電 2023 年 10 月曾因居民反對放棄龍潭建廠，此次意願表態具指標意義，但尚非投資定案。",
+      "one_line_summary_en": "The Longtan Science Park phase-3 expansion was approved by the Executive Yuan on December 2, covering about 104.65 hectares, with estimated annual output of NT$550 billion and 4,500 jobs, targeting land acquisition from late 2028. National Science and Technology Council minister Wu Cheng-wen told the legislature on December 14 that TSMC has clearly expressed interest in moving in, subject to the second-stage environmental review (estimated at about two years) and related issues, with the advanced process node to be decided by TSMC's board. Final power demand is about 645MW, with the economics ministry and Taipower saying supply planning is complete. Longtan already hosts TSMC 12-inch advanced packaging, Amkor packaging and testing, and Ardentec AI ASIC testing, potentially forming a wafer-fab plus advanced-packaging cluster. TSMC abandoned a Longtan fab in October 2023 after resident opposition, making this expression of interest significant, though it is not yet an investment decision.",
+      "paras": [
+        "龍科三期擴建計畫 12 月 2 日獲行政院核定，開發面積約 104.65 公頃，估創造年產值新台幣 5,500 億元、帶動 4,500 個就業機會，目標 2028 年底陸續取得用地。",
+        "國科會主委吳誠文 12 月 14 日在立法院表示，台積電已明確表達進駐意願，但仍視二階環評進度（估約 2 年）與相關問題能否解決，導入何種先進製程須經台積電董事會決定。",
+        "終期用電需求約 645MW，經濟部與台電已完成供電規劃、稱供電無虞。",
+        "龍潭園區現有台積電 12 吋晶圓先進封裝、艾克爾封測與欣銓 AI ASIC 高階測試，未來可望形成晶圓製造加先進封裝聚落。",
+        "台積電 2023 年 10 月曾因居民反對放棄龍潭建廠，此次意願表態具指標意義，但尚非投資定案。"
+      ],
+      "paras_en": [
+        "The Longtan Science Park phase-3 expansion was approved by the Executive Yuan on December 2, covering about 104.65 hectares, with estimated annual output of NT$550 billion and 4,500 jobs, targeting land acquisition from late 2028.",
+        "National Science and Technology Council minister Wu Cheng-wen told the legislature on December 14 that TSMC has clearly expressed interest in moving in, subject to the second-stage environmental review (estimated at about two years) and related issues, with the advanced process node to be decided by TSMC's board.",
+        "Final power demand is about 645MW, with the economics ministry and Taipower saying supply planning is complete.",
+        "Longtan already hosts TSMC 12-inch advanced packaging, Amkor packaging and testing, and Ardentec AI ASIC testing, potentially forming a wafer-fab plus advanced-packaging cluster.",
+        "TSMC abandoned a Longtan fab in October 2023 after resident opposition, making this expression of interest significant, though it is not yet an investment decision."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612140063.aspx"
+        },
+        {
+          "label": "Focus Taiwan",
+          "url": "https://focustaiwan.tw/business/202612140019"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "中央社",
+          "published_at": "2026-12-14T11:38:00+08:00",
+          "timezone": "台北時間",
+          "url": "https://www.cna.com.tw/news/afe/202612140063.aspx"
+        },
+        {
+          "name": "Focus Taiwan",
+          "published_at": "2026-12-14T19:54:00+08:00",
+          "timezone": "台北時間",
+          "url": "https://focustaiwan.tw/business/202612140019"
+        }
+      ],
+      "summary_zh": "龍科三期擴建計畫 12 月 2 日獲行政院核定，開發面積約 104.65 公頃，估創造年產值新台幣 5,500 億元、帶動 4,500 個就業機會，目標 2028 年底陸續取得用地。國科會主委吳誠文 12 月 14 日在立法院表示，台積電已明確表達進駐意願，但仍視二階環評進度（估約 2 年）與相關問題能否解決，導入何種先進製程須經台積電董事會決定。終期用電需求約 645MW，經濟部與台電已完成供電規劃、稱供電無虞。龍潭園區現有台積電 12 吋晶圓先進封裝、艾克爾封測與欣銓 AI ASIC 高階測試，未來可望形成晶圓製造加先進封裝聚落。台積電 2023 年 10 月曾因居民反對放棄龍潭建廠，此次意願表態具指標意義，但尚非投資定案。",
+      "summary_en": "The Longtan Science Park phase-3 expansion was approved by the Executive Yuan on December 2, covering about 104.65 hectares, with estimated annual output of NT$550 billion and 4,500 jobs, targeting land acquisition from late 2028. National Science and Technology Council minister Wu Cheng-wen told the legislature on December 14 that TSMC has clearly expressed interest in moving in, subject to the second-stage environmental review (estimated at about two years) and related issues, with the advanced process node to be decided by TSMC's board. Final power demand is about 645MW, with the economics ministry and Taipower saying supply planning is complete. Longtan already hosts TSMC 12-inch advanced packaging, Amkor packaging and testing, and Ardentec AI ASIC testing, potentially forming a wafer-fab plus advanced-packaging cluster. TSMC abandoned a Longtan fab in October 2023 after resident opposition, making this expression of interest significant, though it is not yet an investment decision.",
+      "tag": "policy",
+      "tagLabel": "政策",
+      "title": "國科會證實台積電明確表達進駐龍科三期意願，年產值估 5,500 億元",
+      "title_en": "TSMC expresses interest in phase 3 of Longtan Science Park: NSTC head",
+      "title_zh": "國科會證實台積電明確表達進駐龍科三期意願，年產值估 5,500 億元"
+    },
+    {
+      "anchor": "card-15",
+      "category": "政策",
+      "en": "未確認",
+      "entryNo": 15,
+      "is_top3": false,
+      "n": 15,
+      "note": "政策承諾類：12 月 14 日立法院質詢，雙源同給此日；指引尚未發布，勿寫成已上線；英文標題未確認。",
+      "one_line_summary": "Meta 個人 AI 代理 Muse 12 月 10 日在台灣上線後，立委陳秀寳、洪孟楷、葉元之 12 月 14 日質詢個資風險，要求民眾版使用指引與退出機制。國科會主委吳誠文證實，國科會過去 AI 指引已過時廢除，重要內容併入數位發展部正在制定的規範，指引年底前發布，退出權將納入。人工智慧基本法之下，風險分類分級由數發部主政，兩年內完成並對接地方政府。吳誠文提醒，民眾若把重要個資交給 AI 代理人任意使用，可能造成意想不到的負面影響，服務本身有無漏洞尚不清楚、還在觀察。台灣民眾目前尚無正式 AI 代理人使用指引，授權信箱、帳號與付款功能的判斷仍靠使用者自理。",
+      "one_line_summary_en": "After Meta's personal AI agent Muse launched in Taiwan on December 10, legislators Chen Hsiu-pao, Hung Meng-kai and Yeh Yuan-chih questioned personal-data risks on December 14, demanding public user guidelines and an exit mechanism. NSTC minister Wu Cheng-wen confirmed the council's previous AI guidance is outdated and scrapped, with key content folded into rules the Ministry of Digital Affairs is drafting, to be issued by year-end including exit rights. Under the AI Basic Act, risk classification is led by the digital ministry, to be completed within two years and connected with local governments. Wu warned that handing important personal data to an AI agent for unrestricted use could cause unexpected harm, and whether the service itself has vulnerabilities is still unclear and under observation. Taiwan's public currently has no formal AI-agent user guidelines, leaving authorisation of email, accounts and payments to users' own judgement.",
+      "paras": [
+        "Meta 個人 AI 代理 Muse 12 月 10 日在台灣上線後，立委陳秀寳、洪孟楷、葉元之 12 月 14 日質詢個資風險，要求民眾版使用指引與退出機制。",
+        "國科會主委吳誠文證實，國科會過去 AI 指引已過時廢除，重要內容併入數位發展部正在制定的規範，指引年底前發布，退出權將納入。",
+        "人工智慧基本法之下，風險分類分級由數發部主政，兩年內完成並對接地方政府。",
+        "吳誠文提醒，民眾若把重要個資交給 AI 代理人任意使用，可能造成意想不到的負面影響，服務本身有無漏洞尚不清楚、還在觀察。",
+        "台灣民眾目前尚無正式 AI 代理人使用指引，授權信箱、帳號與付款功能的判斷仍靠使用者自理。"
+      ],
+      "paras_en": [
+        "After Meta's personal AI agent Muse launched in Taiwan on December 10, legislators Chen Hsiu-pao, Hung Meng-kai and Yeh Yuan-chih questioned personal-data risks on December 14, demanding public user guidelines and an exit mechanism.",
+        "NSTC minister Wu Cheng-wen confirmed the council's previous AI guidance is outdated and scrapped, with key content folded into rules the Ministry of Digital Affairs is drafting, to be issued by year-end including exit rights.",
+        "Under the AI Basic Act, risk classification is led by the digital ministry, to be completed within two years and connected with local governments.",
+        "Wu warned that handing important personal data to an AI agent for unrestricted use could cause unexpected harm, and whether the service itself has vulnerabilities is still unclear and under observation.",
+        "Taiwan's public currently has no formal AI-agent user guidelines, leaving authorisation of email, accounts and payments to users' own judgement."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "蕃新聞",
+          "url": "https://n.yam.com/Article/20261214114700"
+        },
+        {
+          "label": "3 分鐘科技讀報",
+          "url": "https://tech.3min.world/news/2026-12-15"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "蕃新聞",
+          "published_at": "2026-12-14",
+          "timezone": "台北時間",
+          "url": "https://n.yam.com/Article/20261214114700"
+        },
+        {
+          "name": "3 分鐘科技讀報",
+          "published_at": "2026-12-15T07:47:00+08:00",
+          "timezone": "台北時間",
+          "url": "https://tech.3min.world/news/2026-12-15"
+        }
+      ],
+      "summary_zh": "Meta 個人 AI 代理 Muse 12 月 10 日在台灣上線後，立委陳秀寳、洪孟楷、葉元之 12 月 14 日質詢個資風險，要求民眾版使用指引與退出機制。國科會主委吳誠文證實，國科會過去 AI 指引已過時廢除，重要內容併入數位發展部正在制定的規範，指引年底前發布，退出權將納入。人工智慧基本法之下，風險分類分級由數發部主政，兩年內完成並對接地方政府。吳誠文提醒，民眾若把重要個資交給 AI 代理人任意使用，可能造成意想不到的負面影響，服務本身有無漏洞尚不清楚、還在觀察。台灣民眾目前尚無正式 AI 代理人使用指引，授權信箱、帳號與付款功能的判斷仍靠使用者自理。",
+      "summary_en": "After Meta's personal AI agent Muse launched in Taiwan on December 10, legislators Chen Hsiu-pao, Hung Meng-kai and Yeh Yuan-chih questioned personal-data risks on December 14, demanding public user guidelines and an exit mechanism. NSTC minister Wu Cheng-wen confirmed the council's previous AI guidance is outdated and scrapped, with key content folded into rules the Ministry of Digital Affairs is drafting, to be issued by year-end including exit rights. Under the AI Basic Act, risk classification is led by the digital ministry, to be completed within two years and connected with local governments. Wu warned that handing important personal data to an AI agent for unrestricted use could cause unexpected harm, and whether the service itself has vulnerabilities is still unclear and under observation. Taiwan's public currently has no formal AI-agent user guidelines, leaving authorisation of email, accounts and payments to users' own judgement.",
+      "tag": "policy",
+      "tagLabel": "政策",
+      "title": "台灣 AI 代理人指引年底前發布，舊指引已廢、風險分級兩年內完成",
+      "title_en": "未確認",
+      "title_zh": "台灣 AI 代理人指引年底前發布，舊指引已廢、風險分級兩年內完成"
+    }
+  ],
+  "hero": "過去 24 小時，三家同日競逐電腦代理入口：OpenAI 推出 Skydive 讓 ChatGPT 語音即時操控 Mac，Google 推出免費 Gemini 代理先在四國開放，DeepSeek 更新 V4.1 Flash 至 1214 版並以 MIT 開源權重；Meta 掃描 2,000 萬本書的計畫經法院文件曝光，AI 工具 Artex 助駭客攻陷至少 80 個美國政府系統。",
+  "hero_en": "In the past 24 hours, three companies raced for the computer-agent gateway on the same day: OpenAI launched Skydive for real-time voice control of Macs via ChatGPT, Google launched a free Gemini agent in four countries first, and DeepSeek updated V4.1 Flash to the 1214 version with MIT-licensed weights; Meta's plan to scan 20 million books surfaced in court documents, and the Artex AI tool helped hackers breach at least 80 US government systems.",
+  "is_latest": true,
+  "issue": "2026-12-15",
+  "label": "12-15",
+  "meta": "時間視窗：2026-12-14 09:00 至 2026-12-15 09:00（台北時間）· 共 15 條",
+  "notes": [
+    "本期 15 條，時間視窗為 2026-12-14 09:00 至 2026-12-15 09:00（台北時間）。方案 B：發布類條目 Skydive、Gemini 代理、DeepSeek V4.1 Flash-1214、豆包下線、Kling 4.5 Preview、Apple 27.3 皆雙來源核對事件日期，通過；單一來源或同源者已降級為據報導並逐條註明（Cloudflare 合約、Meta Project Vellum 曝光、華為營收指引）。",
+    "邊界條目說明：Meta Project Vellum 為過去內部計畫、12 月 14 日曝光；Artex 攻擊發生於視窗內週末、12 月 14 日揭露；Perplexity 為執行長 12 月 14 日披露近期完成募資，交割日未公布；華為致辭日期各源不一，視窗內為報導披露。",
+    "排除說明（事件日在視窗外或上一期已報導）：GPT-6.3 Astra 發布（12 月 11 日）、Anthropic 49 萬用戶調查（12 月 10 日）、AlphaFold Kinome（12 月 10 日）、阿里 HappyWan（12 月 8 日）、OpenAI 中國子公司（10 月註冊、12 月 11 日披露）、英國首相 G20 發言（上一期已報）、OpenAI NORAD 聖誕活動與客戶故事（新聞價值低）。未收錄候選：ClickHouse 5 億美元 Series E、Antares Nuclear 4.65 億美元、阿根廷 AI 園區 35 億美元意向、Kodiak 無人貨運、WhatsApp 逐出第三方 AI 助理、Anthropic 解禁前股價、字節 Seed3D 3.0、OpenRouter 周榜、子午線光年種子輪、騰訊 WorkBuddy Code 更名、亞洲大學機器人中心、薩克斯監管俘獲指控、OiiOii 模型競技場。",
+    "未讀取與覆蓋說明：OpenAI 新聞 RSS 與 Bloomberg Technology RSS 直接讀取成功；DeepMind、Anthropic、Microsoft AI、NVIDIA 官方以搜尋核對，視窗內未見新公告（Gemini 代理官方公告頁未取得）；VentureBeat 以搜尋核實；The Verge、Ars Technica、MIT Technology Review、Wired 以搜尋與聚合站核實；中文媒體 36 氪、機器之心、量子位、鈦媒體、雷鋒網、新智元、智東西、虎嗅、TechOrange、科技新報、T 客邦多以搜尋索引核實。跑分榜：LMArena、Artificial Analysis、Aider、SWE-bench、HELM、LiveBench 視窗內無登頂、超車或新模型上榜；Hugging Face Open LLM Leaderboard 未直接讀取、結論未核實。社群：X、Reddit、知乎未直接讀取，以媒體與彙整核實。"
+  ],
+  "notes_en": [
+    "15 items; window 2026-12-14 09:00 to 2026-12-15 09:00 Taipei time. Plan B: launch items Skydive, the Gemini agent, DeepSeek V4.1 Flash-1214, the Doubao shutdown, Kling 4.5 Preview and Apple 27.3 were each date-checked against two sources and passed; single-source items are downgraded to 'according to reports' with per-item notes (the Cloudflare deal, the Meta Project Vellum disclosure, Huawei's revenue guidance).",
+    "Boundary items: Meta Project Vellum was a past internal plan disclosed on December 14; the Artex attacks occurred over the weekend inside the window and were revealed on December 14; Perplexity's chief executive disclosed a recently closed round on December 14 with no closing date; Huawei's speech date differs across sources, with reporting disclosed inside the window.",
+    "Exclusions (event dates outside the window or covered previously): GPT-6.3 Astra launch (December 11), Anthropic's 490,000-user survey (December 10), AlphaFold Kinome (December 10), Alibaba HappyWan (December 8), OpenAI's China subsidiary (registered in October, disclosed December 11), the UK prime minister's G20 remarks (previous issue), and OpenAI's NORAD holiday activity and customer stories (low news value). Candidates not included: ClickHouse's US$500 million Series E, Antares Nuclear's US$465 million, the US$3.5 billion Argentina AI park intention, Kodiak driverless trucking, WhatsApp removing third-party AI assistants, Anthropic's pre-lockup share fall, ByteDance Seed3D 3.0, the OpenRouter weekly ranking, Meridian Light-Year's seed round, Tencent's WorkBuddy Code rebrand, Asia University's robotics centre, Sacks's regulatory-capture accusation, and OiiOii's model arena.",
+    "Coverage: OpenAI News RSS and Bloomberg Technology RSS were read directly; DeepMind, Anthropic, Microsoft AI and NVIDIA official channels were checked by search with no new announcements in the window (Google's official Gemini agent page was not obtained); VentureBeat was verified by search; The Verge, Ars Technica, MIT Technology Review and Wired via search and aggregators; Chinese outlets including 36Kr, JiQizhixin, QbitAI, TMTPost, Leiphone, Xinzhiyuan, Zhidx, Huxiu, TechOrange, TechNews and T客邦 mostly via search indexes. Leaderboards: LMArena, Artificial Analysis, Aider, SWE-bench, HELM and LiveBench had no new top rank, overtake or entrant in the window; the Hugging Face Open LLM Leaderboard was not read directly and remains unverified. X, Reddit and Zhihu were not read directly and were verified via media and roundups."
+  ],
+  "tldr": [
+    {
+      "n": 1,
+      "text": "OpenAI 12 月 14 日在 ChatGPT Mac 版推出 Skydive，使用者可用語音或文字指示 ChatGPT 即時查看螢幕、點擊、輸入並跨應用程式完成任務，以即時螢幕串流取代逐張截圖。OpenAI 稱預設速度反應快 17 倍、最快模式 26 倍（每分鐘點擊 300 次），底層模型為 GPT-6.1 Terra，OSWorld 2.1 每任務約 2 分鐘、舊版約 11 分鐘。首波開放歐洲經濟區、英國與瑞士以外的 Pro 用戶及全球 Business Premium 用戶，Free、Go、Plus 暫不開放；每月 100 美元方案全額用於 Skydive 約每週 5 小時。OpenAI 稱不儲存螢幕影像、影片或麥克風音訊，敏感動作仍須使用者確認。電腦操作代理由此從「下指令等結果」走向即時協作，但隱私與誤操作風險同步放大。"
+    },
+    {
+      "n": 2,
+      "text": "Google 12 月 14 日推出重新設計的消費版 Gemini 代理，在 Gemini App 新增「Agent」分頁，以單一連續對話串承接脈絡，連接 Calendar、Gmail、Drive 等 Google 應用程式。該代理可主動整理收件匣與行事曆重點、研究與監控商品、透過 Universal Commerce Protocol 下單、代打電話查庫存與報價並預約回報；美國 Android 另加 Google Messages 連接器，Gemini Live 新功能擴至 70 多種語言。首波免費開放美國、加拿大、澳洲與南韓用戶，涵蓋 Android、iOS、網頁、macOS 與 Windows，更多國家預計 2027 年初加入，英國與歐洲經濟區暫不在新功能開放範圍。Google 先前已有企業版 Gemini agent 與 Minis，產品線趨於複雜。此舉顯示個人代理競爭從聊天機器人轉向能主動提醒、打電話與付款的常駐代理。"
+    },
+    {
+      "n": 3,
+      "text": "DeepSeek 12 月 14 日將 V4.1 Flash 更新為 DeepSeek-V4.1-Flash-1214，是 9 月 10 日首發、10 月 17 日 1017 版後的第三次迭代，網頁版、App 與 API 同步切換，API 呼叫方式、模型名稱 deepseek-flash 與價格不變，上下文 1M、最大輸出 384K。官方稱該版本由 NVIDIA GPU 與昇騰 Ascend 950DT 聯合訓練，以並行工具呼叫減少等待，重點強化長時間自主操作電腦的能力，支援 DeepSeek Harness、Codex、Claude Code 與 OpenCode 等框架。官方公布 Terminal Bench 4.1 為 61.1、OSWorld V2.1 為 83.3、SWE-sweep 為 13.1，權重以 MIT 授權在 Hugging Face 公開。Hacker News 與 r/LocalLLaMA 當日熱議，關注集中於代理能力與雙晶片生態訓練。同時使用美國與華為兩套晶片生態，可降低單一供應鏈依賴，也呼應昇騰適配主線。"
+    },
+    {
+      "n": 4,
+      "text": "作者與出版商版權訴訟中解封的內部文件 12 月 14 日經報導曝光，顯示 Meta 的 Project Vellum 曾探索在數月內買下並掃描多達 2,000 萬本書，切除書脊後工業掃描，資料用於 Muse Spark 家族模型。文件提到一個情境是以 2,000 萬至 8,000 萬美元在一至兩週內買 100 萬本書，並討論德州「超級掃描站」，供應商包括 ARC Document Solutions 與 Innodata，另有以 STEM 教科書為主的「golden list」。轉向實體書的原因是 Anthropic 案判決暗示盜版書訓練有法律風險、買書掃描可能屬合理使用；Meta 發言人稱法院已認定此做法屬合理使用。是否達到 2,000 萬本目標、德州站是否建成，文件未明。此事牽動訓練資料合法取得的成本與版權訴訟走向。"
+    },
+    {
+      "n": 5,
+      "text": "Microsoft 網頁伺服器漏洞 NemesIIS（CVE-2026-142748）可無需帳密接管伺服器，Microsoft 12 月 8 日發布緊急修補後，駭客在揭露數小時內大規模利用，攻擊於 12 月 14 日揭露。資安公司 SOCRadar 與 InfraWatch 偵測到至少 80 個政府系統遭 Artex AI 駭客工具攻擊，該工具可自主進行攻擊，攻擊者筆記以中文書寫，身分未明。據 Reuters 查核，受影響單位包括 NASA、國家公園管理局、能源部，專利商標局證實「very limited」入侵並稱發生於 12 月 11 日。研究人員 Anurag Sen 稱聯邦 .gov 網域至少 1,800 台伺服器未修補，含警政、911、緊急警報與健康入口網站，社會安全局週末切斷部分與各州的電腦連線防範。此事顯示 AI 自動化把漏洞揭露到大規模利用的時間壓縮至數小時。"
+    },
+    {
+      "n": 6,
+      "text": "豆包手機助手團隊 12 月 14 日公告，系統級智能體於同日 22 時下線，受影響機型為努比亞 M153 與努比亞 NaviX Ultra，豆包 App 與語音助手仍可正常使用。系統級智能體原本能辨識螢幕、模擬點擊滑動跨應用執行比價下單、查車票酒店等任務，是豆包手機核心賣點。背景是 9 月 14 日消費版推出並發布螢幕自動化操作聲明協議，10 月 14 日公示期結束後，包括微信、淘寶、支付寶、美團、小紅書在內共 155 款主要應用正式拒絕被智能體操作。補償方案包括隨身 WiFi、一年豆包會員、M153 手機或 Pad Pro 平板等選項，依機型而定。此事顯示智能體落地瓶頸不在模型能力，而在被操作應用的生態許可。"
+    },
+    {
+      "n": 7,
+      "text": "Perplexity 執行長 Aravind Srinivas 12 月 14 日在年末貼文中透露，公司近期以 350 億美元估值完成一輪募資，獲 NVIDIA「substantial backing」，金額未公布。公司前次為 2025 年 9 月以 200 億美元估值募 2 億美元。Srinivas 稱企業業務占營收 48%，包括財星百大中的 52 家；今年以來處理超過 1 quadrillion tokens，其中 74% 為 Computer 或 Teammates 的代理任務。公司正轉向以 FDE 驅動的企業業務。NVIDIA 參投顯示晶片商持續以資本綁定模型與應用層客戶。"
+    },
+    {
+      "n": 8,
+      "text": "Oracle 12 月 14 日公布截至 11 月 30 日的會計年度第二季業績，總營收年增 38% 至 221 億美元，雲端總營收年增 80% 至 143 億美元，其中雲端基礎設施（IaaS）年增 146% 至 100 億美元，高於分析師預估約 90.6 億美元。季內與 Google、Meta 等客戶簽下合計 420 億美元新雲端基礎設施合約，德州 Abilene 吉瓦級 AI 資料中心園區提前完工。Bloomberg 指出交付疑慮仍存，投資人先前擔心其為 OpenAI 等客戶大舉舉債建資料中心。業績為 AI 基礎設施需求仍強的最新證據，但資本支出與債務壓力未消。"
+    },
+    {
+      "n": 9,
+      "text": "據 Bloomberg 12 月 14 日報導，Cloudflare 簽下 7 年期、總值逾 86 億美元合約，為一家領先美國 AI 公司提供運算基礎設施，是其首度為單一客戶專屬配置硬體容量。合約包括 79 億美元 CPU 運算與逾 7.5 億美元雲端服務，年均逾 12 億美元，客戶未具名。申報文件警示未來相當比例營收將依賴單一客戶。此案顯示 AI 運算需求外溢至傳統 CDN／邊緣網路業者，也帶來客戶集中風險。"
+    },
+    {
+      "n": 10,
+      "text": "OpenAI 12 月 14 日發文，由對齊主管 Kai Chen 與 OpenAI 署名，稱公司不追求「full recursive self-improvement」，即 AI 自行設計、訓練並採用下一代模型、人類不評估與決定取捨的封閉迴圈。文章稱在人類定義與審查的界限內自動化實驗或合成資料生成，不算完全遞迴自我改進，但仍有風險、需要節奏控制。公司把「人類理解」列為明確目標，稱寧可接受較慢進展與較低效率系統，也要保留理解與形塑世界的能力，相關團隊更名為 Research Intelligence。大規模訓練前，人類研究負責人須提出證據並接受提問，工作負載負責人須簽署安全案例證明。此文與 Anthropic 同期談遞迴自我改進加速形成對照。"
+    },
+    {
+      "n": 11,
+      "text": "據 12 月 14 日財新、MoneyDJ 與道瓊報導披露，華為輪值董事長徐直軍在供應夥伴大會致辭稱，2026 年經營穩健、規模有望突破歷史最高值超過 1 兆元人民幣，整體好於預期；若兌現將超越 2020 年 8,914 億元紀錄，也是成立 39 年來首破兆元，但屬管理層指引、非年報數字。財新稱計算業務今年營收已破 1,000 億元，研發投入首次超過無線業務。昇騰 AI 計算產品出貨量突破百萬、超出年初預期，未來五年有望十倍增長，晶片以幾乎一年一代、算力翻倍演進，主要短板仍是供應不足。鴻蒙終端突破 1 億，但記憶體漲價與消費低迷使明後年終端可能遇暫時困難。"
+    },
+    {
+      "n": 12,
+      "text": "快手可靈 12 月 14 日上線 Kling 4.5 Preview，為下一代模型搶先版，完整版仍在打磨、未給日期；前代 Kling 4.0 於 9 月、Kling Image 4.0 於 11 月推出。單次生成 3 至 45 秒（4.0 上限 30 秒），提示詞上限 16,000 tokens，可指定鏡頭順序、動作與節奏，並原生生成音樂、多語言人聲與對嘴，對白支援新增 18 種以上語言。新增 Draft Mode 先以 480p 低成本試鏡、定稿再出 1080p，據報導國內折扣價為 480p 每秒 0.11 元人民幣、1080p 每秒 0.57 元，官方未公布正式定價。全球訂閱用戶可經網站與 MCP 使用，API 開放部分企業與開發者。45 秒與阿里 HappyWan 同級，顯示影片模型競爭焦點轉向長敘事與成本。"
+    },
+    {
+      "n": 13,
+      "text": "Apple 12 月 14 日宣布延後 Siri Recap 與 Live Rewind 的公開推出，兩功能原定今年隨 watchOS 27.3 登場，僅支援 Apple Watch Series 12 與 Ultra 4。Siri Recap 全天聆聽對話並生成 AI 摘要，Live Rewind 顯示最近 15 秒對話逐字稿，屬 Audio Intelligence 功能。Apple 稱需繼續打磨並回應用戶與社群回饋，兩功能保留在開發者與公開測試版，未給新日期。27.3 更新本身 12 月 14 日照常推出，擴大 Siri AI 在應用程式中的能力，並帶到 HomePod mini 2 與 iPad 相機應用程式。常駐聆聽的隱私爭議是延後背景之一，據 Bloomberg 報導隱私反彈為因素，Apple 聲明未提及。"
+    },
+    {
+      "n": 14,
+      "text": "龍科三期擴建計畫 12 月 2 日獲行政院核定，開發面積約 104.65 公頃，估創造年產值新台幣 5,500 億元、帶動 4,500 個就業機會，目標 2028 年底陸續取得用地。國科會主委吳誠文 12 月 14 日在立法院表示，台積電已明確表達進駐意願，但仍視二階環評進度（估約 2 年）與相關問題能否解決，導入何種先進製程須經台積電董事會決定。終期用電需求約 645MW，經濟部與台電已完成供電規劃、稱供電無虞。龍潭園區現有台積電 12 吋晶圓先進封裝、艾克爾封測與欣銓 AI ASIC 高階測試，未來可望形成晶圓製造加先進封裝聚落。台積電 2023 年 10 月曾因居民反對放棄龍潭建廠，此次意願表態具指標意義，但尚非投資定案。"
+    },
+    {
+      "n": 15,
+      "text": "Meta 個人 AI 代理 Muse 12 月 10 日在台灣上線後，立委陳秀寳、洪孟楷、葉元之 12 月 14 日質詢個資風險，要求民眾版使用指引與退出機制。國科會主委吳誠文證實，國科會過去 AI 指引已過時廢除，重要內容併入數位發展部正在制定的規範，指引年底前發布，退出權將納入。人工智慧基本法之下，風險分類分級由數發部主政，兩年內完成並對接地方政府。吳誠文提醒，民眾若把重要個資交給 AI 代理人任意使用，可能造成意想不到的負面影響，服務本身有無漏洞尚不清楚、還在觀察。台灣民眾目前尚無正式 AI 代理人使用指引，授權信箱、帳號與付款功能的判斷仍靠使用者自理。"
+    }
+  ],
+  "tldr_en": [
+    {
+      "n": 1,
+      "text": "On December 14 OpenAI launched Skydive in ChatGPT for Mac, letting users direct ChatGPT by voice or text to view the screen in real time, click, type and complete tasks across apps, replacing screenshot-by-screenshot control with live screen streaming. OpenAI says the default speed reacts 17 times faster and the fastest mode 26 times faster (300 clicks per minute), powered by GPT-6.1 Terra, with OSWorld 2.1 tasks taking about 2 minutes versus about 11 minutes before. It rolls out first to Pro users outside the EEA, UK and Switzerland and to Business Premium users globally, not to Free, Go or Plus; a US$100 monthly plan spent entirely on Skydive buys roughly 5 hours a week. OpenAI says it does not store screen images, video or microphone audio, and sensitive actions still need user confirmation. Computer-use agents thus move from 'give an instruction and wait' toward real-time collaboration, with privacy and misoperation risks rising in step."
+    },
+    {
+      "n": 2,
+      "text": "On December 14 Google launched a redesigned consumer Gemini agent, adding an 'Agent' tab in the Gemini app that works in a single continuous conversation thread connected to Calendar, Gmail, Drive and other Google apps. The agent can proactively summarise inbox and calendar highlights, research and monitor products, place orders via the Universal Commerce Protocol, call merchants to check stock and prices, and book and report back; US Android adds a Google Messages connector, and new Gemini Live features extend to more than 70 languages. It rolls out free first to users in the US, Canada, Australia and South Korea across Android, iOS, web, macOS and Windows, with more countries expected in early 2027 and the UK and EEA excluded from the new features for now. Google already had an enterprise Gemini agent and Minis, making the product line more complex. The move shows personal-agent competition shifting from chatbots to resident agents that remind, call and pay."
+    },
+    {
+      "n": 3,
+      "text": "On December 14 DeepSeek updated V4.1 Flash to DeepSeek-V4.1-Flash-1214, the third iteration after its September 10 debut and the October 17 '1017' version, switching web, app and API together while keeping the API call method, the deepseek-flash model name and pricing unchanged, with 1M context and 384K maximum output. The company says the version was jointly trained on NVIDIA GPUs and Ascend 950DT, uses parallel tool calls to cut waiting, and focuses on long-running autonomous computer operation, supporting frameworks including DeepSeek Harness, Codex, Claude Code and OpenCode. Official scores include Terminal Bench 4.1 at 61.1, OSWorld V2.1 at 83.3 and SWE-sweep at 13.1, with weights released on Hugging Face under the MIT licence. Hacker News and r/LocalLLaMA debated it the same day, focusing on agent capability and dual-chip-ecosystem training. Training across both US and Huawei chip ecosystems reduces single-supply-chain dependence and fits the Ascend adaptation push."
+    },
+    {
+      "n": 4,
+      "text": "Internal documents unsealed in the authors' and publishers' copyright litigation were reported on December 14, showing Meta's Project Vellum explored buying and scanning up to 20 million books over several months, cutting off spines for industrial scanning to train the Muse Spark model family. One scenario in the documents was spending US$20 million to US$80 million to buy 1 million books in one to two weeks, with discussion of a Texas 'super scanning' site, suppliers including ARC Document Solutions and Innodata, and a STEM-textbook 'golden list'. The turn to physical books followed the Anthropic ruling suggesting pirated-book training carries legal risk while buying and scanning may qualify as fair use; a Meta spokesperson said courts have found the practice fair use. Whether the 20-million target was reached or the Texas site built is not stated. The case bears on the cost of legally acquiring training data and the direction of copyright litigation."
+    },
+    {
+      "n": 5,
+      "text": "The Microsoft web-server flaw NemesIIS (CVE-2026-142748) allows server takeover without credentials; after Microsoft issued an emergency patch on December 8, attackers exploited it at scale within hours of disclosure, with the attacks revealed on December 14. Security firms SOCRadar and InfraWatch detected at least 80 government systems hit with the Artex AI hacking tool, which can attack autonomously; the attackers' notes were written in Chinese and their identity is unknown. Reuters checks found NASA, the National Park Service and the Department of Energy among those affected, while the Patent and Trademark Office confirmed a 'very limited' intrusion it said occurred on December 11. Researcher Anurag Sen said at least 1,800 federal .gov servers remained unpatched, including police, 911, emergency-alert and health portals, and the Social Security Administration cut some state computer links over the weekend. The episode shows AI automation compressing the time from vulnerability disclosure to mass exploitation to hours."
+    },
+    {
+      "n": 6,
+      "text": "The Doubao phone-assistant team announced on December 14 that its system-level agent would shut down at 22:00 that day, affecting the Nubia M153 and Nubia NaviX Ultra, while the Doubao app and voice assistant keep working. The system-level agent could recognise screens and simulate taps and swipes across apps to compare prices, place orders and check train tickets and hotels, and was the Doubao phone's core selling point. After the consumer version launched on September 14 with a screen-automation protocol statement, and the notice period ended on October 14, 155 major apps including WeChat, Taobao, Alipay, Meituan and Xiaohongshu formally refused to be operated by the agent. Compensation options include a portable WiFi device, a year of Doubao membership, an M153 phone or a Pad Pro tablet depending on model. The episode shows the agent bottleneck is not model capability but ecosystem permission from the apps being operated."
+    },
+    {
+      "n": 7,
+      "text": "Perplexity chief executive Aravind Srinivas disclosed in a year-end post on December 14 that the company recently closed a funding round at a US$35 billion valuation with 'substantial backing' from NVIDIA, without disclosing the amount. Its previous round was US$200 million at a US$20 billion valuation in September 2025. Srinivas said enterprise business accounts for 48% of revenue, including 52 of the Fortune 100, and that the company has processed over 1 quadrillion tokens this year, 74% of them agent tasks from Computer or Teammates. The company is shifting toward an FDE-driven enterprise business. NVIDIA's participation shows chipmakers continuing to bind model and application-layer customers with capital."
+    },
+    {
+      "n": 8,
+      "text": "Oracle reported fiscal second-quarter results for the period ended November 30 on December 14, with total revenue up 38% year on year to US$22.1 billion and total cloud revenue up 80% to US$14.3 billion, including cloud infrastructure (IaaS) up 146% to US$10 billion, above analyst estimates of about US$9.06 billion. It signed US$42 billion in new cloud infrastructure contracts with customers including Google and Meta during the quarter, and its gigawatt-scale AI data-centre campus in Abilene, Texas was completed ahead of schedule. Bloomberg noted delivery concerns persist, after investors worried about heavy borrowing to build data centres for customers such as OpenAI. The results are the latest evidence that AI infrastructure demand remains strong, while capital spending and debt pressure have not eased."
+    },
+    {
+      "n": 9,
+      "text": "According to Bloomberg on December 14, Cloudflare signed a seven-year deal worth more than US$8.6 billion to provide computing infrastructure to a leading US AI company, its first dedicated hardware capacity for a single customer. The contract includes US$7.9 billion of CPU computing and more than US$750 million of cloud services, averaging over US$1.2 billion a year, with the customer unnamed. Filings warn a substantial share of future revenue will depend on a single customer. The deal shows AI computing demand spilling over to traditional CDN and edge-network providers, along with customer-concentration risk."
+    },
+    {
+      "n": 10,
+      "text": "OpenAI published a post on December 14, signed by alignment lead Kai Chen and OpenAI, saying it will not pursue 'full recursive self-improvement' — a closed loop where AI designs, trains and adopts the next model generation without humans evaluating and deciding. Automating experiments or synthetic-data generation within human-defined and reviewed bounds does not count as full recursive self-improvement, the post says, but still carries risk and needs pacing. The company lists 'human understanding' as an explicit goal, saying it would accept slower progress and less efficient systems to preserve the ability to understand and shape the world, and renamed the relevant team Research Intelligence. Before large training runs, human research leads must present evidence and face questioning, and workload owners must sign safety cases. The post contrasts with Anthropic's contemporaneous discussion of accelerating recursive self-improvement."
+    },
+    {
+      "n": 11,
+      "text": "According to Caixin, MoneyDJ and Dow Jones reports disclosed on December 14, Huawei rotating chairman Xu Zhijun told a supplier conference that 2026 operations were steady and scale could exceed a record 1 trillion yuan, better than expected; if realised it would surpass the 2020 record of 891.4 billion yuan and be the first trillion-yuan year in its 39-year history, though this is management guidance, not audited results. Caixin said computing revenue has passed 100 billion yuan this year, with R&D spending exceeding the wireless business for the first time. Ascend AI computing shipments passed one million, above early-year expectations, and could grow tenfold over five years, with chips advancing roughly a generation a year and doubling compute, while supply shortage remains the main constraint. HarmonyOS terminals passed 100 million, but memory price rises and weak consumption may pressure terminals in the next two years."
+    },
+    {
+      "n": 12,
+      "text": "Kuaishou's Kling launched Kling 4.5 Preview on December 14, an early version of its next-generation model with the full version still in development and undated; Kling 4.0 arrived in September and Kling Image 4.0 in November. It generates 3 to 45 seconds at once (versus a 30-second cap for 4.0), accepts prompts up to 16,000 tokens, lets users specify shot order, action and pacing, and natively generates music, multilingual vocals and lip sync, with dialogue support adding more than 18 languages. A new Draft Mode previews at low-cost 480p before final 1080p output; reported domestic discount pricing is 0.11 yuan per second at 480p and 0.57 yuan at 1080p, with no official list price published. Global subscribers can use it via the website and MCP, with API access for some enterprises and developers. At 45 seconds it matches Alibaba's HappyWan, showing video-model competition shifting to long narrative and cost."
+    },
+    {
+      "n": 13,
+      "text": "Apple announced on December 14 that it is delaying the public launch of Siri Recap and Live Rewind, originally due this year with watchOS 27.3 and limited to Apple Watch Series 12 and Ultra 4. Siri Recap listens to conversations all day and generates AI summaries, while Live Rewind shows a transcript of the last 15 seconds, both Audio Intelligence features. Apple said it needs more polish and to respond to user and community feedback, keeping both in developer and public betas with no new date. The 27.3 update itself shipped on December 14 as planned, expanding Siri AI in apps and bringing it to HomePod mini 2 and the iPad camera app. Privacy controversy over always-on listening is part of the backdrop; Bloomberg reported privacy backlash as a factor, which Apple's statement did not mention."
+    },
+    {
+      "n": 14,
+      "text": "The Longtan Science Park phase-3 expansion was approved by the Executive Yuan on December 2, covering about 104.65 hectares, with estimated annual output of NT$550 billion and 4,500 jobs, targeting land acquisition from late 2028. National Science and Technology Council minister Wu Cheng-wen told the legislature on December 14 that TSMC has clearly expressed interest in moving in, subject to the second-stage environmental review (estimated at about two years) and related issues, with the advanced process node to be decided by TSMC's board. Final power demand is about 645MW, with the economics ministry and Taipower saying supply planning is complete. Longtan already hosts TSMC 12-inch advanced packaging, Amkor packaging and testing, and Ardentec AI ASIC testing, potentially forming a wafer-fab plus advanced-packaging cluster. TSMC abandoned a Longtan fab in October 2023 after resident opposition, making this expression of interest significant, though it is not yet an investment decision."
+    },
+    {
+      "n": 15,
+      "text": "After Meta's personal AI agent Muse launched in Taiwan on December 10, legislators Chen Hsiu-pao, Hung Meng-kai and Yeh Yuan-chih questioned personal-data risks on December 14, demanding public user guidelines and an exit mechanism. NSTC minister Wu Cheng-wen confirmed the council's previous AI guidance is outdated and scrapped, with key content folded into rules the Ministry of Digital Affairs is drafting, to be issued by year-end including exit rights. Under the AI Basic Act, risk classification is led by the digital ministry, to be completed within two years and connected with local governments. Wu warned that handing important personal data to an AI agent for unrestricted use could cause unexpected harm, and whether the service itself has vulnerabilities is still unclear and under observation. Taiwan's public currently has no formal AI-agent user guidelines, leaving authorisation of email, accounts and payments to users' own judgement."
+    }
+  ],
+  "top3": [
+    {
+      "n": 1,
+      "rank": 1,
+      "title": "OpenAI 推出 Skydive，ChatGPT 可用語音即時操控 Mac",
+      "blurb": "OpenAI 12 月 14 日在 ChatGPT Mac 版推出 Skydive，使用者可用語音或文字指示 ChatGPT 即時查看螢幕、點擊、輸入並跨應用程式完成任務，以即時螢幕串流取代逐張截圖。OpenAI 稱預設速度反應快 17 倍、最快模式 26 倍（每分鐘點擊 300 次），底層模型為 GPT-6.1 Terra，OSWorld 2.1 每任務約 2 分鐘、舊版約 11 分鐘。首波開放歐洲經濟區、英國與瑞士以外的 Pro 用戶及全球 Business Premium 用戶，Free、Go、Plus 暫不開放；每月 100 美元方案全額用於 Skydive 約每週 5 小時。OpenAI 稱不儲存螢幕影像、影片或麥克風音訊，敏感動作仍須使用者確認。電腦操作代理由此從「下指令等結果」走向即時協作，但隱私與誤操作風險同步放大。",
+      "blurb_en": "On December 14 OpenAI launched Skydive in ChatGPT for Mac, letting users direct ChatGPT by voice or text to view the screen in real time, click, type and complete tasks across apps, replacing screenshot-by-screenshot control with live screen streaming. OpenAI says the default speed reacts 17 times faster and the fastest mode 26 times faster (300 clicks per minute), powered by GPT-6.1 Terra, with OSWorld 2.1 tasks taking about 2 minutes versus about 11 minutes before. It rolls out first to Pro users outside the EEA, UK and Switzerland and to Business Premium users globally, not to Free, Go or Plus; a US$100 monthly plan spent entirely on Skydive buys roughly 5 hours a week. OpenAI says it does not store screen images, video or microphone audio, and sensitive actions still need user confirmation. Computer-use agents thus move from 'give an instruction and wait' toward real-time collaboration, with privacy and misoperation risks rising in step."
+    },
+    {
+      "n": 2,
+      "rank": 2,
+      "title": "Google 推出免費 Gemini 代理，先在四國逐步開放",
+      "blurb": "Google 12 月 14 日推出重新設計的消費版 Gemini 代理，在 Gemini App 新增「Agent」分頁，以單一連續對話串承接脈絡，連接 Calendar、Gmail、Drive 等 Google 應用程式。該代理可主動整理收件匣與行事曆重點、研究與監控商品、透過 Universal Commerce Protocol 下單、代打電話查庫存與報價並預約回報；美國 Android 另加 Google Messages 連接器，Gemini Live 新功能擴至 70 多種語言。首波免費開放美國、加拿大、澳洲與南韓用戶，涵蓋 Android、iOS、網頁、macOS 與 Windows，更多國家預計 2027 年初加入，英國與歐洲經濟區暫不在新功能開放範圍。Google 先前已有企業版 Gemini agent 與 Minis，產品線趨於複雜。此舉顯示個人代理競爭從聊天機器人轉向能主動提醒、打電話與付款的常駐代理。",
+      "blurb_en": "On December 14 Google launched a redesigned consumer Gemini agent, adding an 'Agent' tab in the Gemini app that works in a single continuous conversation thread connected to Calendar, Gmail, Drive and other Google apps. The agent can proactively summarise inbox and calendar highlights, research and monitor products, place orders via the Universal Commerce Protocol, call merchants to check stock and prices, and book and report back; US Android adds a Google Messages connector, and new Gemini Live features extend to more than 70 languages. It rolls out free first to users in the US, Canada, Australia and South Korea across Android, iOS, web, macOS and Windows, with more countries expected in early 2027 and the UK and EEA excluded from the new features for now. Google already had an enterprise Gemini agent and Minis, making the product line more complex. The move shows personal-agent competition shifting from chatbots to resident agents that remind, call and pay."
+    },
+    {
+      "n": 3,
+      "rank": 3,
+      "title": "DeepSeek 更新 V4.1 Flash 至 1214 版，英偉達與昇騰 950DT 聯合訓練、權重 MIT 開源",
+      "blurb": "DeepSeek 12 月 14 日將 V4.1 Flash 更新為 DeepSeek-V4.1-Flash-1214，是 9 月 10 日首發、10 月 17 日 1017 版後的第三次迭代，網頁版、App 與 API 同步切換，API 呼叫方式、模型名稱 deepseek-flash 與價格不變，上下文 1M、最大輸出 384K。官方稱該版本由 NVIDIA GPU 與昇騰 Ascend 950DT 聯合訓練，以並行工具呼叫減少等待，重點強化長時間自主操作電腦的能力，支援 DeepSeek Harness、Codex、Claude Code 與 OpenCode 等框架。官方公布 Terminal Bench 4.1 為 61.1、OSWorld V2.1 為 83.3、SWE-sweep 為 13.1，權重以 MIT 授權在 Hugging Face 公開。Hacker News 與 r/LocalLLaMA 當日熱議，關注集中於代理能力與雙晶片生態訓練。同時使用美國與華為兩套晶片生態，可降低單一供應鏈依賴，也呼應昇騰適配主線。",
+      "blurb_en": "On December 14 DeepSeek updated V4.1 Flash to DeepSeek-V4.1-Flash-1214, the third iteration after its September 10 debut and the October 17 '1017' version, switching web, app and API together while keeping the API call method, the deepseek-flash model name and pricing unchanged, with 1M context and 384K maximum output. The company says the version was jointly trained on NVIDIA GPUs and Ascend 950DT, uses parallel tool calls to cut waiting, and focuses on long-running autonomous computer operation, supporting frameworks including DeepSeek Harness, Codex, Claude Code and OpenCode. Official scores include Terminal Bench 4.1 at 61.1, OSWorld V2.1 at 83.3 and SWE-sweep at 13.1, with weights released on Hugging Face under the MIT licence. Hacker News and r/LocalLLaMA debated it the same day, focusing on agent capability and dual-chip-ecosystem training. Training across both US and Huawei chip ecosystems reduces single-supply-chain dependence and fits the Ascend adaptation push."
+    }
+  ],
+  "weekday": "星期二"
+}
