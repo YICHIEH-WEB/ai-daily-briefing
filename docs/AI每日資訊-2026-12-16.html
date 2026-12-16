@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 每日早報 · 2026-12-16</title>
+<style>
+  :root{
+    --bg:#faf8f4; --card:#fffdf9; --ink:#1d1915; --muted:#71685b; --faint:#a39a8a;
+    --hairline:#e9e0d0; --border:#ece3d2;
+    --ember:#b45309; --ember-deep:#8a3d05; --gold:#d9a441;
+    --serif:ui-serif,"Songti TC","STSong","Noto Serif TC","Noto Serif CJK TC",serif;
+    --mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace;
+    --dot-model:#b45309; --dot-funding:#3f7a4e; --dot-policy:#8a5a83;
+    --dot-app:#2f7d7a; --dot-oss:#5b6470; --dot-research:#7a6a9a; --dot-other:#a89f90;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#14110d; --card:#1d1814; --ink:#f1ebe0; --muted:#a79d8c; --faint:#6f665a;
+      --hairline:#2b251e; --border:#372d21;
+      --ember:#e5a05c; --ember-deep:#f2bc7d; --gold:#d9a441;
+      --dot-model:#e5a05c; --dot-funding:#82bd8d; --dot-policy:#c69dc2;
+      --dot-app:#82c6c1; --dot-oss:#9aa3ad; --dot-research:#b3a1d6; --dot-other:#8d8474;
+    }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","PingFang SC","Hiragino Sans GB","Microsoft JhengHei","Noto Sans TC",sans-serif;
+    line-height:1.75;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:680px;margin:0 auto;padding:36px 16px 72px}
+  .masthead{margin-bottom:30px}
+  .brand{display:flex;align-items:center;gap:9px;margin-bottom:14px}
+  .brand .mark{width:9px;height:9px;background:var(--ember);border-radius:2px;flex-shrink:0}
+  .brand .bt{font-family:var(--mono);font-size:11px;letter-spacing:.3em;color:var(--muted)}
+  .masthead h1{font-family:var(--serif);font-size:36px;font-weight:700;margin:0 0 8px;letter-spacing:.08em}
+  .dateline{font-size:14.5px;color:var(--muted);margin:0 0 4px}
+  .dayline{font-family:var(--mono);font-size:11px;letter-spacing:.22em;color:var(--faint);margin:0 0 4px}
+  .meta{font-size:12.5px;color:var(--faint);margin:0}
+  .signal{height:3px;margin-top:20px;border-radius:2px;
+    background:linear-gradient(90deg,var(--ember) 0%,var(--gold) 45%,transparent 100%)}
+  .hero{font-family:var(--serif);font-size:15.5px;line-height:1.85;margin:0 0 30px}
+  section{margin-bottom:38px}
+  .sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:16px}
+  .sec-num{font-family:var(--mono);font-size:12px;color:var(--ember);letter-spacing:.1em;flex-shrink:0}
+  .sec-head h2{font-size:15px;margin:0;letter-spacing:.14em;font-weight:700;flex-shrink:0}
+  .sec-head .rule{flex:1;height:1px;background:var(--hairline);transform:translateY(-4px)}
+  .tldr{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:20px 20px 20px 12px}
+  .tldr ol{margin:0;padding-left:26px}
+  .tldr li{margin:8px 0;font-size:14px}
+  .tldr li::marker{font-family:var(--mono);font-size:12px;color:var(--ember)}
+  .tldr a{color:var(--ink);text-decoration:none;border-bottom:1px dotted var(--faint)}
+  .tldr a:hover{color:var(--ember);border-bottom-color:var(--ember)}
+  .top3{display:grid;gap:10px}
+  .mini{position:relative;background:var(--card);border:1px solid var(--border);border-radius:12px;
+    padding:15px 18px 15px 20px;overflow:hidden}
+  .mini::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;
+    background:linear-gradient(var(--ember),var(--gold))}
+  .mini .rank{font-family:var(--mono);font-size:11px;letter-spacing:.18em;color:var(--ember);display:block;margin-bottom:6px}
+  .mini a{color:var(--ink);text-decoration:none;font-weight:700;font-size:15px}
+  .mini a:hover{color:var(--ember)}
+  .mini p{margin:7px 0 0;font-size:13.5px;color:var(--muted)}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:14px;
+    padding:22px 20px;margin-bottom:14px;scroll-margin-top:16px}
+  .card .head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+  .num{font-family:var(--mono);font-size:12px;color:var(--faint);letter-spacing:.08em}
+  .card.is-top .num{color:var(--ember);font-weight:700}
+  .tag{display:inline-flex;align-items:center;font-size:11.5px;padding:2px 10px;border-radius:999px;
+    border:1px solid var(--border);color:var(--muted)}
+  .tag::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--dot,var(--faint));margin-right:7px;flex-shrink:0}
+  .tag-model{--dot:var(--dot-model)}
+  .tag-funding{--dot:var(--dot-funding)}
+  .tag-policy{--dot:var(--dot-policy)}
+  .tag-app{--dot:var(--dot-app)}
+  .tag-oss{--dot:var(--dot-oss)}
+  .tag-research{--dot:var(--dot-research)}
+  .tag-other{--dot:var(--dot-other)}
+  .card h3{font-family:var(--serif);font-size:19px;margin:2px 0 5px;line-height:1.55;font-weight:700}
+  .card .en{font-size:12.5px;color:var(--faint);margin:0 0 10px;font-style:italic}
+  .card .lede{font-size:14px;color:var(--muted);margin:0 0 12px;padding-left:10px;border-left:2px solid var(--ember)}
+  .card p.body{font-size:14.5px;margin:0 0 10px;text-align:justify}
+  .card .foot{margin-top:14px;padding-top:12px;border-top:1px dashed var(--hairline);
+    font-size:12.5px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 14px}
+  .card .foot a{color:var(--ember);text-decoration:none}
+  .card .foot a:hover{text-decoration:underline}
+  .card .foot .note{flex-basis:100%}
+  .src-label{font-weight:700;color:var(--muted)}
+  footer{border-top:1px solid var(--hairline);padding-top:20px;color:var(--muted);font-size:13px}
+  footer p{margin:0}
+  @media (max-width:560px){
+    .masthead h1{font-size:29px}
+    .card{padding:18px 16px}
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header class="masthead">
+    <div class="brand"><span class="mark"></span><span class="bt">AI DAILY BRIEFING</span></div>
+    <h1>AI 每日早報</h1>
+    <p class="dateline">2026 年 12 月 16 日 · 星期三</p>
+    <p class="dayline">WEDNESDAY · 台北時間</p>
+    <p class="meta">時間視窗：2026-12-15 09:00 至 2026-12-16 09:00（台北時間）· 共 15 條</p>
+    <div class="signal"></div>
+  </header>
+  <p class="hero">過去 24 小時，NVIDIA 危機再升級：據 Reuters 報導暫停向中國出貨四款合規 AI 晶片，股價同日跌至歷史高點腰斬；台積電選定德州布拉左斯郡建 226 億美元園區，OpenAI 則向國會提案新設聯邦 AI 監管機關。Google 與 NVIDIA 同日發布決策模型，歐盟提案禁止演算法開除員工，韓國免費「全民 AI」正式上線。</p>
+  <section>
+    <div class="sec-head"><span class="sec-num">01</span><h2>一句話速覽</h2><span class="rule"></span></div>
+    <div class="tldr"><ol>
+      <li><a href="#card-1">據 Reuters 12 月 15 日報導，NVIDIA 已告知中國客戶，暫停出貨四款仍符合美國出口規定的 AI 晶片，包括 L20、RTX Pro 5000 與 RTX Pro 6000D，第四款未具名，原因與暫停期限未說明，NVIDIA 未即時回應。報導同時指出，NVIDIA 取消原定 12 月小量出貨的新款 RTX Pro 5500，其串聯 256 張卡的機架系統總算力據稱會超過出口限制；字節跳動、阿里巴巴與騰訊先前訂購逾 300 萬張該卡，總價據報逾 350 億美元。背景是 NVIDIA 與執行長黃仁勳正面臨美國兩黨對其中國業務與晶片疑似轉運的審查，商務部長盧特尼克預定 12 月 17 日向參議院銀行委員會作證，說明出口許可處理。同日 NVIDIA 股價再跌約 3.5%，收在約 119.18 美元，較 10 月 6 日歷史高點 239.24 美元腰斬，市值蒸發近 2.9 兆美元，黃仁勳回任執行長當日的漲幅已全數回吐。這是 NVIDIA 自 2022 年美國限制高階晶片後「以合規降規產品維持中國銷售」策略的重大逆轉；其中國與香港客戶營收在截至 10 月 25 日的一季達 110.5 億美元，暫停若延續將直接衝擊該市場。</a></li>
+      <li><a href="#card-2">德州州長艾波特 12 月 15 日宣布，台積電已選定布拉左斯郡（Brazos County）作為新半導體製造園區設址，投資規模 226 億美元，第一階段將創造 2,099 個新工作機會。州政府已核給台積電 3,148.5 萬美元的德州企業基金補助（含 3 萬美元退伍軍人就業獎金）與 2.3 億美元的德州半導體創新基金補助，合計逾 2.6 億美元，專案同時符合德州 JETI 計畫資格。先前申請文件顯示，廠區占地逾 3,200 英畝、鄰近德州農工大學所在的 College Station，規劃一座或多座晶圓廠，據報採用 2 奈米或更先進製程，生產 AI、高效能運算與行動裝置晶片，建設期約 2027 至 2031 年。這是台積電在美國繼亞利桑那州鳳凰城園區後的另一重要製造據點；公司目前正同時在台灣與海外興建、配備約 20 座工廠，擴產速度前所未有。不過土地協議尚未具約束力、郡級稅務減免仍待表決，專案仍須政府核准與最終投資決定；宣布選址不等於已承諾動工，後續進度仍須觀察。</a></li>
+      <li><a href="#card-3">OpenAI 執行長奧特曼與總裁布羅克曼 12 月 15 日在華盛頓向國會議員與川普政府官員提案，新設專責 AI 的聯邦監管機關，並配套設立國際機構協調共同安全標準。提案機關聚焦最強大的 AI 系統，權力包括設定能力上限與安全檢查點、直接或透過獨立專家檢視 AI 開發，並要求未達標準的公司先解決風險才能繼續推進。奧特曼前一天已在佛州 G20 場邊向各國領袖推介此構想；OpenAI 全球事務長萊恩稱，該機關將為最強系統訂出「明確上限」，並在跨越上限前設安全檢查。背景是 OpenAI 主張 AI 應只以人類能控制的速度前進，並稱強制性安全標準已出現兩黨動能；微軟總裁史密斯亦敦促國會在 2027 年上半年通過 AI 安全法。目前這仍是公司提案而非法案，機關由誰領導、如何籌資、是否凌駕州法皆未說明；OpenAI 表示同時會繼續與加州等州合作。</a></li>
+      <li><a href="#card-4">歐盟執委會 12 月 15 日提出「優質就業法」（Quality Jobs Act）草案，禁止企業用 AI 或演算法決定開除員工或施加重大紀律處分，相關決定必須由人作出。草案同時賦予勞工要求僱主說明重大演算法決策、並請求人工複核的權利；暫時停職、罰款、降職或調職屬重大處分，警告等輕微措施仍可由演算法作出。僱主不得用演算法管理工具處理員工腦部資料、推斷敏感個人特徵，或預測個別勞工行為與權利行使；草案並納入下班離線權，保障非工作時間不回訊息不受不利對待。執委會估計歐盟約 22% 勞工、約 4,800 萬人處於密集演算法管理之下，系統以追蹤資料組織、監控、督導與評估工作；就業事務執委明扎圖稱「關於人們工作的決定必須留在人手中」。法案仍須歐洲議會與 27 個會員國批准，生效後各國有兩年時間轉化為國內法；歐洲工會聯合會批評草案力道不足，顯示勞資雙方對界線仍有分歧。</a></li>
+      <li><a href="#card-5">Anthropic 研究院 12 月 15 日發布內部代理擴張報告，揭露 2026 年 10 月其最常用內部平台約有 43,000 個 Claude 代理同時運作，8 月約 30,000 個，對比員工約 5,300 人，代理約為員工八倍。報告涵蓋 3 月至 10 月八個月資料：代理撰寫逾 90% 被合併進主程式庫的變更，8 月 Claude 主導公司 26% 的 AI 研發，2 月時還不到 1%；10 月公開內部頻道逾 99% 訊息與代理有關。Anthropic 指出，較大的代理團隊主要換來速度而非更好答案，約三分之一代理輸出用於自我與互相檢查；曾有團隊一天向另一代理請求許可 61,435 次，顯示規模化也帶來官僚式失控。同日發布的經濟指數報告《Undercurrents》估計，AI 自 2025 年起每年為美國勞動生產力成長帶來 0.3 至 1 個百分點的額外貢獻，且作者自承此數可能仍高估；AI 暴露高的產業生產力自 2022 年底升逾 20%，低暴露產業僅升 3%。報告同時指出，失業率與相對薪資尚無可見 AI 效應，勞工自認 AI 可完全代勞的任務占比由 4 月 36% 升至 10 月 44%；Anthropic 宣布經濟指數資料改為每月發布。</a></li>
+      <li><a href="#card-6">Google DeepMind 12 月 15 日發布音樂模型 Lyria 4，改採先規劃後生成的作法：先寫出帶時間戳的歌曲大綱，載明段落、速度、樂器、風格與歌詞，再渲染音訊。使用者可用自己的錄音、哼唱旋律或風格片段為基礎建構歌曲，並單獨修改一個段落、單一音軌或歌詞，不必整首重生；這解決前代 Lyria 3.5 改一處就要重做全曲的限制。Lyria 4 輸出曲長 45 秒至 5 分鐘、48kHz，支援跨語言歌詞翻譯並保留旋律，每首生成或編輯的曲目都帶不可聞的 SynthID 浮水印。同日上線管道包括 Google Flow Music、Gemini API 與 Google AI Studio，Gemini app 先開放符合資格的 Google AI Ultra 訂閱者預覽，企業版 API 為私人預覽。Lyria 4 把 AI 音樂從一次生成推向可編輯的共同製作，但版權、歌手聲音授權與平台分潤規則仍未隨模型一併解決，後續採用仍取決於權利安排。</a></li>
+      <li><a href="#card-7">Google 與 NVIDIA 12 月 15 日同日發布決策模型：這類模型不生成文字，而是對固定選項一次回傳機率分數，供代理迴路做路由、工具選擇與政策檢查。Google 的 Gemini Decision 2 在 Artificial Analysis Decision Index 得 79 分並列第一，較 Decision 1 的 66 分高 13 分，延遲降至 120 至 170 毫秒，原生支援文字、圖片、音訊、影片與 PDF，上下文 256K。Decision 2 定價維持每百萬輸入 token 0.10 美元、輸出免費，AI Studio 可用、企業版公開預覽；Google 稱 Decisions API 上線一個月來已評分逾 300 億次決策，但機率範圍改變，舊門檻須重新校準。NVIDIA 首款決策模型 Nemotron 3.5 Decision 為 8.49B 參數開放權重，以 OpenMDW 1.1 授權上架 Hugging Face，上下文 131,072 token、每題最多 256 個選項，有快速與精確兩種模式。Nemotron 在 Decision Index 得 66 分，NVIDIA 稱其在 5B 至 10B 級距延遲最低，單張 RTX PRO 6000 中位數約 18 毫秒；封閉登頂與開源可自架兩條路線同日成形，代理的小判斷正成為獨立品類。</a></li>
+      <li><a href="#card-8">韓國政府主導的免費「全民 AI」服務 12 月 15 日上午 10 時韓國時間正式上線，由 SKT、Kakao、KT 三家電信與平台業者以國產模型提供服務。使用者可經 App、網頁、電話、簡訊、KakaoTalk 與電視使用，支援 KTX 訂票、證明文件申請與福利查詢等公共服務代辦，不限於聊天問答。12 月 15 日至 30 日為 16 天公開試用期，政府將收集安全、偏見與準確度意見；2027 年相關預算約 2,500 億韓元，其中約 1,700 億用於 GPU 等算力。這是韓國主權 AI 政策的落地一步：以政府預算與本土業者模型，對抗外國 AI 服務在公共場景的滲透，並把使用門檻降到電話與簡訊層級。成效仍取決於試用期的錯誤率與民眾信任；若代辦公共服務出現誤辦，責任歸屬與救濟機制將是下一階段必須說清的問題。</a></li>
+      <li><a href="#card-9">PixVerse 12 月 15 日發布旗艦影片模型 V7，Beta 模式可單次連續生成最長 60 秒、帶原生音訊的影片，單次最多 40 個鏡頭，輸出最高 2K。V7 支援 0.1 秒精度的時間戳指令，可標記切鏡、台詞或音效位置，並可組合文字、圖片、音訊與影片參考，多語言原生音訊與畫面同次生成。廠商稱 V7 採 OmniCore 架構，生成速度約為同類旗艦模型的五倍、成本低約 75%，1080p 價格約每秒 0.9 元人民幣、API 每分鐘約 8.45 美元，數字為自家測試口徑。Artificial Analysis 當日榜單顯示，V7 在文生影片（帶音訊）排名第一，圖生影片並列第一附近，顯示長時長與原生音訊正成為影片模型的新門檻。V7 已上線 PixVerse 網頁與行動 App、API 平台及部分第三方平台；60 秒模式仍為 Beta，廠商與合作平台皆提醒正式成片宜用較短片段求穩。</a></li>
+      <li><a href="#card-10">Sakana AI 12 月 15 日開源其內部日常使用的編碼代理 Sakana Code，核心引擎與 CLI 以 Apache 2.0 授權上架 GitHub，提供 macOS 桌面 App 與 macOS、Linux CLI。同步推出的 Fugu Max v2 為預設模型，屬編排模型而非單一權重：把任務拆分後路由給開放、封閉與客製模型的混合池，單一模型失敗時可中途切換，但模型池組成未公開。Fugu Max v2 定價每百萬輸入 token 1 美元、輸出 4.5 美元、快取輸入 0.1 美元，輸入價為前代一半；12 月 15 日至 2027 年 1 月 31 日登入可領 10 美元額度，數量有限。Sakana 自報 Fugu Max v2 在 DeepSWE 得 85.0%、每任務成本 0.56 美元，並稱在多項基準以低一個數量級成本勝過前沿模型；所有數字為廠商自跑、對手分數來自第三方公開評測，未經獨立驗證。開源的是代理框架而非模型本身，預設體驗仍須登入付費 API，且 Fugu 不提供歐盟與歐洲經濟區使用；框架可檢視、模型不可檢視，是這次發布的邊界。</a></li>
+      <li><a href="#card-11">AI 可解釋性新創 Goodfire 12 月 15 日宣布完成 2 億美元 C 輪融資，由 NEA 領投，Zanbato、Battery Ventures 與 Sound Ventures 新進，Lightspeed、Salesforce 等既有投資人跟投。據 Semafor 報導，本輪估值約 21 億美元，公司公告未提估值數字；Goodfire 成立於 2024 年 6 月，協助實驗室解讀模型內部行為，是 OpenAI 11 月聘用的外部安全稽核方之一。公司計畫投入至少 1,000 萬美元完整逆向工程一個開源 Qwen 模型，執行長何艾瑞克稱此為「AI 的人類基因組計畫」，目標是讀取內部訊號監控不良行為、在訓練源頭除錯錯位。背景是前沿模型能力與監管壓力同步上升，實驗室需要能向監管者與客戶證明模型行為的工具，可解釋性從研究題目變成採購項目。但可解釋性工具能否在更大模型上維持準確、稽核結論能否被第三方重現，仍是這筆融資要回答的問題。</a></li>
+      <li><a href="#card-12">Anthropic、OpenAI 與 Meta 12 月 15 日首度聯合揭露，莫斯科軟體公司 Skala Technologies 被指為招募前線士兵的幌子，跨 60 多個平台、用 Claude 與 Codex 做招募後台，鎖定至少 20 國經濟弱勢求職者。招募以非戰鬥職位與簽約金為餌；Anthropic 稱 2026 年 9 月約 190 人進入流程、至少 15 人抵達俄羅斯、1 人確認入伍，OpenAI 稱宣稱招募量逾 7 萬條線索、實際簽約約 70 人。三家公司已封禁相關帳號；Skala 回應稱其為合法經營的商業軟體公司，否認指控，相關說法尚未經獨立司法認定。這是主要 AI 公司首度以聯合披露方式處理同一濫用網絡，顯示跨平台招募濫用已超出單一公司封號能處理的範圍，需要共享訊號。揭露也凸顯生成式 AI 降低多語言招募詐騙成本的現實：翻譯、對話與後台自動化可由少數人規模化運作，防制重點轉向網絡層級而非單一帳號。</a></li>
+      <li><a href="#card-13">國科會主委吳誠文 12 月 15 日說明「台灣智慧國家行動方案」預算細節：未來 10 年公私協力帶動 1,000 億美元、約新台幣 3.3 兆元投資，建構至少 2GW 算力基礎建設。政府投入約占 10%、約新台幣 3,000 億元，規劃自 2028 年起每年籌編約 300 億元，優先支持國內所需算力基建，並保留一定比例算力供中小微企業使用。吳誠文估算建置 1MW 算力約需新台幣 10 億元，2GW 約需 2 兆元，另約 1 兆元發展無人機、機器人、量子、太空、生醫與先進製造等關鍵技術與 AI 應用系統。他表示輝達事件後外界對 AI 發展產生疑慮，政府要以行動證明 AI 不會衰退、只是成長步調調整，台灣對 AI 發展深具信心，並將發展主權 AI 模型、資料治理與應用平台。方案本身 12 月 11 日已由總統在台南沙崙宣布，12 月 15 日新進展為出資比例與年度預算節奏；實際預算仍須逐年編列與立法院審議，執行成效待觀察。</a></li>
+      <li><a href="#card-14">據阿里巴巴 12 月 15 日發布，世界模型 HappyOyster 1.5 上線，新增即時文字指令控制，使用者邊漫遊邊打字即可改寫劇情、切換場景或指揮角色，官方稱指令回應快至約 1 秒。1.5 版把持續生成畫質與時長提升至 720p、3 分鐘以上，支援文字、圖片與語音輸入，音畫同步；前代 1.0 探索模式最長 1 分鐘、480p 且只能用方向與動作鍵操作。新版新增 3D 增強時空記憶，鏡頭折返或人物重新入畫時，場景佈局與角色長相不易走樣，物體接觸與動作反饋更連貫，補齊探索場景的短板。HappyOyster 官網已開放體驗，API 將支援單次最長 10 分鐘生成；目前阿里雲百煉國內僅掛 1.0 探索 API，1.5 的 API 與定價尚未公布。HappyOyster 與上週合併 HappyHorse、通義萬相推出的 HappyWan 同屬阿里多模態團隊；世界模型的競爭正從畫面生成轉向可即時操控的互動世界，但獨立評測仍缺席。</a></li>
+      <li><a href="#card-15">海光與中科曙光 12 月 15 日在北京光合組織 2026 人工智慧創新大會發布深算四號（DCU-4G）與 scaleX 超節點系列，主打國產算力從單晶片轉向系統級競爭。深算四號採 2,900 億電晶體、288GB 記憶體與 7.2TB/s 頻寬，廠商稱綜合算力約為 NVIDIA B300 的 60% 至 70%，但單晶片功耗高達 3,000W，HySwitch 2.0 單卡互連達 3.2TB/s。scaleX192 單櫃整合 192 張卡，FP4 算力約 1.2 EFLOPS、記憶體 55.3TB；scaleX96 為 96 卡、FP4 約 604 PFLOPS，以超節點架構彌補單晶片差距。產品已向客戶送樣、尚未形成大規模營收，廠商目標 2027 年建成至少 10 萬卡的訓推一體超集群。功耗代價是這條路線的關鍵變數：若每瓦效能差距無法收斂，資料中心電力與散熱成本將抵銷國產替代的價格優勢。</a></li>
+    </ol></div>
+  </section>
+  <section>
+    <div class="sec-head"><span class="sec-num">02</span><h2>今日頭條</h2><span class="rule"></span></div>
+    <div class="top3">
+      <div class="mini"><span class="rank">01</span><a href="#card-1">據 Reuters 報導 NVIDIA 暫停向中國出貨四款合規 AI 晶片，股價同日跌至高點腰斬</a><p>據 Reuters 12 月 15 日報導，NVIDIA 已告知中國客戶，暫停出貨四款仍符合美國出口規定的 AI 晶片，包括 L20、RTX Pro 5000 與 RTX Pro 6000D，第四款未具名，原因與暫停期限未說明，NVIDIA 未即時回應。報導同時指出，NVIDIA 取消原定 12 月小量出貨的新款 RTX Pro 5500，其串聯 256 張卡的機架系統總算力據稱會超過出口限制；字節跳動、阿里巴巴與騰訊先前訂購逾 300 萬張該卡，總價據報逾 350 億美元。背景是 NVIDIA 與執行長黃仁勳正面臨美國兩黨對其中國業務與晶片疑似轉運的審查，商務部長盧特尼克預定 12 月 17 日向參議院銀行委員會作證，說明出口許可處理。同日 NVIDIA 股價再跌約 3.5%，收在約 119.18 美元，較 10 月 6 日歷史高點 239.24 美元腰斬，市值蒸發近 2.9 兆美元，黃仁勳回任執行長當日的漲幅已全數回吐。這是 NVIDIA 自 2022 年美國限制高階晶片後「以合規降規產品維持中國銷售」策略的重大逆轉；其中國與香港客戶營收在截至 10 月 25 日的一季達 110.5 億美元，暫停若延續將直接衝擊該市場。</p></div>
+      <div class="mini"><span class="rank">02</span><a href="#card-2">台積電選定德州布拉左斯郡建 226 億美元半導體園區，州政府補助逾 2.6 億美元</a><p>德州州長艾波特 12 月 15 日宣布，台積電已選定布拉左斯郡（Brazos County）作為新半導體製造園區設址，投資規模 226 億美元，第一階段將創造 2,099 個新工作機會。州政府已核給台積電 3,148.5 萬美元的德州企業基金補助（含 3 萬美元退伍軍人就業獎金）與 2.3 億美元的德州半導體創新基金補助，合計逾 2.6 億美元，專案同時符合德州 JETI 計畫資格。先前申請文件顯示，廠區占地逾 3,200 英畝、鄰近德州農工大學所在的 College Station，規劃一座或多座晶圓廠，據報採用 2 奈米或更先進製程，生產 AI、高效能運算與行動裝置晶片，建設期約 2027 至 2031 年。這是台積電在美國繼亞利桑那州鳳凰城園區後的另一重要製造據點；公司目前正同時在台灣與海外興建、配備約 20 座工廠，擴產速度前所未有。不過土地協議尚未具約束力、郡級稅務減免仍待表決，專案仍須政府核准與最終投資決定；宣布選址不等於已承諾動工，後續進度仍須觀察。</p></div>
+      <div class="mini"><span class="rank">03</span><a href="#card-3">OpenAI 向國會提案新設聯邦 AI 監管機關，可設能力上限並檢查實驗室</a><p>OpenAI 執行長奧特曼與總裁布羅克曼 12 月 15 日在華盛頓向國會議員與川普政府官員提案，新設專責 AI 的聯邦監管機關，並配套設立國際機構協調共同安全標準。提案機關聚焦最強大的 AI 系統，權力包括設定能力上限與安全檢查點、直接或透過獨立專家檢視 AI 開發，並要求未達標準的公司先解決風險才能繼續推進。奧特曼前一天已在佛州 G20 場邊向各國領袖推介此構想；OpenAI 全球事務長萊恩稱，該機關將為最強系統訂出「明確上限」，並在跨越上限前設安全檢查。背景是 OpenAI 主張 AI 應只以人類能控制的速度前進，並稱強制性安全標準已出現兩黨動能；微軟總裁史密斯亦敦促國會在 2027 年上半年通過 AI 安全法。目前這仍是公司提案而非法案，機關由誰領導、如何籌資、是否凌駕州法皆未說明；OpenAI 表示同時會繼續與加州等州合作。</p></div>
+    </div>
+  </section>
+  <section>
+    <div class="sec-head"><span class="sec-num">03</span><h2>全部資訊</h2><span class="rule"></span></div>
+    <article class="card is-top" id="card-1">
+      <div class="head"><span class="num">01</span><span class="tag tag-policy">政策</span></div>
+      <h3>據 Reuters 報導 NVIDIA 暫停向中國出貨四款合規 AI 晶片，股價同日跌至高點腰斬</h3>
+      <p class="en">Nvidia halts China shipments of several AI chips that meet US export rules, sources say</p>
+      <p class="lede">據 Reuters 12 月 15 日報導，NVIDIA 已告知中國客戶，暫停出貨四款仍符合美國出口規定的 AI 晶片，包括 L20、RTX Pro 5000 與 RTX Pro 6000D，第四款未具名，原因與暫停期限未說明，NVIDIA 未即時回應。報導同時指出，NVIDIA 取消原定 12 月小量出貨的新款 RTX Pro 5500，其串聯 256 張卡的機架系統總算力據稱會超過出口限制；字節跳動、阿里巴巴與騰訊先前訂購逾 300 萬張該卡，總價據報逾 350 億美元。背景是 NVIDIA 與執行長黃仁勳正面臨美國兩黨對其中國業務與晶片疑似轉運的審查，商務部長盧特尼克預定 12 月 17 日向參議院銀行委員會作證，說明出口許可處理。同日 NVIDIA 股價再跌約 3.5%，收在約 119.18 美元，較 10 月 6 日歷史高點 239.24 美元腰斬，市值蒸發近 2.9 兆美元，黃仁勳回任執行長當日的漲幅已全數回吐。這是 NVIDIA 自 2022 年美國限制高階晶片後「以合規降規產品維持中國銷售」策略的重大逆轉；其中國與香港客戶營收在截至 10 月 25 日的一季達 110.5 億美元，暫停若延續將直接衝擊該市場。</p>
+      <p class="body">據 Reuters 12 月 15 日報導，NVIDIA 已告知中國客戶，暫停出貨四款仍符合美國出口規定的 AI 晶片，包括 L20、RTX Pro 5000 與 RTX Pro 6000D，第四款未具名，原因與暫停期限未說明，NVIDIA 未即時回應。</p>
+      <p class="body">報導同時指出，NVIDIA 取消原定 12 月小量出貨的新款 RTX Pro 5500，其串聯 256 張卡的機架系統總算力據稱會超過出口限制；字節跳動、阿里巴巴與騰訊先前訂購逾 300 萬張該卡，總價據報逾 350 億美元。</p>
+      <p class="body">背景是 NVIDIA 與執行長黃仁勳正面臨美國兩黨對其中國業務與晶片疑似轉運的審查，商務部長盧特尼克預定 12 月 17 日向參議院銀行委員會作證，說明出口許可處理。</p>
+      <p class="body">同日 NVIDIA 股價再跌約 3.5%，收在約 119.18 美元，較 10 月 6 日歷史高點 239.24 美元腰斬，市值蒸發近 2.9 兆美元，黃仁勳回任執行長當日的漲幅已全數回吐。</p>
+      <p class="body">這是 NVIDIA 自 2022 年美國限制高階晶片後「以合規降規產品維持中國銷售」策略的重大逆轉；其中國與香港客戶營收在截至 10 月 25 日的一季達 110.5 億美元，暫停若延續將直接衝擊該市場。註：方案 B：非發布類；暫停出貨原始消息僅 Reuters 一家、其餘為轉載，已降級為「據 Reuters 報導」，實際通知日期、原因與期限未確認。股價收盤數字經 Bloomberg、CNBC TV18 等多家核對。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.channelnewsasia.com/east-asia/nvidia-halts-china-ai-chip-shipments-us-export-rulres-6716871" target="_blank" rel="noopener">Channel News Asia（Reuters）</a><a href="https://www.bloomberg.com/news/articles/2026-12-15/nvidia-s-stock-swings-wildly-as-huang-scrutiny-lingers-over-firm" target="_blank" rel="noopener">Bloomberg Technology RSS</a><a href="https://www.cnbctv18.com/market/nvidia-share-price-50-percent-fall-from-peak-market-cap-erosion-all-jensen-huang-return-gains-wiped-out-20055223.htm" target="_blank" rel="noopener">CNBC TV18</a><span class="note">方案 B：非發布類；暫停出貨原始消息僅 Reuters 一家、其餘為轉載，已降級為「據 Reuters 報導」，實際通知日期、原因與期限未確認。股價收盤數字經 Bloomberg、CNBC TV18 等多家核對。</span></div>
+    </article>
+    <article class="card is-top" id="card-2">
+      <div class="head"><span class="num">02</span><span class="tag tag-other">其他</span></div>
+      <h3>台積電選定德州布拉左斯郡建 226 億美元半導體園區，州政府補助逾 2.6 億美元</h3>
+      <p class="en">TSMC Picks Site for $22.6 Billion Chipmaking Plant in Texas</p>
+      <p class="lede">德州州長艾波特 12 月 15 日宣布，台積電已選定布拉左斯郡（Brazos County）作為新半導體製造園區設址，投資規模 226 億美元，第一階段將創造 2,099 個新工作機會。州政府已核給台積電 3,148.5 萬美元的德州企業基金補助（含 3 萬美元退伍軍人就業獎金）與 2.3 億美元的德州半導體創新基金補助，合計逾 2.6 億美元，專案同時符合德州 JETI 計畫資格。先前申請文件顯示，廠區占地逾 3,200 英畝、鄰近德州農工大學所在的 College Station，規劃一座或多座晶圓廠，據報採用 2 奈米或更先進製程，生產 AI、高效能運算與行動裝置晶片，建設期約 2027 至 2031 年。這是台積電在美國繼亞利桑那州鳳凰城園區後的另一重要製造據點；公司目前正同時在台灣與海外興建、配備約 20 座工廠，擴產速度前所未有。不過土地協議尚未具約束力、郡級稅務減免仍待表決，專案仍須政府核准與最終投資決定；宣布選址不等於已承諾動工，後續進度仍須觀察。</p>
+      <p class="body">德州州長艾波特 12 月 15 日宣布，台積電已選定布拉左斯郡（Brazos County）作為新半導體製造園區設址，投資規模 226 億美元，第一階段將創造 2,099 個新工作機會。</p>
+      <p class="body">州政府已核給台積電 3,148.5 萬美元的德州企業基金補助（含 3 萬美元退伍軍人就業獎金）與 2.3 億美元的德州半導體創新基金補助，合計逾 2.6 億美元，專案同時符合德州 JETI 計畫資格。</p>
+      <p class="body">先前申請文件顯示，廠區占地逾 3,200 英畝、鄰近德州農工大學所在的 College Station，規劃一座或多座晶圓廠，據報採用 2 奈米或更先進製程，生產 AI、高效能運算與行動裝置晶片，建設期約 2027 至 2031 年。</p>
+      <p class="body">這是台積電在美國繼亞利桑那州鳳凰城園區後的另一重要製造據點；公司目前正同時在台灣與海外興建、配備約 20 座工廠，擴產速度前所未有。</p>
+      <p class="body">不過土地協議尚未具約束力、郡級稅務減免仍待表決，專案仍須政府核准與最終投資決定；宣布選址不等於已承諾動工，後續進度仍須觀察。註：德州州長辦公室 12 月 15 日官方新聞稿與 Bloomberg、中央社同日核對；土地協議與最終投資決定仍待核准，新聞稿未載明製程節點，2 奈米說法來自先前申請文件報導。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://gov.texas.gov/news/post/governor-abbott-announces-tsmc-expansion-in-brazos-county" target="_blank" rel="noopener">德州州長辦公室</a><a href="https://www.bloomberg.com/news/articles/2026-12-16/tsmc-picks-site-for-22-6-billion-chipmaking-plant-in-texas" target="_blank" rel="noopener">Bloomberg Technology RSS</a><a href="https://www.cna.com.tw/news/aopl/202612163001.aspx" target="_blank" rel="noopener">中央社</a><span class="note">德州州長辦公室 12 月 15 日官方新聞稿與 Bloomberg、中央社同日核對；土地協議與最終投資決定仍待核准，新聞稿未載明製程節點，2 奈米說法來自先前申請文件報導。</span></div>
+    </article>
+    <article class="card is-top" id="card-3">
+      <div class="head"><span class="num">03</span><span class="tag tag-policy">政策</span></div>
+      <h3>OpenAI 向國會提案新設聯邦 AI 監管機關，可設能力上限並檢查實驗室</h3>
+      <p class="en">OpenAI proposes a new federal agency for AI oversight</p>
+      <p class="lede">OpenAI 執行長奧特曼與總裁布羅克曼 12 月 15 日在華盛頓向國會議員與川普政府官員提案，新設專責 AI 的聯邦監管機關，並配套設立國際機構協調共同安全標準。提案機關聚焦最強大的 AI 系統，權力包括設定能力上限與安全檢查點、直接或透過獨立專家檢視 AI 開發，並要求未達標準的公司先解決風險才能繼續推進。奧特曼前一天已在佛州 G20 場邊向各國領袖推介此構想；OpenAI 全球事務長萊恩稱，該機關將為最強系統訂出「明確上限」，並在跨越上限前設安全檢查。背景是 OpenAI 主張 AI 應只以人類能控制的速度前進，並稱強制性安全標準已出現兩黨動能；微軟總裁史密斯亦敦促國會在 2027 年上半年通過 AI 安全法。目前這仍是公司提案而非法案，機關由誰領導、如何籌資、是否凌駕州法皆未說明；OpenAI 表示同時會繼續與加州等州合作。</p>
+      <p class="body">OpenAI 執行長奧特曼與總裁布羅克曼 12 月 15 日在華盛頓向國會議員與川普政府官員提案，新設專責 AI 的聯邦監管機關，並配套設立國際機構協調共同安全標準。</p>
+      <p class="body">提案機關聚焦最強大的 AI 系統，權力包括設定能力上限與安全檢查點、直接或透過獨立專家檢視 AI 開發，並要求未達標準的公司先解決風險才能繼續推進。</p>
+      <p class="body">奧特曼前一天已在佛州 G20 場邊向各國領袖推介此構想；OpenAI 全球事務長萊恩稱，該機關將為最強系統訂出「明確上限」，並在跨越上限前設安全檢查。</p>
+      <p class="body">背景是 OpenAI 主張 AI 應只以人類能控制的速度前進，並稱強制性安全標準已出現兩黨動能；微軟總裁史密斯亦敦促國會在 2027 年上半年通過 AI 安全法。</p>
+      <p class="body">目前這仍是公司提案而非法案，機關由誰領導、如何籌資、是否凌駕州法皆未說明；OpenAI 表示同時會繼續與加州等州合作。註：雙來源確認 12 月 15 日提案事件；目前僅為倡議，無草案、無提案議員、無時程，機關隸屬與經費未明。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.nextgov.com/artificial-intelligence/2026/12/openai-proposes-new-federal-agency-ai-oversight/417797/" target="_blank" rel="noopener">Nextgov/FCW</a><a href="https://fedscoop.com/openai-proposes-federal-ai-regulatory-agency-with-international-companion/" target="_blank" rel="noopener">FedScoop</a><span class="note">雙來源確認 12 月 15 日提案事件；目前僅為倡議，無草案、無提案議員、無時程，機關隸屬與經費未明。</span></div>
+    </article>
+    <article class="card" id="card-4">
+      <div class="head"><span class="num">04</span><span class="tag tag-policy">政策</span></div>
+      <h3>歐盟提案禁止演算法開除員工，約 4,800 萬勞工受演算法管理</h3>
+      <p class="en">EU seeks ban on AI use to discipline, fire employees</p>
+      <p class="lede">歐盟執委會 12 月 15 日提出「優質就業法」（Quality Jobs Act）草案，禁止企業用 AI 或演算法決定開除員工或施加重大紀律處分，相關決定必須由人作出。草案同時賦予勞工要求僱主說明重大演算法決策、並請求人工複核的權利；暫時停職、罰款、降職或調職屬重大處分，警告等輕微措施仍可由演算法作出。僱主不得用演算法管理工具處理員工腦部資料、推斷敏感個人特徵，或預測個別勞工行為與權利行使；草案並納入下班離線權，保障非工作時間不回訊息不受不利對待。執委會估計歐盟約 22% 勞工、約 4,800 萬人處於密集演算法管理之下，系統以追蹤資料組織、監控、督導與評估工作；就業事務執委明扎圖稱「關於人們工作的決定必須留在人手中」。法案仍須歐洲議會與 27 個會員國批准，生效後各國有兩年時間轉化為國內法；歐洲工會聯合會批評草案力道不足，顯示勞資雙方對界線仍有分歧。</p>
+      <p class="body">歐盟執委會 12 月 15 日提出「優質就業法」（Quality Jobs Act）草案，禁止企業用 AI 或演算法決定開除員工或施加重大紀律處分，相關決定必須由人作出。</p>
+      <p class="body">草案同時賦予勞工要求僱主說明重大演算法決策、並請求人工複核的權利；暫時停職、罰款、降職或調職屬重大處分，警告等輕微措施仍可由演算法作出。</p>
+      <p class="body">僱主不得用演算法管理工具處理員工腦部資料、推斷敏感個人特徵，或預測個別勞工行為與權利行使；草案並納入下班離線權，保障非工作時間不回訊息不受不利對待。</p>
+      <p class="body">執委會估計歐盟約 22% 勞工、約 4,800 萬人處於密集演算法管理之下，系統以追蹤資料組織、監控、督導與評估工作；就業事務執委明扎圖稱「關於人們工作的決定必須留在人手中」。</p>
+      <p class="body">法案仍須歐洲議會與 27 個會員國批准，生效後各國有兩年時間轉化為國內法；歐洲工會聯合會批評草案力道不足，顯示勞資雙方對界線仍有分歧。註：歐盟執委會 12 月 15 日正式提案，多家媒體同日報導核對；警告等輕微處分仍可由演算法作出，法案須經歐洲議會與會員國批准。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.aljazeera.com/news/2026/12/15/eu-seeks-ban-on-ai-use-to-discipline-fire-employees" target="_blank" rel="noopener">Al Jazeera</a><a href="https://www.eubusiness.com/employment/algorithmic-sacking-to-be-banned-under-eus-new-quality-jobs-act/" target="_blank" rel="noopener">EUbusiness</a><span class="note">歐盟執委會 12 月 15 日正式提案，多家媒體同日報導核對；警告等輕微處分仍可由演算法作出，法案須經歐洲議會與會員國批准。</span></div>
+    </article>
+    <article class="card" id="card-5">
+      <div class="head"><span class="num">05</span><span class="tag tag-research">研究</span></div>
+      <h3>Anthropic 雙報告：內部約 4.3 萬個代理同時運作，AI 每年約添 0.3 至 1 個百分點生產力</h3>
+      <p class="en">Evidence from scaling agents at Anthropic; Anthropic Economic Index report: Undercurrents</p>
+      <p class="lede">Anthropic 研究院 12 月 15 日發布內部代理擴張報告，揭露 2026 年 10 月其最常用內部平台約有 43,000 個 Claude 代理同時運作，8 月約 30,000 個，對比員工約 5,300 人，代理約為員工八倍。報告涵蓋 3 月至 10 月八個月資料：代理撰寫逾 90% 被合併進主程式庫的變更，8 月 Claude 主導公司 26% 的 AI 研發，2 月時還不到 1%；10 月公開內部頻道逾 99% 訊息與代理有關。Anthropic 指出，較大的代理團隊主要換來速度而非更好答案，約三分之一代理輸出用於自我與互相檢查；曾有團隊一天向另一代理請求許可 61,435 次，顯示規模化也帶來官僚式失控。同日發布的經濟指數報告《Undercurrents》估計，AI 自 2025 年起每年為美國勞動生產力成長帶來 0.3 至 1 個百分點的額外貢獻，且作者自承此數可能仍高估；AI 暴露高的產業生產力自 2022 年底升逾 20%，低暴露產業僅升 3%。報告同時指出，失業率與相對薪資尚無可見 AI 效應，勞工自認 AI 可完全代勞的任務占比由 4 月 36% 升至 10 月 44%；Anthropic 宣布經濟指數資料改為每月發布。</p>
+      <p class="body">Anthropic 研究院 12 月 15 日發布內部代理擴張報告，揭露 2026 年 10 月其最常用內部平台約有 43,000 個 Claude 代理同時運作，8 月約 30,000 個，對比員工約 5,300 人，代理約為員工八倍。</p>
+      <p class="body">報告涵蓋 3 月至 10 月八個月資料：代理撰寫逾 90% 被合併進主程式庫的變更，8 月 Claude 主導公司 26% 的 AI 研發，2 月時還不到 1%；10 月公開內部頻道逾 99% 訊息與代理有關。</p>
+      <p class="body">Anthropic 指出，較大的代理團隊主要換來速度而非更好答案，約三分之一代理輸出用於自我與互相檢查；曾有團隊一天向另一代理請求許可 61,435 次，顯示規模化也帶來官僚式失控。</p>
+      <p class="body">同日發布的經濟指數報告《Undercurrents》估計，AI 自 2025 年起每年為美國勞動生產力成長帶來 0.3 至 1 個百分點的額外貢獻，且作者自承此數可能仍高估；AI 暴露高的產業生產力自 2022 年底升逾 20%，低暴露產業僅升 3%。</p>
+      <p class="body">報告同時指出，失業率與相對薪資尚無可見 AI 效應，勞工自認 AI 可完全代勞的任務占比由 4 月 36% 升至 10 月 44%；Anthropic 宣布經濟指數資料改為每月發布。註：兩份報告皆 12 月 15 日發布，雙來源核對；數字為 Anthropic 自家量測、未經獨立審查，生產力估計為公司謹慎口徑。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://aiweekly.co/node/27812" target="_blank" rel="noopener">AI Weekly</a><a href="https://www.tradingview.com/news/seekingalpha:888a8334a094b:0-anthropic-s-ai-agents-handle-bulk-of-work-at-lab-outnumber-employees-by-8-to-1/" target="_blank" rel="noopener">TradingView（Seeking Alpha）</a><a href="https://i10x.ai/news/anthropic-economic-index-december-2026-productivity-jobs-pay-monthly-data" target="_blank" rel="noopener">i10X News</a><span class="note">兩份報告皆 12 月 15 日發布，雙來源核對；數字為 Anthropic 自家量測、未經獨立審查，生產力估計為公司謹慎口徑。</span></div>
+    </article>
+    <article class="card" id="card-6">
+      <div class="head"><span class="num">06</span><span class="tag tag-model">模型</span></div>
+      <h3>Google 發布 Lyria 4 音樂模型，先規劃曲式再生成、可單段編輯</h3>
+      <p class="en">Lyria 4: AI music generation and co-production</p>
+      <p class="lede">Google DeepMind 12 月 15 日發布音樂模型 Lyria 4，改採先規劃後生成的作法：先寫出帶時間戳的歌曲大綱，載明段落、速度、樂器、風格與歌詞，再渲染音訊。使用者可用自己的錄音、哼唱旋律或風格片段為基礎建構歌曲，並單獨修改一個段落、單一音軌或歌詞，不必整首重生；這解決前代 Lyria 3.5 改一處就要重做全曲的限制。Lyria 4 輸出曲長 45 秒至 5 分鐘、48kHz，支援跨語言歌詞翻譯並保留旋律，每首生成或編輯的曲目都帶不可聞的 SynthID 浮水印。同日上線管道包括 Google Flow Music、Gemini API 與 Google AI Studio，Gemini app 先開放符合資格的 Google AI Ultra 訂閱者預覽，企業版 API 為私人預覽。Lyria 4 把 AI 音樂從一次生成推向可編輯的共同製作，但版權、歌手聲音授權與平台分潤規則仍未隨模型一併解決，後續採用仍取決於權利安排。</p>
+      <p class="body">Google DeepMind 12 月 15 日發布音樂模型 Lyria 4，改採先規劃後生成的作法：先寫出帶時間戳的歌曲大綱，載明段落、速度、樂器、風格與歌詞，再渲染音訊。</p>
+      <p class="body">使用者可用自己的錄音、哼唱旋律或風格片段為基礎建構歌曲，並單獨修改一個段落、單一音軌或歌詞，不必整首重生；這解決前代 Lyria 3.5 改一處就要重做全曲的限制。</p>
+      <p class="body">Lyria 4 輸出曲長 45 秒至 5 分鐘、48kHz，支援跨語言歌詞翻譯並保留旋律，每首生成或編輯的曲目都帶不可聞的 SynthID 浮水印。</p>
+      <p class="body">同日上線管道包括 Google Flow Music、Gemini API 與 Google AI Studio，Gemini app 先開放符合資格的 Google AI Ultra 訂閱者預覽，企業版 API 為私人預覽。</p>
+      <p class="body">Lyria 4 把 AI 音樂從一次生成推向可編輯的共同製作，但版權、歌手聲音授權與平台分潤規則仍未隨模型一併解決，後續採用仍取決於權利安排。註：方案 B 通過：Google 官方部落格與 VentureBeat 同日確認 12 月 15 日發布；每首價格為第三方整理、官方摘錄未確認，未寫入斷言。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/" target="_blank" rel="noopener">Google 官方部落格</a><a href="https://venturebeat.com/technology/google-unveils-lyria-4-the-nano-banana-of-music-and-its-available-for-enterprise-use" target="_blank" rel="noopener">VentureBeat</a><span class="note">方案 B 通過：Google 官方部落格與 VentureBeat 同日確認 12 月 15 日發布；每首價格為第三方整理、官方摘錄未確認，未寫入斷言。</span></div>
+    </article>
+    <article class="card" id="card-7">
+      <div class="head"><span class="num">07</span><span class="tag tag-model">模型</span></div>
+      <h3>決策模型同日雙發：Google Gemini Decision 2 登頂榜單，NVIDIA 開源 Nemotron 3.5 Decision</h3>
+      <p class="en">Gemini Decision 2: A frontier decision model; NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents</p>
+      <p class="lede">Google 與 NVIDIA 12 月 15 日同日發布決策模型：這類模型不生成文字，而是對固定選項一次回傳機率分數，供代理迴路做路由、工具選擇與政策檢查。Google 的 Gemini Decision 2 在 Artificial Analysis Decision Index 得 79 分並列第一，較 Decision 1 的 66 分高 13 分，延遲降至 120 至 170 毫秒，原生支援文字、圖片、音訊、影片與 PDF，上下文 256K。Decision 2 定價維持每百萬輸入 token 0.10 美元、輸出免費，AI Studio 可用、企業版公開預覽；Google 稱 Decisions API 上線一個月來已評分逾 300 億次決策，但機率範圍改變，舊門檻須重新校準。NVIDIA 首款決策模型 Nemotron 3.5 Decision 為 8.49B 參數開放權重，以 OpenMDW 1.1 授權上架 Hugging Face，上下文 131,072 token、每題最多 256 個選項，有快速與精確兩種模式。Nemotron 在 Decision Index 得 66 分，NVIDIA 稱其在 5B 至 10B 級距延遲最低，單張 RTX PRO 6000 中位數約 18 毫秒；封閉登頂與開源可自架兩條路線同日成形，代理的小判斷正成為獨立品類。</p>
+      <p class="body">Google 與 NVIDIA 12 月 15 日同日發布決策模型：這類模型不生成文字，而是對固定選項一次回傳機率分數，供代理迴路做路由、工具選擇與政策檢查。</p>
+      <p class="body">Google 的 Gemini Decision 2 在 Artificial Analysis Decision Index 得 79 分並列第一，較 Decision 1 的 66 分高 13 分，延遲降至 120 至 170 毫秒，原生支援文字、圖片、音訊、影片與 PDF，上下文 256K。</p>
+      <p class="body">Decision 2 定價維持每百萬輸入 token 0.10 美元、輸出免費，AI Studio 可用、企業版公開預覽；Google 稱 Decisions API 上線一個月來已評分逾 300 億次決策，但機率範圍改變，舊門檻須重新校準。</p>
+      <p class="body">NVIDIA 首款決策模型 Nemotron 3.5 Decision 為 8.49B 參數開放權重，以 OpenMDW 1.1 授權上架 Hugging Face，上下文 131,072 token、每題最多 256 個選項，有快速與精確兩種模式。</p>
+      <p class="body">Nemotron 在 Decision Index 得 66 分，NVIDIA 稱其在 5B 至 10B 級距延遲最低，單張 RTX PRO 6000 中位數約 18 毫秒；封閉登頂與開源可自架兩條路線同日成形，代理的小判斷正成為獨立品類。註：方案 B 通過：兩款皆官方公告與獨立報導同日確認 12 月 15 日發布；榜單分數為 Artificial Analysis 口徑，Nemotron 分數為 NVFP4 throughput 模式測得、信心值非校準機率。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/" target="_blank" rel="noopener">Google 官方部落格</a><a href="https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents" target="_blank" rel="noopener">NVIDIA 技術部落格</a><a href="https://venturebeat.com/data/nvidia-says-nearly-1-5-of-ai-agent-decisions-are-simple-enough-to-hand-to-its-open-nemotron-3-5-decision" target="_blank" rel="noopener">VentureBeat</a><span class="note">方案 B 通過：兩款皆官方公告與獨立報導同日確認 12 月 15 日發布；榜單分數為 Artificial Analysis 口徑，Nemotron 分數為 NVFP4 throughput 模式測得、信心值非校準機率。</span></div>
+    </article>
+    <article class="card" id="card-8">
+      <div class="head"><span class="num">08</span><span class="tag tag-policy">政策</span></div>
+      <h3>韓國免費「全民 AI」正式上線，SKT、Kakao、KT 三家提供服務</h3>
+      <p class="en">AI for All</p>
+      <p class="lede">韓國政府主導的免費「全民 AI」服務 12 月 15 日上午 10 時韓國時間正式上線，由 SKT、Kakao、KT 三家電信與平台業者以國產模型提供服務。使用者可經 App、網頁、電話、簡訊、KakaoTalk 與電視使用，支援 KTX 訂票、證明文件申請與福利查詢等公共服務代辦，不限於聊天問答。12 月 15 日至 30 日為 16 天公開試用期，政府將收集安全、偏見與準確度意見；2027 年相關預算約 2,500 億韓元，其中約 1,700 億用於 GPU 等算力。這是韓國主權 AI 政策的落地一步：以政府預算與本土業者模型，對抗外國 AI 服務在公共場景的滲透，並把使用門檻降到電話與簡訊層級。成效仍取決於試用期的錯誤率與民眾信任；若代辦公共服務出現誤辦，責任歸屬與救濟機制將是下一階段必須說清的問題。</p>
+      <p class="body">韓國政府主導的免費「全民 AI」服務 12 月 15 日上午 10 時韓國時間正式上線，由 SKT、Kakao、KT 三家電信與平台業者以國產模型提供服務。</p>
+      <p class="body">使用者可經 App、網頁、電話、簡訊、KakaoTalk 與電視使用，支援 KTX 訂票、證明文件申請與福利查詢等公共服務代辦，不限於聊天問答。</p>
+      <p class="body">12 月 15 日至 30 日為 16 天公開試用期，政府將收集安全、偏見與準確度意見；2027 年相關預算約 2,500 億韓元，其中約 1,700 億用於 GPU 等算力。</p>
+      <p class="body">這是韓國主權 AI 政策的落地一步：以政府預算與本土業者模型，對抗外國 AI 服務在公共場景的滲透，並把使用門檻降到電話與簡訊層級。</p>
+      <p class="body">成效仍取決於試用期的錯誤率與民眾信任；若代辦公共服務出現誤辦，責任歸屬與救濟機制將是下一階段必須說清的問題。註：方案 B 通過：韓國政府政策新聞與中央社均載明 12 月 15 日 10:00 韓國時間上線（台北時間 09:00，恰在視窗起點）。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.cna.com.tw/news/ait/202612150283.aspx" target="_blank" rel="noopener">中央社</a><a href="https://www.korea.kr/news/policyNewsView.do?newsId=148977912" target="_blank" rel="noopener">韓國政府政策新聞</a><span class="note">方案 B 通過：韓國政府政策新聞與中央社均載明 12 月 15 日 10:00 韓國時間上線（台北時間 09:00，恰在視窗起點）。</span></div>
+    </article>
+    <article class="card" id="card-9">
+      <div class="head"><span class="num">09</span><span class="tag tag-model">模型</span></div>
+      <h3>PixVerse V7 上線：單次直出 60 秒原生音訊影片，登頂文生影片榜</h3>
+      <p class="en">PixVerse V7 Released by PixVerse Inc.</p>
+      <p class="lede">PixVerse 12 月 15 日發布旗艦影片模型 V7，Beta 模式可單次連續生成最長 60 秒、帶原生音訊的影片，單次最多 40 個鏡頭，輸出最高 2K。V7 支援 0.1 秒精度的時間戳指令，可標記切鏡、台詞或音效位置，並可組合文字、圖片、音訊與影片參考，多語言原生音訊與畫面同次生成。廠商稱 V7 採 OmniCore 架構，生成速度約為同類旗艦模型的五倍、成本低約 75%，1080p 價格約每秒 0.9 元人民幣、API 每分鐘約 8.45 美元，數字為自家測試口徑。Artificial Analysis 當日榜單顯示，V7 在文生影片（帶音訊）排名第一，圖生影片並列第一附近，顯示長時長與原生音訊正成為影片模型的新門檻。V7 已上線 PixVerse 網頁與行動 App、API 平台及部分第三方平台；60 秒模式仍為 Beta，廠商與合作平台皆提醒正式成片宜用較短片段求穩。</p>
+      <p class="body">PixVerse 12 月 15 日發布旗艦影片模型 V7，Beta 模式可單次連續生成最長 60 秒、帶原生音訊的影片，單次最多 40 個鏡頭，輸出最高 2K。</p>
+      <p class="body">V7 支援 0.1 秒精度的時間戳指令，可標記切鏡、台詞或音效位置，並可組合文字、圖片、音訊與影片參考，多語言原生音訊與畫面同次生成。</p>
+      <p class="body">廠商稱 V7 採 OmniCore 架構，生成速度約為同類旗艦模型的五倍、成本低約 75%，1080p 價格約每秒 0.9 元人民幣、API 每分鐘約 8.45 美元，數字為自家測試口徑。</p>
+      <p class="body">Artificial Analysis 當日榜單顯示，V7 在文生影片（帶音訊）排名第一，圖生影片並列第一附近，顯示長時長與原生音訊正成為影片模型的新門檻。</p>
+      <p class="body">V7 已上線 PixVerse 網頁與行動 App、API 平台及部分第三方平台；60 秒模式仍為 Beta，廠商與合作平台皆提醒正式成片宜用較短片段求穩。註：方案 B 通過：36 氪與獨立報導同日確認 12 月 15 日發布；速度與成本為廠商自報，榜單為 Artificial Analysis 當日結果。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="http://eu.36kr.com/en/p/4113028725458439" target="_blank" rel="noopener">36氪</a><a href="https://aitamer.news/posts/pixverse-v7-60-second-video-native-audio-artificial-analysis-text-to-video-lead/" target="_blank" rel="noopener">AI Tamer</a><span class="note">方案 B 通過：36 氪與獨立報導同日確認 12 月 15 日發布；速度與成本為廠商自報，榜單為 Artificial Analysis 當日結果。</span></div>
+    </article>
+    <article class="card" id="card-10">
+      <div class="head"><span class="num">10</span><span class="tag tag-oss">開源</span></div>
+      <h3>Sakana AI 開源編碼代理 Sakana Code，同步推出編排模型 Fugu Max v2</h3>
+      <p class="en">Sakana Code and Fugu Max v2: Closing the Loop for Evolving Agents</p>
+      <p class="lede">Sakana AI 12 月 15 日開源其內部日常使用的編碼代理 Sakana Code，核心引擎與 CLI 以 Apache 2.0 授權上架 GitHub，提供 macOS 桌面 App 與 macOS、Linux CLI。同步推出的 Fugu Max v2 為預設模型，屬編排模型而非單一權重：把任務拆分後路由給開放、封閉與客製模型的混合池，單一模型失敗時可中途切換，但模型池組成未公開。Fugu Max v2 定價每百萬輸入 token 1 美元、輸出 4.5 美元、快取輸入 0.1 美元，輸入價為前代一半；12 月 15 日至 2027 年 1 月 31 日登入可領 10 美元額度，數量有限。Sakana 自報 Fugu Max v2 在 DeepSWE 得 85.0%、每任務成本 0.56 美元，並稱在多項基準以低一個數量級成本勝過前沿模型；所有數字為廠商自跑、對手分數來自第三方公開評測，未經獨立驗證。開源的是代理框架而非模型本身，預設體驗仍須登入付費 API，且 Fugu 不提供歐盟與歐洲經濟區使用；框架可檢視、模型不可檢視，是這次發布的邊界。</p>
+      <p class="body">Sakana AI 12 月 15 日開源其內部日常使用的編碼代理 Sakana Code，核心引擎與 CLI 以 Apache 2.0 授權上架 GitHub，提供 macOS 桌面 App 與 macOS、Linux CLI。</p>
+      <p class="body">同步推出的 Fugu Max v2 為預設模型，屬編排模型而非單一權重：把任務拆分後路由給開放、封閉與客製模型的混合池，單一模型失敗時可中途切換，但模型池組成未公開。</p>
+      <p class="body">Fugu Max v2 定價每百萬輸入 token 1 美元、輸出 4.5 美元、快取輸入 0.1 美元，輸入價為前代一半；12 月 15 日至 2027 年 1 月 31 日登入可領 10 美元額度，數量有限。</p>
+      <p class="body">Sakana 自報 Fugu Max v2 在 DeepSWE 得 85.0%、每任務成本 0.56 美元，並稱在多項基準以低一個數量級成本勝過前沿模型；所有數字為廠商自跑、對手分數來自第三方公開評測，未經獨立驗證。</p>
+      <p class="body">開源的是代理框架而非模型本身，預設體驗仍須登入付費 API，且 Fugu 不提供歐盟與歐洲經濟區使用；框架可檢視、模型不可檢視，是這次發布的邊界。註：方案 B 通過：Sakana 官方公告與獨立報導同日確認 12 月 15 日發布；跑分皆廠商自跑，Fugu 模型池未公開且不供歐盟使用。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://sakana.ai/sakana-code-release/" target="_blank" rel="noopener">Sakana AI 官方</a><a href="https://i10x.ai/news/sakana-code-open-source-fugu-max-v2-price-eu-availability-benchmarks" target="_blank" rel="noopener">i10X News</a><span class="note">方案 B 通過：Sakana 官方公告與獨立報導同日確認 12 月 15 日發布；跑分皆廠商自跑，Fugu 模型池未公開且不供歐盟使用。</span></div>
+    </article>
+    <article class="card" id="card-11">
+      <div class="head"><span class="num">11</span><span class="tag tag-funding">融資</span></div>
+      <h3>可解釋性新創 Goodfire 完成 2 億美元 C 輪，估值據報 21 億美元</h3>
+      <p class="en">Goodfire, one of OpenAI&#x27;s safety auditors, raises $200M at $2.1B valuation</p>
+      <p class="lede">AI 可解釋性新創 Goodfire 12 月 15 日宣布完成 2 億美元 C 輪融資，由 NEA 領投，Zanbato、Battery Ventures 與 Sound Ventures 新進，Lightspeed、Salesforce 等既有投資人跟投。據 Semafor 報導，本輪估值約 21 億美元，公司公告未提估值數字；Goodfire 成立於 2024 年 6 月，協助實驗室解讀模型內部行為，是 OpenAI 11 月聘用的外部安全稽核方之一。公司計畫投入至少 1,000 萬美元完整逆向工程一個開源 Qwen 模型，執行長何艾瑞克稱此為「AI 的人類基因組計畫」，目標是讀取內部訊號監控不良行為、在訓練源頭除錯錯位。背景是前沿模型能力與監管壓力同步上升，實驗室需要能向監管者與客戶證明模型行為的工具，可解釋性從研究題目變成採購項目。但可解釋性工具能否在更大模型上維持準確、稽核結論能否被第三方重現，仍是這筆融資要回答的問題。</p>
+      <p class="body">AI 可解釋性新創 Goodfire 12 月 15 日宣布完成 2 億美元 C 輪融資，由 NEA 領投，Zanbato、Battery Ventures 與 Sound Ventures 新進，Lightspeed、Salesforce 等既有投資人跟投。</p>
+      <p class="body">據 Semafor 報導，本輪估值約 21 億美元，公司公告未提估值數字；Goodfire 成立於 2024 年 6 月，協助實驗室解讀模型內部行為，是 OpenAI 11 月聘用的外部安全稽核方之一。</p>
+      <p class="body">公司計畫投入至少 1,000 萬美元完整逆向工程一個開源 Qwen 模型，執行長何艾瑞克稱此為「AI 的人類基因組計畫」，目標是讀取內部訊號監控不良行為、在訓練源頭除錯錯位。</p>
+      <p class="body">背景是前沿模型能力與監管壓力同步上升，實驗室需要能向監管者與客戶證明模型行為的工具，可解釋性從研究題目變成採購項目。</p>
+      <p class="body">但可解釋性工具能否在更大模型上維持準確、稽核結論能否被第三方重現，仍是這筆融資要回答的問題。註：公司公告與 TechCrunch 同日確認 12 月 15 日宣布；21 億美元估值為 Semafor 報導、公司公告未提。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.goodfire.com/blog/our-series-c" target="_blank" rel="noopener">Goodfire 官方</a><a href="https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/" target="_blank" rel="noopener">TechCrunch</a><span class="note">公司公告與 TechCrunch 同日確認 12 月 15 日宣布；21 億美元估值為 Semafor 報導、公司公告未提。</span></div>
+    </article>
+    <article class="card" id="card-12">
+      <div class="head"><span class="num">12</span><span class="tag tag-policy">政策</span></div>
+      <h3>Anthropic、OpenAI、Meta 首度聯合揭露：俄羅斯公司用 AI 誘騙外國人赴烏克蘭作戰</h3>
+      <p class="en">Russian firm used AI to lure foreign men to fight in Ukraine, AI companies say</p>
+      <p class="lede">Anthropic、OpenAI 與 Meta 12 月 15 日首度聯合揭露，莫斯科軟體公司 Skala Technologies 被指為招募前線士兵的幌子，跨 60 多個平台、用 Claude 與 Codex 做招募後台，鎖定至少 20 國經濟弱勢求職者。招募以非戰鬥職位與簽約金為餌；Anthropic 稱 2026 年 9 月約 190 人進入流程、至少 15 人抵達俄羅斯、1 人確認入伍，OpenAI 稱宣稱招募量逾 7 萬條線索、實際簽約約 70 人。三家公司已封禁相關帳號；Skala 回應稱其為合法經營的商業軟體公司，否認指控，相關說法尚未經獨立司法認定。這是主要 AI 公司首度以聯合披露方式處理同一濫用網絡，顯示跨平台招募濫用已超出單一公司封號能處理的範圍，需要共享訊號。揭露也凸顯生成式 AI 降低多語言招募詐騙成本的現實：翻譯、對話與後台自動化可由少數人規模化運作，防制重點轉向網絡層級而非單一帳號。</p>
+      <p class="body">Anthropic、OpenAI 與 Meta 12 月 15 日首度聯合揭露，莫斯科軟體公司 Skala Technologies 被指為招募前線士兵的幌子，跨 60 多個平台、用 Claude 與 Codex 做招募後台，鎖定至少 20 國經濟弱勢求職者。</p>
+      <p class="body">招募以非戰鬥職位與簽約金為餌；Anthropic 稱 2026 年 9 月約 190 人進入流程、至少 15 人抵達俄羅斯、1 人確認入伍，OpenAI 稱宣稱招募量逾 7 萬條線索、實際簽約約 70 人。</p>
+      <p class="body">三家公司已封禁相關帳號；Skala 回應稱其為合法經營的商業軟體公司，否認指控，相關說法尚未經獨立司法認定。</p>
+      <p class="body">這是主要 AI 公司首度以聯合披露方式處理同一濫用網絡，顯示跨平台招募濫用已超出單一公司封號能處理的範圍，需要共享訊號。</p>
+      <p class="body">揭露也凸顯生成式 AI 降低多語言招募詐騙成本的現實：翻譯、對話與後台自動化可由少數人規模化運作，防制重點轉向網絡層級而非單一帳號。註：三家公司 12 月 15 日聯合披露，Reuters、AFP 轉載與 Anadolu 同日報導；被指公司否認，招募數字為各公司自報。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.reuters.com/technology/russian-firm-used-ai-lure-foreign-men-fight-ukraine-ai-companies-say-2026-12-15/" target="_blank" rel="noopener">Reuters</a><a href="https://www.aa.com.tr/en/world/openai-anthropic-meta-say-russian-network-used-ai-to-recruit-foreigners-to-fight-in-ukraine/4160383" target="_blank" rel="noopener">Anadolu Agency</a><span class="note">三家公司 12 月 15 日聯合披露，Reuters、AFP 轉載與 Anadolu 同日報導；被指公司否認，招募數字為各公司自報。</span></div>
+    </article>
+    <article class="card" id="card-13">
+      <div class="head"><span class="num">13</span><span class="tag tag-policy">政策</span></div>
+      <h3>台灣智慧國家行動方案細節出爐：10 年政府投入約 3,000 億元、建至少 2GW 算力</h3>
+      <p class="en">未確認</p>
+      <p class="lede">國科會主委吳誠文 12 月 15 日說明「台灣智慧國家行動方案」預算細節：未來 10 年公私協力帶動 1,000 億美元、約新台幣 3.3 兆元投資，建構至少 2GW 算力基礎建設。政府投入約占 10%、約新台幣 3,000 億元，規劃自 2028 年起每年籌編約 300 億元，優先支持國內所需算力基建，並保留一定比例算力供中小微企業使用。吳誠文估算建置 1MW 算力約需新台幣 10 億元，2GW 約需 2 兆元，另約 1 兆元發展無人機、機器人、量子、太空、生醫與先進製造等關鍵技術與 AI 應用系統。他表示輝達事件後外界對 AI 發展產生疑慮，政府要以行動證明 AI 不會衰退、只是成長步調調整，台灣對 AI 發展深具信心，並將發展主權 AI 模型、資料治理與應用平台。方案本身 12 月 11 日已由總統在台南沙崙宣布，12 月 15 日新進展為出資比例與年度預算節奏；實際預算仍須逐年編列與立法院審議，執行成效待觀察。</p>
+      <p class="body">國科會主委吳誠文 12 月 15 日說明「台灣智慧國家行動方案」預算細節：未來 10 年公私協力帶動 1,000 億美元、約新台幣 3.3 兆元投資，建構至少 2GW 算力基礎建設。</p>
+      <p class="body">政府投入約占 10%、約新台幣 3,000 億元，規劃自 2028 年起每年籌編約 300 億元，優先支持國內所需算力基建，並保留一定比例算力供中小微企業使用。</p>
+      <p class="body">吳誠文估算建置 1MW 算力約需新台幣 10 億元，2GW 約需 2 兆元，另約 1 兆元發展無人機、機器人、量子、太空、生醫與先進製造等關鍵技術與 AI 應用系統。</p>
+      <p class="body">他表示輝達事件後外界對 AI 發展產生疑慮，政府要以行動證明 AI 不會衰退、只是成長步調調整，台灣對 AI 發展深具信心，並將發展主權 AI 模型、資料治理與應用平台。</p>
+      <p class="body">方案本身 12 月 11 日已由總統在台南沙崙宣布，12 月 15 日新進展為出資比例與年度預算節奏；實際預算仍須逐年編列與立法院審議，執行成效待觀察。註：方案 12 月 11 日由總統宣布，非 12 月 15 日首發；本條為 12 月 15 日國科會說明預算細節，中央社、自由時報、經濟日報同日核對。英文原標未確認。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.cna.com.tw/news/afe/202612150314.aspx" target="_blank" rel="noopener">中央社</a><a href="https://news.ltn.com.tw/news/life/breakingnews/5673622" target="_blank" rel="noopener">自由時報</a><a href="https://money.udn.com/money/story/7307/9942218" target="_blank" rel="noopener">經濟日報</a><span class="note">方案 12 月 11 日由總統宣布，非 12 月 15 日首發；本條為 12 月 15 日國科會說明預算細節，中央社、自由時報、經濟日報同日核對。英文原標未確認。</span></div>
+    </article>
+    <article class="card" id="card-14">
+      <div class="head"><span class="num">14</span><span class="tag tag-model">模型</span></div>
+      <h3>據阿里巴巴報導世界模型 HappyOyster 1.5 上線，文字指令約 1 秒回應、720p 生成逾 3 分鐘</h3>
+      <p class="en">HappyOyster 1.5</p>
+      <p class="lede">據阿里巴巴 12 月 15 日發布，世界模型 HappyOyster 1.5 上線，新增即時文字指令控制，使用者邊漫遊邊打字即可改寫劇情、切換場景或指揮角色，官方稱指令回應快至約 1 秒。1.5 版把持續生成畫質與時長提升至 720p、3 分鐘以上，支援文字、圖片與語音輸入，音畫同步；前代 1.0 探索模式最長 1 分鐘、480p 且只能用方向與動作鍵操作。新版新增 3D 增強時空記憶，鏡頭折返或人物重新入畫時，場景佈局與角色長相不易走樣，物體接觸與動作反饋更連貫，補齊探索場景的短板。HappyOyster 官網已開放體驗，API 將支援單次最長 10 分鐘生成；目前阿里雲百煉國內僅掛 1.0 探索 API，1.5 的 API 與定價尚未公布。HappyOyster 與上週合併 HappyHorse、通義萬相推出的 HappyWan 同屬阿里多模態團隊；世界模型的競爭正從畫面生成轉向可即時操控的互動世界，但獨立評測仍缺席。</p>
+      <p class="body">據阿里巴巴 12 月 15 日發布，世界模型 HappyOyster 1.5 上線，新增即時文字指令控制，使用者邊漫遊邊打字即可改寫劇情、切換場景或指揮角色，官方稱指令回應快至約 1 秒。</p>
+      <p class="body">1.5 版把持續生成畫質與時長提升至 720p、3 分鐘以上，支援文字、圖片與語音輸入，音畫同步；前代 1.0 探索模式最長 1 分鐘、480p 且只能用方向與動作鍵操作。</p>
+      <p class="body">新版新增 3D 增強時空記憶，鏡頭折返或人物重新入畫時，場景佈局與角色長相不易走樣，物體接觸與動作反饋更連貫，補齊探索場景的短板。</p>
+      <p class="body">HappyOyster 官網已開放體驗，API 將支援單次最長 10 分鐘生成；目前阿里雲百煉國內僅掛 1.0 探索 API，1.5 的 API 與定價尚未公布。</p>
+      <p class="body">HappyOyster 與上週合併 HappyHorse、通義萬相推出的 HappyWan 同屬阿里多模態團隊；世界模型的競爭正從畫面生成轉向可即時操控的互動世界，但獨立評測仍缺席。註：發布日期多家同指 12 月 15 日，但多數報導源自阿里提供稿件、同源轉載，獨立性有限，已降級為「據阿里巴巴報導」；參數與價格未公布。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://news.cnyes.com/news/id/6694650" target="_blank" rel="noopener">鉅亨網</a><a href="https://invest.hket.com/article/4241615/AI%EF%BD%9C%E9%98%BF%E9%87%8C%E7%99%BC%E5%B8%83%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8BHappyOyster%201%EF%BC%8C%E6%8C%87%E4%BB%A4%E9%9F%BF%E6%87%89%E5%BF%AB%E8%87%B31%E7%A7%92" target="_blank" rel="noopener">香港經濟日報</a><span class="note">發布日期多家同指 12 月 15 日，但多數報導源自阿里提供稿件、同源轉載，獨立性有限，已降級為「據阿里巴巴報導」；參數與價格未公布。</span></div>
+    </article>
+    <article class="card" id="card-15">
+      <div class="head"><span class="num">15</span><span class="tag tag-other">其他</span></div>
+      <h3>海光深算四號與中科曙光 scaleX 超節點發布，單晶片功耗達 3,000W</h3>
+      <p class="en">未確認</p>
+      <p class="lede">海光與中科曙光 12 月 15 日在北京光合組織 2026 人工智慧創新大會發布深算四號（DCU-4G）與 scaleX 超節點系列，主打國產算力從單晶片轉向系統級競爭。深算四號採 2,900 億電晶體、288GB 記憶體與 7.2TB/s 頻寬，廠商稱綜合算力約為 NVIDIA B300 的 60% 至 70%，但單晶片功耗高達 3,000W，HySwitch 2.0 單卡互連達 3.2TB/s。scaleX192 單櫃整合 192 張卡，FP4 算力約 1.2 EFLOPS、記憶體 55.3TB；scaleX96 為 96 卡、FP4 約 604 PFLOPS，以超節點架構彌補單晶片差距。產品已向客戶送樣、尚未形成大規模營收，廠商目標 2027 年建成至少 10 萬卡的訓推一體超集群。功耗代價是這條路線的關鍵變數：若每瓦效能差距無法收斂，資料中心電力與散熱成本將抵銷國產替代的價格優勢。</p>
+      <p class="body">海光與中科曙光 12 月 15 日在北京光合組織 2026 人工智慧創新大會發布深算四號（DCU-4G）與 scaleX 超節點系列，主打國產算力從單晶片轉向系統級競爭。</p>
+      <p class="body">深算四號採 2,900 億電晶體、288GB 記憶體與 7.2TB/s 頻寬，廠商稱綜合算力約為 NVIDIA B300 的 60% 至 70%，但單晶片功耗高達 3,000W，HySwitch 2.0 單卡互連達 3.2TB/s。</p>
+      <p class="body">scaleX192 單櫃整合 192 張卡，FP4 算力約 1.2 EFLOPS、記憶體 55.3TB；scaleX96 為 96 卡、FP4 約 604 PFLOPS，以超節點架構彌補單晶片差距。</p>
+      <p class="body">產品已向客戶送樣、尚未形成大規模營收，廠商目標 2027 年建成至少 10 萬卡的訓推一體超集群。</p>
+      <p class="body">功耗代價是這條路線的關鍵變數：若每瓦效能差距無法收斂，資料中心電力與散熱成本將抵銷國產替代的價格優勢。註：方案 B 通過：多家獨立報導同指 12 月 15 日光合組織大會發布；算力與功耗數字為廠商口徑，英文原標未確認。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://nb.zol.com.cn/1284/12844828.html" target="_blank" rel="noopener">中關村在線</a><a href="https://36kr.com/newsflashes/4114154908026368" target="_blank" rel="noopener">36氪快訊</a><span class="note">方案 B 通過：多家獨立報導同指 12 月 15 日光合組織大會發布；算力與功耗數字為廠商口徑，英文原標未確認。</span></div>
+    </article>
+  </section>
+  <footer>
+  <p>本期 15 條，時間視窗為 2026-12-15 09:00 至 2026-12-16 09:00（台北時間）。方案 B：發布類條目 Lyria 4、Gemini Decision 2、Nemotron 3.5 Decision、韓國全民 AI、PixVerse V7、Sakana Code、深算四號皆雙來源核對事件日期，通過；單一來源或同源者已降級為據報導並逐條註明（NVIDIA 暫停出貨、HappyOyster 1.5）。</p>
+  <p>邊界條目說明：韓國全民 AI 於台北時間 12 月 15 日 09:00 上線，恰在視窗起點；台積電德州選址由州長辦公室 12 月 15 日宣布，Bloomberg 報導於 12 月 16 日 00:07 UTC、仍在視窗內；台灣智慧國家方案 12 月 11 日已宣布，本期為 12 月 15 日預算細節說明；Anthropic 兩份報告數據期間為 2026 年 3 至 10 月與截至第 2 季，發布日為 12 月 15 日。</p>
+  <p>排除說明（事件日在視窗外或上一期已報導）：Qwen4-35B-A3B（12 月 4 日發布，12 月 15 日為量化版與分析跟進）、Claude 主畫面小工具（12 月 14 日）、英國 CMA 命令 Meta 讓競爭代理續留 WhatsApp（12 月 14 日生效）、Hawley 禁中國晶片法案（12 月 14 日提出）、Go 團隊 LLM 貢獻政策（12 月 14 日）。未收錄候選：Irregular 與 All Purpose 融資、Google 科學家使用 AI 研究、OpenAI 企業代理占輸出 76%、紐約時報與 Google 授權協議、Anthropic 雪梨資料中心租約、Meta Muse Windows 版、群核 SpatialVerse、TWNIC 台灣網路報告、Mettle 印度 AI 基金。</p>
+  <p>未讀取與覆蓋說明：OpenAI 新聞 RSS 與 Bloomberg Technology RSS 直接讀取成功；VentureBeat RSS 經掃描核實；DeepMind、Anthropic、Microsoft AI、NVIDIA 官方與 The Verge、TechCrunch、MIT Technology Review、Ars Technica、Wired 多以搜尋核實，未逐一開啟列表頁；中文媒體 36 氪、量子位、智東西等以搜尋與轉載核實。跑分榜：LMArena、Artificial Analysis 智慧指數、Aider、SWE-bench、HELM、LiveBench 視窗內無登頂或超車，Decision Index 與文生影片榜變動已納入第 7、9 條；Hugging Face Open LLM Leaderboard 與 HELM 原頁未直接讀取。社群：X、Reddit、知乎未直接讀取，以媒體與彙整核實。</p>
+  </footer>
+</div>
+</body>
+</html>
