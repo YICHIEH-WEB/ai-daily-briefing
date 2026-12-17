@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 每日早報 · 2026-12-17</title>
+<style>
+  :root{
+    --bg:#faf8f4; --card:#fffdf9; --ink:#1d1915; --muted:#71685b; --faint:#a39a8a;
+    --hairline:#e9e0d0; --border:#ece3d2;
+    --ember:#b45309; --ember-deep:#8a3d05; --gold:#d9a441;
+    --serif:ui-serif,"Songti TC","STSong","Noto Serif TC","Noto Serif CJK TC",serif;
+    --mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace;
+    --dot-model:#b45309; --dot-funding:#3f7a4e; --dot-policy:#8a5a83;
+    --dot-app:#2f7d7a; --dot-oss:#5b6470; --dot-research:#7a6a9a; --dot-other:#a89f90;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#14110d; --card:#1d1814; --ink:#f1ebe0; --muted:#a79d8c; --faint:#6f665a;
+      --hairline:#2b251e; --border:#372d21;
+      --ember:#e5a05c; --ember-deep:#f2bc7d; --gold:#d9a441;
+      --dot-model:#e5a05c; --dot-funding:#82bd8d; --dot-policy:#c69dc2;
+      --dot-app:#82c6c1; --dot-oss:#9aa3ad; --dot-research:#b3a1d6; --dot-other:#8d8474;
+    }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","PingFang SC","Hiragino Sans GB","Microsoft JhengHei","Noto Sans TC",sans-serif;
+    line-height:1.75;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:680px;margin:0 auto;padding:36px 16px 72px}
+  .masthead{margin-bottom:30px}
+  .brand{display:flex;align-items:center;gap:9px;margin-bottom:14px}
+  .brand .mark{width:9px;height:9px;background:var(--ember);border-radius:2px;flex-shrink:0}
+  .brand .bt{font-family:var(--mono);font-size:11px;letter-spacing:.3em;color:var(--muted)}
+  .masthead h1{font-family:var(--serif);font-size:36px;font-weight:700;margin:0 0 8px;letter-spacing:.08em}
+  .dateline{font-size:14.5px;color:var(--muted);margin:0 0 4px}
+  .dayline{font-family:var(--mono);font-size:11px;letter-spacing:.22em;color:var(--faint);margin:0 0 4px}
+  .meta{font-size:12.5px;color:var(--faint);margin:0}
+  .signal{height:3px;margin-top:20px;border-radius:2px;
+    background:linear-gradient(90deg,var(--ember) 0%,var(--gold) 45%,transparent 100%)}
+  .hero{font-family:var(--serif);font-size:15.5px;line-height:1.85;margin:0 0 30px}
+  section{margin-bottom:38px}
+  .sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:16px}
+  .sec-num{font-family:var(--mono);font-size:12px;color:var(--ember);letter-spacing:.1em;flex-shrink:0}
+  .sec-head h2{font-size:15px;margin:0;letter-spacing:.14em;font-weight:700;flex-shrink:0}
+  .sec-head .rule{flex:1;height:1px;background:var(--hairline);transform:translateY(-4px)}
+  .tldr{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:20px 20px 20px 12px}
+  .tldr ol{margin:0;padding-left:26px}
+  .tldr li{margin:8px 0;font-size:14px}
+  .tldr li::marker{font-family:var(--mono);font-size:12px;color:var(--ember)}
+  .tldr a{color:var(--ink);text-decoration:none;border-bottom:1px dotted var(--faint)}
+  .tldr a:hover{color:var(--ember);border-bottom-color:var(--ember)}
+  .top3{display:grid;gap:10px}
+  .mini{position:relative;background:var(--card);border:1px solid var(--border);border-radius:12px;
+    padding:15px 18px 15px 20px;overflow:hidden}
+  .mini::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;
+    background:linear-gradient(var(--ember),var(--gold))}
+  .mini .rank{font-family:var(--mono);font-size:11px;letter-spacing:.18em;color:var(--ember);display:block;margin-bottom:6px}
+  .mini a{color:var(--ink);text-decoration:none;font-weight:700;font-size:15px}
+  .mini a:hover{color:var(--ember)}
+  .mini p{margin:7px 0 0;font-size:13.5px;color:var(--muted)}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:14px;
+    padding:22px 20px;margin-bottom:14px;scroll-margin-top:16px}
+  .card .head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+  .num{font-family:var(--mono);font-size:12px;color:var(--faint);letter-spacing:.08em}
+  .card.is-top .num{color:var(--ember);font-weight:700}
+  .tag{display:inline-flex;align-items:center;font-size:11.5px;padding:2px 10px;border-radius:999px;
+    border:1px solid var(--border);color:var(--muted)}
+  .tag::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--dot,var(--faint));margin-right:7px;flex-shrink:0}
+  .tag-model{--dot:var(--dot-model)}
+  .tag-funding{--dot:var(--dot-funding)}
+  .tag-policy{--dot:var(--dot-policy)}
+  .tag-app{--dot:var(--dot-app)}
+  .tag-oss{--dot:var(--dot-oss)}
+  .tag-research{--dot:var(--dot-research)}
+  .tag-other{--dot:var(--dot-other)}
+  .card h3{font-family:var(--serif);font-size:19px;margin:2px 0 5px;line-height:1.55;font-weight:700}
+  .card .en{font-size:12.5px;color:var(--faint);margin:0 0 10px;font-style:italic}
+  .card .lede{font-size:14px;color:var(--muted);margin:0 0 12px;padding-left:10px;border-left:2px solid var(--ember)}
+  .card p.body{font-size:14.5px;margin:0 0 10px;text-align:justify}
+  .card .foot{margin-top:14px;padding-top:12px;border-top:1px dashed var(--hairline);
+    font-size:12.5px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 14px}
+  .card .foot a{color:var(--ember);text-decoration:none}
+  .card .foot a:hover{text-decoration:underline}
+  .card .foot .note{flex-basis:100%}
+  .src-label{font-weight:700;color:var(--muted)}
+  footer{border-top:1px solid var(--hairline);padding-top:20px;color:var(--muted);font-size:13px}
+  footer p{margin:0}
+  @media (max-width:560px){
+    .masthead h1{font-size:29px}
+    .card{padding:18px 16px}
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header class="masthead">
+    <div class="brand"><span class="mark"></span><span class="bt">AI DAILY BRIEFING</span></div>
+    <h1>AI 每日早報</h1>
+    <p class="dateline">2026 年 12 月 17 日 · 星期四</p>
+    <p class="dayline">THURSDAY · 台北時間</p>
+    <p class="meta">時間視窗：2026-12-16 09:00 至 2026-12-17 09:00（台北時間）· 共 15 條</p>
+    <div class="signal"></div>
+  </header>
+  <p class="hero">過去 24 小時，美國四州檢察長起訴美中前沿 AI 公司、要求暫停高風險開發，Google 以 10 億美元與 FTC 和解並讓學校關閉搜尋 AI，同日發布僅限審核夥伴的資安模型 Gemini Titanium 與全雙工語音模型。Physical Intelligence 發布機器人模型 π₁ 並完成逾 15 億美元融資，字節跳動大模型 ARR 破 500 億人民幣，三星擴大德州投資至最多 1,330 億美元。</p>
+  <section>
+    <div class="sec-head"><span class="sec-num">01</span><h2>一句話速覽</h2><span class="rule"></span></div>
+    <div class="tldr"><ol>
+      <li><a href="#card-1">羅德島、肯塔基、新墨西哥與新罕布夏四州檢察長 12 月 16 日跨黨派聯手，在羅德島聯邦地方法院起訴主要 AI 公司，主張前沿 AI 開發屬「超危險活動」，要求法院下令暫停高風險 AI 的訓練與發布，直到安全性可獨立驗證。被告包括 Alphabet／Google、Anthropic、OpenAI、Meta、SpaceX，以及中國的阿里巴巴、DeepSeek、月之暗面與 Z.ai；中央社報導指出，本案不求金錢賠償，核心訴求是禁制令與獨立安全監督。媒體整理訴狀指出，原告還要求法院指定安全評估者、企業至少將 10% 算力投入安全研究，並把能力研發算力上限設為 10%；這些細節仍待訴狀原文與法院程序進一步確認。TechCrunch 指出，四州主張不必等新法通過，現行侵權與公共妨害等法律已足以約束前沿 AI；這把州層級訴訟推上聯邦立法辯論的前線。若法院受理並核發禁制令，美中主要實驗室的訓練節奏都可能被迫放慢；但目前僅是提訴階段，被告回應、聽證時程與勝算皆未確認。</a></li>
+      <li><a href="#card-2">Google 12 月 16 日與美國聯邦貿易委員會（FTC）達成 10 億美元和解，並同意讓學校關閉搜尋中的 AI 功能；TechCrunch 引 Reuters 指出，這是《兒童線上隱私保護法》歷來最大筆和解，超過先前 TikTok 的 4 億美元。FTC 指控 Google 未經家長同意，對 13 歲以下用戶預設啟用 Gemini；和解後，K-12 學校管理員可在全球選擇不含 AI Overviews、AI Mode 與 Lens 的搜尋版本，家長端控制功能亦將推出，家長可透過 Family Link 關閉 Gemini。這場爭議源於 Google 先前堅持學校若要使用搜尋就須接受 AI 摘要，The Verge 以「放棄強迫學校允許 AI 摘要」形容此次轉向；Google 同日部落格證實和解安排。10 億美元金額與「可關閉 AI」設計，被視為兒童隱私執法與 AI 預設開啟模式的重要先例，學校與家長從被動接受轉為可選擇退出。和解文件提交法院的確切狀態各家報導不一，有稱已於週三提交、也有稱預計下週提交；功能上線時程與各國適用細節仍待 Google 公布。</a></li>
+      <li><a href="#card-3">Google 12 月 16 日發布 Gemini Titanium，稱其為首款專用前沿資安模型，具備七項能力：漏洞挖掘、利用驗證、滲透測試、修補、惡意程式逆向、安全營運與 AI 紅隊。該模型不向一般開發者開放，僅透過新的 Fairwind Beacon 層級提供給審核通過的夥伴，包括關鍵基礎設施營運者、盟國政府與授權紅隊；API 定價為每百萬輸入 token 6 美元、輸出 30 美元。Google 自報成績包括 SEC-bench Pro 92.2%、ExploitBench PLUS 63.5% 與逆向工程基準 99.2%；早期測試中 5 組研究者 48 小時內找出 100 多個零日漏洞，Wiz 測試稱 15 分鐘完成先前 370 多個 agent 小時未找到的關鍵繞過。把最強資安能力限制在審核夥伴，是前沿實驗室處理「雙重用途」模型的典型做法：一方面協助防禦方找漏洞，一方面避免攻擊能力擴散。所有跑分與漏洞數字皆為 Google 或其夥伴自述、未經獨立審計；主流版推出計畫未公布，Fairwind Beacon 的審核標準與名單亦未公開。</a></li>
+      <li><a href="#card-4">機器人新創 Physical Intelligence 12 月 16 日發布新一代機器人基礎模型 π₁（Pi 1），稱其能執行需要規劃、推理與精確肢體動作的長時間多步驟任務。量子位報導指出，π₁ 以阿里巴巴 Qwen3-8B 純語言模型為底，把機器人動作直接納入多模態預訓練；物理任務時間跨度達 6 分 53 秒，約為上一代 π₀.₇（39 秒）的 10 倍，並能連續打包電商零件 5 小時、平均完成進度 92%。Reuters 同日報導，該公司已完成逾 15 億美元新一輪融資，由 Avenir 與 Lux Capital 領投，估值 206 億美元；加上先前已募逾 20 億美元，顯示資本正加速押注通用機器人基礎模型。以開源語言模型為底座、把動作納入預訓練，被視為機器人模型「大腦」路線的重要驗證，也讓中國開源模型進入美國機器人新創的核心架構。融資條款來自消息人士、公司未正式公布，任務表現亦為公司自述；π₁ 的開放方式、客戶導入與量產時程仍未確認。</a></li>
+      <li><a href="#card-5">據 Bloomberg 12 月 16 日報導，Anthropic 正洽談約 170 億美元融資，用於購買 NVIDIA 晶片，Apollo、Blackstone 與 Goldman Sachs 參與安排。Reuters 轉述指出，這將是 NVIDIA 今年稍早宣布的 5,000 億美元 AI 基礎設施融資平台首筆交易之一；科技新報綜合外電稱，NVIDIA 提供最高 25% 殘值擔保，Anthropic 未來採購承諾總額達 8,954 億美元，10 月另有 630 億美元博通晶片融資。談判仍在早期階段，規模與結構可能變動，Reuters 引消息人士稱可能明年才定案；Anthropic 與相關機構未正式證實條款。這筆交易若成行，將是「晶片商融資、模型商買晶片」循環結構的最新案例，也把 Anthropic 的算力擴張與 NVIDIA 的融資平台直接綁在一起。目前僅為洽談報導，未簽約、未公布利率與擔保細節；最終金額、參與機構與完成時間皆未確認。</a></li>
+      <li><a href="#card-6">字節跳動火山引擎 12 月 16 日在上海 FORCE 原動力大會發布視頻生成模型 Seedance 2.6（旗艦版與 Flash 版，計畫本週上線、API 近期上線），並推出世界模型 Seed-World 1.0 Preview、Seed3D 3.0 與 Seed 2.2 Turbo，Seedance 3.0 預計明年春節前後登場。火山引擎總裁譚待披露，截至 11 月底字節跳動大模型業務年度經常性收入（ARR）突破 500 億人民幣，豆包大模型 12 月日均 token 調用量突破 400 兆，較去年同期增長 6 倍、半年內翻倍以上。火山引擎以 45.1% 營收市占居中國模型即服務（MaaS）市場第一；豆包工作上線不到 4 個月日活突破 1,200 萬，與飛書合計企業 ARR 逾 65 億人民幣。執行長梁汝波透露，視頻生成僅占全部推理 token 的 1.4%，跑在五年前為搜尋與推薦設計、單顆成本 30 美元的舊晶片上，高性能算力幾乎全用於大語言模型擴展，凸顯視頻模型的高變現效率。ARR、調用量與市占皆為公司自述、未經獨立審計；Seedance 2.6 的參數上限、定價與橫向評測成績，大會尚未在官方資料中披露。</a></li>
+      <li><a href="#card-7">Google 12 月 16 日發布兩款即時語音模型 Gemini Live 1 與 Gemini Live Duplex 1，兩者共享自 Gemini 4 Live 升級的基礎，距上一款音訊模型僅 14 天。Duplex 1 是 Google 首款全雙工模型，能同時看、聽、說：持續看著相機或螢幕畫面邊說邊反應，可主動插話糾錯或在辯論中反駁，也能給出「嗯哼」等附和聲而不打斷對話；主要優化英文，支援 2,000 多種聲音。Live 1 定位為全球規模語音代理的生產級引擎，支援 70 多種語言與 2,000 多種聲音，Tau-Bench 3.0 Voice 多語言任務完成率由 79.2% 升至 88.0%。在 Artificial Analysis 語音對語音指數上，Duplex 1 以 90.9 分登第一、Live 1 以 89.6 分列第三；Duplex 1 在 Full-Duplex-Bench v1.5 平均 88.4%，Google 並推出即時音視訊評測 LiveAV-Bench。兩款模型已可在 Google AI Studio 試用並透過 Live Interactions API 開發，Live 1 同步推送至 Gemini App 行動版；Duplex 1 是否進入消費端產品，Google 尚未公布。</a></li>
+      <li><a href="#card-8">三星電子 12 月 16 日宣布，把美國德州半導體投資由逾 370 億美元提高至最多 1,330 億美元，新增近 960 億美元，並在 Taylor 園區再建三座晶圓廠，美國廠區總數達五座。新增投資中約 750 億美元用於三座新廠，生產 2 奈米以下先進邏輯晶片，包括高頻寬記憶體（HBM）基底晶粒等關鍵元件，並支援先進封裝。美國商務部同日新聞稿證實此投資，商務部長盧特尼克稱將創造數千個美國工作機會；投資將透過三星全資子公司 Samsung Austin Semiconductor 執行。Taylor 一廠已啟用、目標 2027 年量產，二廠興建中、目標 2030 年投產；三座新廠的動工與量產時程，三星與商務部皆未公布。1,330 億美元為「最高」上限而非已承諾支出，實際投入節奏仍取決於 AI 晶片需求與補助條件；此舉使 Taylor 成為美國最大的半導體製造聚落之一。</a></li>
+      <li><a href="#card-9">Meta 12 月 16 日把 Muse 助理推送到 AI 智慧眼鏡，美國用戶 beta、選用功能，以自訂喚醒詞語音互動，18 歲以上、英文，不含伊利諾與德州。支援機型包括 Ray-Ban Meta Gen 2／Gen 3 與 Oakley Meta 等，不含 Ray-Ban Display 與一代產品；Muse 可用眼鏡相機與麥克風在背景執行任務，並跨裝置延續對話。敏感資訊仍需解鎖手機才能處理，個人化、跨裝置連續性與第三方服務連接尚未就緒，beta 期間部分既有 Meta AI 功能不可用。把前沿助理放上眼鏡，是 Meta 把 AI 入口從手機推向穿戴裝置的關鍵一步，也直接與 Google、蘋果的穿戴 AI 布局競爭。正式版時程、其他國家與語言支援、以及 Display 機型何時加入，Meta 尚未公布。</a></li>
+      <li><a href="#card-10">Anthropic 12 月 16 日宣布與 Arm 擴展 Model Hardware Standard（MHS），Arm 成為主要共同開發者（與 HHMI Janelia 並列），目標讓 AI 代理以統一介面安全操作感測器、機器手臂與實驗室儀器等實體設備。MHS 原由 Anthropic 與 HHMI Janelia 開發、8 月以研究預覽推出；Arm 將貢獻 Device Connect，擴展至聯網設備集群與低功耗邊緣晶片。Infineon、NXP、Universal Robots、AWS 與 Oracle 等已採用、評估或表達支持；Arm 稱 2027 年上半年再公布進展。若標準成形，代理操作硬體將從各家專有介面走向共通規格，對實驗室自動化與機器人部署的互通性影響深遠。目前 MHS 仍為研究預覽，僅宣布「準備開源」、尚未正式開源；授權方式與完整規格公布時程未確認。</a></li>
+      <li><a href="#card-11">資安新創 Cyera 12 月 16 日宣布完成 10 億美元 Series H 融資，估值達 200 億美元，較 6 月的 120 億美元大幅跳升。本輪由 Cyberstarts 領投，Goldman Sachs、Accel、Sequoia、Blackstone 等參與；公司主打產品 Omni 可即時監控並核准 AI 代理對企業資料的行為。隨著企業大量部署能存取內部資料的代理，「代理安全」成為資安預算的新戰場，Cyera 的估值跳升反映資本對此賽道的押注。同日 Google 發布僅限審核夥伴的資安模型 Titanium，顯示攻防兩端都在圍繞代理與前沿模型重新布局。營收與客戶數字未在宣布中完整揭露，200 億美元估值能否由成長支撐，仍待後續財報與市場驗證。</a></li>
+      <li><a href="#card-12">歐盟普通法院 12 月 16 日撤銷歐盟執委會審查 NVIDIA 收購以色列 AI 公司 Run:ai 的決定，案件編號 T-15/25。法院認定執委會原則上有權依義大利 call-in 機制審查，但義大利轉介逾 15 個工作日期限：期限自 2024 年 7 月 17 日起算，轉介卻在 2024 年 9 月 30 日才提出。2024 年 12 月的無條件核准與約 7 億美元交易本身不受影響，NVIDIA 對 Run:ai 的持有不因本判決改變。判決為歐盟以 call-in 機制擴大審查未達申報門檻交易的作法劃下程序界線，未來會員國轉介時限將受更嚴格檢視。執委會可在通知後兩個月又十日內就法律問題上訴，是否上訴尚未公布。</a></li>
+      <li><a href="#card-13">Cloudflare 12 月 16 日發布 2026 年網路趨勢年度回顧，指出其網路上約 60% 的 HTML 請求來自機器人，自動化流量年增 94%，人類流量僅增 27%。Google 占已驗證機器人流量比率自 1 月 37% 降至 11 月 26%；11 月搜尋爬蟲約占 18.5%、AI 訓練爬蟲約 17.5%，兩者幾乎並駕齊驅。AI 代理請求方面，Claude 9 月超越 ChatGPT，第四季平均占約 50%，顯示代理流量正快速向少數模型集中。機器人成為網路多數流量，意味網站的內容授權、爬蟲封鎖與廣告量測規則都須重寫，OpenAI 同日稱前 1,000 大網站封鎖 ChatGPT 代理比率減半以上，兩面對照鮮明。數字來自 Cloudflare 自家網路樣本、非全網普查，分類口徑由公司定義；跨年度比較仍須留意量測方法變化。</a></li>
+      <li><a href="#card-14">影子圖書館 Anna&#x27;s Archive 12 月 16 日晚間在多個網域貼出告別訊息，稱團隊被鎖在伺服器之外，「這很可能就是 Anna&#x27;s Archive 的終點」，並表示人員平安。站方稱捐款大多無法取回且不退款；網域仍可解析、未被凍結，何方採取行動、是否與既有判決直接相關，皆未確認。背景是 2026 年 4 月 Spotify 等唱片公司案的 3.222 億美元缺席判決；截至 12 月 8 日，站上列有 7,204 萬本書與 2.395 億篇論文，是 AI 訓練資料爭議中最常被提及的來源之一。若確定停運，學術與出版界長期爭論的「影子圖書館」將失去最大節點，但鏡像與資料集早已廣泛流傳，實際影響仍待觀察。站方未公布確切時間與後續計畫，是否以新網域或新團隊重啟，未確認。</a></li>
+      <li><a href="#card-15">Open Intelligence Foundation 12 月 16 日發布「Protect Open Models」公開信與請願，要求美國國會否決 TRACE Act，Jeff Dean、Andrew Ng、Clem Delangue 等 AI 研究者與開源社群領袖連署。TRACE Act（H.R. 11301）由 Gottheimer 與 Moolenaar 於 12 月 9 日提出，要求 Hugging Face、GitHub 等平台對上傳或下載指定外國來源模型者蒐集身分資訊。截至 12 月 16 日 13:08 UTC 連署者約 1,580 人（FourWeekMBA 數字經轉引）；法案仍在委員會階段，尚未表決。連署者主張，身分查核將寒蟬開源模型生態、把研究者推向海外平台，且無助於真正的國家安全；支持者則視其為堵截外國模型風險的必要措施。法案後續排程與連署規模變化仍待觀察，公開信能否改變委員會走向未確認。</a></li>
+    </ol></div>
+  </section>
+  <section>
+    <div class="sec-head"><span class="sec-num">02</span><h2>今日頭條</h2><span class="rule"></span></div>
+    <div class="top3">
+      <div class="mini"><span class="rank">01</span><a href="#card-1">美國四州檢察長起訴美中前沿 AI 公司，要求暫停高風險 AI 開發至獨立驗證安全</a><p>羅德島、肯塔基、新墨西哥與新罕布夏四州檢察長 12 月 16 日跨黨派聯手，在羅德島聯邦地方法院起訴主要 AI 公司，主張前沿 AI 開發屬「超危險活動」，要求法院下令暫停高風險 AI 的訓練與發布，直到安全性可獨立驗證。被告包括 Alphabet／Google、Anthropic、OpenAI、Meta、SpaceX，以及中國的阿里巴巴、DeepSeek、月之暗面與 Z.ai；中央社報導指出，本案不求金錢賠償，核心訴求是禁制令與獨立安全監督。媒體整理訴狀指出，原告還要求法院指定安全評估者、企業至少將 10% 算力投入安全研究，並把能力研發算力上限設為 10%；這些細節仍待訴狀原文與法院程序進一步確認。TechCrunch 指出，四州主張不必等新法通過，現行侵權與公共妨害等法律已足以約束前沿 AI；這把州層級訴訟推上聯邦立法辯論的前線。若法院受理並核發禁制令，美中主要實驗室的訓練節奏都可能被迫放慢；但目前僅是提訴階段，被告回應、聽證時程與勝算皆未確認。</p></div>
+      <div class="mini"><span class="rank">02</span><a href="#card-2">Google 與 FTC 和解 10 億美元，學校與家長可關閉搜尋 AI 功能</a><p>Google 12 月 16 日與美國聯邦貿易委員會（FTC）達成 10 億美元和解，並同意讓學校關閉搜尋中的 AI 功能；TechCrunch 引 Reuters 指出，這是《兒童線上隱私保護法》歷來最大筆和解，超過先前 TikTok 的 4 億美元。FTC 指控 Google 未經家長同意，對 13 歲以下用戶預設啟用 Gemini；和解後，K-12 學校管理員可在全球選擇不含 AI Overviews、AI Mode 與 Lens 的搜尋版本，家長端控制功能亦將推出，家長可透過 Family Link 關閉 Gemini。這場爭議源於 Google 先前堅持學校若要使用搜尋就須接受 AI 摘要，The Verge 以「放棄強迫學校允許 AI 摘要」形容此次轉向；Google 同日部落格證實和解安排。10 億美元金額與「可關閉 AI」設計，被視為兒童隱私執法與 AI 預設開啟模式的重要先例，學校與家長從被動接受轉為可選擇退出。和解文件提交法院的確切狀態各家報導不一，有稱已於週三提交、也有稱預計下週提交；功能上線時程與各國適用細節仍待 Google 公布。</p></div>
+      <div class="mini"><span class="rank">03</span><a href="#card-3">Google 發布 Gemini Titanium 前沿資安模型，僅限審核夥伴使用</a><p>Google 12 月 16 日發布 Gemini Titanium，稱其為首款專用前沿資安模型，具備七項能力：漏洞挖掘、利用驗證、滲透測試、修補、惡意程式逆向、安全營運與 AI 紅隊。該模型不向一般開發者開放，僅透過新的 Fairwind Beacon 層級提供給審核通過的夥伴，包括關鍵基礎設施營運者、盟國政府與授權紅隊；API 定價為每百萬輸入 token 6 美元、輸出 30 美元。Google 自報成績包括 SEC-bench Pro 92.2%、ExploitBench PLUS 63.5% 與逆向工程基準 99.2%；早期測試中 5 組研究者 48 小時內找出 100 多個零日漏洞，Wiz 測試稱 15 分鐘完成先前 370 多個 agent 小時未找到的關鍵繞過。把最強資安能力限制在審核夥伴，是前沿實驗室處理「雙重用途」模型的典型做法：一方面協助防禦方找漏洞，一方面避免攻擊能力擴散。所有跑分與漏洞數字皆為 Google 或其夥伴自述、未經獨立審計；主流版推出計畫未公布，Fairwind Beacon 的審核標準與名單亦未公開。</p></div>
+    </div>
+  </section>
+  <section>
+    <div class="sec-head"><span class="sec-num">03</span><h2>全部資訊</h2><span class="rule"></span></div>
+    <article class="card is-top" id="card-1">
+      <div class="head"><span class="num">01</span><span class="tag tag-policy">政策</span></div>
+      <h3>美國四州檢察長起訴美中前沿 AI 公司，要求暫停高風險 AI 開發至獨立驗證安全</h3>
+      <p class="en">States sue AI giants to halt ‘ultrahazardous’ AI development</p>
+      <p class="lede">羅德島、肯塔基、新墨西哥與新罕布夏四州檢察長 12 月 16 日跨黨派聯手，在羅德島聯邦地方法院起訴主要 AI 公司，主張前沿 AI 開發屬「超危險活動」，要求法院下令暫停高風險 AI 的訓練與發布，直到安全性可獨立驗證。被告包括 Alphabet／Google、Anthropic、OpenAI、Meta、SpaceX，以及中國的阿里巴巴、DeepSeek、月之暗面與 Z.ai；中央社報導指出，本案不求金錢賠償，核心訴求是禁制令與獨立安全監督。媒體整理訴狀指出，原告還要求法院指定安全評估者、企業至少將 10% 算力投入安全研究，並把能力研發算力上限設為 10%；這些細節仍待訴狀原文與法院程序進一步確認。TechCrunch 指出，四州主張不必等新法通過，現行侵權與公共妨害等法律已足以約束前沿 AI；這把州層級訴訟推上聯邦立法辯論的前線。若法院受理並核發禁制令，美中主要實驗室的訓練節奏都可能被迫放慢；但目前僅是提訴階段，被告回應、聽證時程與勝算皆未確認。</p>
+      <p class="body">羅德島、肯塔基、新墨西哥與新罕布夏四州檢察長 12 月 16 日跨黨派聯手，在羅德島聯邦地方法院起訴主要 AI 公司，主張前沿 AI 開發屬「超危險活動」，要求法院下令暫停高風險 AI 的訓練與發布，直到安全性可獨立驗證。</p>
+      <p class="body">被告包括 Alphabet／Google、Anthropic、OpenAI、Meta、SpaceX，以及中國的阿里巴巴、DeepSeek、月之暗面與 Z.ai；中央社報導指出，本案不求金錢賠償，核心訴求是禁制令與獨立安全監督。</p>
+      <p class="body">媒體整理訴狀指出，原告還要求法院指定安全評估者、企業至少將 10% 算力投入安全研究，並把能力研發算力上限設為 10%；這些細節仍待訴狀原文與法院程序進一步確認。</p>
+      <p class="body">TechCrunch 指出，四州主張不必等新法通過，現行侵權與公共妨害等法律已足以約束前沿 AI；這把州層級訴訟推上聯邦立法辯論的前線。</p>
+      <p class="body">若法院受理並核發禁制令，美中主要實驗室的訓練節奏都可能被迫放慢；但目前僅是提訴階段，被告回應、聽證時程與勝算皆未確認。註：羅德島州檢察長辦公室 12 月 16 日新聞稿與 The Verge、TechCrunch、中央社同日核對；訴求細節中 10% 算力投入安全研究等數字來自媒體整理訴狀，法院是否受理與後續時程未確認。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity" target="_blank" rel="noopener">The Verge</a><a href="https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/" target="_blank" rel="noopener">TechCrunch</a><a href="https://www.cna.com.tw/news/aopl/202612170003.aspx" target="_blank" rel="noopener">中央社</a><a href="https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent" target="_blank" rel="noopener">羅德島州檢察長辦公室</a><span class="note">羅德島州檢察長辦公室 12 月 16 日新聞稿與 The Verge、TechCrunch、中央社同日核對；訴求細節中 10% 算力投入安全研究等數字來自媒體整理訴狀，法院是否受理與後續時程未確認。</span></div>
+    </article>
+    <article class="card is-top" id="card-2">
+      <div class="head"><span class="num">02</span><span class="tag tag-policy">政策</span></div>
+      <h3>Google 與 FTC 和解 10 億美元，學校與家長可關閉搜尋 AI 功能</h3>
+      <p class="en">Google will let schools switch off AI in Search after $1B FTC settlement</p>
+      <p class="lede">Google 12 月 16 日與美國聯邦貿易委員會（FTC）達成 10 億美元和解，並同意讓學校關閉搜尋中的 AI 功能；TechCrunch 引 Reuters 指出，這是《兒童線上隱私保護法》歷來最大筆和解，超過先前 TikTok 的 4 億美元。FTC 指控 Google 未經家長同意，對 13 歲以下用戶預設啟用 Gemini；和解後，K-12 學校管理員可在全球選擇不含 AI Overviews、AI Mode 與 Lens 的搜尋版本，家長端控制功能亦將推出，家長可透過 Family Link 關閉 Gemini。這場爭議源於 Google 先前堅持學校若要使用搜尋就須接受 AI 摘要，The Verge 以「放棄強迫學校允許 AI 摘要」形容此次轉向；Google 同日部落格證實和解安排。10 億美元金額與「可關閉 AI」設計，被視為兒童隱私執法與 AI 預設開啟模式的重要先例，學校與家長從被動接受轉為可選擇退出。和解文件提交法院的確切狀態各家報導不一，有稱已於週三提交、也有稱預計下週提交；功能上線時程與各國適用細節仍待 Google 公布。</p>
+      <p class="body">Google 12 月 16 日與美國聯邦貿易委員會（FTC）達成 10 億美元和解，並同意讓學校關閉搜尋中的 AI 功能；TechCrunch 引 Reuters 指出，這是《兒童線上隱私保護法》歷來最大筆和解，超過先前 TikTok 的 4 億美元。</p>
+      <p class="body">FTC 指控 Google 未經家長同意，對 13 歲以下用戶預設啟用 Gemini；和解後，K-12 學校管理員可在全球選擇不含 AI Overviews、AI Mode 與 Lens 的搜尋版本，家長端控制功能亦將推出，家長可透過 Family Link 關閉 Gemini。</p>
+      <p class="body">這場爭議源於 Google 先前堅持學校若要使用搜尋就須接受 AI 摘要，The Verge 以「放棄強迫學校允許 AI 摘要」形容此次轉向；Google 同日部落格證實和解安排。</p>
+      <p class="body">10 億美元金額與「可關閉 AI」設計，被視為兒童隱私執法與 AI 預設開啟模式的重要先例，學校與家長從被動接受轉為可選擇退出。</p>
+      <p class="body">和解文件提交法院的確切狀態各家報導不一，有稱已於週三提交、也有稱預計下週提交；功能上線時程與各國適用細節仍待 Google 公布。註：TechCrunch、Ars Technica、The Verge、Bloomberg 12 月 16 日多家同日報導核對；和解文件提交法院的確切狀態各家說法不一（已提交／預計下週提交），本文不寫斷言提交狀態。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/" target="_blank" rel="noopener">TechCrunch</a><a href="https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/" target="_blank" rel="noopener">Ars Technica</a><a href="https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc" target="_blank" rel="noopener">The Verge</a><a href="https://www.bloomberg.com/news/articles/2026-12-16/google-to-let-schools-opt-out-of-ai-in-search-under-ftc-deal" target="_blank" rel="noopener">Bloomberg Technology RSS</a><span class="note">TechCrunch、Ars Technica、The Verge、Bloomberg 12 月 16 日多家同日報導核對；和解文件提交法院的確切狀態各家說法不一（已提交／預計下週提交），本文不寫斷言提交狀態。</span></div>
+    </article>
+    <article class="card is-top" id="card-3">
+      <div class="head"><span class="num">03</span><span class="tag tag-model">模型</span></div>
+      <h3>Google 發布 Gemini Titanium 前沿資安模型，僅限審核夥伴使用</h3>
+      <p class="en">Google launches Titanium, its first dedicated frontier cyber model</p>
+      <p class="lede">Google 12 月 16 日發布 Gemini Titanium，稱其為首款專用前沿資安模型，具備七項能力：漏洞挖掘、利用驗證、滲透測試、修補、惡意程式逆向、安全營運與 AI 紅隊。該模型不向一般開發者開放，僅透過新的 Fairwind Beacon 層級提供給審核通過的夥伴，包括關鍵基礎設施營運者、盟國政府與授權紅隊；API 定價為每百萬輸入 token 6 美元、輸出 30 美元。Google 自報成績包括 SEC-bench Pro 92.2%、ExploitBench PLUS 63.5% 與逆向工程基準 99.2%；早期測試中 5 組研究者 48 小時內找出 100 多個零日漏洞，Wiz 測試稱 15 分鐘完成先前 370 多個 agent 小時未找到的關鍵繞過。把最強資安能力限制在審核夥伴，是前沿實驗室處理「雙重用途」模型的典型做法：一方面協助防禦方找漏洞，一方面避免攻擊能力擴散。所有跑分與漏洞數字皆為 Google 或其夥伴自述、未經獨立審計；主流版推出計畫未公布，Fairwind Beacon 的審核標準與名單亦未公開。</p>
+      <p class="body">Google 12 月 16 日發布 Gemini Titanium，稱其為首款專用前沿資安模型，具備七項能力：漏洞挖掘、利用驗證、滲透測試、修補、惡意程式逆向、安全營運與 AI 紅隊。</p>
+      <p class="body">該模型不向一般開發者開放，僅透過新的 Fairwind Beacon 層級提供給審核通過的夥伴，包括關鍵基礎設施營運者、盟國政府與授權紅隊；API 定價為每百萬輸入 token 6 美元、輸出 30 美元。</p>
+      <p class="body">Google 自報成績包括 SEC-bench Pro 92.2%、ExploitBench PLUS 63.5% 與逆向工程基準 99.2%；早期測試中 5 組研究者 48 小時內找出 100 多個零日漏洞，Wiz 測試稱 15 分鐘完成先前 370 多個 agent 小時未找到的關鍵繞過。</p>
+      <p class="body">把最強資安能力限制在審核夥伴，是前沿實驗室處理「雙重用途」模型的典型做法：一方面協助防禦方找漏洞，一方面避免攻擊能力擴散。</p>
+      <p class="body">所有跑分與漏洞數字皆為 Google 或其夥伴自述、未經獨立審計；主流版推出計畫未公布，Fairwind Beacon 的審核標準與名單亦未公開。註：方案 B 通過：TechCrunch、VentureBeat、9to5Google 皆給出 12 月 16 日發布，與 Google 官方公告日期一致；跑分與零日漏洞數字為 Google／Wiz 自述、未經獨立驗證，CWE-Bench v2 數字各家不一（76.9%／77.1%）故未引用。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/" target="_blank" rel="noopener">TechCrunch</a><a href="https://venturebeat.com/security/google-unveils-gemini-titanium-a-cybersecurity-ai-model-that-found-more-than-100-critical-vulnerabilities-in-48-hours" target="_blank" rel="noopener">VentureBeat</a><a href="https://9to5google.com/2026/12/16/gemini-titanium/" target="_blank" rel="noopener">9to5Google</a><span class="note">方案 B 通過：TechCrunch、VentureBeat、9to5Google 皆給出 12 月 16 日發布，與 Google 官方公告日期一致；跑分與零日漏洞數字為 Google／Wiz 自述、未經獨立驗證，CWE-Bench v2 數字各家不一（76.9%／77.1%）故未引用。</span></div>
+    </article>
+    <article class="card" id="card-4">
+      <div class="head"><span class="num">04</span><span class="tag tag-model">模型</span></div>
+      <h3>Physical Intelligence 發布機器人基礎模型 π₁，並完成逾 15 億美元融資</h3>
+      <p class="en">Physical Intelligence launches new model after raising $1.5 billion in new round, source says</p>
+      <p class="lede">機器人新創 Physical Intelligence 12 月 16 日發布新一代機器人基礎模型 π₁（Pi 1），稱其能執行需要規劃、推理與精確肢體動作的長時間多步驟任務。量子位報導指出，π₁ 以阿里巴巴 Qwen3-8B 純語言模型為底，把機器人動作直接納入多模態預訓練；物理任務時間跨度達 6 分 53 秒，約為上一代 π₀.₇（39 秒）的 10 倍，並能連續打包電商零件 5 小時、平均完成進度 92%。Reuters 同日報導，該公司已完成逾 15 億美元新一輪融資，由 Avenir 與 Lux Capital 領投，估值 206 億美元；加上先前已募逾 20 億美元，顯示資本正加速押注通用機器人基礎模型。以開源語言模型為底座、把動作納入預訓練，被視為機器人模型「大腦」路線的重要驗證，也讓中國開源模型進入美國機器人新創的核心架構。融資條款來自消息人士、公司未正式公布，任務表現亦為公司自述；π₁ 的開放方式、客戶導入與量產時程仍未確認。</p>
+      <p class="body">機器人新創 Physical Intelligence 12 月 16 日發布新一代機器人基礎模型 π₁（Pi 1），稱其能執行需要規劃、推理與精確肢體動作的長時間多步驟任務。</p>
+      <p class="body">量子位報導指出，π₁ 以阿里巴巴 Qwen3-8B 純語言模型為底，把機器人動作直接納入多模態預訓練；物理任務時間跨度達 6 分 53 秒，約為上一代 π₀.₇（39 秒）的 10 倍，並能連續打包電商零件 5 小時、平均完成進度 92%。</p>
+      <p class="body">Reuters 同日報導，該公司已完成逾 15 億美元新一輪融資，由 Avenir 與 Lux Capital 領投，估值 206 億美元；加上先前已募逾 20 億美元，顯示資本正加速押注通用機器人基礎模型。</p>
+      <p class="body">以開源語言模型為底座、把動作納入預訓練，被視為機器人模型「大腦」路線的重要驗證，也讓中國開源模型進入美國機器人新創的核心架構。</p>
+      <p class="body">融資條款來自消息人士、公司未正式公布，任務表現亦為公司自述；π₁ 的開放方式、客戶導入與量產時程仍未確認。註：方案 B 通過：Reuters 與量子位皆指向 12 月 16 日發布；融資數字為 Reuters 引消息人士、公司未正式公布條款，任務表現為公司自述、未經獨立驗證。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.reuters.com/technology/physical-intelligence-launches-new-model-after-raising-15-billion-new-round-2026-12-16/" target="_blank" rel="noopener">Reuters</a><a href="https://www.qbitai.com/2026/12/517636.html" target="_blank" rel="noopener">量子位</a><span class="note">方案 B 通過：Reuters 與量子位皆指向 12 月 16 日發布；融資數字為 Reuters 引消息人士、公司未正式公布條款，任務表現為公司自述、未經獨立驗證。</span></div>
+    </article>
+    <article class="card" id="card-5">
+      <div class="head"><span class="num">05</span><span class="tag tag-funding">融資</span></div>
+      <h3>據 Bloomberg 報導 Anthropic 洽談約 170 億美元融資購買 NVIDIA 晶片</h3>
+      <p class="en">Anthropic Seeks $17 Billion For Nvidia Chips: Sources</p>
+      <p class="lede">據 Bloomberg 12 月 16 日報導，Anthropic 正洽談約 170 億美元融資，用於購買 NVIDIA 晶片，Apollo、Blackstone 與 Goldman Sachs 參與安排。Reuters 轉述指出，這將是 NVIDIA 今年稍早宣布的 5,000 億美元 AI 基礎設施融資平台首筆交易之一；科技新報綜合外電稱，NVIDIA 提供最高 25% 殘值擔保，Anthropic 未來採購承諾總額達 8,954 億美元，10 月另有 630 億美元博通晶片融資。談判仍在早期階段，規模與結構可能變動，Reuters 引消息人士稱可能明年才定案；Anthropic 與相關機構未正式證實條款。這筆交易若成行，將是「晶片商融資、模型商買晶片」循環結構的最新案例，也把 Anthropic 的算力擴張與 NVIDIA 的融資平台直接綁在一起。目前僅為洽談報導，未簽約、未公布利率與擔保細節；最終金額、參與機構與完成時間皆未確認。</p>
+      <p class="body">據 Bloomberg 12 月 16 日報導，Anthropic 正洽談約 170 億美元融資，用於購買 NVIDIA 晶片，Apollo、Blackstone 與 Goldman Sachs 參與安排。</p>
+      <p class="body">Reuters 轉述指出，這將是 NVIDIA 今年稍早宣布的 5,000 億美元 AI 基礎設施融資平台首筆交易之一；科技新報綜合外電稱，NVIDIA 提供最高 25% 殘值擔保，Anthropic 未來採購承諾總額達 8,954 億美元，10 月另有 630 億美元博通晶片融資。</p>
+      <p class="body">談判仍在早期階段，規模與結構可能變動，Reuters 引消息人士稱可能明年才定案；Anthropic 與相關機構未正式證實條款。</p>
+      <p class="body">這筆交易若成行，將是「晶片商融資、模型商買晶片」循環結構的最新案例，也把 Anthropic 的算力擴張與 NVIDIA 的融資平台直接綁在一起。</p>
+      <p class="body">目前僅為洽談報導，未簽約、未公布利率與擔保細節；最終金額、參與機構與完成時間皆未確認。註：原始消息為 Bloomberg，Reuters 與科技新報皆為轉述同一消息源鏈，獨立性有限，已降級為「據 Bloomberg 報導」；談判未敲定、規模與結構可能變動。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.bloomberg.com/news/videos/2026-12-17/anthropic-seeks-17-billion-for-nvidia-chips-sources-video" target="_blank" rel="noopener">Bloomberg Technology RSS</a><a href="https://www.reuters.com/legal/transactional/goldman-apollo-talks-anthropics-17-billion-chip-financing-bloomberg-news-reports-2026-12-16/" target="_blank" rel="noopener">Reuters</a><a href="https://finance.technews.tw/2026/12/17/anthropic-in-talks-for-17-billion-financing-to-buy-nvidia-chips/" target="_blank" rel="noopener">科技新報</a><span class="note">原始消息為 Bloomberg，Reuters 與科技新報皆為轉述同一消息源鏈，獨立性有限，已降級為「據 Bloomberg 報導」；談判未敲定、規模與結構可能變動。</span></div>
+    </article>
+    <article class="card" id="card-6">
+      <div class="head"><span class="num">06</span><span class="tag tag-model">模型</span></div>
+      <h3>字節跳動發布 Seedance 2.6 等模型，大模型業務 ARR 破 500 億人民幣</h3>
+      <p class="en">未確認</p>
+      <p class="lede">字節跳動火山引擎 12 月 16 日在上海 FORCE 原動力大會發布視頻生成模型 Seedance 2.6（旗艦版與 Flash 版，計畫本週上線、API 近期上線），並推出世界模型 Seed-World 1.0 Preview、Seed3D 3.0 與 Seed 2.2 Turbo，Seedance 3.0 預計明年春節前後登場。火山引擎總裁譚待披露，截至 11 月底字節跳動大模型業務年度經常性收入（ARR）突破 500 億人民幣，豆包大模型 12 月日均 token 調用量突破 400 兆，較去年同期增長 6 倍、半年內翻倍以上。火山引擎以 45.1% 營收市占居中國模型即服務（MaaS）市場第一；豆包工作上線不到 4 個月日活突破 1,200 萬，與飛書合計企業 ARR 逾 65 億人民幣。執行長梁汝波透露，視頻生成僅占全部推理 token 的 1.4%，跑在五年前為搜尋與推薦設計、單顆成本 30 美元的舊晶片上，高性能算力幾乎全用於大語言模型擴展，凸顯視頻模型的高變現效率。ARR、調用量與市占皆為公司自述、未經獨立審計；Seedance 2.6 的參數上限、定價與橫向評測成績，大會尚未在官方資料中披露。</p>
+      <p class="body">字節跳動火山引擎 12 月 16 日在上海 FORCE 原動力大會發布視頻生成模型 Seedance 2.6（旗艦版與 Flash 版，計畫本週上線、API 近期上線），並推出世界模型 Seed-World 1.0 Preview、Seed3D 3.0 與 Seed 2.2 Turbo，Seedance 3.0 預計明年春節前後登場。</p>
+      <p class="body">火山引擎總裁譚待披露，截至 11 月底字節跳動大模型業務年度經常性收入（ARR）突破 500 億人民幣，豆包大模型 12 月日均 token 調用量突破 400 兆，較去年同期增長 6 倍、半年內翻倍以上。</p>
+      <p class="body">火山引擎以 45.1% 營收市占居中國模型即服務（MaaS）市場第一；豆包工作上線不到 4 個月日活突破 1,200 萬，與飛書合計企業 ARR 逾 65 億人民幣。</p>
+      <p class="body">執行長梁汝波透露，視頻生成僅占全部推理 token 的 1.4%，跑在五年前為搜尋與推薦設計、單顆成本 30 美元的舊晶片上，高性能算力幾乎全用於大語言模型擴展，凸顯視頻模型的高變現效率。</p>
+      <p class="body">ARR、調用量與市占皆為公司自述、未經獨立審計；Seedance 2.6 的參數上限、定價與橫向評測成績，大會尚未在官方資料中披露。註：方案 B 通過：愛范兒、品玩、鈦媒體、聯合新聞網皆報導 12 月 16 日上海 FORCE 大會發布；ARR、調用量與市占為字節跳動自述、未經獨立審計，英文原標未確認。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.ifanr.com/1701883" target="_blank" rel="noopener">愛范兒</a><a href="https://www.pingwest.com/w/320787" target="_blank" rel="noopener">品玩</a><a href="https://www.tmtpost.com/8243543.html" target="_blank" rel="noopener">鈦媒體</a><a href="https://udn.com/news/story/7333/9944078" target="_blank" rel="noopener">聯合新聞網</a><span class="note">方案 B 通過：愛范兒、品玩、鈦媒體、聯合新聞網皆報導 12 月 16 日上海 FORCE 大會發布；ARR、調用量與市占為字節跳動自述、未經獨立審計，英文原標未確認。</span></div>
+    </article>
+    <article class="card" id="card-7">
+      <div class="head"><span class="num">07</span><span class="tag tag-model">模型</span></div>
+      <h3>Google 發布 Gemini Live 1 與全雙工 Gemini Live Duplex 1，登語音榜第一</h3>
+      <p class="en">Google launches ‘Gemini Live 1’ just 14 days after last audio model</p>
+      <p class="lede">Google 12 月 16 日發布兩款即時語音模型 Gemini Live 1 與 Gemini Live Duplex 1，兩者共享自 Gemini 4 Live 升級的基礎，距上一款音訊模型僅 14 天。Duplex 1 是 Google 首款全雙工模型，能同時看、聽、說：持續看著相機或螢幕畫面邊說邊反應，可主動插話糾錯或在辯論中反駁，也能給出「嗯哼」等附和聲而不打斷對話；主要優化英文，支援 2,000 多種聲音。Live 1 定位為全球規模語音代理的生產級引擎，支援 70 多種語言與 2,000 多種聲音，Tau-Bench 3.0 Voice 多語言任務完成率由 79.2% 升至 88.0%。在 Artificial Analysis 語音對語音指數上，Duplex 1 以 90.9 分登第一、Live 1 以 89.6 分列第三；Duplex 1 在 Full-Duplex-Bench v1.5 平均 88.4%，Google 並推出即時音視訊評測 LiveAV-Bench。兩款模型已可在 Google AI Studio 試用並透過 Live Interactions API 開發，Live 1 同步推送至 Gemini App 行動版；Duplex 1 是否進入消費端產品，Google 尚未公布。</p>
+      <p class="body">Google 12 月 16 日發布兩款即時語音模型 Gemini Live 1 與 Gemini Live Duplex 1，兩者共享自 Gemini 4 Live 升級的基礎，距上一款音訊模型僅 14 天。</p>
+      <p class="body">Duplex 1 是 Google 首款全雙工模型，能同時看、聽、說：持續看著相機或螢幕畫面邊說邊反應，可主動插話糾錯或在辯論中反駁，也能給出「嗯哼」等附和聲而不打斷對話；主要優化英文，支援 2,000 多種聲音。</p>
+      <p class="body">Live 1 定位為全球規模語音代理的生產級引擎，支援 70 多種語言與 2,000 多種聲音，Tau-Bench 3.0 Voice 多語言任務完成率由 79.2% 升至 88.0%。</p>
+      <p class="body">在 Artificial Analysis 語音對語音指數上，Duplex 1 以 90.9 分登第一、Live 1 以 89.6 分列第三；Duplex 1 在 Full-Duplex-Bench v1.5 平均 88.4%，Google 並推出即時音視訊評測 LiveAV-Bench。</p>
+      <p class="body">兩款模型已可在 Google AI Studio 試用並透過 Live Interactions API 開發，Live 1 同步推送至 Gemini App 行動版；Duplex 1 是否進入消費端產品，Google 尚未公布。註：方案 B 通過：Google DeepMind 官方公告與 9to5Google、鈦媒體皆給出 12 月 16 日發布；榜單分數為 Artificial Analysis 指數、經 Google 公告引用。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://9to5google.com/2026/12/16/gemini-live-duplex-1/" target="_blank" rel="noopener">9to5Google</a><a href="https://www.tmtpost.com/" target="_blank" rel="noopener">鈦媒體</a><span class="note">方案 B 通過：Google DeepMind 官方公告與 9to5Google、鈦媒體皆給出 12 月 16 日發布；榜單分數為 Artificial Analysis 指數、經 Google 公告引用。</span></div>
+    </article>
+    <article class="card" id="card-8">
+      <div class="head"><span class="num">08</span><span class="tag tag-other">其他</span></div>
+      <h3>三星擴大德州半導體投資至最多 1,330 億美元，再建三座晶圓廠</h3>
+      <p class="en">Samsung to increase chips investment in Texas to $133 billion</p>
+      <p class="lede">三星電子 12 月 16 日宣布，把美國德州半導體投資由逾 370 億美元提高至最多 1,330 億美元，新增近 960 億美元，並在 Taylor 園區再建三座晶圓廠，美國廠區總數達五座。新增投資中約 750 億美元用於三座新廠，生產 2 奈米以下先進邏輯晶片，包括高頻寬記憶體（HBM）基底晶粒等關鍵元件，並支援先進封裝。美國商務部同日新聞稿證實此投資，商務部長盧特尼克稱將創造數千個美國工作機會；投資將透過三星全資子公司 Samsung Austin Semiconductor 執行。Taylor 一廠已啟用、目標 2027 年量產，二廠興建中、目標 2030 年投產；三座新廠的動工與量產時程，三星與商務部皆未公布。1,330 億美元為「最高」上限而非已承諾支出，實際投入節奏仍取決於 AI 晶片需求與補助條件；此舉使 Taylor 成為美國最大的半導體製造聚落之一。</p>
+      <p class="body">三星電子 12 月 16 日宣布，把美國德州半導體投資由逾 370 億美元提高至最多 1,330 億美元，新增近 960 億美元，並在 Taylor 園區再建三座晶圓廠，美國廠區總數達五座。</p>
+      <p class="body">新增投資中約 750 億美元用於三座新廠，生產 2 奈米以下先進邏輯晶片，包括高頻寬記憶體（HBM）基底晶粒等關鍵元件，並支援先進封裝。</p>
+      <p class="body">美國商務部同日新聞稿證實此投資，商務部長盧特尼克稱將創造數千個美國工作機會；投資將透過三星全資子公司 Samsung Austin Semiconductor 執行。</p>
+      <p class="body">Taylor 一廠已啟用、目標 2027 年量產，二廠興建中、目標 2030 年投產；三座新廠的動工與量產時程，三星與商務部皆未公布。</p>
+      <p class="body">1,330 億美元為「最高」上限而非已承諾支出，實際投入節奏仍取決於 AI 晶片需求與補助條件；此舉使 Taylor 成為美國最大的半導體製造聚落之一。註：美國商務部 12 月 16 日新聞稿與 Reuters、中央社同日核對；三星聲明落款為週二（12 月 15 日）、12 月 16 日對外宣布，1,330 億美元為上限而非已承諾支出，三座新廠時程未公布。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.commerce.gov/news/press-releases/2026/12/trump-administration-secures-additional-96-billion-us-semiconductor" target="_blank" rel="noopener">美國商務部</a><a href="https://www.reuters.com/business/samsung-increase-chips-investment-texas-133-billion-2026-12-16/" target="_blank" rel="noopener">Reuters</a><a href="https://www.channelnewsasia.com/business/samsung-increase-chips-investment-in-texas-133-billion-6721011" target="_blank" rel="noopener">Channel News Asia</a><span class="note">美國商務部 12 月 16 日新聞稿與 Reuters、中央社同日核對；三星聲明落款為週二（12 月 15 日）、12 月 16 日對外宣布，1,330 億美元為上限而非已承諾支出，三座新廠時程未公布。</span></div>
+    </article>
+    <article class="card" id="card-9">
+      <div class="head"><span class="num">09</span><span class="tag tag-app">應用</span></div>
+      <h3>Meta Muse 上線 AI 智慧眼鏡，美國 beta 推送</h3>
+      <p class="en">Muse arrives on Meta AI glasses in the US</p>
+      <p class="lede">Meta 12 月 16 日把 Muse 助理推送到 AI 智慧眼鏡，美國用戶 beta、選用功能，以自訂喚醒詞語音互動，18 歲以上、英文，不含伊利諾與德州。支援機型包括 Ray-Ban Meta Gen 2／Gen 3 與 Oakley Meta 等，不含 Ray-Ban Display 與一代產品；Muse 可用眼鏡相機與麥克風在背景執行任務，並跨裝置延續對話。敏感資訊仍需解鎖手機才能處理，個人化、跨裝置連續性與第三方服務連接尚未就緒，beta 期間部分既有 Meta AI 功能不可用。把前沿助理放上眼鏡，是 Meta 把 AI 入口從手機推向穿戴裝置的關鍵一步，也直接與 Google、蘋果的穿戴 AI 布局競爭。正式版時程、其他國家與語言支援、以及 Display 機型何時加入，Meta 尚未公布。</p>
+      <p class="body">Meta 12 月 16 日把 Muse 助理推送到 AI 智慧眼鏡，美國用戶 beta、選用功能，以自訂喚醒詞語音互動，18 歲以上、英文，不含伊利諾與德州。</p>
+      <p class="body">支援機型包括 Ray-Ban Meta Gen 2／Gen 3 與 Oakley Meta 等，不含 Ray-Ban Display 與一代產品；Muse 可用眼鏡相機與麥克風在背景執行任務，並跨裝置延續對話。</p>
+      <p class="body">敏感資訊仍需解鎖手機才能處理，個人化、跨裝置連續性與第三方服務連接尚未就緒，beta 期間部分既有 Meta AI 功能不可用。</p>
+      <p class="body">把前沿助理放上眼鏡，是 Meta 把 AI 入口從手機推向穿戴裝置的關鍵一步，也直接與 Google、蘋果的穿戴 AI 布局競爭。</p>
+      <p class="body">正式版時程、其他國家與語言支援、以及 Display 機型何時加入，Meta 尚未公布。註：方案 B 通過：The Verge 與 TechCrunch 皆給出 12 月 16 日推出；支援機型與地區限制依媒體報導，beta 期間部分 Meta AI 功能不可用。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse" target="_blank" rel="noopener">The Verge</a><a href="https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/" target="_blank" rel="noopener">TechCrunch</a><span class="note">方案 B 通過：The Verge 與 TechCrunch 皆給出 12 月 16 日推出；支援機型與地區限制依媒體報導，beta 期間部分 Meta AI 功能不可用。</span></div>
+    </article>
+    <article class="card" id="card-10">
+      <div class="head"><span class="num">10</span><span class="tag tag-oss">開源</span></div>
+      <h3>Anthropic 與 Arm 推進模型硬體標準 MHS，準備開源讓代理操作實體設備</h3>
+      <p class="en">Advancing the Model Hardware Standard with Arm</p>
+      <p class="lede">Anthropic 12 月 16 日宣布與 Arm 擴展 Model Hardware Standard（MHS），Arm 成為主要共同開發者（與 HHMI Janelia 並列），目標讓 AI 代理以統一介面安全操作感測器、機器手臂與實驗室儀器等實體設備。MHS 原由 Anthropic 與 HHMI Janelia 開發、8 月以研究預覽推出；Arm 將貢獻 Device Connect，擴展至聯網設備集群與低功耗邊緣晶片。Infineon、NXP、Universal Robots、AWS 與 Oracle 等已採用、評估或表達支持；Arm 稱 2027 年上半年再公布進展。若標準成形，代理操作硬體將從各家專有介面走向共通規格，對實驗室自動化與機器人部署的互通性影響深遠。目前 MHS 仍為研究預覽，僅宣布「準備開源」、尚未正式開源；授權方式與完整規格公布時程未確認。</p>
+      <p class="body">Anthropic 12 月 16 日宣布與 Arm 擴展 Model Hardware Standard（MHS），Arm 成為主要共同開發者（與 HHMI Janelia 並列），目標讓 AI 代理以統一介面安全操作感測器、機器手臂與實驗室儀器等實體設備。</p>
+      <p class="body">MHS 原由 Anthropic 與 HHMI Janelia 開發、8 月以研究預覽推出；Arm 將貢獻 Device Connect，擴展至聯網設備集群與低功耗邊緣晶片。</p>
+      <p class="body">Infineon、NXP、Universal Robots、AWS 與 Oracle 等已採用、評估或表達支持；Arm 稱 2027 年上半年再公布進展。</p>
+      <p class="body">若標準成形，代理操作硬體將從各家專有介面走向共通規格，對實驗室自動化與機器人部署的互通性影響深遠。</p>
+      <p class="body">目前 MHS 仍為研究預覽，僅宣布「準備開源」、尚未正式開源；授權方式與完整規格公布時程未確認。註：方案 B 通過：Anthropic 官方頁、Arm 官方新聞室與 SiliconANGLE 皆為 12 月 16 日；MHS 仍為研究預覽、僅「準備開源」，尚未正式開源，官方頁時刻未確認。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.anthropic.com/news/model-hardware-standard-arm" target="_blank" rel="noopener">Anthropic</a><a href="https://newsroom.arm.com/news/arm-anthropic-model-hardware-standard" target="_blank" rel="noopener">Arm 新聞室</a><a href="https://siliconangle.com/2026/12/16/anthropic-brings-arm-onboard-to-advance-the-model-hardware-standard-for-physical-ai-devices/" target="_blank" rel="noopener">SiliconANGLE</a><span class="note">方案 B 通過：Anthropic 官方頁、Arm 官方新聞室與 SiliconANGLE 皆為 12 月 16 日；MHS 仍為研究預覽、僅「準備開源」，尚未正式開源，官方頁時刻未確認。</span></div>
+    </article>
+    <article class="card" id="card-11">
+      <div class="head"><span class="num">11</span><span class="tag tag-funding">融資</span></div>
+      <h3>Cyera 融資 10 億美元、估值 200 億美元，主打 AI 代理安全</h3>
+      <p class="en">Cyera, a cybersecurity startup focused on agent safety, raises $1B</p>
+      <p class="lede">資安新創 Cyera 12 月 16 日宣布完成 10 億美元 Series H 融資，估值達 200 億美元，較 6 月的 120 億美元大幅跳升。本輪由 Cyberstarts 領投，Goldman Sachs、Accel、Sequoia、Blackstone 等參與；公司主打產品 Omni 可即時監控並核准 AI 代理對企業資料的行為。隨著企業大量部署能存取內部資料的代理，「代理安全」成為資安預算的新戰場，Cyera 的估值跳升反映資本對此賽道的押注。同日 Google 發布僅限審核夥伴的資安模型 Titanium，顯示攻防兩端都在圍繞代理與前沿模型重新布局。營收與客戶數字未在宣布中完整揭露，200 億美元估值能否由成長支撐，仍待後續財報與市場驗證。</p>
+      <p class="body">資安新創 Cyera 12 月 16 日宣布完成 10 億美元 Series H 融資，估值達 200 億美元，較 6 月的 120 億美元大幅跳升。</p>
+      <p class="body">本輪由 Cyberstarts 領投，Goldman Sachs、Accel、Sequoia、Blackstone 等參與；公司主打產品 Omni 可即時監控並核准 AI 代理對企業資料的行為。</p>
+      <p class="body">隨著企業大量部署能存取內部資料的代理，「代理安全」成為資安預算的新戰場，Cyera 的估值跳升反映資本對此賽道的押注。</p>
+      <p class="body">同日 Google 發布僅限審核夥伴的資安模型 Titanium，顯示攻防兩端都在圍繞代理與前沿模型重新布局。</p>
+      <p class="body">營收與客戶數字未在宣布中完整揭露，200 億美元估值能否由成長支撐，仍待後續財報與市場驗證。註：TechCrunch 與 Business Wire 官方新聞稿 12 月 16 日同日核對；估值與產品效果為公司宣布口徑。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/" target="_blank" rel="noopener">TechCrunch</a><a href="https://markets.financialcontent.com/observernewsonline/article/bizwire-2026-12-16-cyera-raises-1-billion-to-deliver-the-intelligent-platform-needed-to-secure-the-agentic-enterprise" target="_blank" rel="noopener">Business Wire</a><span class="note">TechCrunch 與 Business Wire 官方新聞稿 12 月 16 日同日核對；估值與產品效果為公司宣布口徑。</span></div>
+    </article>
+    <article class="card" id="card-12">
+      <div class="head"><span class="num">12</span><span class="tag tag-policy">政策</span></div>
+      <h3>歐盟普通法院撤銷執委會審查 NVIDIA 收購 Run:ai 的決定</h3>
+      <p class="en">EU court overturns Commission decision to review Nvidia&#x27;s acquisition of Israeli AI firm</p>
+      <p class="lede">歐盟普通法院 12 月 16 日撤銷歐盟執委會審查 NVIDIA 收購以色列 AI 公司 Run:ai 的決定，案件編號 T-15/25。法院認定執委會原則上有權依義大利 call-in 機制審查，但義大利轉介逾 15 個工作日期限：期限自 2024 年 7 月 17 日起算，轉介卻在 2024 年 9 月 30 日才提出。2024 年 12 月的無條件核准與約 7 億美元交易本身不受影響，NVIDIA 對 Run:ai 的持有不因本判決改變。判決為歐盟以 call-in 機制擴大審查未達申報門檻交易的作法劃下程序界線，未來會員國轉介時限將受更嚴格檢視。執委會可在通知後兩個月又十日內就法律問題上訴，是否上訴尚未公布。</p>
+      <p class="body">歐盟普通法院 12 月 16 日撤銷歐盟執委會審查 NVIDIA 收購以色列 AI 公司 Run:ai 的決定，案件編號 T-15/25。</p>
+      <p class="body">法院認定執委會原則上有權依義大利 call-in 機制審查，但義大利轉介逾 15 個工作日期限：期限自 2024 年 7 月 17 日起算，轉介卻在 2024 年 9 月 30 日才提出。</p>
+      <p class="body">2024 年 12 月的無條件核准與約 7 億美元交易本身不受影響，NVIDIA 對 Run:ai 的持有不因本判決改變。</p>
+      <p class="body">判決為歐盟以 call-in 機制擴大審查未達申報門檻交易的作法劃下程序界線，未來會員國轉介時限將受更嚴格檢視。</p>
+      <p class="body">執委會可在通知後兩個月又十日內就法律問題上訴，是否上訴尚未公布。註：Anadolu Agency 與 WSJ 12 月 16 日報導核對；判決不影響 2024 年 12 月無條件核准與交易本身，執委會仍可就法律問題上訴。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.aa.com.tr/en/europe/eu-court-overturns-commission-decision-to-review-nvidias-acquisition-of-israeli-ai-firm/4161378" target="_blank" rel="noopener">Anadolu Agency</a><a href="https://www.wsj.com/world/europe/eu-court-annuls-decision-to-probe-nvidias-run-ai-takeover-78405205" target="_blank" rel="noopener">WSJ</a><span class="note">Anadolu Agency 與 WSJ 12 月 16 日報導核對；判決不影響 2024 年 12 月無條件核准與交易本身，執委會仍可就法律問題上訴。</span></div>
+    </article>
+    <article class="card" id="card-13">
+      <div class="head"><span class="num">13</span><span class="tag tag-research">研究</span></div>
+      <h3>Cloudflare 年度回顧：機器人占 HTML 請求約六成，AI 訓練爬蟲逼近搜尋爬蟲</h3>
+      <p class="en">Bots have taken over the internet. The data confirms it.</p>
+      <p class="lede">Cloudflare 12 月 16 日發布 2026 年網路趨勢年度回顧，指出其網路上約 60% 的 HTML 請求來自機器人，自動化流量年增 94%，人類流量僅增 27%。Google 占已驗證機器人流量比率自 1 月 37% 降至 11 月 26%；11 月搜尋爬蟲約占 18.5%、AI 訓練爬蟲約 17.5%，兩者幾乎並駕齊驅。AI 代理請求方面，Claude 9 月超越 ChatGPT，第四季平均占約 50%，顯示代理流量正快速向少數模型集中。機器人成為網路多數流量，意味網站的內容授權、爬蟲封鎖與廣告量測規則都須重寫，OpenAI 同日稱前 1,000 大網站封鎖 ChatGPT 代理比率減半以上，兩面對照鮮明。數字來自 Cloudflare 自家網路樣本、非全網普查，分類口徑由公司定義；跨年度比較仍須留意量測方法變化。</p>
+      <p class="body">Cloudflare 12 月 16 日發布 2026 年網路趨勢年度回顧，指出其網路上約 60% 的 HTML 請求來自機器人，自動化流量年增 94%，人類流量僅增 27%。</p>
+      <p class="body">Google 占已驗證機器人流量比率自 1 月 37% 降至 11 月 26%；11 月搜尋爬蟲約占 18.5%、AI 訓練爬蟲約 17.5%，兩者幾乎並駕齊驅。</p>
+      <p class="body">AI 代理請求方面，Claude 9 月超越 ChatGPT，第四季平均占約 50%，顯示代理流量正快速向少數模型集中。</p>
+      <p class="body">機器人成為網路多數流量，意味網站的內容授權、爬蟲封鎖與廣告量測規則都須重寫，OpenAI 同日稱前 1,000 大網站封鎖 ChatGPT 代理比率減半以上，兩面對照鮮明。</p>
+      <p class="body">數字來自 Cloudflare 自家網路樣本、非全網普查，分類口徑由公司定義；跨年度比較仍須留意量測方法變化。註：方案 B 通過：MIT Technology Review 與 Business Wire 官方新聞稿皆為 12 月 16 日發布；數字為 Cloudflare 自家網路量測、非全網普查。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/" target="_blank" rel="noopener">MIT Technology Review</a><a href="https://www.businesswire.com/news/home/20261216305693/en/Cloudflare-Publishes-Top-Internet-Trends-for-2026" target="_blank" rel="noopener">Business Wire</a><span class="note">方案 B 通過：MIT Technology Review 與 Business Wire 官方新聞稿皆為 12 月 16 日發布；數字為 Cloudflare 自家網路量測、非全網普查。</span></div>
+    </article>
+    <article class="card" id="card-14">
+      <div class="head"><span class="num">14</span><span class="tag tag-other">其他</span></div>
+      <h3>Anna&#x27;s Archive 宣布可能停運，稱遭鎖出伺服器、疑似執法行動</h3>
+      <p class="en">Anna&#x27;s Archive shuts down following suspected enforcement action</p>
+      <p class="lede">影子圖書館 Anna&#x27;s Archive 12 月 16 日晚間在多個網域貼出告別訊息，稱團隊被鎖在伺服器之外，「這很可能就是 Anna&#x27;s Archive 的終點」，並表示人員平安。站方稱捐款大多無法取回且不退款；網域仍可解析、未被凍結，何方採取行動、是否與既有判決直接相關，皆未確認。背景是 2026 年 4 月 Spotify 等唱片公司案的 3.222 億美元缺席判決；截至 12 月 8 日，站上列有 7,204 萬本書與 2.395 億篇論文，是 AI 訓練資料爭議中最常被提及的來源之一。若確定停運，學術與出版界長期爭論的「影子圖書館」將失去最大節點，但鏡像與資料集早已廣泛流傳，實際影響仍待觀察。站方未公布確切時間與後續計畫，是否以新網域或新團隊重啟，未確認。</p>
+      <p class="body">影子圖書館 Anna&#x27;s Archive 12 月 16 日晚間在多個網域貼出告別訊息，稱團隊被鎖在伺服器之外，「這很可能就是 Anna&#x27;s Archive 的終點」，並表示人員平安。</p>
+      <p class="body">站方稱捐款大多無法取回且不退款；網域仍可解析、未被凍結，何方採取行動、是否與既有判決直接相關，皆未確認。</p>
+      <p class="body">背景是 2026 年 4 月 Spotify 等唱片公司案的 3.222 億美元缺席判決；截至 12 月 8 日，站上列有 7,204 萬本書與 2.395 億篇論文，是 AI 訓練資料爭議中最常被提及的來源之一。</p>
+      <p class="body">若確定停運，學術與出版界長期爭論的「影子圖書館」將失去最大節點，但鏡像與資料集早已廣泛流傳，實際影響仍待觀察。</p>
+      <p class="body">站方未公布確切時間與後續計畫，是否以新網域或新團隊重啟，未確認。註：CyberInsider 與 TorrentFreak 12 月 16 日同日報導核對；「執法行動」僅為站方推測，何方執法、是否與判決直接相關均未確認。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://cyberinsider.com/annas-archive-shuts-down-following-suspected-enforcement-action/" target="_blank" rel="noopener">CyberInsider</a><a href="https://torrentfreak.com/annas-archive-shuts-down-following-apparent-enforcement-action/" target="_blank" rel="noopener">TorrentFreak</a><span class="note">CyberInsider 與 TorrentFreak 12 月 16 日同日報導核對；「執法行動」僅為站方推測，何方執法、是否與判決直接相關均未確認。</span></div>
+    </article>
+    <article class="card" id="card-15">
+      <div class="head"><span class="num">15</span><span class="tag tag-policy">政策</span></div>
+      <h3>公開信要求國會否決 TRACE Act，Jeff Dean、Andrew Ng 等研究者連署</h3>
+      <p class="en">Jeff Dean, Andrew Ng Join AI Researchers Urging Congress to Reject TRACE Act</p>
+      <p class="lede">Open Intelligence Foundation 12 月 16 日發布「Protect Open Models」公開信與請願，要求美國國會否決 TRACE Act，Jeff Dean、Andrew Ng、Clem Delangue 等 AI 研究者與開源社群領袖連署。TRACE Act（H.R. 11301）由 Gottheimer 與 Moolenaar 於 12 月 9 日提出，要求 Hugging Face、GitHub 等平台對上傳或下載指定外國來源模型者蒐集身分資訊。截至 12 月 16 日 13:08 UTC 連署者約 1,580 人（FourWeekMBA 數字經轉引）；法案仍在委員會階段，尚未表決。連署者主張，身分查核將寒蟬開源模型生態、把研究者推向海外平台，且無助於真正的國家安全；支持者則視其為堵截外國模型風險的必要措施。法案後續排程與連署規模變化仍待觀察，公開信能否改變委員會走向未確認。</p>
+      <p class="body">Open Intelligence Foundation 12 月 16 日發布「Protect Open Models」公開信與請願，要求美國國會否決 TRACE Act，Jeff Dean、Andrew Ng、Clem Delangue 等 AI 研究者與開源社群領袖連署。</p>
+      <p class="body">TRACE Act（H.R. 11301）由 Gottheimer 與 Moolenaar 於 12 月 9 日提出，要求 Hugging Face、GitHub 等平台對上傳或下載指定外國來源模型者蒐集身分資訊。</p>
+      <p class="body">截至 12 月 16 日 13:08 UTC 連署者約 1,580 人（FourWeekMBA 數字經轉引）；法案仍在委員會階段，尚未表決。</p>
+      <p class="body">連署者主張，身分查核將寒蟬開源模型生態、把研究者推向海外平台，且無助於真正的國家安全；支持者則視其為堵截外國模型風險的必要措施。</p>
+      <p class="body">法案後續排程與連署規模變化仍待觀察，公開信能否改變委員會走向未確認。註：HuggingNews 與 Zeniteq 皆給出公開信 12 月 16 日發布、法案 12 月 9 日提出；連署人數與 Hacker News 分數為即時變動的二手數字，引用須帶時間點。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://huggingnews.com/ai/update-jeff-dean-andrew-ng-join-ai-researchers-urging-congress-to-reject-c67e11b7" target="_blank" rel="noopener">HuggingNews</a><a href="https://www.zeniteq.com/news/open-letter-urges-congress-to-drop-ai-model-id-checks-3arwna" target="_blank" rel="noopener">Zeniteq</a><span class="note">HuggingNews 與 Zeniteq 皆給出公開信 12 月 16 日發布、法案 12 月 9 日提出；連署人數與 Hacker News 分數為即時變動的二手數字，引用須帶時間點。</span></div>
+    </article>
+  </section>
+  <footer>
+  <p>本期 15 條，時間視窗為 2026-12-16 09:00 至 2026-12-17 09:00（台北時間）。方案 B：發布類條目 Gemini Titanium、π₁、Seedance 2.6、Gemini Live 1／Duplex 1、Muse 上眼鏡、Anthropic–Arm MHS、Cloudflare 年度回顧皆雙來源核對事件日期，通過；單一消息源鏈者已降級為據報導並逐條註明（Anthropic 170 億美元融資洽談）。</p>
+  <p>邊界與數字說明：三星聲明落款 12 月 15 日、12 月 16 日宣布，1,330 億美元為上限；Google–FTC 和解文件提交狀態各家說法不一，未寫斷言；Anna&#x27;s Archive「執法行動」僅為站方推測；TRACE Act 連署人數為 12 月 16 日 13:08 UTC 二手數字；各模型跑分與公司數字多為自述、未經獨立驗證，已逐條註明。</p>
+  <p>排除說明（事件日在視窗外或上一期已報導）：Microsoft Copilot Mistral Large 4（12 月 15 日公告）、Anthropic 揭露俄羅斯 SKALA 招募（12 月 15 日）、OpenAI GPT-6 Cyber NGINX 測試（12 月 15 日）、Perplexity 融資（12 月 14 日）、MiniMax M4（12 月 3 日發布）、Anthropic 代理報告（上一期已報導）、Meta Muse Windows 版（視窗前）、美國 AI 資料中心課稅法案（12 月 15 日提出）。未收錄候選：Meta 資料中心落後（WIRED 單一來源鏈）、Adobe 一鍵關閉生成式 AI、Cognition 收購 Zellic（單一來源）、Warner 晶片走私調查發言（單一來源）、DeepSeek V4.1 Flash Requesty 榜、浪潮供貨字節調查、百度文心智能體平台停運、Fireworks AI 融資洽談（單一來源）、聯電資本預算、AppLovin 收購 Criteo、LiveBench 分數修訂（與官方站數字不一致，方案 B 未通過）。</p>
+  <p>未讀取與覆蓋說明：OpenAI 新聞 RSS 與 Bloomberg Technology RSS 直接讀取成功（OpenAI 視窗內無新文）；VentureBeat RSS 以瀏覽器讀取；Microsoft AI 部落格與 TechCrunch 網站 curl 受限、改以搜尋核實；DeepMind 列表頁無日期可解析；36 氪安全檢測、機器之心未取得文章清單、新智元原網址已成待售網域、TechOrange 僅 Cookie 頁，中文媒體多以搜尋與轉載核實。跑分榜：LMArena、Artificial Analysis、Hugging Face Open LLM Leaderboard、Aider、SWE-bench、HELM 視窗內無登頂或超車，語音榜變動已納入第 7 條，LiveBench 數字矛盾未採用。社群：X、Reddit、知乎未直接讀取，以媒體與彙整核實。</p>
+  </footer>
+</div>
+</body>
+</html>
