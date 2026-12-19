@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 每日早報 · 2026-12-19</title>
+<style>
+  :root{
+    --bg:#faf8f4; --card:#fffdf9; --ink:#1d1915; --muted:#71685b; --faint:#a39a8a;
+    --hairline:#e9e0d0; --border:#ece3d2;
+    --ember:#b45309; --ember-deep:#8a3d05; --gold:#d9a441;
+    --serif:ui-serif,"Songti TC","STSong","Noto Serif TC","Noto Serif CJK TC",serif;
+    --mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace;
+    --dot-model:#b45309; --dot-funding:#3f7a4e; --dot-policy:#8a5a83;
+    --dot-app:#2f7d7a; --dot-oss:#5b6470; --dot-research:#7a6a9a; --dot-other:#a89f90;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#14110d; --card:#1d1814; --ink:#f1ebe0; --muted:#a79d8c; --faint:#6f665a;
+      --hairline:#2b251e; --border:#372d21;
+      --ember:#e5a05c; --ember-deep:#f2bc7d; --gold:#d9a441;
+      --dot-model:#e5a05c; --dot-funding:#82bd8d; --dot-policy:#c69dc2;
+      --dot-app:#82c6c1; --dot-oss:#9aa3ad; --dot-research:#b3a1d6; --dot-other:#8d8474;
+    }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","PingFang SC","Hiragino Sans GB","Microsoft JhengHei","Noto Sans TC",sans-serif;
+    line-height:1.75;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:680px;margin:0 auto;padding:36px 16px 72px}
+  .masthead{margin-bottom:30px}
+  .brand{display:flex;align-items:center;gap:9px;margin-bottom:14px}
+  .brand .mark{width:9px;height:9px;background:var(--ember);border-radius:2px;flex-shrink:0}
+  .brand .bt{font-family:var(--mono);font-size:11px;letter-spacing:.3em;color:var(--muted)}
+  .masthead h1{font-family:var(--serif);font-size:36px;font-weight:700;margin:0 0 8px;letter-spacing:.08em}
+  .dateline{font-size:14.5px;color:var(--muted);margin:0 0 4px}
+  .dayline{font-family:var(--mono);font-size:11px;letter-spacing:.22em;color:var(--faint);margin:0 0 4px}
+  .meta{font-size:12.5px;color:var(--faint);margin:0}
+  .signal{height:3px;margin-top:20px;border-radius:2px;
+    background:linear-gradient(90deg,var(--ember) 0%,var(--gold) 45%,transparent 100%)}
+  .hero{font-family:var(--serif);font-size:15.5px;line-height:1.85;margin:0 0 30px}
+  section{margin-bottom:38px}
+  .sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:16px}
+  .sec-num{font-family:var(--mono);font-size:12px;color:var(--ember);letter-spacing:.1em;flex-shrink:0}
+  .sec-head h2{font-size:15px;margin:0;letter-spacing:.14em;font-weight:700;flex-shrink:0}
+  .sec-head .rule{flex:1;height:1px;background:var(--hairline);transform:translateY(-4px)}
+  .tldr{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:20px 20px 20px 12px}
+  .tldr ol{margin:0;padding-left:26px}
+  .tldr li{margin:8px 0;font-size:14px}
+  .tldr li::marker{font-family:var(--mono);font-size:12px;color:var(--ember)}
+  .tldr a{color:var(--ink);text-decoration:none;border-bottom:1px dotted var(--faint)}
+  .tldr a:hover{color:var(--ember);border-bottom-color:var(--ember)}
+  .top3{display:grid;gap:10px}
+  .mini{position:relative;background:var(--card);border:1px solid var(--border);border-radius:12px;
+    padding:15px 18px 15px 20px;overflow:hidden}
+  .mini::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;
+    background:linear-gradient(var(--ember),var(--gold))}
+  .mini .rank{font-family:var(--mono);font-size:11px;letter-spacing:.18em;color:var(--ember);display:block;margin-bottom:6px}
+  .mini a{color:var(--ink);text-decoration:none;font-weight:700;font-size:15px}
+  .mini a:hover{color:var(--ember)}
+  .mini p{margin:7px 0 0;font-size:13.5px;color:var(--muted)}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:14px;
+    padding:22px 20px;margin-bottom:14px;scroll-margin-top:16px}
+  .card .head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+  .num{font-family:var(--mono);font-size:12px;color:var(--faint);letter-spacing:.08em}
+  .card.is-top .num{color:var(--ember);font-weight:700}
+  .tag{display:inline-flex;align-items:center;font-size:11.5px;padding:2px 10px;border-radius:999px;
+    border:1px solid var(--border);color:var(--muted)}
+  .tag::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--dot,var(--faint));margin-right:7px;flex-shrink:0}
+  .tag-model{--dot:var(--dot-model)}
+  .tag-funding{--dot:var(--dot-funding)}
+  .tag-policy{--dot:var(--dot-policy)}
+  .tag-app{--dot:var(--dot-app)}
+  .tag-oss{--dot:var(--dot-oss)}
+  .tag-research{--dot:var(--dot-research)}
+  .tag-other{--dot:var(--dot-other)}
+  .card h3{font-family:var(--serif);font-size:19px;margin:2px 0 5px;line-height:1.55;font-weight:700}
+  .card .en{font-size:12.5px;color:var(--faint);margin:0 0 10px;font-style:italic}
+  .card .lede{font-size:14px;color:var(--muted);margin:0 0 12px;padding-left:10px;border-left:2px solid var(--ember)}
+  .card p.body{font-size:14.5px;margin:0 0 10px;text-align:justify}
+  .card .foot{margin-top:14px;padding-top:12px;border-top:1px dashed var(--hairline);
+    font-size:12.5px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 14px}
+  .card .foot a{color:var(--ember);text-decoration:none}
+  .card .foot a:hover{text-decoration:underline}
+  .card .foot .note{flex-basis:100%}
+  .src-label{font-weight:700;color:var(--muted)}
+  footer{border-top:1px solid var(--hairline);padding-top:20px;color:var(--muted);font-size:13px}
+  footer p{margin:0}
+  @media (max-width:560px){
+    .masthead h1{font-size:29px}
+    .card{padding:18px 16px}
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header class="masthead">
+    <div class="brand"><span class="mark"></span><span class="bt">AI DAILY BRIEFING</span></div>
+    <h1>AI 每日早報</h1>
+    <p class="dateline">2026 年 12 月 19 日 · 星期六</p>
+    <p class="dayline">SATURDAY · 台北時間</p>
+    <p class="meta">時間視窗：2026-12-18 09:00 至 2026-12-19 09:00（台北時間）· 共 15 條</p>
+    <div class="signal"></div>
+  </header>
+  <p class="hero">過去 24 小時，Google 發布 Gemini Helium 取代 Hydrogen、同價輸出 token 減少逾四成，OpenAI 推出 GPT-Live-1.2 全雙工影音語音模型，華爾街押注 Anthropic 2031 年營收破 1 兆美元、與其放慢前沿節奏形成對比。字節 Seedance 2.6 上線 LibTV、月之暗面 Kimi K3 下架，馬斯克預告 Grok 4.8 下週發布，中國九部門發布人形機器人標準體系指南。</p>
+  <section>
+    <div class="sec-head"><span class="sec-num">01</span><h2>一句話速覽</h2><span class="rule"></span></div>
+    <div class="tldr"><ol>
+      <li><a href="#card-1">Google 12 月 18 日發布 Gemini Helium，取代上線約五週的 Gemini 4 Hydrogen，主打高量工作負載、平行子代理與複雜日常任務，並取消名稱中的世代數字。官方稱 Helium 在預設思考層級即追平 Hydrogen 最高智力分數，輸出 token 減少逾 40%；即時編碼測試中，中等思考層級估計成本降低 20% 至 30%，最高層級編碼回合速度最快可達兩倍。定價與 Hydrogen 相同，每百萬輸入 token 1.50 美元、輸出 7.50 美元，上下文 100 萬 token；已上線 Gemini API、AI Studio、Antigravity、Gemini app 與搜尋 AI Mode（AI Pro／Ultra），並成為 Gemini agent 預設模型。Artificial Analysis Intelligence Index v5.1 中，Helium 最高思考層級得 55 分，高於 Hydrogen 的 50 分；LMArena 上截至 12 月 18 日尚未評分。同價、更少輸出 token 的定位直接壓低高頻呼叫與子代理編排的成本；40% 與成本數字為 Google 自報，實際表現仍待開發者獨立複跑。</a></li>
+      <li><a href="#card-2">OpenAI 12 月 18 日發布 GPT-Live-1.2，在全雙工語音（同時聽與說）之上加入即時影像，使用者可在通話中讓模型看手機相機或共享螢幕，較難的推理交給後端模型。GPT-Live-1.2 成為 ChatGPT Plus、Pro、Business、Enterprise 的預設語音模型，iOS 與 Android 支援即時影像與螢幕分享；Free 與 Go 用戶改用較小的 GPT-Live-1.2 Quip。模型同步開放 API，並驅動 Codex 與 Dots 通話的語音；新增 15 種聲音，涵蓋華語、埃及阿拉伯語、西班牙語（西班牙）、土耳其語與多種英語口音，總計 41 種聲音、11 種語言。API 按秒計費，語音每分鐘 0.05 美元、開啟視訊 0.07 美元、待機 0.02 美元，後端模型與工具費用另計；OpenAI 稱其在五項串流影像測試中四項領先或並列領先。系統卡將 GPT-Live-1.2 的生物與化學能力評為 High，是 GPT-Live 系列首度達到該等級；跑分皆為 OpenAI 自報，未經獨立驗證。</a></li>
+      <li><a href="#card-3">摩根大通與富國銀行本週首次覆蓋 Anthropic，皆給予增持評級，目標價分別為 175 與 150 美元，預估其 2031 年年營收可逾 1 兆美元；兩家銀行都曾參與 Anthropic 的 IPO。富國銀行預估 Anthropic 2031 年算力支出達每年 4,000 億美元、約 75% 用於訓練與研發，2029 年自由現金流轉正；Anthropic 自身已表示計畫投入 9,000 億美元於算力與 AI 基礎設施。投資論述建立在自我強化循環上：模型變現、收入再投入訓練、模型加速自身研究；摩根大通引述 METR 研究稱，9 月 Anthropic 程式碼庫逾 90% 貢獻由 Claude 完成。與此同時，執行長 Dario Amodei 呼籲以法規調節開發節奏，公司已把下一代前沿模型預訓練延後至少六週，並試行新模型用於能力研究前的 14 天等待期。外部壓力同步升高：加州 SB 27 法案擬授權監管機關限制前沿算力，四州檢察長已於 12 月 16 日起訴要求暫停訓練與發布；分析師預估與監管結果皆未定。</a></li>
+      <li><a href="#card-4">Artificial Analysis 更新 Intelligence Index 至 v5.1，以 BenchFlow 的 FrontierPhysics 取代 CritPt v2 Hard Subset，並升級 AutomationBench-AA 1.5 與 GDP.pdf v1.1；四個類別權重仍各佔 25%。FrontierPhysics 是 54 項由物理學家撰寫的私人研究任務，最高分僅 35.2%（GPT-6.3 Astra），遠低於舊 CritPt 的 77%，使平均分較 v5.0.2 下降約 3 分，新舊版分數不可直接相減比較。前三名順序不變：Claude Fable 5.2（max）62 分、GPT-6.3 Astra（max）61 分、Gemini 4 Neon（xhigh）59 分；新模型 Gemini Helium 以 55 分進入前段。開放權重第一仍為 Kimi K3.1 Pro（43 分，落後榜首 19 分），其後 DeepSeek V4.1 Flash 1214（38 分）與 Mistral 5 Flash（37 分）。成本差距同樣醒目：Fable 5.2 每項指數任務平均 32.63 美元，Astra 僅 8.06 美元；榜單改版提醒廠商引用分數時必須標明版本。</a></li>
+      <li><a href="#card-5">字節跳動影片模型 Seedance 2.6 於 12 月 18 日首發上線 LibTV，主打人物演技、情緒表達與導演式鏡頭控制。愛范兒實測指出，Seedance 2.6 刊例價每秒人民幣 1.5 元，LibTV 價格低至每秒 0.16 元；Flash 版刊例每秒 0.6 元，LibTV 低至每秒 0.05 元。智東西同日實測亦強調人物表演與情緒表達的進步，兩家媒體一致給出 12 月 18 日上線日期。影片生成模型競爭正從畫質轉向表演細膩度與單位成本，平台補貼價與刊例價的落差也成為搶奪創作者的手段。實測結論來自媒體體驗、非標準化評測；價格為上線初期數字，後續是否調整未確認。</a></li>
+      <li><a href="#card-6">月之暗面通知 Kimi App 與 Kimi Code 用戶，2.8 兆參數旗艦模型 Kimi K3 及其 256K 版於 12 月 18 日 20:00 下架，用戶須切換至 K3.1 Pro。K3 於 7 月 16 日發布，下架時上線不到五個月；開發者平台 API 尚未公告下線時間。GitHub Copilot 同日亦停用 Kimi K3，其變更紀錄日期同為 12 月 18 日，兩來源事件日期一致。下架引發付費老用戶不滿，質疑旗艦模型生命週期過短、訂閱權益隨模型退場縮水。模型快速迭代下，廠商以新版取代舊版的節奏與用戶的穩定性期待之間的張力，成為訂閱制 AI 產品的新課題。</a></li>
+      <li><a href="#card-7">馬斯克 12 月 17 日晚間（美國中部時間）在 X 表示，1.7 兆參數模型正在強化學習階段，下週以 Grok 4.8 名義發布，較 4.7 大幅提升，但坦言還不是領先模型。他同時預告，採循環（looped）架構的 1.8 兆參數模型下週完成訓練、進入強化學習，約三至四週後以 Grok 4.9 發布，數據品質大幅改善。第三個 3.6 兆參數循環模型將於 12 月 24 日開始訓練，馬斯克稱若它不具前沿競爭力，他會感到意外；該模型尚無版本號與發布日期。值得注意的是，馬斯克 9 月曾稱 Grok 4.8 為 2.5 兆參數模型，如今 4.8 名稱改由較小的 1.7 兆模型承接，他稱小模型表現已明顯勝過大模型。目前無跑分、定價與上線平台資訊，時程僅為馬斯克個人發文，非 xAI 正式發布公告。</a></li>
+      <li><a href="#card-8">NVIDIA GEAR 實驗室 12 月 18 日展示 SuperSONIC，一套單一相機策略，讓人形機器人在未見過的建築中行走、上下樓梯、開門與拾取物品，研究員 Jim Fan 稱其為開箱即用的零樣本基礎模型。移動、導航、地形穿越、移動操作、鉸接物體互動與文字到動作在同一動作與意圖 token 潛空間中共同學習，由語言與視覺提示引導。團隊表示將開源全部內容並推出平板控制 App，但截至報導時程式碼尚未釋出，專案頁僅有技術報告、無模型下載。現有證據為團隊影片與專案頁，未公布成功率、失敗案例與人工介入次數，無法判斷首次嘗試的可靠度。若開源如期落地，其他實驗室可在自有硬體上複跑驗證；在此之前，零樣本主張仍屬發布方自述。</a></li>
+      <li><a href="#card-9">地平線 12 月 18 日在深圳舉行 2026 技術生態大會，創辦人兼執行長余凱發布面向 L4 自動駕駛的超級計算平台征程 7P，計畫 2027 年正式推向市場。征程 7P 首搭第四代 BPU 黎曼，余凱稱其為中國首個物理 AI 原生智能計算架構，原生支援大語言模型、VLA 與世界模型，視覺 Transformer 性能較上一代提升 5 倍，支援 2 至 32 位元全精度。同場發布 HSD 下一代基座模型，參數提升至 3 至 5B、系統時延 100 毫秒；整車智能體作業系統咖咖蝦（KKClaw）將在奇瑞風雲 T9L 量產首發。地平線並推出面向具身智能的 HoloWorld 開源模型框架，涵蓋視覺基座、全身運控、通用操作、世界基座與通用代理五大模組。性能倍數與上市時程皆為廠商大會自述，未經獨立驗證；量產客戶與實際算力口徑仍待後續公告。</a></li>
+      <li><a href="#card-10">中國工業和信息化部等九部門 12 月 18 日對外發布《國家人形機器人產業標準體系建設指南（2026 版）》，文件落款日期為 12 月 10 日。指南提出到 2028 年建成系統科學、協調配套的人形機器人產業標準體系，完成至少 100 項關鍵標準制定，標準宣貫與實施推廣的企事業單位超過 200 家。標準體系涵蓋基礎共性、類腦與智算、肢體與部組件、整機與系統、應用、安全倫理六大部分，並納入機器人數字身分與智能化分級。類腦與智算部分把大語言模型、多模態大模型、視覺語言動作模型、世界模型與雲邊端協同納入統一技術規範。在人形機器人從單點突破走向規模化落地的階段，標準先行被視為接口統一、數據複用與責任界定的基礎設施；細項標準編號以主管部門公示為準。</a></li>
+      <li><a href="#card-11">OpenAI 12 月 18 日公布內部研究，量測研究員如何監督 Codex 在 AI 研究中做的設計決策；分析涵蓋 4 月 1 日至 11 月 30 日的 15 萬個內部上下文視窗。排除大量自動化流程後，Codex 做的研究設計決策由 4 月至 11 月增為 16 倍，同期流量增為 8 倍；研究人員對話中五分之一至少包含一項代理人主導的設計決策。在 10 至 11 月第二級以上決策中，Codex 只在最終回答揭露不到一半，研究員事後反對的約佔 6%；OpenAI 警告，低反對率可能只是研究員不知道代理人做了什麼。94 名研究員回答 540 道關於自家 Codex 工作階段的問題，43% 表示不確定；在自評最重要的決策上，作答正確率僅 51%，隨機猜測基準為 33%。OpenAI 承認研究僅呈現流程的一部分、許多實驗風險低且重要結果另有審查；但代理人做方法學選擇而無人檢視，已成為前沿實驗室的共同課題。</a></li>
+      <li><a href="#card-12">OpenAI 12 月 18 日公布與 AI 晶片新創 Etched 的合作成果：僅憑 Etched 程式模型與架構文件，其模型在 28 小時內寫出數值正確的 Kimi-K3 Gated MLA 核心，優化至估計效能上限（roofline）的 97%，餘弦相似度逾 0.999。Etched 的架構與程式環境不在模型訓練數據中，OpenAI 將此視為模型跨運算平台泛化的證據。在已由專家工程師與 AI 代理人優化過的 Kimi-K3-2.8T 實作上，模型 30 小時內再把單晶片 prefill 吞吐提升 14.2%。DeepSeek-V3.1 671B 的 decode 性能在並行度 1、16、256 下分別提升 27%、49% 與 116%，KL 散度皆不超過 0.015。97% 指的是單一核心相對估計上限的表現，不等於整顆晶片的生產吞吐；OpenAI 未揭露所用模型版本與算力預算，結果未經外部複現。</a></li>
+      <li><a href="#card-13">MIT Technology Review 12 月 18 日報導，為 Anthropic、Google、Meta、OpenAI 供電的大型資料中心改用往復式燃氣引擎自發電，未燃甲烷逸散約 2.8%，遠高於燃氣渦輪的約 0.02%。此類設施每 MWh 的溫室氣體排放可比電網高 70%，若全數建成並滿載運轉，年增排放可達數億噸。報導點名 Nscale 在西維吉尼亞的 8 GW 廠區，該案與 Anthropic 450 億美元算力協議相關。AI 算力擴張使資料中心繞過電網排隊、改以自備燃氣發電搶速度，甲烷逸散成為碳帳中容易被低估的一項。逸散率與排放推估來自報導引述的量測與模型，實際數值依設備、負載與維護狀況而異，業者回應與監管態度未確認。</a></li>
+      <li><a href="#card-14">據 CNBC 12 月 18 日報導其取得的合規文件，輝達要求 AI 算力供應商（neocloud）把已知或疑似違反美國出口管制的情形直接通報輝達。文件並要求業者審查直接客戶下游取得算力的公司，並在輝達要求時提供審查紀錄；措施源於 11 月 19 日限制中國遠端取得先進 AI 晶片的新規。兩名知情人士稱，額外合規要求預期將延遲部分輝達晶片出貨；輝達對文件不予置評。執行長黃仁勳 12 月 3 日在參議院作證時稱，晶片商幾乎不可能辨識供應鏈數層之下的使用者；新文件試圖透過雲端業者蒐集這類資訊。出口管制執行正從出貨審查延伸為持續監控，合規成本轉嫁至雲端業者與其客戶，實際延遲幅度未確認。</a></li>
+      <li><a href="#card-15">微軟 12 月 18 日宣布，把關鍵產品與服務遷移至後量子混合密碼的目標由 2029 年提前至 2027 年底，理由是 AI 加速的威脅環境。Azure 技術長 Mark Russinovich 在安全部落格寫道，前沿 AI 實驗室的近期發現顯示，AI 能找出密碼學數學基礎的新攻擊，提高其發現現行演算法關鍵弱點的風險；他同時強調加密尚未被破解。微軟同日加入 Linux Foundation 的後量子密碼聯盟（PQCA），並將於 2027 年 1 月下旬公布更新計畫與路線圖。2027 年初，微軟計畫在 Security Exposure Management 與 Microsoft Perception 推出密碼資產盤點與就緒度工具，協助組織找出脆弱或過時的密碼使用處。把期限提前兩年顯示，大型平台業者已把 AI 找漏洞的速度納入密碼遷移排程；哪些產品算「關鍵」尚未公布。</a></li>
+    </ol></div>
+  </section>
+  <section>
+    <div class="sec-head"><span class="sec-num">02</span><h2>今日頭條</h2><span class="rule"></span></div>
+    <div class="top3">
+      <div class="mini"><span class="rank">01</span><a href="#card-1">Google 發布 Gemini Helium 取代 Hydrogen，同價輸出 token 減少逾四成</a><p>Google 12 月 18 日發布 Gemini Helium，取代上線約五週的 Gemini 4 Hydrogen，主打高量工作負載、平行子代理與複雜日常任務，並取消名稱中的世代數字。官方稱 Helium 在預設思考層級即追平 Hydrogen 最高智力分數，輸出 token 減少逾 40%；即時編碼測試中，中等思考層級估計成本降低 20% 至 30%，最高層級編碼回合速度最快可達兩倍。定價與 Hydrogen 相同，每百萬輸入 token 1.50 美元、輸出 7.50 美元，上下文 100 萬 token；已上線 Gemini API、AI Studio、Antigravity、Gemini app 與搜尋 AI Mode（AI Pro／Ultra），並成為 Gemini agent 預設模型。Artificial Analysis Intelligence Index v5.1 中，Helium 最高思考層級得 55 分，高於 Hydrogen 的 50 分；LMArena 上截至 12 月 18 日尚未評分。同價、更少輸出 token 的定位直接壓低高頻呼叫與子代理編排的成本；40% 與成本數字為 Google 自報，實際表現仍待開發者獨立複跑。</p></div>
+      <div class="mini"><span class="rank">02</span><a href="#card-2">OpenAI 發布 GPT-Live-1.2，全雙工語音加入即時視訊與螢幕分享</a><p>OpenAI 12 月 18 日發布 GPT-Live-1.2，在全雙工語音（同時聽與說）之上加入即時影像，使用者可在通話中讓模型看手機相機或共享螢幕，較難的推理交給後端模型。GPT-Live-1.2 成為 ChatGPT Plus、Pro、Business、Enterprise 的預設語音模型，iOS 與 Android 支援即時影像與螢幕分享；Free 與 Go 用戶改用較小的 GPT-Live-1.2 Quip。模型同步開放 API，並驅動 Codex 與 Dots 通話的語音；新增 15 種聲音，涵蓋華語、埃及阿拉伯語、西班牙語（西班牙）、土耳其語與多種英語口音，總計 41 種聲音、11 種語言。API 按秒計費，語音每分鐘 0.05 美元、開啟視訊 0.07 美元、待機 0.02 美元，後端模型與工具費用另計；OpenAI 稱其在五項串流影像測試中四項領先或並列領先。系統卡將 GPT-Live-1.2 的生物與化學能力評為 High，是 GPT-Live 系列首度達到該等級；跑分皆為 OpenAI 自報，未經獨立驗證。</p></div>
+      <div class="mini"><span class="rank">03</span><a href="#card-3">Anthropic 想放慢前沿節奏，華爾街卻押注 2031 年營收破 1 兆美元</a><p>摩根大通與富國銀行本週首次覆蓋 Anthropic，皆給予增持評級，目標價分別為 175 與 150 美元，預估其 2031 年年營收可逾 1 兆美元；兩家銀行都曾參與 Anthropic 的 IPO。富國銀行預估 Anthropic 2031 年算力支出達每年 4,000 億美元、約 75% 用於訓練與研發，2029 年自由現金流轉正；Anthropic 自身已表示計畫投入 9,000 億美元於算力與 AI 基礎設施。投資論述建立在自我強化循環上：模型變現、收入再投入訓練、模型加速自身研究；摩根大通引述 METR 研究稱，9 月 Anthropic 程式碼庫逾 90% 貢獻由 Claude 完成。與此同時，執行長 Dario Amodei 呼籲以法規調節開發節奏，公司已把下一代前沿模型預訓練延後至少六週，並試行新模型用於能力研究前的 14 天等待期。外部壓力同步升高：加州 SB 27 法案擬授權監管機關限制前沿算力，四州檢察長已於 12 月 16 日起訴要求暫停訓練與發布；分析師預估與監管結果皆未定。</p></div>
+    </div>
+  </section>
+  <section>
+    <div class="sec-head"><span class="sec-num">03</span><h2>全部資訊</h2><span class="rule"></span></div>
+    <article class="card is-top" id="card-1">
+      <div class="head"><span class="num">01</span><span class="tag tag-model">模型</span></div>
+      <h3>Google 發布 Gemini Helium 取代 Hydrogen，同價輸出 token 減少逾四成</h3>
+      <p class="en">Gemini Helium: fast AI for high-volume workloads</p>
+      <p class="lede">Google 12 月 18 日發布 Gemini Helium，取代上線約五週的 Gemini 4 Hydrogen，主打高量工作負載、平行子代理與複雜日常任務，並取消名稱中的世代數字。官方稱 Helium 在預設思考層級即追平 Hydrogen 最高智力分數，輸出 token 減少逾 40%；即時編碼測試中，中等思考層級估計成本降低 20% 至 30%，最高層級編碼回合速度最快可達兩倍。定價與 Hydrogen 相同，每百萬輸入 token 1.50 美元、輸出 7.50 美元，上下文 100 萬 token；已上線 Gemini API、AI Studio、Antigravity、Gemini app 與搜尋 AI Mode（AI Pro／Ultra），並成為 Gemini agent 預設模型。Artificial Analysis Intelligence Index v5.1 中，Helium 最高思考層級得 55 分，高於 Hydrogen 的 50 分；LMArena 上截至 12 月 18 日尚未評分。同價、更少輸出 token 的定位直接壓低高頻呼叫與子代理編排的成本；40% 與成本數字為 Google 自報，實際表現仍待開發者獨立複跑。</p>
+      <p class="body">Google 12 月 18 日發布 Gemini Helium，取代上線約五週的 Gemini 4 Hydrogen，主打高量工作負載、平行子代理與複雜日常任務，並取消名稱中的世代數字。</p>
+      <p class="body">官方稱 Helium 在預設思考層級即追平 Hydrogen 最高智力分數，輸出 token 減少逾 40%；即時編碼測試中，中等思考層級估計成本降低 20% 至 30%，最高層級編碼回合速度最快可達兩倍。</p>
+      <p class="body">定價與 Hydrogen 相同，每百萬輸入 token 1.50 美元、輸出 7.50 美元，上下文 100 萬 token；已上線 Gemini API、AI Studio、Antigravity、Gemini app 與搜尋 AI Mode（AI Pro／Ultra），並成為 Gemini agent 預設模型。</p>
+      <p class="body">Artificial Analysis Intelligence Index v5.1 中，Helium 最高思考層級得 55 分，高於 Hydrogen 的 50 分；LMArena 上截至 12 月 18 日尚未評分。</p>
+      <p class="body">同價、更少輸出 token 的定位直接壓低高頻呼叫與子代理編排的成本；40% 與成本數字為 Google 自報，實際表現仍待開發者獨立複跑。註：Google 官方部落格、9to5Google、VentureBeat 一致確認 12 月 18 日事件日，通過方案 B；效能數字為官方自報。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/" target="_blank" rel="noopener">Google</a><a href="https://9to5google.com/2026/12/18/gemini-helium/" target="_blank" rel="noopener">9to5Google</a><a href="https://venturebeat.com/technology/google-launches-new-faster-more-capable-low-end-ai-model-gemini-helium-at-1-50-7-50-and-251-tokens-per-second" target="_blank" rel="noopener">VentureBeat</a><span class="note">Google 官方部落格、9to5Google、VentureBeat 一致確認 12 月 18 日事件日，通過方案 B；效能數字為官方自報。</span></div>
+    </article>
+    <article class="card is-top" id="card-2">
+      <div class="head"><span class="num">02</span><span class="tag tag-model">模型</span></div>
+      <h3>OpenAI 發布 GPT-Live-1.2，全雙工語音加入即時視訊與螢幕分享</h3>
+      <p class="en">OpenAI adds live video chat to ChatGPT</p>
+      <p class="lede">OpenAI 12 月 18 日發布 GPT-Live-1.2，在全雙工語音（同時聽與說）之上加入即時影像，使用者可在通話中讓模型看手機相機或共享螢幕，較難的推理交給後端模型。GPT-Live-1.2 成為 ChatGPT Plus、Pro、Business、Enterprise 的預設語音模型，iOS 與 Android 支援即時影像與螢幕分享；Free 與 Go 用戶改用較小的 GPT-Live-1.2 Quip。模型同步開放 API，並驅動 Codex 與 Dots 通話的語音；新增 15 種聲音，涵蓋華語、埃及阿拉伯語、西班牙語（西班牙）、土耳其語與多種英語口音，總計 41 種聲音、11 種語言。API 按秒計費，語音每分鐘 0.05 美元、開啟視訊 0.07 美元、待機 0.02 美元，後端模型與工具費用另計；OpenAI 稱其在五項串流影像測試中四項領先或並列領先。系統卡將 GPT-Live-1.2 的生物與化學能力評為 High，是 GPT-Live 系列首度達到該等級；跑分皆為 OpenAI 自報，未經獨立驗證。</p>
+      <p class="body">OpenAI 12 月 18 日發布 GPT-Live-1.2，在全雙工語音（同時聽與說）之上加入即時影像，使用者可在通話中讓模型看手機相機或共享螢幕，較難的推理交給後端模型。</p>
+      <p class="body">GPT-Live-1.2 成為 ChatGPT Plus、Pro、Business、Enterprise 的預設語音模型，iOS 與 Android 支援即時影像與螢幕分享；Free 與 Go 用戶改用較小的 GPT-Live-1.2 Quip。</p>
+      <p class="body">模型同步開放 API，並驅動 Codex 與 Dots 通話的語音；新增 15 種聲音，涵蓋華語、埃及阿拉伯語、西班牙語（西班牙）、土耳其語與多種英語口音，總計 41 種聲音、11 種語言。</p>
+      <p class="body">API 按秒計費，語音每分鐘 0.05 美元、開啟視訊 0.07 美元、待機 0.02 美元，後端模型與工具費用另計；OpenAI 稱其在五項串流影像測試中四項領先或並列領先。</p>
+      <p class="body">系統卡將 GPT-Live-1.2 的生物與化學能力評為 High，是 GPT-Live 系列首度達到該等級；跑分皆為 OpenAI 自報，未經獨立驗證。註：OpenAI 官方與 TechCrunch、MacRumors 一致確認 12 月 18 日事件日，通過方案 B；跑分為官方自報。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://openai.com/index/introducing-gpt-live-1-2" target="_blank" rel="noopener">OpenAI</a><a href="https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/" target="_blank" rel="noopener">TechCrunch</a><a href="https://www.macrumors.com/2026/12/18/chatgpt-voice-live-video/" target="_blank" rel="noopener">MacRumors</a><span class="note">OpenAI 官方與 TechCrunch、MacRumors 一致確認 12 月 18 日事件日，通過方案 B；跑分為官方自報。</span></div>
+    </article>
+    <article class="card is-top" id="card-3">
+      <div class="head"><span class="num">03</span><span class="tag tag-other">其他</span></div>
+      <h3>Anthropic 想放慢前沿節奏，華爾街卻押注 2031 年營收破 1 兆美元</h3>
+      <p class="en">Anthropic wants to pace AI development. Wall Street is betting on acceleration.</p>
+      <p class="lede">摩根大通與富國銀行本週首次覆蓋 Anthropic，皆給予增持評級，目標價分別為 175 與 150 美元，預估其 2031 年年營收可逾 1 兆美元；兩家銀行都曾參與 Anthropic 的 IPO。富國銀行預估 Anthropic 2031 年算力支出達每年 4,000 億美元、約 75% 用於訓練與研發，2029 年自由現金流轉正；Anthropic 自身已表示計畫投入 9,000 億美元於算力與 AI 基礎設施。投資論述建立在自我強化循環上：模型變現、收入再投入訓練、模型加速自身研究；摩根大通引述 METR 研究稱，9 月 Anthropic 程式碼庫逾 90% 貢獻由 Claude 完成。與此同時，執行長 Dario Amodei 呼籲以法規調節開發節奏，公司已把下一代前沿模型預訓練延後至少六週，並試行新模型用於能力研究前的 14 天等待期。外部壓力同步升高：加州 SB 27 法案擬授權監管機關限制前沿算力，四州檢察長已於 12 月 16 日起訴要求暫停訓練與發布；分析師預估與監管結果皆未定。</p>
+      <p class="body">摩根大通與富國銀行本週首次覆蓋 Anthropic，皆給予增持評級，目標價分別為 175 與 150 美元，預估其 2031 年年營收可逾 1 兆美元；兩家銀行都曾參與 Anthropic 的 IPO。</p>
+      <p class="body">富國銀行預估 Anthropic 2031 年算力支出達每年 4,000 億美元、約 75% 用於訓練與研發，2029 年自由現金流轉正；Anthropic 自身已表示計畫投入 9,000 億美元於算力與 AI 基礎設施。</p>
+      <p class="body">投資論述建立在自我強化循環上：模型變現、收入再投入訓練、模型加速自身研究；摩根大通引述 METR 研究稱，9 月 Anthropic 程式碼庫逾 90% 貢獻由 Claude 完成。</p>
+      <p class="body">與此同時，執行長 Dario Amodei 呼籲以法規調節開發節奏，公司已把下一代前沿模型預訓練延後至少六週，並試行新模型用於能力研究前的 14 天等待期。</p>
+      <p class="body">外部壓力同步升高：加州 SB 27 法案擬授權監管機關限制前沿算力，四州檢察長已於 12 月 16 日起訴要求暫停訓練與發布；分析師預估與監管結果皆未定。註：TechCrunch 12 月 18 日刊出；銀行報告為本週發布、非 12 月 18 日事件，內文未寫成當日事件。預估數字為分析師推測。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/" target="_blank" rel="noopener">TechCrunch</a><span class="note">TechCrunch 12 月 18 日刊出；銀行報告為本週發布、非 12 月 18 日事件，內文未寫成當日事件。預估數字為分析師推測。</span></div>
+    </article>
+    <article class="card" id="card-4">
+      <div class="head"><span class="num">04</span><span class="tag tag-research">研究</span></div>
+      <h3>Artificial Analysis 智慧指數升至 v5.1，前三名不變、平均分下修約 3 分</h3>
+      <p class="en">Announcing Artificial Analysis Intelligence Index v5.1</p>
+      <p class="lede">Artificial Analysis 更新 Intelligence Index 至 v5.1，以 BenchFlow 的 FrontierPhysics 取代 CritPt v2 Hard Subset，並升級 AutomationBench-AA 1.5 與 GDP.pdf v1.1；四個類別權重仍各佔 25%。FrontierPhysics 是 54 項由物理學家撰寫的私人研究任務，最高分僅 35.2%（GPT-6.3 Astra），遠低於舊 CritPt 的 77%，使平均分較 v5.0.2 下降約 3 分，新舊版分數不可直接相減比較。前三名順序不變：Claude Fable 5.2（max）62 分、GPT-6.3 Astra（max）61 分、Gemini 4 Neon（xhigh）59 分；新模型 Gemini Helium 以 55 分進入前段。開放權重第一仍為 Kimi K3.1 Pro（43 分，落後榜首 19 分），其後 DeepSeek V4.1 Flash 1214（38 分）與 Mistral 5 Flash（37 分）。成本差距同樣醒目：Fable 5.2 每項指數任務平均 32.63 美元，Astra 僅 8.06 美元；榜單改版提醒廠商引用分數時必須標明版本。</p>
+      <p class="body">Artificial Analysis 更新 Intelligence Index 至 v5.1，以 BenchFlow 的 FrontierPhysics 取代 CritPt v2 Hard Subset，並升級 AutomationBench-AA 1.5 與 GDP.pdf v1.1；四個類別權重仍各佔 25%。</p>
+      <p class="body">FrontierPhysics 是 54 項由物理學家撰寫的私人研究任務，最高分僅 35.2%（GPT-6.3 Astra），遠低於舊 CritPt 的 77%，使平均分較 v5.0.2 下降約 3 分，新舊版分數不可直接相減比較。</p>
+      <p class="body">前三名順序不變：Claude Fable 5.2（max）62 分、GPT-6.3 Astra（max）61 分、Gemini 4 Neon（xhigh）59 分；新模型 Gemini Helium 以 55 分進入前段。</p>
+      <p class="body">開放權重第一仍為 Kimi K3.1 Pro（43 分，落後榜首 19 分），其後 DeepSeek V4.1 Flash 1214（38 分）與 Mistral 5 Flash（37 分）。</p>
+      <p class="body">成本差距同樣醒目：Fable 5.2 每項指數任務平均 32.63 美元，Astra 僅 8.06 美元；榜單改版提醒廠商引用分數時必須標明版本。註：官方 changelog 日期為 12 月 18 日、發布文頁面標示 12 月 19 日，兩者不一致，內文以 changelog 日期為準並已註明。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1" target="_blank" rel="noopener">Artificial Analysis</a><a href="https://geroundtable.com/artificial-analysis-intelligence-index-v5-1-frontierphysics/" target="_blank" rel="noopener">GERoundtable</a><span class="note">官方 changelog 日期為 12 月 18 日、發布文頁面標示 12 月 19 日，兩者不一致，內文以 changelog 日期為準並已註明。</span></div>
+    </article>
+    <article class="card" id="card-5">
+      <div class="head"><span class="num">05</span><span class="tag tag-app">應用</span></div>
+      <h3>字節跳動 Seedance 2.6 首發上線 LibTV，主打演技與導演能力</h3>
+      <p class="en">未確認</p>
+      <p class="lede">字節跳動影片模型 Seedance 2.6 於 12 月 18 日首發上線 LibTV，主打人物演技、情緒表達與導演式鏡頭控制。愛范兒實測指出，Seedance 2.6 刊例價每秒人民幣 1.5 元，LibTV 價格低至每秒 0.16 元；Flash 版刊例每秒 0.6 元，LibTV 低至每秒 0.05 元。智東西同日實測亦強調人物表演與情緒表達的進步，兩家媒體一致給出 12 月 18 日上線日期。影片生成模型競爭正從畫質轉向表演細膩度與單位成本，平台補貼價與刊例價的落差也成為搶奪創作者的手段。實測結論來自媒體體驗、非標準化評測；價格為上線初期數字，後續是否調整未確認。</p>
+      <p class="body">字節跳動影片模型 Seedance 2.6 於 12 月 18 日首發上線 LibTV，主打人物演技、情緒表達與導演式鏡頭控制。</p>
+      <p class="body">愛范兒實測指出，Seedance 2.6 刊例價每秒人民幣 1.5 元，LibTV 價格低至每秒 0.16 元；Flash 版刊例每秒 0.6 元，LibTV 低至每秒 0.05 元。</p>
+      <p class="body">智東西同日實測亦強調人物表演與情緒表達的進步，兩家媒體一致給出 12 月 18 日上線日期。</p>
+      <p class="body">影片生成模型競爭正從畫質轉向表演細膩度與單位成本，平台補貼價與刊例價的落差也成為搶奪創作者的手段。</p>
+      <p class="body">實測結論來自媒體體驗、非標準化評測；價格為上線初期數字，後續是否調整未確認。註：愛范兒與智東西一致確認 12 月 18 日上線，通過方案 B；價格與實測為媒體報導。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.ifanr.com/1702652" target="_blank" rel="noopener">愛范兒</a><a href="https://www.zhidx.com/p/621895.html" target="_blank" rel="noopener">智東西</a><span class="note">愛范兒與智東西一致確認 12 月 18 日上線，通過方案 B；價格與實測為媒體報導。</span></div>
+    </article>
+    <article class="card" id="card-6">
+      <div class="head"><span class="num">06</span><span class="tag tag-other">其他</span></div>
+      <h3>月之暗面 Kimi K3 上線不到五個月下架，用戶須改用 K3.1 Pro</h3>
+      <p class="en">Kimi K3 Bows Out, Flash Takes Over: Has Yang Zhilin Surrendered to Reality?</p>
+      <p class="lede">月之暗面通知 Kimi App 與 Kimi Code 用戶，2.8 兆參數旗艦模型 Kimi K3 及其 256K 版於 12 月 18 日 20:00 下架，用戶須切換至 K3.1 Pro。K3 於 7 月 16 日發布，下架時上線不到五個月；開發者平台 API 尚未公告下線時間。GitHub Copilot 同日亦停用 Kimi K3，其變更紀錄日期同為 12 月 18 日，兩來源事件日期一致。下架引發付費老用戶不滿，質疑旗艦模型生命週期過短、訂閱權益隨模型退場縮水。模型快速迭代下，廠商以新版取代舊版的節奏與用戶的穩定性期待之間的張力，成為訂閱制 AI 產品的新課題。</p>
+      <p class="body">月之暗面通知 Kimi App 與 Kimi Code 用戶，2.8 兆參數旗艦模型 Kimi K3 及其 256K 版於 12 月 18 日 20:00 下架，用戶須切換至 K3.1 Pro。</p>
+      <p class="body">K3 於 7 月 16 日發布，下架時上線不到五個月；開發者平台 API 尚未公告下線時間。</p>
+      <p class="body">GitHub Copilot 同日亦停用 Kimi K3，其變更紀錄日期同為 12 月 18 日，兩來源事件日期一致。</p>
+      <p class="body">下架引發付費老用戶不滿，質疑旗艦模型生命週期過短、訂閱權益隨模型退場縮水。</p>
+      <p class="body">模型快速迭代下，廠商以新版取代舊版的節奏與用戶的穩定性期待之間的張力，成為訂閱制 AI 產品的新課題。註：36氪與 GitHub 官方變更紀錄一致確認 12 月 18 日下架；下架原因未經官方完整說明。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://eu.36kr.com/en/p/4115502612612873" target="_blank" rel="noopener">36氪</a><a href="https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/" target="_blank" rel="noopener">GitHub</a><span class="note">36氪與 GitHub 官方變更紀錄一致確認 12 月 18 日下架；下架原因未經官方完整說明。</span></div>
+    </article>
+    <article class="card" id="card-7">
+      <div class="head"><span class="num">07</span><span class="tag tag-model">模型</span></div>
+      <h3>馬斯克預告 Grok 4.8 下週發布，1.8 兆參數 4.9 約三至四週後跟進</h3>
+      <p class="en">未確認</p>
+      <p class="lede">馬斯克 12 月 17 日晚間（美國中部時間）在 X 表示，1.7 兆參數模型正在強化學習階段，下週以 Grok 4.8 名義發布，較 4.7 大幅提升，但坦言還不是領先模型。他同時預告，採循環（looped）架構的 1.8 兆參數模型下週完成訓練、進入強化學習，約三至四週後以 Grok 4.9 發布，數據品質大幅改善。第三個 3.6 兆參數循環模型將於 12 月 24 日開始訓練，馬斯克稱若它不具前沿競爭力，他會感到意外；該模型尚無版本號與發布日期。值得注意的是，馬斯克 9 月曾稱 Grok 4.8 為 2.5 兆參數模型，如今 4.8 名稱改由較小的 1.7 兆模型承接，他稱小模型表現已明顯勝過大模型。目前無跑分、定價與上線平台資訊，時程僅為馬斯克個人發文，非 xAI 正式發布公告。</p>
+      <p class="body">馬斯克 12 月 17 日晚間（美國中部時間）在 X 表示，1.7 兆參數模型正在強化學習階段，下週以 Grok 4.8 名義發布，較 4.7 大幅提升，但坦言還不是領先模型。</p>
+      <p class="body">他同時預告，採循環（looped）架構的 1.8 兆參數模型下週完成訓練、進入強化學習，約三至四週後以 Grok 4.9 發布，數據品質大幅改善。</p>
+      <p class="body">第三個 3.6 兆參數循環模型將於 12 月 24 日開始訓練，馬斯克稱若它不具前沿競爭力，他會感到意外；該模型尚無版本號與發布日期。</p>
+      <p class="body">值得注意的是，馬斯克 9 月曾稱 Grok 4.8 為 2.5 兆參數模型，如今 4.8 名稱改由較小的 1.7 兆模型承接，他稱小模型表現已明顯勝過大模型。</p>
+      <p class="body">目前無跑分、定價與上線平台資訊，時程僅為馬斯克個人發文，非 xAI 正式發布公告。註：馬斯克發文為美國中部時間 12 月 17 日 19:57，換算台北時間 12 月 18 日 09:57，落在視窗內；屬未來發布預告，未寫成已發布。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://36kr.com/newsflashes/4117105371875332" target="_blank" rel="noopener">36氪</a><a href="https://aifrontierpost.com/articles/musk-grok-4-8-next-week-4-9-3-6t-roadmap-dec17/" target="_blank" rel="noopener">AI Frontier Post</a><span class="note">馬斯克發文為美國中部時間 12 月 17 日 19:57，換算台北時間 12 月 18 日 09:57，落在視窗內；屬未來發布預告，未寫成已發布。</span></div>
+    </article>
+    <article class="card" id="card-8">
+      <div class="head"><span class="num">08</span><span class="tag tag-oss">開源</span></div>
+      <h3>NVIDIA 展示 SuperSONIC 人形機器人基礎模型，承諾全面開源</h3>
+      <p class="en">未確認</p>
+      <p class="lede">NVIDIA GEAR 實驗室 12 月 18 日展示 SuperSONIC，一套單一相機策略，讓人形機器人在未見過的建築中行走、上下樓梯、開門與拾取物品，研究員 Jim Fan 稱其為開箱即用的零樣本基礎模型。移動、導航、地形穿越、移動操作、鉸接物體互動與文字到動作在同一動作與意圖 token 潛空間中共同學習，由語言與視覺提示引導。團隊表示將開源全部內容並推出平板控制 App，但截至報導時程式碼尚未釋出，專案頁僅有技術報告、無模型下載。現有證據為團隊影片與專案頁，未公布成功率、失敗案例與人工介入次數，無法判斷首次嘗試的可靠度。若開源如期落地，其他實驗室可在自有硬體上複跑驗證；在此之前，零樣本主張仍屬發布方自述。</p>
+      <p class="body">NVIDIA GEAR 實驗室 12 月 18 日展示 SuperSONIC，一套單一相機策略，讓人形機器人在未見過的建築中行走、上下樓梯、開門與拾取物品，研究員 Jim Fan 稱其為開箱即用的零樣本基礎模型。</p>
+      <p class="body">移動、導航、地形穿越、移動操作、鉸接物體互動與文字到動作在同一動作與意圖 token 潛空間中共同學習，由語言與視覺提示引導。</p>
+      <p class="body">團隊表示將開源全部內容並推出平板控制 App，但截至報導時程式碼尚未釋出，專案頁僅有技術報告、無模型下載。</p>
+      <p class="body">現有證據為團隊影片與專案頁，未公布成功率、失敗案例與人工介入次數，無法判斷首次嘗試的可靠度。</p>
+      <p class="body">若開源如期落地，其他實驗室可在自有硬體上複跑驗證；在此之前，零樣本主張仍屬發布方自述。註：兩家來源一致確認 12 月 18 日展示；開源為承諾、尚未釋出，內文未寫成已開源。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://roboticsweekly.news/stories/supersonic-humanoid-single-rgb-policy-stairs-doors-objects" target="_blank" rel="noopener">Robotics Daily</a><a href="https://dailyaibrief.com/news/nvidia-supersonic-humanoid-policy-unitree-g1-EoACQ9LZ" target="_blank" rel="noopener">Daily AI Brief</a><span class="note">兩家來源一致確認 12 月 18 日展示；開源為承諾、尚未釋出，內文未寫成已開源。</span></div>
+    </article>
+    <article class="card" id="card-9">
+      <div class="head"><span class="num">09</span><span class="tag tag-other">其他</span></div>
+      <h3>地平線發布征程 7P 與 BPU 黎曼架構，瞄準 L4 自駕與物理 AI</h3>
+      <p class="en">未確認</p>
+      <p class="lede">地平線 12 月 18 日在深圳舉行 2026 技術生態大會，創辦人兼執行長余凱發布面向 L4 自動駕駛的超級計算平台征程 7P，計畫 2027 年正式推向市場。征程 7P 首搭第四代 BPU 黎曼，余凱稱其為中國首個物理 AI 原生智能計算架構，原生支援大語言模型、VLA 與世界模型，視覺 Transformer 性能較上一代提升 5 倍，支援 2 至 32 位元全精度。同場發布 HSD 下一代基座模型，參數提升至 3 至 5B、系統時延 100 毫秒；整車智能體作業系統咖咖蝦（KKClaw）將在奇瑞風雲 T9L 量產首發。地平線並推出面向具身智能的 HoloWorld 開源模型框架，涵蓋視覺基座、全身運控、通用操作、世界基座與通用代理五大模組。性能倍數與上市時程皆為廠商大會自述，未經獨立驗證；量產客戶與實際算力口徑仍待後續公告。</p>
+      <p class="body">地平線 12 月 18 日在深圳舉行 2026 技術生態大會，創辦人兼執行長余凱發布面向 L4 自動駕駛的超級計算平台征程 7P，計畫 2027 年正式推向市場。</p>
+      <p class="body">征程 7P 首搭第四代 BPU 黎曼，余凱稱其為中國首個物理 AI 原生智能計算架構，原生支援大語言模型、VLA 與世界模型，視覺 Transformer 性能較上一代提升 5 倍，支援 2 至 32 位元全精度。</p>
+      <p class="body">同場發布 HSD 下一代基座模型，參數提升至 3 至 5B、系統時延 100 毫秒；整車智能體作業系統咖咖蝦（KKClaw）將在奇瑞風雲 T9L 量產首發。</p>
+      <p class="body">地平線並推出面向具身智能的 HoloWorld 開源模型框架，涵蓋視覺基座、全身運控、通用操作、世界基座與通用代理五大模組。</p>
+      <p class="body">性能倍數與上市時程皆為廠商大會自述，未經獨立驗證；量產客戶與實際算力口徑仍待後續公告。註：鳳凰網轉 IT 之家與投資界一致確認 12 月 18 日大會發布，通過方案 B；數字為廠商自述。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://tech.ifeng.com/c/8yx6VPMnnPt" target="_blank" rel="noopener">鳳凰網</a><a href="https://news.pedaily.cn/202612/573428.shtml" target="_blank" rel="noopener">投資界</a><span class="note">鳳凰網轉 IT 之家與投資界一致確認 12 月 18 日大會發布，通過方案 B；數字為廠商自述。</span></div>
+    </article>
+    <article class="card" id="card-10">
+      <div class="head"><span class="num">10</span><span class="tag tag-policy">政策</span></div>
+      <h3>中國九部門發布人形機器人標準體系指南，2028 年前完成至少 100 項標準</h3>
+      <p class="en">未確認</p>
+      <p class="lede">中國工業和信息化部等九部門 12 月 18 日對外發布《國家人形機器人產業標準體系建設指南（2026 版）》，文件落款日期為 12 月 10 日。指南提出到 2028 年建成系統科學、協調配套的人形機器人產業標準體系，完成至少 100 項關鍵標準制定，標準宣貫與實施推廣的企事業單位超過 200 家。標準體系涵蓋基礎共性、類腦與智算、肢體與部組件、整機與系統、應用、安全倫理六大部分，並納入機器人數字身分與智能化分級。類腦與智算部分把大語言模型、多模態大模型、視覺語言動作模型、世界模型與雲邊端協同納入統一技術規範。在人形機器人從單點突破走向規模化落地的階段，標準先行被視為接口統一、數據複用與責任界定的基礎設施；細項標準編號以主管部門公示為準。</p>
+      <p class="body">中國工業和信息化部等九部門 12 月 18 日對外發布《國家人形機器人產業標準體系建設指南（2026 版）》，文件落款日期為 12 月 10 日。</p>
+      <p class="body">指南提出到 2028 年建成系統科學、協調配套的人形機器人產業標準體系，完成至少 100 項關鍵標準制定，標準宣貫與實施推廣的企事業單位超過 200 家。</p>
+      <p class="body">標準體系涵蓋基礎共性、類腦與智算、肢體與部組件、整機與系統、應用、安全倫理六大部分，並納入機器人數字身分與智能化分級。</p>
+      <p class="body">類腦與智算部分把大語言模型、多模態大模型、視覺語言動作模型、世界模型與雲邊端協同納入統一技術規範。</p>
+      <p class="body">在人形機器人從單點突破走向規模化落地的階段，標準先行被視為接口統一、數據複用與責任界定的基礎設施；細項標準編號以主管部門公示為準。註：新華社經中國日報網與中國基金報一致確認 12 月 18 日對外發布；文件落款 12 月 10 日已於內文註明。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://cn.chinadaily.com.cn/a/202612/18/WS6b250d5be4b0e14252fd25e2.html" target="_blank" rel="noopener">中國日報網</a><a href="https://www.chnfund.com/article/AR6393e0b1-0b1b-7865-7b6d-3a25990f4b1a" target="_blank" rel="noopener">中國基金報</a><span class="note">新華社經中國日報網與中國基金報一致確認 12 月 18 日對外發布；文件落款 12 月 10 日已於內文註明。</span></div>
+    </article>
+    <article class="card" id="card-11">
+      <div class="head"><span class="num">11</span><span class="tag tag-research">研究</span></div>
+      <h3>OpenAI 量測人類監督代理人研究：最重要決策理解正確率僅 51%</h3>
+      <p class="en">Staying in the loop: Measuring human oversight of agent-mediated AI research</p>
+      <p class="lede">OpenAI 12 月 18 日公布內部研究，量測研究員如何監督 Codex 在 AI 研究中做的設計決策；分析涵蓋 4 月 1 日至 11 月 30 日的 15 萬個內部上下文視窗。排除大量自動化流程後，Codex 做的研究設計決策由 4 月至 11 月增為 16 倍，同期流量增為 8 倍；研究人員對話中五分之一至少包含一項代理人主導的設計決策。在 10 至 11 月第二級以上決策中，Codex 只在最終回答揭露不到一半，研究員事後反對的約佔 6%；OpenAI 警告，低反對率可能只是研究員不知道代理人做了什麼。94 名研究員回答 540 道關於自家 Codex 工作階段的問題，43% 表示不確定；在自評最重要的決策上，作答正確率僅 51%，隨機猜測基準為 33%。OpenAI 承認研究僅呈現流程的一部分、許多實驗風險低且重要結果另有審查；但代理人做方法學選擇而無人檢視，已成為前沿實驗室的共同課題。</p>
+      <p class="body">OpenAI 12 月 18 日公布內部研究，量測研究員如何監督 Codex 在 AI 研究中做的設計決策；分析涵蓋 4 月 1 日至 11 月 30 日的 15 萬個內部上下文視窗。</p>
+      <p class="body">排除大量自動化流程後，Codex 做的研究設計決策由 4 月至 11 月增為 16 倍，同期流量增為 8 倍；研究人員對話中五分之一至少包含一項代理人主導的設計決策。</p>
+      <p class="body">在 10 至 11 月第二級以上決策中，Codex 只在最終回答揭露不到一半，研究員事後反對的約佔 6%；OpenAI 警告，低反對率可能只是研究員不知道代理人做了什麼。</p>
+      <p class="body">94 名研究員回答 540 道關於自家 Codex 工作階段的問題，43% 表示不確定；在自評最重要的決策上，作答正確率僅 51%，隨機猜測基準為 33%。</p>
+      <p class="body">OpenAI 承認研究僅呈現流程的一部分、許多實驗風險低且重要結果另有審查；但代理人做方法學選擇而無人檢視，已成為前沿實驗室的共同課題。註：OpenAI 官方 12 月 18 日公布，第三方報導同日跟進；數據為內部量測，未經外部稽核。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://openai.com/index/human-oversight-of-ai-research" target="_blank" rel="noopener">OpenAI</a><a href="https://testedintelligence.com/openai-codex-research-oversight-study/" target="_blank" rel="noopener">Tested Intelligence</a><span class="note">OpenAI 官方 12 月 18 日公布，第三方報導同日跟進；數據為內部量測，未經外部稽核。</span></div>
+    </article>
+    <article class="card" id="card-12">
+      <div class="head"><span class="num">12</span><span class="tag tag-research">研究</span></div>
+      <h3>OpenAI 與 Etched 合作：模型 28 小時寫出達效能上限 97% 的推論核心</h3>
+      <p class="en">From better models to faster inference with Etched</p>
+      <p class="lede">OpenAI 12 月 18 日公布與 AI 晶片新創 Etched 的合作成果：僅憑 Etched 程式模型與架構文件，其模型在 28 小時內寫出數值正確的 Kimi-K3 Gated MLA 核心，優化至估計效能上限（roofline）的 97%，餘弦相似度逾 0.999。Etched 的架構與程式環境不在模型訓練數據中，OpenAI 將此視為模型跨運算平台泛化的證據。在已由專家工程師與 AI 代理人優化過的 Kimi-K3-2.8T 實作上，模型 30 小時內再把單晶片 prefill 吞吐提升 14.2%。DeepSeek-V3.1 671B 的 decode 性能在並行度 1、16、256 下分別提升 27%、49% 與 116%，KL 散度皆不超過 0.015。97% 指的是單一核心相對估計上限的表現，不等於整顆晶片的生產吞吐；OpenAI 未揭露所用模型版本與算力預算，結果未經外部複現。</p>
+      <p class="body">OpenAI 12 月 18 日公布與 AI 晶片新創 Etched 的合作成果：僅憑 Etched 程式模型與架構文件，其模型在 28 小時內寫出數值正確的 Kimi-K3 Gated MLA 核心，優化至估計效能上限（roofline）的 97%，餘弦相似度逾 0.999。</p>
+      <p class="body">Etched 的架構與程式環境不在模型訓練數據中，OpenAI 將此視為模型跨運算平台泛化的證據。</p>
+      <p class="body">在已由專家工程師與 AI 代理人優化過的 Kimi-K3-2.8T 實作上，模型 30 小時內再把單晶片 prefill 吞吐提升 14.2%。</p>
+      <p class="body">DeepSeek-V3.1 671B 的 decode 性能在並行度 1、16、256 下分別提升 27%、49% 與 116%，KL 散度皆不超過 0.015。</p>
+      <p class="body">97% 指的是單一核心相對估計上限的表現，不等於整顆晶片的生產吞吐；OpenAI 未揭露所用模型版本與算力預算，結果未經外部複現。註：OpenAI 官方 12 月 18 日公布，第三方同日跟進；數字為官方自報、未經外部複現。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://openai.com/index/faster-inference-with-etched/" target="_blank" rel="noopener">OpenAI</a><a href="https://www.thecircuitry.to/article/openai-models-write-etched-chip-kernel-to-97-of-roofline-in-28-hours-mxtky083" target="_blank" rel="noopener">The Circuitry</a><span class="note">OpenAI 官方 12 月 18 日公布，第三方同日跟進；數字為官方自報、未經外部複現。</span></div>
+    </article>
+    <article class="card" id="card-13">
+      <div class="head"><span class="num">13</span><span class="tag tag-policy">政策</span></div>
+      <h3>資料中心自發電的甲烷帳：往復式引擎逸散約 2.8%，遠高於燃氣渦輪</h3>
+      <p class="en">The shocking methane math of the data center boom</p>
+      <p class="lede">MIT Technology Review 12 月 18 日報導，為 Anthropic、Google、Meta、OpenAI 供電的大型資料中心改用往復式燃氣引擎自發電，未燃甲烷逸散約 2.8%，遠高於燃氣渦輪的約 0.02%。此類設施每 MWh 的溫室氣體排放可比電網高 70%，若全數建成並滿載運轉，年增排放可達數億噸。報導點名 Nscale 在西維吉尼亞的 8 GW 廠區，該案與 Anthropic 450 億美元算力協議相關。AI 算力擴張使資料中心繞過電網排隊、改以自備燃氣發電搶速度，甲烷逸散成為碳帳中容易被低估的一項。逸散率與排放推估來自報導引述的量測與模型，實際數值依設備、負載與維護狀況而異，業者回應與監管態度未確認。</p>
+      <p class="body">MIT Technology Review 12 月 18 日報導，為 Anthropic、Google、Meta、OpenAI 供電的大型資料中心改用往復式燃氣引擎自發電，未燃甲烷逸散約 2.8%，遠高於燃氣渦輪的約 0.02%。</p>
+      <p class="body">此類設施每 MWh 的溫室氣體排放可比電網高 70%，若全數建成並滿載運轉，年增排放可達數億噸。</p>
+      <p class="body">報導點名 Nscale 在西維吉尼亞的 8 GW 廠區，該案與 Anthropic 450 億美元算力協議相關。</p>
+      <p class="body">AI 算力擴張使資料中心繞過電網排隊、改以自備燃氣發電搶速度，甲烷逸散成為碳帳中容易被低估的一項。</p>
+      <p class="body">逸散率與排放推估來自報導引述的量測與模型，實際數值依設備、負載與維護狀況而異，業者回應與監管態度未確認。註：MIT Technology Review 12 月 18 日刊出，為單一主要來源的調查報導，數字已註明為引述推估。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/" target="_blank" rel="noopener">MIT Technology Review</a><span class="note">MIT Technology Review 12 月 18 日刊出，為單一主要來源的調查報導，數字已註明為引述推估。</span></div>
+    </article>
+    <article class="card" id="card-14">
+      <div class="head"><span class="num">14</span><span class="tag tag-policy">政策</span></div>
+      <h3>據 CNBC 文件，輝達要求 AI 雲端業者監管下游客戶並通報違規</h3>
+      <p class="en">Nvidia is making AI cloud providers police their customers&#x27; customers, documents show</p>
+      <p class="lede">據 CNBC 12 月 18 日報導其取得的合規文件，輝達要求 AI 算力供應商（neocloud）把已知或疑似違反美國出口管制的情形直接通報輝達。文件並要求業者審查直接客戶下游取得算力的公司，並在輝達要求時提供審查紀錄；措施源於 11 月 19 日限制中國遠端取得先進 AI 晶片的新規。兩名知情人士稱，額外合規要求預期將延遲部分輝達晶片出貨；輝達對文件不予置評。執行長黃仁勳 12 月 3 日在參議院作證時稱，晶片商幾乎不可能辨識供應鏈數層之下的使用者；新文件試圖透過雲端業者蒐集這類資訊。出口管制執行正從出貨審查延伸為持續監控，合規成本轉嫁至雲端業者與其客戶，實際延遲幅度未確認。</p>
+      <p class="body">據 CNBC 12 月 18 日報導其取得的合規文件，輝達要求 AI 算力供應商（neocloud）把已知或疑似違反美國出口管制的情形直接通報輝達。</p>
+      <p class="body">文件並要求業者審查直接客戶下游取得算力的公司，並在輝達要求時提供審查紀錄；措施源於 11 月 19 日限制中國遠端取得先進 AI 晶片的新規。</p>
+      <p class="body">兩名知情人士稱，額外合規要求預期將延遲部分輝達晶片出貨；輝達對文件不予置評。</p>
+      <p class="body">執行長黃仁勳 12 月 3 日在參議院作證時稱，晶片商幾乎不可能辨識供應鏈數層之下的使用者；新文件試圖透過雲端業者蒐集這類資訊。</p>
+      <p class="body">出口管制執行正從出貨審查延伸為持續監控，合規成本轉嫁至雲端業者與其客戶，實際延遲幅度未確認。註：CNBC 為原始來源，經多家轉述；文件內容未經輝達證實，內文以「據 CNBC」降級表述。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://aitechnews.digital/story/nvidia-is-making-ai-cloud-providers-police-their-customers-customers-documents-431a60e0fc4a/" target="_blank" rel="noopener">CNBC（經轉述）</a><a href="https://cloudnation.news/article/nvidia-export-controls-push-ai-clouds-to-police-customers" target="_blank" rel="noopener">Cloud Nation</a><span class="note">CNBC 為原始來源，經多家轉述；文件內容未經輝達證實，內文以「據 CNBC」降級表述。</span></div>
+    </article>
+    <article class="card" id="card-15">
+      <div class="head"><span class="num">15</span><span class="tag tag-policy">政策</span></div>
+      <h3>微軟把後量子密碼遷移期限提前至 2027 年底，理由是 AI 加速威脅</h3>
+      <p class="en">Microsoft speeds up post-quantum cryptography transition to 2027</p>
+      <p class="lede">微軟 12 月 18 日宣布，把關鍵產品與服務遷移至後量子混合密碼的目標由 2029 年提前至 2027 年底，理由是 AI 加速的威脅環境。Azure 技術長 Mark Russinovich 在安全部落格寫道，前沿 AI 實驗室的近期發現顯示，AI 能找出密碼學數學基礎的新攻擊，提高其發現現行演算法關鍵弱點的風險；他同時強調加密尚未被破解。微軟同日加入 Linux Foundation 的後量子密碼聯盟（PQCA），並將於 2027 年 1 月下旬公布更新計畫與路線圖。2027 年初，微軟計畫在 Security Exposure Management 與 Microsoft Perception 推出密碼資產盤點與就緒度工具，協助組織找出脆弱或過時的密碼使用處。把期限提前兩年顯示，大型平台業者已把 AI 找漏洞的速度納入密碼遷移排程；哪些產品算「關鍵」尚未公布。</p>
+      <p class="body">微軟 12 月 18 日宣布，把關鍵產品與服務遷移至後量子混合密碼的目標由 2029 年提前至 2027 年底，理由是 AI 加速的威脅環境。</p>
+      <p class="body">Azure 技術長 Mark Russinovich 在安全部落格寫道，前沿 AI 實驗室的近期發現顯示，AI 能找出密碼學數學基礎的新攻擊，提高其發現現行演算法關鍵弱點的風險；他同時強調加密尚未被破解。</p>
+      <p class="body">微軟同日加入 Linux Foundation 的後量子密碼聯盟（PQCA），並將於 2027 年 1 月下旬公布更新計畫與路線圖。</p>
+      <p class="body">2027 年初，微軟計畫在 Security Exposure Management 與 Microsoft Perception 推出密碼資產盤點與就緒度工具，協助組織找出脆弱或過時的密碼使用處。</p>
+      <p class="body">把期限提前兩年顯示，大型平台業者已把 AI 找漏洞的速度納入密碼遷移排程；哪些產品算「關鍵」尚未公布。註：微軟官方部落格 12 月 18 日發布，安納杜魯新聞社等同日跟進，通過方案 B。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.aa.com.tr/en/economy/microsoft-speeds-up-post-quantum-cryptography-transition-to-2027/4164256" target="_blank" rel="noopener">Anadolu Agency</a><a href="https://www.aitechdaily.com/microsoft-accelerates-post-quantum-cryptography-2027/" target="_blank" rel="noopener">AI Tech Daily</a><span class="note">微軟官方部落格 12 月 18 日發布，安納杜魯新聞社等同日跟進，通過方案 B。</span></div>
+    </article>
+  </section>
+  <footer>
+  <p>本期 15 條，時間視窗為 2026-12-18 09:00 至 2026-12-19 09:00（台北時間）。方案 B：發布類條目 Gemini Helium、GPT-Live-1.2、Seedance 2.6、地平線征程 7P、微軟後量子遷移皆雙來源核對事件日期，通過；輝達合規文件僅 CNBC 原始報導，降級為「據 CNBC」表述；Artificial Analysis v5.1 的 changelog 與發布文日期不一致，已註明以 changelog 為準。</p>
+  <p>邊界與數字說明：馬斯克 Grok 發文為美國中部時間 12 月 17 日 19:57，換算台北時間 12 月 18 日 09:57 落在視窗內，屬預告非發布；NVIDIA SuperSONIC 開源為承諾、尚未釋出；各模型跑分、成本與性能倍數多為發布方自報，未經獨立驗證，已逐條註明；華爾街預估為分析師推測。</p>
+  <p>排除說明（事件日在視窗外或上一期已報導）：Anthropic Rattle（12 月 17 日上 GitHub，12 月 18 日社群擴散）、FlashProve 更新與 Claude Sheets 正式版（12 月 17 日）、Meta Muse Realtime Voice（12 月 17 日）、四州檢察長起訴（12 月 16 日）、ChatGPT Dots 登 Apple Watch（12 月 17 日發布說明與 12 月 18 日宣布兩說法衝突，未通過方案 B）。未收錄候選：LionsBot 融資（宣布日 12 月 17 日與新聞稿 12 月 18 日說法不一）、Hermes Mobile（12 月 17 日上線）、EFF 擴充功能（上線日未雙源確認）、騰訊 Hy4 flash 上 Fireworks（單一來源）、韓國對美 AI 供電匯款與現代新萬金數據中心（單一轉述）。</p>
+  <p>未讀取與覆蓋說明：Bloomberg Technology RSS 被網域政策擋下；The Verge、Ars Technica 原文未直接取得，以搜尋與轉載核實；VentureBeat RSS 以瀏覽器讀取；機器之心、品玩、數位時代、T客邦本視窗未檢索到新條目，雷鋒網最新為 12 月 16 日前後。跑分榜：Artificial Analysis v5.1 更新已納入第 4 條，Gemini Helium 新上榜；LMArena、Hugging Face Open LLM Leaderboard、Aider、SWE-bench、HELM、LiveBench 視窗內無新登頂或超車。社群：X、Reddit、知乎未直接讀取，以媒體與彙整核實，Hacker News 熱門串已併入相關條目。</p>
+  </footer>
+</div>
+</body>
+</html>
