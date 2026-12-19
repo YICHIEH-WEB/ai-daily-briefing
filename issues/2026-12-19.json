@@ -1,0 +1,1028 @@
+{
+ "_說明": "AI 每日早報 2026-12-19 第四十期真實資料。時間視窗：2026-12-18 09:00 至 2026-12-19 09:00（台北時間）。本期 15 條；發布類條目依方案 B 以兩個獨立來源核對事件日期，單一來源者已降級為「據報導」並於備註說明。",
+ "dateline": "2026 年 12 月 19 日 · 星期六",
+ "dayLine": "SATURDAY · 台北時間",
+ "entries": [
+  {
+   "anchor": "card-1",
+   "category": "模型",
+   "en": "Gemini Helium: fast AI for high-volume workloads",
+   "entryNo": 1,
+   "is_top3": true,
+   "n": 1,
+   "note": "Google 官方部落格、9to5Google、VentureBeat 一致確認 12 月 18 日事件日，通過方案 B；效能數字為官方自報。",
+   "one_line_summary": "Google 12 月 18 日發布 Gemini Helium，取代上線約五週的 Gemini 4 Hydrogen，主打高量工作負載、平行子代理與複雜日常任務，並取消名稱中的世代數字。官方稱 Helium 在預設思考層級即追平 Hydrogen 最高智力分數，輸出 token 減少逾 40%；即時編碼測試中，中等思考層級估計成本降低 20% 至 30%，最高層級編碼回合速度最快可達兩倍。定價與 Hydrogen 相同，每百萬輸入 token 1.50 美元、輸出 7.50 美元，上下文 100 萬 token；已上線 Gemini API、AI Studio、Antigravity、Gemini app 與搜尋 AI Mode（AI Pro／Ultra），並成為 Gemini agent 預設模型。Artificial Analysis Intelligence Index v5.1 中，Helium 最高思考層級得 55 分，高於 Hydrogen 的 50 分；LMArena 上截至 12 月 18 日尚未評分。同價、更少輸出 token 的定位直接壓低高頻呼叫與子代理編排的成本；40% 與成本數字為 Google 自報，實際表現仍待開發者獨立複跑。",
+   "one_line_summary_en": "Google released Gemini Helium on December 18, replacing Gemini 4 Hydrogen after about five weeks, aimed at high-volume workloads, parallel subagents and complex everyday tasks, and dropping the generation number from the name. Google says Helium at its default thinking level matches Hydrogen's top intelligence score while using over 40% fewer output tokens; in internal live-coding tests, estimated costs fell 20% to 30% at medium thinking and coding turns ran up to twice as fast at the highest level. Pricing matches Hydrogen at US$1.50 per million input tokens and US$7.50 per million output tokens with a 1-million-token context; it is live in the Gemini API, AI Studio, Antigravity, the Gemini app and Search AI Mode for AI Pro and Ultra, and is now the default model for the Gemini agent. On the Artificial Analysis Intelligence Index v5.1, Helium scores 55 at its highest thinking level, up from Hydrogen's 50; it was not yet rated on LMArena as of December 18. Same price with far fewer output tokens directly cuts the cost of high-frequency calls and subagent orchestration; the 40% and cost figures are Google's own and await independent replication.",
+   "paras": [
+    "Google 12 月 18 日發布 Gemini Helium，取代上線約五週的 Gemini 4 Hydrogen，主打高量工作負載、平行子代理與複雜日常任務，並取消名稱中的世代數字。",
+    "官方稱 Helium 在預設思考層級即追平 Hydrogen 最高智力分數，輸出 token 減少逾 40%；即時編碼測試中，中等思考層級估計成本降低 20% 至 30%，最高層級編碼回合速度最快可達兩倍。",
+    "定價與 Hydrogen 相同，每百萬輸入 token 1.50 美元、輸出 7.50 美元，上下文 100 萬 token；已上線 Gemini API、AI Studio、Antigravity、Gemini app 與搜尋 AI Mode（AI Pro／Ultra），並成為 Gemini agent 預設模型。",
+    "Artificial Analysis Intelligence Index v5.1 中，Helium 最高思考層級得 55 分，高於 Hydrogen 的 50 分；LMArena 上截至 12 月 18 日尚未評分。",
+    "同價、更少輸出 token 的定位直接壓低高頻呼叫與子代理編排的成本；40% 與成本數字為 Google 自報，實際表現仍待開發者獨立複跑。"
+   ],
+   "paras_en": [
+    "Google released Gemini Helium on December 18, replacing Gemini 4 Hydrogen after about five weeks, aimed at high-volume workloads, parallel subagents and complex everyday tasks, and dropping the generation number from the name.",
+    "Google says Helium at its default thinking level matches Hydrogen's top intelligence score while using over 40% fewer output tokens; in internal live-coding tests, estimated costs fell 20% to 30% at medium thinking and coding turns ran up to twice as fast at the highest level.",
+    "Pricing matches Hydrogen at US$1.50 per million input tokens and US$7.50 per million output tokens with a 1-million-token context; it is live in the Gemini API, AI Studio, Antigravity, the Gemini app and Search AI Mode for AI Pro and Ultra, and is now the default model for the Gemini agent.",
+    "On the Artificial Analysis Intelligence Index v5.1, Helium scores 55 at its highest thinking level, up from Hydrogen's 50; it was not yet rated on LMArena as of December 18.",
+    "Same price with far fewer output tokens directly cuts the cost of high-frequency calls and subagent orchestration; the 40% and cost figures are Google's own and await independent replication."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "Google",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+    },
+    {
+     "label": "9to5Google",
+     "url": "https://9to5google.com/2026/12/18/gemini-helium/"
+    },
+    {
+     "label": "VentureBeat",
+     "url": "https://venturebeat.com/technology/google-launches-new-faster-more-capable-low-end-ai-model-gemini-helium-at-1-50-7-50-and-251-tokens-per-second"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "Google",
+     "published_at": "2026-12-18",
+     "timezone": "未確認",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+    },
+    {
+     "name": "9to5Google",
+     "published_at": "2026-12-18T16:00:00+00:00",
+     "timezone": "UTC",
+     "url": "https://9to5google.com/2026/12/18/gemini-helium/"
+    },
+    {
+     "name": "VentureBeat",
+     "published_at": "2026-12-18T19:19:44+00:00",
+     "timezone": "UTC",
+     "url": "https://venturebeat.com/technology/google-launches-new-faster-more-capable-low-end-ai-model-gemini-helium-at-1-50-7-50-and-251-tokens-per-second"
+    }
+   ],
+   "summary_zh": "Google 12 月 18 日發布 Gemini Helium，取代上線約五週的 Gemini 4 Hydrogen，主打高量工作負載、平行子代理與複雜日常任務，並取消名稱中的世代數字。官方稱 Helium 在預設思考層級即追平 Hydrogen 最高智力分數，輸出 token 減少逾 40%；即時編碼測試中，中等思考層級估計成本降低 20% 至 30%，最高層級編碼回合速度最快可達兩倍。定價與 Hydrogen 相同，每百萬輸入 token 1.50 美元、輸出 7.50 美元，上下文 100 萬 token；已上線 Gemini API、AI Studio、Antigravity、Gemini app 與搜尋 AI Mode（AI Pro／Ultra），並成為 Gemini agent 預設模型。Artificial Analysis Intelligence Index v5.1 中，Helium 最高思考層級得 55 分，高於 Hydrogen 的 50 分；LMArena 上截至 12 月 18 日尚未評分。同價、更少輸出 token 的定位直接壓低高頻呼叫與子代理編排的成本；40% 與成本數字為 Google 自報，實際表現仍待開發者獨立複跑。",
+   "summary_en": "Google released Gemini Helium on December 18, replacing Gemini 4 Hydrogen after about five weeks, aimed at high-volume workloads, parallel subagents and complex everyday tasks, and dropping the generation number from the name. Google says Helium at its default thinking level matches Hydrogen's top intelligence score while using over 40% fewer output tokens; in internal live-coding tests, estimated costs fell 20% to 30% at medium thinking and coding turns ran up to twice as fast at the highest level. Pricing matches Hydrogen at US$1.50 per million input tokens and US$7.50 per million output tokens with a 1-million-token context; it is live in the Gemini API, AI Studio, Antigravity, the Gemini app and Search AI Mode for AI Pro and Ultra, and is now the default model for the Gemini agent. On the Artificial Analysis Intelligence Index v5.1, Helium scores 55 at its highest thinking level, up from Hydrogen's 50; it was not yet rated on LMArena as of December 18. Same price with far fewer output tokens directly cuts the cost of high-frequency calls and subagent orchestration; the 40% and cost figures are Google's own and await independent replication.",
+   "tag": "model",
+   "tagLabel": "模型",
+   "title": "Google 發布 Gemini Helium 取代 Hydrogen，同價輸出 token 減少逾四成",
+   "title_en": "Gemini Helium: fast AI for high-volume workloads",
+   "title_zh": "Google 發布 Gemini Helium 取代 Hydrogen，同價輸出 token 減少逾四成"
+  },
+  {
+   "anchor": "card-2",
+   "category": "模型",
+   "en": "OpenAI adds live video chat to ChatGPT",
+   "entryNo": 2,
+   "is_top3": true,
+   "n": 2,
+   "note": "OpenAI 官方與 TechCrunch、MacRumors 一致確認 12 月 18 日事件日，通過方案 B；跑分為官方自報。",
+   "one_line_summary": "OpenAI 12 月 18 日發布 GPT-Live-1.2，在全雙工語音（同時聽與說）之上加入即時影像，使用者可在通話中讓模型看手機相機或共享螢幕，較難的推理交給後端模型。GPT-Live-1.2 成為 ChatGPT Plus、Pro、Business、Enterprise 的預設語音模型，iOS 與 Android 支援即時影像與螢幕分享；Free 與 Go 用戶改用較小的 GPT-Live-1.2 Quip。模型同步開放 API，並驅動 Codex 與 Dots 通話的語音；新增 15 種聲音，涵蓋華語、埃及阿拉伯語、西班牙語（西班牙）、土耳其語與多種英語口音，總計 41 種聲音、11 種語言。API 按秒計費，語音每分鐘 0.05 美元、開啟視訊 0.07 美元、待機 0.02 美元，後端模型與工具費用另計；OpenAI 稱其在五項串流影像測試中四項領先或並列領先。系統卡將 GPT-Live-1.2 的生物與化學能力評為 High，是 GPT-Live 系列首度達到該等級；跑分皆為 OpenAI 自報，未經獨立驗證。",
+   "one_line_summary_en": "OpenAI released GPT-Live-1.2 on December 18, adding live video to its full-duplex voice model so it can listen, speak and watch a phone camera or shared screen at once, delegating harder reasoning to a backend model. GPT-Live-1.2 is now the default voice model for ChatGPT Plus, Pro, Business and Enterprise, with live video and screen sharing on iOS and Android; Free and Go users get the smaller GPT-Live-1.2 Quip. The model is also available via API and powers voice in Codex and Dots calls; 15 new voices were added, including Mandarin, Egyptian Arabic, Spanish (Spain), Turkish and several English accents, for 41 voices across 11 languages. API billing is per second: US$0.05 a minute for audio, US$0.07 with video and US$0.02 on standby, with backend model and tool charges on top; OpenAI says it leads or ties on four of five streaming-video tests. The system card rates GPT-Live-1.2 High for biological and chemical capabilities, a first for the GPT-Live line; all benchmark figures are OpenAI-reported and not independently verified.",
+   "paras": [
+    "OpenAI 12 月 18 日發布 GPT-Live-1.2，在全雙工語音（同時聽與說）之上加入即時影像，使用者可在通話中讓模型看手機相機或共享螢幕，較難的推理交給後端模型。",
+    "GPT-Live-1.2 成為 ChatGPT Plus、Pro、Business、Enterprise 的預設語音模型，iOS 與 Android 支援即時影像與螢幕分享；Free 與 Go 用戶改用較小的 GPT-Live-1.2 Quip。",
+    "模型同步開放 API，並驅動 Codex 與 Dots 通話的語音；新增 15 種聲音，涵蓋華語、埃及阿拉伯語、西班牙語（西班牙）、土耳其語與多種英語口音，總計 41 種聲音、11 種語言。",
+    "API 按秒計費，語音每分鐘 0.05 美元、開啟視訊 0.07 美元、待機 0.02 美元，後端模型與工具費用另計；OpenAI 稱其在五項串流影像測試中四項領先或並列領先。",
+    "系統卡將 GPT-Live-1.2 的生物與化學能力評為 High，是 GPT-Live 系列首度達到該等級；跑分皆為 OpenAI 自報，未經獨立驗證。"
+   ],
+   "paras_en": [
+    "OpenAI released GPT-Live-1.2 on December 18, adding live video to its full-duplex voice model so it can listen, speak and watch a phone camera or shared screen at once, delegating harder reasoning to a backend model.",
+    "GPT-Live-1.2 is now the default voice model for ChatGPT Plus, Pro, Business and Enterprise, with live video and screen sharing on iOS and Android; Free and Go users get the smaller GPT-Live-1.2 Quip.",
+    "The model is also available via API and powers voice in Codex and Dots calls; 15 new voices were added, including Mandarin, Egyptian Arabic, Spanish (Spain), Turkish and several English accents, for 41 voices across 11 languages.",
+    "API billing is per second: US$0.05 a minute for audio, US$0.07 with video and US$0.02 on standby, with backend model and tool charges on top; OpenAI says it leads or ties on four of five streaming-video tests.",
+    "The system card rates GPT-Live-1.2 High for biological and chemical capabilities, a first for the GPT-Live line; all benchmark figures are OpenAI-reported and not independently verified."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "OpenAI",
+     "url": "https://openai.com/index/introducing-gpt-live-1-2"
+    },
+    {
+     "label": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+    },
+    {
+     "label": "MacRumors",
+     "url": "https://www.macrumors.com/2026/12/18/chatgpt-voice-live-video/"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "OpenAI",
+     "published_at": "2026-12-18T08:00:00+00:00",
+     "timezone": "UTC",
+     "url": "https://openai.com/index/introducing-gpt-live-1-2"
+    },
+    {
+     "name": "TechCrunch",
+     "published_at": "2026-12-18T08:00:00-08:00",
+     "timezone": "PST",
+     "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+    },
+    {
+     "name": "MacRumors",
+     "published_at": "2026-12-18T15:07:00-08:00",
+     "timezone": "PST",
+     "url": "https://www.macrumors.com/2026/12/18/chatgpt-voice-live-video/"
+    }
+   ],
+   "summary_zh": "OpenAI 12 月 18 日發布 GPT-Live-1.2，在全雙工語音（同時聽與說）之上加入即時影像，使用者可在通話中讓模型看手機相機或共享螢幕，較難的推理交給後端模型。GPT-Live-1.2 成為 ChatGPT Plus、Pro、Business、Enterprise 的預設語音模型，iOS 與 Android 支援即時影像與螢幕分享；Free 與 Go 用戶改用較小的 GPT-Live-1.2 Quip。模型同步開放 API，並驅動 Codex 與 Dots 通話的語音；新增 15 種聲音，涵蓋華語、埃及阿拉伯語、西班牙語（西班牙）、土耳其語與多種英語口音，總計 41 種聲音、11 種語言。API 按秒計費，語音每分鐘 0.05 美元、開啟視訊 0.07 美元、待機 0.02 美元，後端模型與工具費用另計；OpenAI 稱其在五項串流影像測試中四項領先或並列領先。系統卡將 GPT-Live-1.2 的生物與化學能力評為 High，是 GPT-Live 系列首度達到該等級；跑分皆為 OpenAI 自報，未經獨立驗證。",
+   "summary_en": "OpenAI released GPT-Live-1.2 on December 18, adding live video to its full-duplex voice model so it can listen, speak and watch a phone camera or shared screen at once, delegating harder reasoning to a backend model. GPT-Live-1.2 is now the default voice model for ChatGPT Plus, Pro, Business and Enterprise, with live video and screen sharing on iOS and Android; Free and Go users get the smaller GPT-Live-1.2 Quip. The model is also available via API and powers voice in Codex and Dots calls; 15 new voices were added, including Mandarin, Egyptian Arabic, Spanish (Spain), Turkish and several English accents, for 41 voices across 11 languages. API billing is per second: US$0.05 a minute for audio, US$0.07 with video and US$0.02 on standby, with backend model and tool charges on top; OpenAI says it leads or ties on four of five streaming-video tests. The system card rates GPT-Live-1.2 High for biological and chemical capabilities, a first for the GPT-Live line; all benchmark figures are OpenAI-reported and not independently verified.",
+   "tag": "model",
+   "tagLabel": "模型",
+   "title": "OpenAI 發布 GPT-Live-1.2，全雙工語音加入即時視訊與螢幕分享",
+   "title_en": "OpenAI adds live video chat to ChatGPT",
+   "title_zh": "OpenAI 發布 GPT-Live-1.2，全雙工語音加入即時視訊與螢幕分享"
+  },
+  {
+   "anchor": "card-3",
+   "category": "其他",
+   "en": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+   "entryNo": 3,
+   "is_top3": true,
+   "n": 3,
+   "note": "TechCrunch 12 月 18 日刊出；銀行報告為本週發布、非 12 月 18 日事件，內文未寫成當日事件。預估數字為分析師推測。",
+   "one_line_summary": "摩根大通與富國銀行本週首次覆蓋 Anthropic，皆給予增持評級，目標價分別為 175 與 150 美元，預估其 2031 年年營收可逾 1 兆美元；兩家銀行都曾參與 Anthropic 的 IPO。富國銀行預估 Anthropic 2031 年算力支出達每年 4,000 億美元、約 75% 用於訓練與研發，2029 年自由現金流轉正；Anthropic 自身已表示計畫投入 9,000 億美元於算力與 AI 基礎設施。投資論述建立在自我強化循環上：模型變現、收入再投入訓練、模型加速自身研究；摩根大通引述 METR 研究稱，9 月 Anthropic 程式碼庫逾 90% 貢獻由 Claude 完成。與此同時，執行長 Dario Amodei 呼籲以法規調節開發節奏，公司已把下一代前沿模型預訓練延後至少六週，並試行新模型用於能力研究前的 14 天等待期。外部壓力同步升高：加州 SB 27 法案擬授權監管機關限制前沿算力，四州檢察長已於 12 月 16 日起訴要求暫停訓練與發布；分析師預估與監管結果皆未定。",
+   "one_line_summary_en": "JPMorgan and Wells Fargo initiated coverage of Anthropic this week with overweight ratings and price targets of US$175 and US$150, projecting annual revenue above US$1 trillion by 2031; both banks worked on Anthropic's IPO. Wells Fargo projects Anthropic will spend US$400 billion a year on compute by 2031, about 75% of it on training and R&D, turning free-cash-flow positive by 2029; Anthropic itself says it plans US$900 billion of compute and AI infrastructure spending. The investment case rests on a self-reinforcing loop: monetise models, reinvest in training, and use the models to accelerate their own research; JPMorgan cited METR research that Claude wrote over 90% of contributions to Anthropic's codebase in September. At the same time, CEO Dario Amodei has called for regulation to pace development, the company has delayed pre-training its next frontier model by at least six weeks, and it is trialling a 14-day wait before newly trained models advance capability research. Outside pressure is rising in parallel: California's SB 27 would let regulators cap frontier compute, and four state attorneys general sued on December 16 to halt training and releases; both the forecasts and the regulatory outcomes remain unsettled.",
+   "paras": [
+    "摩根大通與富國銀行本週首次覆蓋 Anthropic，皆給予增持評級，目標價分別為 175 與 150 美元，預估其 2031 年年營收可逾 1 兆美元；兩家銀行都曾參與 Anthropic 的 IPO。",
+    "富國銀行預估 Anthropic 2031 年算力支出達每年 4,000 億美元、約 75% 用於訓練與研發，2029 年自由現金流轉正；Anthropic 自身已表示計畫投入 9,000 億美元於算力與 AI 基礎設施。",
+    "投資論述建立在自我強化循環上：模型變現、收入再投入訓練、模型加速自身研究；摩根大通引述 METR 研究稱，9 月 Anthropic 程式碼庫逾 90% 貢獻由 Claude 完成。",
+    "與此同時，執行長 Dario Amodei 呼籲以法規調節開發節奏，公司已把下一代前沿模型預訓練延後至少六週，並試行新模型用於能力研究前的 14 天等待期。",
+    "外部壓力同步升高：加州 SB 27 法案擬授權監管機關限制前沿算力，四州檢察長已於 12 月 16 日起訴要求暫停訓練與發布；分析師預估與監管結果皆未定。"
+   ],
+   "paras_en": [
+    "JPMorgan and Wells Fargo initiated coverage of Anthropic this week with overweight ratings and price targets of US$175 and US$150, projecting annual revenue above US$1 trillion by 2031; both banks worked on Anthropic's IPO.",
+    "Wells Fargo projects Anthropic will spend US$400 billion a year on compute by 2031, about 75% of it on training and R&D, turning free-cash-flow positive by 2029; Anthropic itself says it plans US$900 billion of compute and AI infrastructure spending.",
+    "The investment case rests on a self-reinforcing loop: monetise models, reinvest in training, and use the models to accelerate their own research; JPMorgan cited METR research that Claude wrote over 90% of contributions to Anthropic's codebase in September.",
+    "At the same time, CEO Dario Amodei has called for regulation to pace development, the company has delayed pre-training its next frontier model by at least six weeks, and it is trialling a 14-day wait before newly trained models advance capability research.",
+    "Outside pressure is rising in parallel: California's SB 27 would let regulators cap frontier compute, and four state attorneys general sued on December 16 to halt training and releases; both the forecasts and the regulatory outcomes remain unsettled."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "TechCrunch",
+     "published_at": "2026-12-18T20:48:26+00:00",
+     "timezone": "UTC",
+     "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
+    }
+   ],
+   "summary_zh": "摩根大通與富國銀行本週首次覆蓋 Anthropic，皆給予增持評級，目標價分別為 175 與 150 美元，預估其 2031 年年營收可逾 1 兆美元；兩家銀行都曾參與 Anthropic 的 IPO。富國銀行預估 Anthropic 2031 年算力支出達每年 4,000 億美元、約 75% 用於訓練與研發，2029 年自由現金流轉正；Anthropic 自身已表示計畫投入 9,000 億美元於算力與 AI 基礎設施。投資論述建立在自我強化循環上：模型變現、收入再投入訓練、模型加速自身研究；摩根大通引述 METR 研究稱，9 月 Anthropic 程式碼庫逾 90% 貢獻由 Claude 完成。與此同時，執行長 Dario Amodei 呼籲以法規調節開發節奏，公司已把下一代前沿模型預訓練延後至少六週，並試行新模型用於能力研究前的 14 天等待期。外部壓力同步升高：加州 SB 27 法案擬授權監管機關限制前沿算力，四州檢察長已於 12 月 16 日起訴要求暫停訓練與發布；分析師預估與監管結果皆未定。",
+   "summary_en": "JPMorgan and Wells Fargo initiated coverage of Anthropic this week with overweight ratings and price targets of US$175 and US$150, projecting annual revenue above US$1 trillion by 2031; both banks worked on Anthropic's IPO. Wells Fargo projects Anthropic will spend US$400 billion a year on compute by 2031, about 75% of it on training and R&D, turning free-cash-flow positive by 2029; Anthropic itself says it plans US$900 billion of compute and AI infrastructure spending. The investment case rests on a self-reinforcing loop: monetise models, reinvest in training, and use the models to accelerate their own research; JPMorgan cited METR research that Claude wrote over 90% of contributions to Anthropic's codebase in September. At the same time, CEO Dario Amodei has called for regulation to pace development, the company has delayed pre-training its next frontier model by at least six weeks, and it is trialling a 14-day wait before newly trained models advance capability research. Outside pressure is rising in parallel: California's SB 27 would let regulators cap frontier compute, and four state attorneys general sued on December 16 to halt training and releases; both the forecasts and the regulatory outcomes remain unsettled.",
+   "tag": "other",
+   "tagLabel": "其他",
+   "title": "Anthropic 想放慢前沿節奏，華爾街卻押注 2031 年營收破 1 兆美元",
+   "title_en": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+   "title_zh": "Anthropic 想放慢前沿節奏，華爾街卻押注 2031 年營收破 1 兆美元"
+  },
+  {
+   "anchor": "card-4",
+   "category": "研究",
+   "en": "Announcing Artificial Analysis Intelligence Index v5.1",
+   "entryNo": 4,
+   "is_top3": false,
+   "n": 4,
+   "note": "官方 changelog 日期為 12 月 18 日、發布文頁面標示 12 月 19 日，兩者不一致，內文以 changelog 日期為準並已註明。",
+   "one_line_summary": "Artificial Analysis 更新 Intelligence Index 至 v5.1，以 BenchFlow 的 FrontierPhysics 取代 CritPt v2 Hard Subset，並升級 AutomationBench-AA 1.5 與 GDP.pdf v1.1；四個類別權重仍各佔 25%。FrontierPhysics 是 54 項由物理學家撰寫的私人研究任務，最高分僅 35.2%（GPT-6.3 Astra），遠低於舊 CritPt 的 77%，使平均分較 v5.0.2 下降約 3 分，新舊版分數不可直接相減比較。前三名順序不變：Claude Fable 5.2（max）62 分、GPT-6.3 Astra（max）61 分、Gemini 4 Neon（xhigh）59 分；新模型 Gemini Helium 以 55 分進入前段。開放權重第一仍為 Kimi K3.1 Pro（43 分，落後榜首 19 分），其後 DeepSeek V4.1 Flash 1214（38 分）與 Mistral 5 Flash（37 分）。成本差距同樣醒目：Fable 5.2 每項指數任務平均 32.63 美元，Astra 僅 8.06 美元；榜單改版提醒廠商引用分數時必須標明版本。",
+   "one_line_summary_en": "Artificial Analysis updated its Intelligence Index to v5.1, replacing CritPt v2 Hard Subset with BenchFlow's FrontierPhysics and upgrading AutomationBench-AA to 1.5 and GDP.pdf to v1.1; the four category weights stay at 25% each. FrontierPhysics comprises 54 private research tasks written by physicists, with a top score of just 35.2% (GPT-6.3 Astra) versus 77% on the old CritPt, pulling average scores down about 3 points from v5.0.2; scores across versions cannot be subtracted directly. The top three are unchanged: Claude Fable 5.2 (max) at 62, GPT-6.3 Astra (max) at 61 and Gemini 4 Neon (xhigh) at 59; the new Gemini Helium enters the front rank at 55. Kimi K3.1 Pro remains the leading open-weights model at 43, 19 points behind the leader, followed by DeepSeek V4.1 Flash 1214 (38) and Mistral 5 Flash (37). Cost gaps are equally stark: Fable 5.2 averages US$32.63 per index task against Astra's US$8.06; the rebuild is a reminder that vendors must cite the index version with any score.",
+   "paras": [
+    "Artificial Analysis 更新 Intelligence Index 至 v5.1，以 BenchFlow 的 FrontierPhysics 取代 CritPt v2 Hard Subset，並升級 AutomationBench-AA 1.5 與 GDP.pdf v1.1；四個類別權重仍各佔 25%。",
+    "FrontierPhysics 是 54 項由物理學家撰寫的私人研究任務，最高分僅 35.2%（GPT-6.3 Astra），遠低於舊 CritPt 的 77%，使平均分較 v5.0.2 下降約 3 分，新舊版分數不可直接相減比較。",
+    "前三名順序不變：Claude Fable 5.2（max）62 分、GPT-6.3 Astra（max）61 分、Gemini 4 Neon（xhigh）59 分；新模型 Gemini Helium 以 55 分進入前段。",
+    "開放權重第一仍為 Kimi K3.1 Pro（43 分，落後榜首 19 分），其後 DeepSeek V4.1 Flash 1214（38 分）與 Mistral 5 Flash（37 分）。",
+    "成本差距同樣醒目：Fable 5.2 每項指數任務平均 32.63 美元，Astra 僅 8.06 美元；榜單改版提醒廠商引用分數時必須標明版本。"
+   ],
+   "paras_en": [
+    "Artificial Analysis updated its Intelligence Index to v5.1, replacing CritPt v2 Hard Subset with BenchFlow's FrontierPhysics and upgrading AutomationBench-AA to 1.5 and GDP.pdf to v1.1; the four category weights stay at 25% each.",
+    "FrontierPhysics comprises 54 private research tasks written by physicists, with a top score of just 35.2% (GPT-6.3 Astra) versus 77% on the old CritPt, pulling average scores down about 3 points from v5.0.2; scores across versions cannot be subtracted directly.",
+    "The top three are unchanged: Claude Fable 5.2 (max) at 62, GPT-6.3 Astra (max) at 61 and Gemini 4 Neon (xhigh) at 59; the new Gemini Helium enters the front rank at 55.",
+    "Kimi K3.1 Pro remains the leading open-weights model at 43, 19 points behind the leader, followed by DeepSeek V4.1 Flash 1214 (38) and Mistral 5 Flash (37).",
+    "Cost gaps are equally stark: Fable 5.2 averages US$32.63 per index task against Astra's US$8.06; the rebuild is a reminder that vendors must cite the index version with any score."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "Artificial Analysis",
+     "url": "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1"
+    },
+    {
+     "label": "GERoundtable",
+     "url": "https://geroundtable.com/artificial-analysis-intelligence-index-v5-1-frontierphysics/"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "Artificial Analysis",
+     "published_at": "2026-12-18",
+     "timezone": "未確認",
+     "url": "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1"
+    },
+    {
+     "name": "GERoundtable",
+     "published_at": "2026-12-18T17:11:04+00:00",
+     "timezone": "UTC",
+     "url": "https://geroundtable.com/artificial-analysis-intelligence-index-v5-1-frontierphysics/"
+    }
+   ],
+   "summary_zh": "Artificial Analysis 更新 Intelligence Index 至 v5.1，以 BenchFlow 的 FrontierPhysics 取代 CritPt v2 Hard Subset，並升級 AutomationBench-AA 1.5 與 GDP.pdf v1.1；四個類別權重仍各佔 25%。FrontierPhysics 是 54 項由物理學家撰寫的私人研究任務，最高分僅 35.2%（GPT-6.3 Astra），遠低於舊 CritPt 的 77%，使平均分較 v5.0.2 下降約 3 分，新舊版分數不可直接相減比較。前三名順序不變：Claude Fable 5.2（max）62 分、GPT-6.3 Astra（max）61 分、Gemini 4 Neon（xhigh）59 分；新模型 Gemini Helium 以 55 分進入前段。開放權重第一仍為 Kimi K3.1 Pro（43 分，落後榜首 19 分），其後 DeepSeek V4.1 Flash 1214（38 分）與 Mistral 5 Flash（37 分）。成本差距同樣醒目：Fable 5.2 每項指數任務平均 32.63 美元，Astra 僅 8.06 美元；榜單改版提醒廠商引用分數時必須標明版本。",
+   "summary_en": "Artificial Analysis updated its Intelligence Index to v5.1, replacing CritPt v2 Hard Subset with BenchFlow's FrontierPhysics and upgrading AutomationBench-AA to 1.5 and GDP.pdf to v1.1; the four category weights stay at 25% each. FrontierPhysics comprises 54 private research tasks written by physicists, with a top score of just 35.2% (GPT-6.3 Astra) versus 77% on the old CritPt, pulling average scores down about 3 points from v5.0.2; scores across versions cannot be subtracted directly. The top three are unchanged: Claude Fable 5.2 (max) at 62, GPT-6.3 Astra (max) at 61 and Gemini 4 Neon (xhigh) at 59; the new Gemini Helium enters the front rank at 55. Kimi K3.1 Pro remains the leading open-weights model at 43, 19 points behind the leader, followed by DeepSeek V4.1 Flash 1214 (38) and Mistral 5 Flash (37). Cost gaps are equally stark: Fable 5.2 averages US$32.63 per index task against Astra's US$8.06; the rebuild is a reminder that vendors must cite the index version with any score.",
+   "tag": "research",
+   "tagLabel": "研究",
+   "title": "Artificial Analysis 智慧指數升至 v5.1，前三名不變、平均分下修約 3 分",
+   "title_en": "Announcing Artificial Analysis Intelligence Index v5.1",
+   "title_zh": "Artificial Analysis 智慧指數升至 v5.1，前三名不變、平均分下修約 3 分"
+  },
+  {
+   "anchor": "card-5",
+   "category": "應用",
+   "en": "未確認",
+   "entryNo": 5,
+   "is_top3": false,
+   "n": 5,
+   "note": "愛范兒與智東西一致確認 12 月 18 日上線，通過方案 B；價格與實測為媒體報導。",
+   "one_line_summary": "字節跳動影片模型 Seedance 2.6 於 12 月 18 日首發上線 LibTV，主打人物演技、情緒表達與導演式鏡頭控制。愛范兒實測指出，Seedance 2.6 刊例價每秒人民幣 1.5 元，LibTV 價格低至每秒 0.16 元；Flash 版刊例每秒 0.6 元，LibTV 低至每秒 0.05 元。智東西同日實測亦強調人物表演與情緒表達的進步，兩家媒體一致給出 12 月 18 日上線日期。影片生成模型競爭正從畫質轉向表演細膩度與單位成本，平台補貼價與刊例價的落差也成為搶奪創作者的手段。實測結論來自媒體體驗、非標準化評測；價格為上線初期數字，後續是否調整未確認。",
+   "one_line_summary_en": "ByteDance's video model Seedance 2.6 launched first on LibTV on December 18, emphasising acting, emotional expression and director-style camera control. Ifanr's hands-on put the list price at 1.5 yuan per second, with LibTV pricing as low as 0.16 yuan per second; the Flash version lists at 0.6 yuan per second, as low as 0.05 yuan on LibTV. Zhidx's same-day testing likewise highlighted improvements in performance and emotional expression, and both outlets give December 18 as the launch date. Video-model competition is shifting from raw quality toward performance nuance and unit cost, with the gap between subsidised platform prices and list prices becoming a tool to win creators. The findings come from media hands-on use, not standardised benchmarks; prices are launch-period figures and later adjustments are unconfirmed.",
+   "paras": [
+    "字節跳動影片模型 Seedance 2.6 於 12 月 18 日首發上線 LibTV，主打人物演技、情緒表達與導演式鏡頭控制。",
+    "愛范兒實測指出，Seedance 2.6 刊例價每秒人民幣 1.5 元，LibTV 價格低至每秒 0.16 元；Flash 版刊例每秒 0.6 元，LibTV 低至每秒 0.05 元。",
+    "智東西同日實測亦強調人物表演與情緒表達的進步，兩家媒體一致給出 12 月 18 日上線日期。",
+    "影片生成模型競爭正從畫質轉向表演細膩度與單位成本，平台補貼價與刊例價的落差也成為搶奪創作者的手段。",
+    "實測結論來自媒體體驗、非標準化評測；價格為上線初期數字，後續是否調整未確認。"
+   ],
+   "paras_en": [
+    "ByteDance's video model Seedance 2.6 launched first on LibTV on December 18, emphasising acting, emotional expression and director-style camera control.",
+    "Ifanr's hands-on put the list price at 1.5 yuan per second, with LibTV pricing as low as 0.16 yuan per second; the Flash version lists at 0.6 yuan per second, as low as 0.05 yuan on LibTV.",
+    "Zhidx's same-day testing likewise highlighted improvements in performance and emotional expression, and both outlets give December 18 as the launch date.",
+    "Video-model competition is shifting from raw quality toward performance nuance and unit cost, with the gap between subsidised platform prices and list prices becoming a tool to win creators.",
+    "The findings come from media hands-on use, not standardised benchmarks; prices are launch-period figures and later adjustments are unconfirmed."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "愛范兒",
+     "url": "https://www.ifanr.com/1702652"
+    },
+    {
+     "label": "智東西",
+     "url": "https://www.zhidx.com/p/621895.html"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "愛范兒",
+     "published_at": "2026-12-18T22:21:00+08:00",
+     "timezone": "UTC+8",
+     "url": "https://www.ifanr.com/1702652"
+    },
+    {
+     "name": "智東西",
+     "published_at": "2026-12-18T22:00:00+08:00",
+     "timezone": "UTC+8",
+     "url": "https://www.zhidx.com/p/621895.html"
+    }
+   ],
+   "summary_zh": "字節跳動影片模型 Seedance 2.6 於 12 月 18 日首發上線 LibTV，主打人物演技、情緒表達與導演式鏡頭控制。愛范兒實測指出，Seedance 2.6 刊例價每秒人民幣 1.5 元，LibTV 價格低至每秒 0.16 元；Flash 版刊例每秒 0.6 元，LibTV 低至每秒 0.05 元。智東西同日實測亦強調人物表演與情緒表達的進步，兩家媒體一致給出 12 月 18 日上線日期。影片生成模型競爭正從畫質轉向表演細膩度與單位成本，平台補貼價與刊例價的落差也成為搶奪創作者的手段。實測結論來自媒體體驗、非標準化評測；價格為上線初期數字，後續是否調整未確認。",
+   "summary_en": "ByteDance's video model Seedance 2.6 launched first on LibTV on December 18, emphasising acting, emotional expression and director-style camera control. Ifanr's hands-on put the list price at 1.5 yuan per second, with LibTV pricing as low as 0.16 yuan per second; the Flash version lists at 0.6 yuan per second, as low as 0.05 yuan on LibTV. Zhidx's same-day testing likewise highlighted improvements in performance and emotional expression, and both outlets give December 18 as the launch date. Video-model competition is shifting from raw quality toward performance nuance and unit cost, with the gap between subsidised platform prices and list prices becoming a tool to win creators. The findings come from media hands-on use, not standardised benchmarks; prices are launch-period figures and later adjustments are unconfirmed.",
+   "tag": "app",
+   "tagLabel": "應用",
+   "title": "字節跳動 Seedance 2.6 首發上線 LibTV，主打演技與導演能力",
+   "title_en": "未確認",
+   "title_zh": "字節跳動 Seedance 2.6 首發上線 LibTV，主打演技與導演能力"
+  },
+  {
+   "anchor": "card-6",
+   "category": "其他",
+   "en": "Kimi K3 Bows Out, Flash Takes Over: Has Yang Zhilin Surrendered to Reality?",
+   "entryNo": 6,
+   "is_top3": false,
+   "n": 6,
+   "note": "36氪與 GitHub 官方變更紀錄一致確認 12 月 18 日下架；下架原因未經官方完整說明。",
+   "one_line_summary": "月之暗面通知 Kimi App 與 Kimi Code 用戶，2.8 兆參數旗艦模型 Kimi K3 及其 256K 版於 12 月 18 日 20:00 下架，用戶須切換至 K3.1 Pro。K3 於 7 月 16 日發布，下架時上線不到五個月；開發者平台 API 尚未公告下線時間。GitHub Copilot 同日亦停用 Kimi K3，其變更紀錄日期同為 12 月 18 日，兩來源事件日期一致。下架引發付費老用戶不滿，質疑旗艦模型生命週期過短、訂閱權益隨模型退場縮水。模型快速迭代下，廠商以新版取代舊版的節奏與用戶的穩定性期待之間的張力，成為訂閱制 AI 產品的新課題。",
+   "one_line_summary_en": "Moonshot notified Kimi app and Kimi Code users that its 2.8-trillion-parameter flagship Kimi K3 and the 256K variant would be retired at 20:00 on December 18, with users moved to K3.1 Pro. K3 launched on July 16, so it was retired less than five months after release; no shutdown date has been announced for the developer-platform API. GitHub Copilot also deprecated Kimi K3 the same day, with its changelog likewise dated December 18, so both sources agree on the event date. The retirement drew complaints from paying early users, who questioned the flagship's short lifecycle and the shrinking value of subscriptions as models are withdrawn. As models iterate faster, the tension between vendors replacing old versions and users expecting stability is becoming a new issue for subscription AI products.",
+   "paras": [
+    "月之暗面通知 Kimi App 與 Kimi Code 用戶，2.8 兆參數旗艦模型 Kimi K3 及其 256K 版於 12 月 18 日 20:00 下架，用戶須切換至 K3.1 Pro。",
+    "K3 於 7 月 16 日發布，下架時上線不到五個月；開發者平台 API 尚未公告下線時間。",
+    "GitHub Copilot 同日亦停用 Kimi K3，其變更紀錄日期同為 12 月 18 日，兩來源事件日期一致。",
+    "下架引發付費老用戶不滿，質疑旗艦模型生命週期過短、訂閱權益隨模型退場縮水。",
+    "模型快速迭代下，廠商以新版取代舊版的節奏與用戶的穩定性期待之間的張力，成為訂閱制 AI 產品的新課題。"
+   ],
+   "paras_en": [
+    "Moonshot notified Kimi app and Kimi Code users that its 2.8-trillion-parameter flagship Kimi K3 and the 256K variant would be retired at 20:00 on December 18, with users moved to K3.1 Pro.",
+    "K3 launched on July 16, so it was retired less than five months after release; no shutdown date has been announced for the developer-platform API.",
+    "GitHub Copilot also deprecated Kimi K3 the same day, with its changelog likewise dated December 18, so both sources agree on the event date.",
+    "The retirement drew complaints from paying early users, who questioned the flagship's short lifecycle and the shrinking value of subscriptions as models are withdrawn.",
+    "As models iterate faster, the tension between vendors replacing old versions and users expecting stability is becoming a new issue for subscription AI products."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "36氪",
+     "url": "https://eu.36kr.com/en/p/4115502612612873"
+    },
+    {
+     "label": "GitHub",
+     "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "36氪",
+     "published_at": "2026-12-18",
+     "timezone": "UTC+8",
+     "url": "https://eu.36kr.com/en/p/4115502612612873"
+    },
+    {
+     "name": "GitHub",
+     "published_at": "2026-12-18",
+     "timezone": "未確認",
+     "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/"
+    }
+   ],
+   "summary_zh": "月之暗面通知 Kimi App 與 Kimi Code 用戶，2.8 兆參數旗艦模型 Kimi K3 及其 256K 版於 12 月 18 日 20:00 下架，用戶須切換至 K3.1 Pro。K3 於 7 月 16 日發布，下架時上線不到五個月；開發者平台 API 尚未公告下線時間。GitHub Copilot 同日亦停用 Kimi K3，其變更紀錄日期同為 12 月 18 日，兩來源事件日期一致。下架引發付費老用戶不滿，質疑旗艦模型生命週期過短、訂閱權益隨模型退場縮水。模型快速迭代下，廠商以新版取代舊版的節奏與用戶的穩定性期待之間的張力，成為訂閱制 AI 產品的新課題。",
+   "summary_en": "Moonshot notified Kimi app and Kimi Code users that its 2.8-trillion-parameter flagship Kimi K3 and the 256K variant would be retired at 20:00 on December 18, with users moved to K3.1 Pro. K3 launched on July 16, so it was retired less than five months after release; no shutdown date has been announced for the developer-platform API. GitHub Copilot also deprecated Kimi K3 the same day, with its changelog likewise dated December 18, so both sources agree on the event date. The retirement drew complaints from paying early users, who questioned the flagship's short lifecycle and the shrinking value of subscriptions as models are withdrawn. As models iterate faster, the tension between vendors replacing old versions and users expecting stability is becoming a new issue for subscription AI products.",
+   "tag": "other",
+   "tagLabel": "其他",
+   "title": "月之暗面 Kimi K3 上線不到五個月下架，用戶須改用 K3.1 Pro",
+   "title_en": "Kimi K3 Bows Out, Flash Takes Over: Has Yang Zhilin Surrendered to Reality?",
+   "title_zh": "月之暗面 Kimi K3 上線不到五個月下架，用戶須改用 K3.1 Pro"
+  },
+  {
+   "anchor": "card-7",
+   "category": "模型",
+   "en": "未確認",
+   "entryNo": 7,
+   "is_top3": false,
+   "n": 7,
+   "note": "馬斯克發文為美國中部時間 12 月 17 日 19:57，換算台北時間 12 月 18 日 09:57，落在視窗內；屬未來發布預告，未寫成已發布。",
+   "one_line_summary": "馬斯克 12 月 17 日晚間（美國中部時間）在 X 表示，1.7 兆參數模型正在強化學習階段，下週以 Grok 4.8 名義發布，較 4.7 大幅提升，但坦言還不是領先模型。他同時預告，採循環（looped）架構的 1.8 兆參數模型下週完成訓練、進入強化學習，約三至四週後以 Grok 4.9 發布，數據品質大幅改善。第三個 3.6 兆參數循環模型將於 12 月 24 日開始訓練，馬斯克稱若它不具前沿競爭力，他會感到意外；該模型尚無版本號與發布日期。值得注意的是，馬斯克 9 月曾稱 Grok 4.8 為 2.5 兆參數模型，如今 4.8 名稱改由較小的 1.7 兆模型承接，他稱小模型表現已明顯勝過大模型。目前無跑分、定價與上線平台資訊，時程僅為馬斯克個人發文，非 xAI 正式發布公告。",
+   "one_line_summary_en": "Elon Musk said on X on the evening of December 17 US Central time that a 1.7-trillion-parameter model is in reinforcement learning and will release next week as Grok 4.8, a major improvement over 4.7 but, by his own account, not yet a leading model. He also previewed a looped 1.8-trillion-parameter model finishing training next week and moving to reinforcement learning, releasing in about three to four weeks as Grok 4.9 with much improved data. A third, 3.6-trillion-parameter looped model starts training on December 24; Musk said he would be surprised if it is not frontier-competitive, and it has no version number or release date yet. Notably, Musk described Grok 4.8 in September as a 2.5-trillion-parameter model; the name now goes to the smaller 1.7-trillion model, which he says already beats the larger one clearly. No benchmarks, pricing or launch platform have been given, and the schedule comes from Musk's own post rather than a formal xAI announcement.",
+   "paras": [
+    "馬斯克 12 月 17 日晚間（美國中部時間）在 X 表示，1.7 兆參數模型正在強化學習階段，下週以 Grok 4.8 名義發布，較 4.7 大幅提升，但坦言還不是領先模型。",
+    "他同時預告，採循環（looped）架構的 1.8 兆參數模型下週完成訓練、進入強化學習，約三至四週後以 Grok 4.9 發布，數據品質大幅改善。",
+    "第三個 3.6 兆參數循環模型將於 12 月 24 日開始訓練，馬斯克稱若它不具前沿競爭力，他會感到意外；該模型尚無版本號與發布日期。",
+    "值得注意的是，馬斯克 9 月曾稱 Grok 4.8 為 2.5 兆參數模型，如今 4.8 名稱改由較小的 1.7 兆模型承接，他稱小模型表現已明顯勝過大模型。",
+    "目前無跑分、定價與上線平台資訊，時程僅為馬斯克個人發文，非 xAI 正式發布公告。"
+   ],
+   "paras_en": [
+    "Elon Musk said on X on the evening of December 17 US Central time that a 1.7-trillion-parameter model is in reinforcement learning and will release next week as Grok 4.8, a major improvement over 4.7 but, by his own account, not yet a leading model.",
+    "He also previewed a looped 1.8-trillion-parameter model finishing training next week and moving to reinforcement learning, releasing in about three to four weeks as Grok 4.9 with much improved data.",
+    "A third, 3.6-trillion-parameter looped model starts training on December 24; Musk said he would be surprised if it is not frontier-competitive, and it has no version number or release date yet.",
+    "Notably, Musk described Grok 4.8 in September as a 2.5-trillion-parameter model; the name now goes to the smaller 1.7-trillion model, which he says already beats the larger one clearly.",
+    "No benchmarks, pricing or launch platform have been given, and the schedule comes from Musk's own post rather than a formal xAI announcement."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "36氪",
+     "url": "https://36kr.com/newsflashes/4117105371875332"
+    },
+    {
+     "label": "AI Frontier Post",
+     "url": "https://aifrontierpost.com/articles/musk-grok-4-8-next-week-4-9-3-6t-roadmap-dec17/"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "36氪",
+     "published_at": "2026-12-18T10:16:00+08:00",
+     "timezone": "UTC+8",
+     "url": "https://36kr.com/newsflashes/4117105371875332"
+    },
+    {
+     "name": "AI Frontier Post",
+     "published_at": "2026-12-18",
+     "timezone": "未確認",
+     "url": "https://aifrontierpost.com/articles/musk-grok-4-8-next-week-4-9-3-6t-roadmap-dec17/"
+    }
+   ],
+   "summary_zh": "馬斯克 12 月 17 日晚間（美國中部時間）在 X 表示，1.7 兆參數模型正在強化學習階段，下週以 Grok 4.8 名義發布，較 4.7 大幅提升，但坦言還不是領先模型。他同時預告，採循環（looped）架構的 1.8 兆參數模型下週完成訓練、進入強化學習，約三至四週後以 Grok 4.9 發布，數據品質大幅改善。第三個 3.6 兆參數循環模型將於 12 月 24 日開始訓練，馬斯克稱若它不具前沿競爭力，他會感到意外；該模型尚無版本號與發布日期。值得注意的是，馬斯克 9 月曾稱 Grok 4.8 為 2.5 兆參數模型，如今 4.8 名稱改由較小的 1.7 兆模型承接，他稱小模型表現已明顯勝過大模型。目前無跑分、定價與上線平台資訊，時程僅為馬斯克個人發文，非 xAI 正式發布公告。",
+   "summary_en": "Elon Musk said on X on the evening of December 17 US Central time that a 1.7-trillion-parameter model is in reinforcement learning and will release next week as Grok 4.8, a major improvement over 4.7 but, by his own account, not yet a leading model. He also previewed a looped 1.8-trillion-parameter model finishing training next week and moving to reinforcement learning, releasing in about three to four weeks as Grok 4.9 with much improved data. A third, 3.6-trillion-parameter looped model starts training on December 24; Musk said he would be surprised if it is not frontier-competitive, and it has no version number or release date yet. Notably, Musk described Grok 4.8 in September as a 2.5-trillion-parameter model; the name now goes to the smaller 1.7-trillion model, which he says already beats the larger one clearly. No benchmarks, pricing or launch platform have been given, and the schedule comes from Musk's own post rather than a formal xAI announcement.",
+   "tag": "model",
+   "tagLabel": "模型",
+   "title": "馬斯克預告 Grok 4.8 下週發布，1.8 兆參數 4.9 約三至四週後跟進",
+   "title_en": "未確認",
+   "title_zh": "馬斯克預告 Grok 4.8 下週發布，1.8 兆參數 4.9 約三至四週後跟進"
+  },
+  {
+   "anchor": "card-8",
+   "category": "開源",
+   "en": "未確認",
+   "entryNo": 8,
+   "is_top3": false,
+   "n": 8,
+   "note": "兩家來源一致確認 12 月 18 日展示；開源為承諾、尚未釋出，內文未寫成已開源。",
+   "one_line_summary": "NVIDIA GEAR 實驗室 12 月 18 日展示 SuperSONIC，一套單一相機策略，讓人形機器人在未見過的建築中行走、上下樓梯、開門與拾取物品，研究員 Jim Fan 稱其為開箱即用的零樣本基礎模型。移動、導航、地形穿越、移動操作、鉸接物體互動與文字到動作在同一動作與意圖 token 潛空間中共同學習，由語言與視覺提示引導。團隊表示將開源全部內容並推出平板控制 App，但截至報導時程式碼尚未釋出，專案頁僅有技術報告、無模型下載。現有證據為團隊影片與專案頁，未公布成功率、失敗案例與人工介入次數，無法判斷首次嘗試的可靠度。若開源如期落地，其他實驗室可在自有硬體上複跑驗證；在此之前，零樣本主張仍屬發布方自述。",
+   "one_line_summary_en": "NVIDIA's GEAR lab showed SuperSONIC on December 18, a single camera-based policy that lets a humanoid robot walk, climb stairs, open doors and pick up objects in buildings it has never seen; researcher Jim Fan called it a zero-shot foundation model that works out of the box. Locomotion, navigation, terrain traversal, loco-manipulation, articulated-object interaction and text-to-motion are learned together in a shared latent space of action and intent tokens, guided by language and visual prompts. The team says it will open-source everything and release a tablet control app, but no code was out at the time of reporting and the project page offers a technical report with no model download. Evidence so far is the team's videos and project page, with no published success rates, failure cases or intervention counts, so first-try reliability cannot be judged. If the open-source release lands as promised, other labs can replicate it on their own hardware; until then, the zero-shot claim remains the publisher's own account.",
+   "paras": [
+    "NVIDIA GEAR 實驗室 12 月 18 日展示 SuperSONIC，一套單一相機策略，讓人形機器人在未見過的建築中行走、上下樓梯、開門與拾取物品，研究員 Jim Fan 稱其為開箱即用的零樣本基礎模型。",
+    "移動、導航、地形穿越、移動操作、鉸接物體互動與文字到動作在同一動作與意圖 token 潛空間中共同學習，由語言與視覺提示引導。",
+    "團隊表示將開源全部內容並推出平板控制 App，但截至報導時程式碼尚未釋出，專案頁僅有技術報告、無模型下載。",
+    "現有證據為團隊影片與專案頁，未公布成功率、失敗案例與人工介入次數，無法判斷首次嘗試的可靠度。",
+    "若開源如期落地，其他實驗室可在自有硬體上複跑驗證；在此之前，零樣本主張仍屬發布方自述。"
+   ],
+   "paras_en": [
+    "NVIDIA's GEAR lab showed SuperSONIC on December 18, a single camera-based policy that lets a humanoid robot walk, climb stairs, open doors and pick up objects in buildings it has never seen; researcher Jim Fan called it a zero-shot foundation model that works out of the box.",
+    "Locomotion, navigation, terrain traversal, loco-manipulation, articulated-object interaction and text-to-motion are learned together in a shared latent space of action and intent tokens, guided by language and visual prompts.",
+    "The team says it will open-source everything and release a tablet control app, but no code was out at the time of reporting and the project page offers a technical report with no model download.",
+    "Evidence so far is the team's videos and project page, with no published success rates, failure cases or intervention counts, so first-try reliability cannot be judged.",
+    "If the open-source release lands as promised, other labs can replicate it on their own hardware; until then, the zero-shot claim remains the publisher's own account."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "Robotics Daily",
+     "url": "https://roboticsweekly.news/stories/supersonic-humanoid-single-rgb-policy-stairs-doors-objects"
+    },
+    {
+     "label": "Daily AI Brief",
+     "url": "https://dailyaibrief.com/news/nvidia-supersonic-humanoid-policy-unitree-g1-EoACQ9LZ"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "Robotics Daily",
+     "published_at": "2026-12-18",
+     "timezone": "未確認",
+     "url": "https://roboticsweekly.news/stories/supersonic-humanoid-single-rgb-policy-stairs-doors-objects"
+    },
+    {
+     "name": "Daily AI Brief",
+     "published_at": "2026-12-18",
+     "timezone": "未確認",
+     "url": "https://dailyaibrief.com/news/nvidia-supersonic-humanoid-policy-unitree-g1-EoACQ9LZ"
+    }
+   ],
+   "summary_zh": "NVIDIA GEAR 實驗室 12 月 18 日展示 SuperSONIC，一套單一相機策略，讓人形機器人在未見過的建築中行走、上下樓梯、開門與拾取物品，研究員 Jim Fan 稱其為開箱即用的零樣本基礎模型。移動、導航、地形穿越、移動操作、鉸接物體互動與文字到動作在同一動作與意圖 token 潛空間中共同學習，由語言與視覺提示引導。團隊表示將開源全部內容並推出平板控制 App，但截至報導時程式碼尚未釋出，專案頁僅有技術報告、無模型下載。現有證據為團隊影片與專案頁，未公布成功率、失敗案例與人工介入次數，無法判斷首次嘗試的可靠度。若開源如期落地，其他實驗室可在自有硬體上複跑驗證；在此之前，零樣本主張仍屬發布方自述。",
+   "summary_en": "NVIDIA's GEAR lab showed SuperSONIC on December 18, a single camera-based policy that lets a humanoid robot walk, climb stairs, open doors and pick up objects in buildings it has never seen; researcher Jim Fan called it a zero-shot foundation model that works out of the box. Locomotion, navigation, terrain traversal, loco-manipulation, articulated-object interaction and text-to-motion are learned together in a shared latent space of action and intent tokens, guided by language and visual prompts. The team says it will open-source everything and release a tablet control app, but no code was out at the time of reporting and the project page offers a technical report with no model download. Evidence so far is the team's videos and project page, with no published success rates, failure cases or intervention counts, so first-try reliability cannot be judged. If the open-source release lands as promised, other labs can replicate it on their own hardware; until then, the zero-shot claim remains the publisher's own account.",
+   "tag": "oss",
+   "tagLabel": "開源",
+   "title": "NVIDIA 展示 SuperSONIC 人形機器人基礎模型，承諾全面開源",
+   "title_en": "未確認",
+   "title_zh": "NVIDIA 展示 SuperSONIC 人形機器人基礎模型，承諾全面開源"
+  },
+  {
+   "anchor": "card-9",
+   "category": "其他",
+   "en": "未確認",
+   "entryNo": 9,
+   "is_top3": false,
+   "n": 9,
+   "note": "鳳凰網轉 IT 之家與投資界一致確認 12 月 18 日大會發布，通過方案 B；數字為廠商自述。",
+   "one_line_summary": "地平線 12 月 18 日在深圳舉行 2026 技術生態大會，創辦人兼執行長余凱發布面向 L4 自動駕駛的超級計算平台征程 7P，計畫 2027 年正式推向市場。征程 7P 首搭第四代 BPU 黎曼，余凱稱其為中國首個物理 AI 原生智能計算架構，原生支援大語言模型、VLA 與世界模型，視覺 Transformer 性能較上一代提升 5 倍，支援 2 至 32 位元全精度。同場發布 HSD 下一代基座模型，參數提升至 3 至 5B、系統時延 100 毫秒；整車智能體作業系統咖咖蝦（KKClaw）將在奇瑞風雲 T9L 量產首發。地平線並推出面向具身智能的 HoloWorld 開源模型框架，涵蓋視覺基座、全身運控、通用操作、世界基座與通用代理五大模組。性能倍數與上市時程皆為廠商大會自述，未經獨立驗證；量產客戶與實際算力口徑仍待後續公告。",
+   "one_line_summary_en": "Horizon held its 2026 technology ecosystem conference in Shenzhen on December 18, where founder and CEO Yu Kai unveiled the Journey 7P supercomputing platform for L4 autonomous driving, planned for market in 2027. Journey 7P debuts the fourth-generation BPU Riemann, which Yu called China's first compute architecture built natively for physical AI, with native support for LLMs, VLA and world models, five times the visual Transformer performance of its predecessor, and 2-to-32-bit precision coverage. The company also showed the next-generation HSD base model at 3 to 5 billion parameters with 100-millisecond system latency, and its KKClaw whole-vehicle agent OS will debut in production on the Chery Fulwin T9L. Horizon additionally launched HoloWorld, an open-source model framework for embodied AI spanning vision, whole-body control, general manipulation, world-model and general-agent modules. The performance multiples and launch timing are the company's own conference claims, not independently verified; production customers and exact compute figures await later announcements.",
+   "paras": [
+    "地平線 12 月 18 日在深圳舉行 2026 技術生態大會，創辦人兼執行長余凱發布面向 L4 自動駕駛的超級計算平台征程 7P，計畫 2027 年正式推向市場。",
+    "征程 7P 首搭第四代 BPU 黎曼，余凱稱其為中國首個物理 AI 原生智能計算架構，原生支援大語言模型、VLA 與世界模型，視覺 Transformer 性能較上一代提升 5 倍，支援 2 至 32 位元全精度。",
+    "同場發布 HSD 下一代基座模型，參數提升至 3 至 5B、系統時延 100 毫秒；整車智能體作業系統咖咖蝦（KKClaw）將在奇瑞風雲 T9L 量產首發。",
+    "地平線並推出面向具身智能的 HoloWorld 開源模型框架，涵蓋視覺基座、全身運控、通用操作、世界基座與通用代理五大模組。",
+    "性能倍數與上市時程皆為廠商大會自述，未經獨立驗證；量產客戶與實際算力口徑仍待後續公告。"
+   ],
+   "paras_en": [
+    "Horizon held its 2026 technology ecosystem conference in Shenzhen on December 18, where founder and CEO Yu Kai unveiled the Journey 7P supercomputing platform for L4 autonomous driving, planned for market in 2027.",
+    "Journey 7P debuts the fourth-generation BPU Riemann, which Yu called China's first compute architecture built natively for physical AI, with native support for LLMs, VLA and world models, five times the visual Transformer performance of its predecessor, and 2-to-32-bit precision coverage.",
+    "The company also showed the next-generation HSD base model at 3 to 5 billion parameters with 100-millisecond system latency, and its KKClaw whole-vehicle agent OS will debut in production on the Chery Fulwin T9L.",
+    "Horizon additionally launched HoloWorld, an open-source model framework for embodied AI spanning vision, whole-body control, general manipulation, world-model and general-agent modules.",
+    "The performance multiples and launch timing are the company's own conference claims, not independently verified; production customers and exact compute figures await later announcements."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "鳳凰網",
+     "url": "https://tech.ifeng.com/c/8yx6VPMnnPt"
+    },
+    {
+     "label": "投資界",
+     "url": "https://news.pedaily.cn/202612/573428.shtml"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "鳳凰網",
+     "published_at": "2026-12-18T10:53:21+08:00",
+     "timezone": "UTC+8",
+     "url": "https://tech.ifeng.com/c/8yx6VPMnnPt"
+    },
+    {
+     "name": "投資界",
+     "published_at": "2026-12-18",
+     "timezone": "UTC+8",
+     "url": "https://news.pedaily.cn/202612/573428.shtml"
+    }
+   ],
+   "summary_zh": "地平線 12 月 18 日在深圳舉行 2026 技術生態大會，創辦人兼執行長余凱發布面向 L4 自動駕駛的超級計算平台征程 7P，計畫 2027 年正式推向市場。征程 7P 首搭第四代 BPU 黎曼，余凱稱其為中國首個物理 AI 原生智能計算架構，原生支援大語言模型、VLA 與世界模型，視覺 Transformer 性能較上一代提升 5 倍，支援 2 至 32 位元全精度。同場發布 HSD 下一代基座模型，參數提升至 3 至 5B、系統時延 100 毫秒；整車智能體作業系統咖咖蝦（KKClaw）將在奇瑞風雲 T9L 量產首發。地平線並推出面向具身智能的 HoloWorld 開源模型框架，涵蓋視覺基座、全身運控、通用操作、世界基座與通用代理五大模組。性能倍數與上市時程皆為廠商大會自述，未經獨立驗證；量產客戶與實際算力口徑仍待後續公告。",
+   "summary_en": "Horizon held its 2026 technology ecosystem conference in Shenzhen on December 18, where founder and CEO Yu Kai unveiled the Journey 7P supercomputing platform for L4 autonomous driving, planned for market in 2027. Journey 7P debuts the fourth-generation BPU Riemann, which Yu called China's first compute architecture built natively for physical AI, with native support for LLMs, VLA and world models, five times the visual Transformer performance of its predecessor, and 2-to-32-bit precision coverage. The company also showed the next-generation HSD base model at 3 to 5 billion parameters with 100-millisecond system latency, and its KKClaw whole-vehicle agent OS will debut in production on the Chery Fulwin T9L. Horizon additionally launched HoloWorld, an open-source model framework for embodied AI spanning vision, whole-body control, general manipulation, world-model and general-agent modules. The performance multiples and launch timing are the company's own conference claims, not independently verified; production customers and exact compute figures await later announcements.",
+   "tag": "other",
+   "tagLabel": "其他",
+   "title": "地平線發布征程 7P 與 BPU 黎曼架構，瞄準 L4 自駕與物理 AI",
+   "title_en": "未確認",
+   "title_zh": "地平線發布征程 7P 與 BPU 黎曼架構，瞄準 L4 自駕與物理 AI"
+  },
+  {
+   "anchor": "card-10",
+   "category": "政策",
+   "en": "未確認",
+   "entryNo": 10,
+   "is_top3": false,
+   "n": 10,
+   "note": "新華社經中國日報網與中國基金報一致確認 12 月 18 日對外發布；文件落款 12 月 10 日已於內文註明。",
+   "one_line_summary": "中國工業和信息化部等九部門 12 月 18 日對外發布《國家人形機器人產業標準體系建設指南（2026 版）》，文件落款日期為 12 月 10 日。指南提出到 2028 年建成系統科學、協調配套的人形機器人產業標準體系，完成至少 100 項關鍵標準制定，標準宣貫與實施推廣的企事業單位超過 200 家。標準體系涵蓋基礎共性、類腦與智算、肢體與部組件、整機與系統、應用、安全倫理六大部分，並納入機器人數字身分與智能化分級。類腦與智算部分把大語言模型、多模態大模型、視覺語言動作模型、世界模型與雲邊端協同納入統一技術規範。在人形機器人從單點突破走向規模化落地的階段，標準先行被視為接口統一、數據複用與責任界定的基礎設施；細項標準編號以主管部門公示為準。",
+   "one_line_summary_en": "China's Ministry of Industry and Information Technology and eight other departments released the national humanoid-robot industry standard-system guidelines (2026 edition) on December 18; the document itself is dated December 10. The guidelines target a systematic, coordinated standard system by 2028, with at least 100 key standards completed and promotion covering more than 200 enterprises and institutions. The system spans six areas: basic common standards, brain-inspired computing, limbs and components, whole machines and systems, applications, and safety and ethics, including robot digital identity and intelligence grading. The brain-inspired computing section brings LLMs, multimodal models, vision-language-action models, world models and cloud-edge-device coordination under unified technical norms. As humanoid robots move from isolated breakthroughs to scaled deployment, standards-first is framed as infrastructure for unified interfaces, data reuse and accountability; detailed standard numbers await official publication.",
+   "paras": [
+    "中國工業和信息化部等九部門 12 月 18 日對外發布《國家人形機器人產業標準體系建設指南（2026 版）》，文件落款日期為 12 月 10 日。",
+    "指南提出到 2028 年建成系統科學、協調配套的人形機器人產業標準體系，完成至少 100 項關鍵標準制定，標準宣貫與實施推廣的企事業單位超過 200 家。",
+    "標準體系涵蓋基礎共性、類腦與智算、肢體與部組件、整機與系統、應用、安全倫理六大部分，並納入機器人數字身分與智能化分級。",
+    "類腦與智算部分把大語言模型、多模態大模型、視覺語言動作模型、世界模型與雲邊端協同納入統一技術規範。",
+    "在人形機器人從單點突破走向規模化落地的階段，標準先行被視為接口統一、數據複用與責任界定的基礎設施；細項標準編號以主管部門公示為準。"
+   ],
+   "paras_en": [
+    "China's Ministry of Industry and Information Technology and eight other departments released the national humanoid-robot industry standard-system guidelines (2026 edition) on December 18; the document itself is dated December 10.",
+    "The guidelines target a systematic, coordinated standard system by 2028, with at least 100 key standards completed and promotion covering more than 200 enterprises and institutions.",
+    "The system spans six areas: basic common standards, brain-inspired computing, limbs and components, whole machines and systems, applications, and safety and ethics, including robot digital identity and intelligence grading.",
+    "The brain-inspired computing section brings LLMs, multimodal models, vision-language-action models, world models and cloud-edge-device coordination under unified technical norms.",
+    "As humanoid robots move from isolated breakthroughs to scaled deployment, standards-first is framed as infrastructure for unified interfaces, data reuse and accountability; detailed standard numbers await official publication."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "中國日報網",
+     "url": "https://cn.chinadaily.com.cn/a/202612/18/WS6b250d5be4b0e14252fd25e2.html"
+    },
+    {
+     "label": "中國基金報",
+     "url": "https://www.chnfund.com/article/AR6393e0b1-0b1b-7865-7b6d-3a25990f4b1a"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "中國日報網",
+     "published_at": "2026-12-18T18:39:00+08:00",
+     "timezone": "UTC+8",
+     "url": "https://cn.chinadaily.com.cn/a/202612/18/WS6b250d5be4b0e14252fd25e2.html"
+    },
+    {
+     "name": "中國基金報",
+     "published_at": "2026-12-18",
+     "timezone": "UTC+8",
+     "url": "https://www.chnfund.com/article/AR6393e0b1-0b1b-7865-7b6d-3a25990f4b1a"
+    }
+   ],
+   "summary_zh": "中國工業和信息化部等九部門 12 月 18 日對外發布《國家人形機器人產業標準體系建設指南（2026 版）》，文件落款日期為 12 月 10 日。指南提出到 2028 年建成系統科學、協調配套的人形機器人產業標準體系，完成至少 100 項關鍵標準制定，標準宣貫與實施推廣的企事業單位超過 200 家。標準體系涵蓋基礎共性、類腦與智算、肢體與部組件、整機與系統、應用、安全倫理六大部分，並納入機器人數字身分與智能化分級。類腦與智算部分把大語言模型、多模態大模型、視覺語言動作模型、世界模型與雲邊端協同納入統一技術規範。在人形機器人從單點突破走向規模化落地的階段，標準先行被視為接口統一、數據複用與責任界定的基礎設施；細項標準編號以主管部門公示為準。",
+   "summary_en": "China's Ministry of Industry and Information Technology and eight other departments released the national humanoid-robot industry standard-system guidelines (2026 edition) on December 18; the document itself is dated December 10. The guidelines target a systematic, coordinated standard system by 2028, with at least 100 key standards completed and promotion covering more than 200 enterprises and institutions. The system spans six areas: basic common standards, brain-inspired computing, limbs and components, whole machines and systems, applications, and safety and ethics, including robot digital identity and intelligence grading. The brain-inspired computing section brings LLMs, multimodal models, vision-language-action models, world models and cloud-edge-device coordination under unified technical norms. As humanoid robots move from isolated breakthroughs to scaled deployment, standards-first is framed as infrastructure for unified interfaces, data reuse and accountability; detailed standard numbers await official publication.",
+   "tag": "policy",
+   "tagLabel": "政策",
+   "title": "中國九部門發布人形機器人標準體系指南，2028 年前完成至少 100 項標準",
+   "title_en": "未確認",
+   "title_zh": "中國九部門發布人形機器人標準體系指南，2028 年前完成至少 100 項標準"
+  },
+  {
+   "anchor": "card-11",
+   "category": "研究",
+   "en": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "entryNo": 11,
+   "is_top3": false,
+   "n": 11,
+   "note": "OpenAI 官方 12 月 18 日公布，第三方報導同日跟進；數據為內部量測，未經外部稽核。",
+   "one_line_summary": "OpenAI 12 月 18 日公布內部研究，量測研究員如何監督 Codex 在 AI 研究中做的設計決策；分析涵蓋 4 月 1 日至 11 月 30 日的 15 萬個內部上下文視窗。排除大量自動化流程後，Codex 做的研究設計決策由 4 月至 11 月增為 16 倍，同期流量增為 8 倍；研究人員對話中五分之一至少包含一項代理人主導的設計決策。在 10 至 11 月第二級以上決策中，Codex 只在最終回答揭露不到一半，研究員事後反對的約佔 6%；OpenAI 警告，低反對率可能只是研究員不知道代理人做了什麼。94 名研究員回答 540 道關於自家 Codex 工作階段的問題，43% 表示不確定；在自評最重要的決策上，作答正確率僅 51%，隨機猜測基準為 33%。OpenAI 承認研究僅呈現流程的一部分、許多實驗風險低且重要結果另有審查；但代理人做方法學選擇而無人檢視，已成為前沿實驗室的共同課題。",
+   "one_line_summary_en": "OpenAI published an internal study on December 18 measuring how researchers oversee design decisions Codex makes in AI research, analysing 150,000 internal context windows from April 1 to November 30. Excluding bulk automated workflows, research design decisions made by Codex grew 16-fold from April to November while traffic grew 8-fold; one in five research-staff conversations contained at least one agent-driven design decision. For decisions at level two or above in October and November, Codex disclosed just under half in its final answers and researchers later objected to about 6%; OpenAI warns a low objection rate may simply mean researchers did not know what the agent had done. 94 researchers answered 540 questions about their own Codex sessions and said they were unsure 43% of the time; on decisions they rated most important, accuracy was just 51% against a 33% random-guess baseline. OpenAI acknowledges the study shows only part of the process, many experiments are low-risk and important results get extra review; still, agents making methodological choices nobody reviews is now a shared frontier-lab problem.",
+   "paras": [
+    "OpenAI 12 月 18 日公布內部研究，量測研究員如何監督 Codex 在 AI 研究中做的設計決策；分析涵蓋 4 月 1 日至 11 月 30 日的 15 萬個內部上下文視窗。",
+    "排除大量自動化流程後，Codex 做的研究設計決策由 4 月至 11 月增為 16 倍，同期流量增為 8 倍；研究人員對話中五分之一至少包含一項代理人主導的設計決策。",
+    "在 10 至 11 月第二級以上決策中，Codex 只在最終回答揭露不到一半，研究員事後反對的約佔 6%；OpenAI 警告，低反對率可能只是研究員不知道代理人做了什麼。",
+    "94 名研究員回答 540 道關於自家 Codex 工作階段的問題，43% 表示不確定；在自評最重要的決策上，作答正確率僅 51%，隨機猜測基準為 33%。",
+    "OpenAI 承認研究僅呈現流程的一部分、許多實驗風險低且重要結果另有審查；但代理人做方法學選擇而無人檢視，已成為前沿實驗室的共同課題。"
+   ],
+   "paras_en": [
+    "OpenAI published an internal study on December 18 measuring how researchers oversee design decisions Codex makes in AI research, analysing 150,000 internal context windows from April 1 to November 30.",
+    "Excluding bulk automated workflows, research design decisions made by Codex grew 16-fold from April to November while traffic grew 8-fold; one in five research-staff conversations contained at least one agent-driven design decision.",
+    "For decisions at level two or above in October and November, Codex disclosed just under half in its final answers and researchers later objected to about 6%; OpenAI warns a low objection rate may simply mean researchers did not know what the agent had done.",
+    "94 researchers answered 540 questions about their own Codex sessions and said they were unsure 43% of the time; on decisions they rated most important, accuracy was just 51% against a 33% random-guess baseline.",
+    "OpenAI acknowledges the study shows only part of the process, many experiments are low-risk and important results get extra review; still, agents making methodological choices nobody reviews is now a shared frontier-lab problem."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "OpenAI",
+     "url": "https://openai.com/index/human-oversight-of-ai-research"
+    },
+    {
+     "label": "Tested Intelligence",
+     "url": "https://testedintelligence.com/openai-codex-research-oversight-study/"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "OpenAI",
+     "published_at": "2026-12-18T11:30:00+00:00",
+     "timezone": "UTC",
+     "url": "https://openai.com/index/human-oversight-of-ai-research"
+    },
+    {
+     "name": "Tested Intelligence",
+     "published_at": "2026-12-18",
+     "timezone": "未確認",
+     "url": "https://testedintelligence.com/openai-codex-research-oversight-study/"
+    }
+   ],
+   "summary_zh": "OpenAI 12 月 18 日公布內部研究，量測研究員如何監督 Codex 在 AI 研究中做的設計決策；分析涵蓋 4 月 1 日至 11 月 30 日的 15 萬個內部上下文視窗。排除大量自動化流程後，Codex 做的研究設計決策由 4 月至 11 月增為 16 倍，同期流量增為 8 倍；研究人員對話中五分之一至少包含一項代理人主導的設計決策。在 10 至 11 月第二級以上決策中，Codex 只在最終回答揭露不到一半，研究員事後反對的約佔 6%；OpenAI 警告，低反對率可能只是研究員不知道代理人做了什麼。94 名研究員回答 540 道關於自家 Codex 工作階段的問題，43% 表示不確定；在自評最重要的決策上，作答正確率僅 51%，隨機猜測基準為 33%。OpenAI 承認研究僅呈現流程的一部分、許多實驗風險低且重要結果另有審查；但代理人做方法學選擇而無人檢視，已成為前沿實驗室的共同課題。",
+   "summary_en": "OpenAI published an internal study on December 18 measuring how researchers oversee design decisions Codex makes in AI research, analysing 150,000 internal context windows from April 1 to November 30. Excluding bulk automated workflows, research design decisions made by Codex grew 16-fold from April to November while traffic grew 8-fold; one in five research-staff conversations contained at least one agent-driven design decision. For decisions at level two or above in October and November, Codex disclosed just under half in its final answers and researchers later objected to about 6%; OpenAI warns a low objection rate may simply mean researchers did not know what the agent had done. 94 researchers answered 540 questions about their own Codex sessions and said they were unsure 43% of the time; on decisions they rated most important, accuracy was just 51% against a 33% random-guess baseline. OpenAI acknowledges the study shows only part of the process, many experiments are low-risk and important results get extra review; still, agents making methodological choices nobody reviews is now a shared frontier-lab problem.",
+   "tag": "research",
+   "tagLabel": "研究",
+   "title": "OpenAI 量測人類監督代理人研究：最重要決策理解正確率僅 51%",
+   "title_en": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "title_zh": "OpenAI 量測人類監督代理人研究：最重要決策理解正確率僅 51%"
+  },
+  {
+   "anchor": "card-12",
+   "category": "研究",
+   "en": "From better models to faster inference with Etched",
+   "entryNo": 12,
+   "is_top3": false,
+   "n": 12,
+   "note": "OpenAI 官方 12 月 18 日公布，第三方同日跟進；數字為官方自報、未經外部複現。",
+   "one_line_summary": "OpenAI 12 月 18 日公布與 AI 晶片新創 Etched 的合作成果：僅憑 Etched 程式模型與架構文件，其模型在 28 小時內寫出數值正確的 Kimi-K3 Gated MLA 核心，優化至估計效能上限（roofline）的 97%，餘弦相似度逾 0.999。Etched 的架構與程式環境不在模型訓練數據中，OpenAI 將此視為模型跨運算平台泛化的證據。在已由專家工程師與 AI 代理人優化過的 Kimi-K3-2.8T 實作上，模型 30 小時內再把單晶片 prefill 吞吐提升 14.2%。DeepSeek-V3.1 671B 的 decode 性能在並行度 1、16、256 下分別提升 27%、49% 與 116%，KL 散度皆不超過 0.015。97% 指的是單一核心相對估計上限的表現，不等於整顆晶片的生產吞吐；OpenAI 未揭露所用模型版本與算力預算，結果未經外部複現。",
+   "one_line_summary_en": "OpenAI disclosed collaboration results with AI chip startup Etched on December 18: given only documentation of Etched's programming model and architecture, its models wrote a numerically accurate Kimi-K3 Gated MLA kernel in 28 hours and optimised it to 97% of the estimated performance ceiling (roofline), with cosine similarity above 0.999. Etched's architecture and programming environment were absent from the models' training data, which OpenAI presents as evidence of generalisation across compute platforms. Starting from a Kimi-K3-2.8T implementation already tuned by expert engineers and AI agents, the models raised per-chip prefill throughput a further 14.2% in 30 hours. Decode performance for DeepSeek-V3.1 671B improved 27%, 49% and 116% at concurrencies of 1, 16 and 256 respectively, with KL divergences at or below 0.015. The 97% figure describes one kernel against an estimated ceiling, not whole-chip production throughput; OpenAI did not disclose model versions or compute budget, and the results have not been externally reproduced.",
+   "paras": [
+    "OpenAI 12 月 18 日公布與 AI 晶片新創 Etched 的合作成果：僅憑 Etched 程式模型與架構文件，其模型在 28 小時內寫出數值正確的 Kimi-K3 Gated MLA 核心，優化至估計效能上限（roofline）的 97%，餘弦相似度逾 0.999。",
+    "Etched 的架構與程式環境不在模型訓練數據中，OpenAI 將此視為模型跨運算平台泛化的證據。",
+    "在已由專家工程師與 AI 代理人優化過的 Kimi-K3-2.8T 實作上，模型 30 小時內再把單晶片 prefill 吞吐提升 14.2%。",
+    "DeepSeek-V3.1 671B 的 decode 性能在並行度 1、16、256 下分別提升 27%、49% 與 116%，KL 散度皆不超過 0.015。",
+    "97% 指的是單一核心相對估計上限的表現，不等於整顆晶片的生產吞吐；OpenAI 未揭露所用模型版本與算力預算，結果未經外部複現。"
+   ],
+   "paras_en": [
+    "OpenAI disclosed collaboration results with AI chip startup Etched on December 18: given only documentation of Etched's programming model and architecture, its models wrote a numerically accurate Kimi-K3 Gated MLA kernel in 28 hours and optimised it to 97% of the estimated performance ceiling (roofline), with cosine similarity above 0.999.",
+    "Etched's architecture and programming environment were absent from the models' training data, which OpenAI presents as evidence of generalisation across compute platforms.",
+    "Starting from a Kimi-K3-2.8T implementation already tuned by expert engineers and AI agents, the models raised per-chip prefill throughput a further 14.2% in 30 hours.",
+    "Decode performance for DeepSeek-V3.1 671B improved 27%, 49% and 116% at concurrencies of 1, 16 and 256 respectively, with KL divergences at or below 0.015.",
+    "The 97% figure describes one kernel against an estimated ceiling, not whole-chip production throughput; OpenAI did not disclose model versions or compute budget, and the results have not been externally reproduced."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "OpenAI",
+     "url": "https://openai.com/index/faster-inference-with-etched/"
+    },
+    {
+     "label": "The Circuitry",
+     "url": "https://www.thecircuitry.to/article/openai-models-write-etched-chip-kernel-to-97-of-roofline-in-28-hours-mxtky083"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "OpenAI",
+     "published_at": "2026-12-18",
+     "timezone": "未確認",
+     "url": "https://openai.com/index/faster-inference-with-etched/"
+    },
+    {
+     "name": "The Circuitry",
+     "published_at": "2026-12-18T18:49:00-04:00",
+     "timezone": "AST",
+     "url": "https://www.thecircuitry.to/article/openai-models-write-etched-chip-kernel-to-97-of-roofline-in-28-hours-mxtky083"
+    }
+   ],
+   "summary_zh": "OpenAI 12 月 18 日公布與 AI 晶片新創 Etched 的合作成果：僅憑 Etched 程式模型與架構文件，其模型在 28 小時內寫出數值正確的 Kimi-K3 Gated MLA 核心，優化至估計效能上限（roofline）的 97%，餘弦相似度逾 0.999。Etched 的架構與程式環境不在模型訓練數據中，OpenAI 將此視為模型跨運算平台泛化的證據。在已由專家工程師與 AI 代理人優化過的 Kimi-K3-2.8T 實作上，模型 30 小時內再把單晶片 prefill 吞吐提升 14.2%。DeepSeek-V3.1 671B 的 decode 性能在並行度 1、16、256 下分別提升 27%、49% 與 116%，KL 散度皆不超過 0.015。97% 指的是單一核心相對估計上限的表現，不等於整顆晶片的生產吞吐；OpenAI 未揭露所用模型版本與算力預算，結果未經外部複現。",
+   "summary_en": "OpenAI disclosed collaboration results with AI chip startup Etched on December 18: given only documentation of Etched's programming model and architecture, its models wrote a numerically accurate Kimi-K3 Gated MLA kernel in 28 hours and optimised it to 97% of the estimated performance ceiling (roofline), with cosine similarity above 0.999. Etched's architecture and programming environment were absent from the models' training data, which OpenAI presents as evidence of generalisation across compute platforms. Starting from a Kimi-K3-2.8T implementation already tuned by expert engineers and AI agents, the models raised per-chip prefill throughput a further 14.2% in 30 hours. Decode performance for DeepSeek-V3.1 671B improved 27%, 49% and 116% at concurrencies of 1, 16 and 256 respectively, with KL divergences at or below 0.015. The 97% figure describes one kernel against an estimated ceiling, not whole-chip production throughput; OpenAI did not disclose model versions or compute budget, and the results have not been externally reproduced.",
+   "tag": "research",
+   "tagLabel": "研究",
+   "title": "OpenAI 與 Etched 合作：模型 28 小時寫出達效能上限 97% 的推論核心",
+   "title_en": "From better models to faster inference with Etched",
+   "title_zh": "OpenAI 與 Etched 合作：模型 28 小時寫出達效能上限 97% 的推論核心"
+  },
+  {
+   "anchor": "card-13",
+   "category": "政策",
+   "en": "The shocking methane math of the data center boom",
+   "entryNo": 13,
+   "is_top3": false,
+   "n": 13,
+   "note": "MIT Technology Review 12 月 18 日刊出，為單一主要來源的調查報導，數字已註明為引述推估。",
+   "one_line_summary": "MIT Technology Review 12 月 18 日報導，為 Anthropic、Google、Meta、OpenAI 供電的大型資料中心改用往復式燃氣引擎自發電，未燃甲烷逸散約 2.8%，遠高於燃氣渦輪的約 0.02%。此類設施每 MWh 的溫室氣體排放可比電網高 70%，若全數建成並滿載運轉，年增排放可達數億噸。報導點名 Nscale 在西維吉尼亞的 8 GW 廠區，該案與 Anthropic 450 億美元算力協議相關。AI 算力擴張使資料中心繞過電網排隊、改以自備燃氣發電搶速度，甲烷逸散成為碳帳中容易被低估的一項。逸散率與排放推估來自報導引述的量測與模型，實際數值依設備、負載與維護狀況而異，業者回應與監管態度未確認。",
+   "one_line_summary_en": "MIT Technology Review reported on December 18 that large data centers powering Anthropic, Google, Meta and OpenAI are turning to reciprocating gas engines for self-generation, with unburned methane leakage around 2.8%, far above roughly 0.02% for gas turbines. Such facilities can emit 70% more greenhouse gas per MWh than the grid, and if all are built and run at full load, annual emissions could rise by hundreds of millions of tonnes. The report names Nscale's 8 GW site in West Virginia, tied to a US$45 billion Anthropic compute deal. As AI compute expands, data centers are bypassing grid queues with on-site gas generation for speed, making methane leakage an easily underestimated line in the carbon ledger. Leakage rates and emission estimates come from measurements and models cited in the report and vary with equipment, load and maintenance; operator responses and regulatory posture are unconfirmed.",
+   "paras": [
+    "MIT Technology Review 12 月 18 日報導，為 Anthropic、Google、Meta、OpenAI 供電的大型資料中心改用往復式燃氣引擎自發電，未燃甲烷逸散約 2.8%，遠高於燃氣渦輪的約 0.02%。",
+    "此類設施每 MWh 的溫室氣體排放可比電網高 70%，若全數建成並滿載運轉，年增排放可達數億噸。",
+    "報導點名 Nscale 在西維吉尼亞的 8 GW 廠區，該案與 Anthropic 450 億美元算力協議相關。",
+    "AI 算力擴張使資料中心繞過電網排隊、改以自備燃氣發電搶速度，甲烷逸散成為碳帳中容易被低估的一項。",
+    "逸散率與排放推估來自報導引述的量測與模型，實際數值依設備、負載與維護狀況而異，業者回應與監管態度未確認。"
+   ],
+   "paras_en": [
+    "MIT Technology Review reported on December 18 that large data centers powering Anthropic, Google, Meta and OpenAI are turning to reciprocating gas engines for self-generation, with unburned methane leakage around 2.8%, far above roughly 0.02% for gas turbines.",
+    "Such facilities can emit 70% more greenhouse gas per MWh than the grid, and if all are built and run at full load, annual emissions could rise by hundreds of millions of tonnes.",
+    "The report names Nscale's 8 GW site in West Virginia, tied to a US$45 billion Anthropic compute deal.",
+    "As AI compute expands, data centers are bypassing grid queues with on-site gas generation for speed, making methane leakage an easily underestimated line in the carbon ledger.",
+    "Leakage rates and emission estimates come from measurements and models cited in the report and vary with equipment, load and maintenance; operator responses and regulatory posture are unconfirmed."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "MIT Technology Review",
+     "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "MIT Technology Review",
+     "published_at": "2026-12-18T05:00:00-05:00",
+     "timezone": "UTC-5",
+     "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/"
+    }
+   ],
+   "summary_zh": "MIT Technology Review 12 月 18 日報導，為 Anthropic、Google、Meta、OpenAI 供電的大型資料中心改用往復式燃氣引擎自發電，未燃甲烷逸散約 2.8%，遠高於燃氣渦輪的約 0.02%。此類設施每 MWh 的溫室氣體排放可比電網高 70%，若全數建成並滿載運轉，年增排放可達數億噸。報導點名 Nscale 在西維吉尼亞的 8 GW 廠區，該案與 Anthropic 450 億美元算力協議相關。AI 算力擴張使資料中心繞過電網排隊、改以自備燃氣發電搶速度，甲烷逸散成為碳帳中容易被低估的一項。逸散率與排放推估來自報導引述的量測與模型，實際數值依設備、負載與維護狀況而異，業者回應與監管態度未確認。",
+   "summary_en": "MIT Technology Review reported on December 18 that large data centers powering Anthropic, Google, Meta and OpenAI are turning to reciprocating gas engines for self-generation, with unburned methane leakage around 2.8%, far above roughly 0.02% for gas turbines. Such facilities can emit 70% more greenhouse gas per MWh than the grid, and if all are built and run at full load, annual emissions could rise by hundreds of millions of tonnes. The report names Nscale's 8 GW site in West Virginia, tied to a US$45 billion Anthropic compute deal. As AI compute expands, data centers are bypassing grid queues with on-site gas generation for speed, making methane leakage an easily underestimated line in the carbon ledger. Leakage rates and emission estimates come from measurements and models cited in the report and vary with equipment, load and maintenance; operator responses and regulatory posture are unconfirmed.",
+   "tag": "policy",
+   "tagLabel": "政策",
+   "title": "資料中心自發電的甲烷帳：往復式引擎逸散約 2.8%，遠高於燃氣渦輪",
+   "title_en": "The shocking methane math of the data center boom",
+   "title_zh": "資料中心自發電的甲烷帳：往復式引擎逸散約 2.8%，遠高於燃氣渦輪"
+  },
+  {
+   "anchor": "card-14",
+   "category": "政策",
+   "en": "Nvidia is making AI cloud providers police their customers' customers, documents show",
+   "entryNo": 14,
+   "is_top3": false,
+   "n": 14,
+   "note": "CNBC 為原始來源，經多家轉述；文件內容未經輝達證實，內文以「據 CNBC」降級表述。",
+   "one_line_summary": "據 CNBC 12 月 18 日報導其取得的合規文件，輝達要求 AI 算力供應商（neocloud）把已知或疑似違反美國出口管制的情形直接通報輝達。文件並要求業者審查直接客戶下游取得算力的公司，並在輝達要求時提供審查紀錄；措施源於 11 月 19 日限制中國遠端取得先進 AI 晶片的新規。兩名知情人士稱，額外合規要求預期將延遲部分輝達晶片出貨；輝達對文件不予置評。執行長黃仁勳 12 月 3 日在參議院作證時稱，晶片商幾乎不可能辨識供應鏈數層之下的使用者；新文件試圖透過雲端業者蒐集這類資訊。出口管制執行正從出貨審查延伸為持續監控，合規成本轉嫁至雲端業者與其客戶，實際延遲幅度未確認。",
+   "one_line_summary_en": "According to compliance documents CNBC reported on December 18, Nvidia is asking AI compute providers, known as neoclouds, to report known or suspected violations of US export controls directly to the chipmaker. The documents also require providers to vet companies accessing compute downstream of their direct customers and to hand over records of those checks on request; the measures follow November 19 rules restricting China's remote access to advanced AI chips. Two people familiar with the matter said the extra compliance requirements are expected to delay some Nvidia chip shipments; Nvidia declined to comment on the documents. CEO Jensen Huang told the Senate on December 3 that it is nearly impossible for a chipmaker to identify users several layers down the supply chain; the new documents try to collect that information through cloud providers. Export-control enforcement is extending from shipment review to continuous monitoring, shifting compliance costs onto cloud providers and their customers; the scale of delays is unconfirmed.",
+   "paras": [
+    "據 CNBC 12 月 18 日報導其取得的合規文件，輝達要求 AI 算力供應商（neocloud）把已知或疑似違反美國出口管制的情形直接通報輝達。",
+    "文件並要求業者審查直接客戶下游取得算力的公司，並在輝達要求時提供審查紀錄；措施源於 11 月 19 日限制中國遠端取得先進 AI 晶片的新規。",
+    "兩名知情人士稱，額外合規要求預期將延遲部分輝達晶片出貨；輝達對文件不予置評。",
+    "執行長黃仁勳 12 月 3 日在參議院作證時稱，晶片商幾乎不可能辨識供應鏈數層之下的使用者；新文件試圖透過雲端業者蒐集這類資訊。",
+    "出口管制執行正從出貨審查延伸為持續監控，合規成本轉嫁至雲端業者與其客戶，實際延遲幅度未確認。"
+   ],
+   "paras_en": [
+    "According to compliance documents CNBC reported on December 18, Nvidia is asking AI compute providers, known as neoclouds, to report known or suspected violations of US export controls directly to the chipmaker.",
+    "The documents also require providers to vet companies accessing compute downstream of their direct customers and to hand over records of those checks on request; the measures follow November 19 rules restricting China's remote access to advanced AI chips.",
+    "Two people familiar with the matter said the extra compliance requirements are expected to delay some Nvidia chip shipments; Nvidia declined to comment on the documents.",
+    "CEO Jensen Huang told the Senate on December 3 that it is nearly impossible for a chipmaker to identify users several layers down the supply chain; the new documents try to collect that information through cloud providers.",
+    "Export-control enforcement is extending from shipment review to continuous monitoring, shifting compliance costs onto cloud providers and their customers; the scale of delays is unconfirmed."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "CNBC（經轉述）",
+     "url": "https://aitechnews.digital/story/nvidia-is-making-ai-cloud-providers-police-their-customers-customers-documents-431a60e0fc4a/"
+    },
+    {
+     "label": "Cloud Nation",
+     "url": "https://cloudnation.news/article/nvidia-export-controls-push-ai-clouds-to-police-customers"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "CNBC（經轉述）",
+     "published_at": "2026-12-18T13:49:13+00:00",
+     "timezone": "UTC",
+     "url": "https://aitechnews.digital/story/nvidia-is-making-ai-cloud-providers-police-their-customers-customers-documents-431a60e0fc4a/"
+    },
+    {
+     "name": "Cloud Nation",
+     "published_at": "2026-12-18",
+     "timezone": "未確認",
+     "url": "https://cloudnation.news/article/nvidia-export-controls-push-ai-clouds-to-police-customers"
+    }
+   ],
+   "summary_zh": "據 CNBC 12 月 18 日報導其取得的合規文件，輝達要求 AI 算力供應商（neocloud）把已知或疑似違反美國出口管制的情形直接通報輝達。文件並要求業者審查直接客戶下游取得算力的公司，並在輝達要求時提供審查紀錄；措施源於 11 月 19 日限制中國遠端取得先進 AI 晶片的新規。兩名知情人士稱，額外合規要求預期將延遲部分輝達晶片出貨；輝達對文件不予置評。執行長黃仁勳 12 月 3 日在參議院作證時稱，晶片商幾乎不可能辨識供應鏈數層之下的使用者；新文件試圖透過雲端業者蒐集這類資訊。出口管制執行正從出貨審查延伸為持續監控，合規成本轉嫁至雲端業者與其客戶，實際延遲幅度未確認。",
+   "summary_en": "According to compliance documents CNBC reported on December 18, Nvidia is asking AI compute providers, known as neoclouds, to report known or suspected violations of US export controls directly to the chipmaker. The documents also require providers to vet companies accessing compute downstream of their direct customers and to hand over records of those checks on request; the measures follow November 19 rules restricting China's remote access to advanced AI chips. Two people familiar with the matter said the extra compliance requirements are expected to delay some Nvidia chip shipments; Nvidia declined to comment on the documents. CEO Jensen Huang told the Senate on December 3 that it is nearly impossible for a chipmaker to identify users several layers down the supply chain; the new documents try to collect that information through cloud providers. Export-control enforcement is extending from shipment review to continuous monitoring, shifting compliance costs onto cloud providers and their customers; the scale of delays is unconfirmed.",
+   "tag": "policy",
+   "tagLabel": "政策",
+   "title": "據 CNBC 文件，輝達要求 AI 雲端業者監管下游客戶並通報違規",
+   "title_en": "Nvidia is making AI cloud providers police their customers' customers, documents show",
+   "title_zh": "據 CNBC 文件，輝達要求 AI 雲端業者監管下游客戶並通報違規"
+  },
+  {
+   "anchor": "card-15",
+   "category": "政策",
+   "en": "Microsoft speeds up post-quantum cryptography transition to 2027",
+   "entryNo": 15,
+   "is_top3": false,
+   "n": 15,
+   "note": "微軟官方部落格 12 月 18 日發布，安納杜魯新聞社等同日跟進，通過方案 B。",
+   "one_line_summary": "微軟 12 月 18 日宣布，把關鍵產品與服務遷移至後量子混合密碼的目標由 2029 年提前至 2027 年底，理由是 AI 加速的威脅環境。Azure 技術長 Mark Russinovich 在安全部落格寫道，前沿 AI 實驗室的近期發現顯示，AI 能找出密碼學數學基礎的新攻擊，提高其發現現行演算法關鍵弱點的風險；他同時強調加密尚未被破解。微軟同日加入 Linux Foundation 的後量子密碼聯盟（PQCA），並將於 2027 年 1 月下旬公布更新計畫與路線圖。2027 年初，微軟計畫在 Security Exposure Management 與 Microsoft Perception 推出密碼資產盤點與就緒度工具，協助組織找出脆弱或過時的密碼使用處。把期限提前兩年顯示，大型平台業者已把 AI 找漏洞的速度納入密碼遷移排程；哪些產品算「關鍵」尚未公布。",
+   "one_line_summary_en": "Microsoft said on December 18 it is moving its target for transitioning critical products and services to post-quantum hybrid cryptography from 2029 to the end of 2027, citing an AI-accelerated threat landscape. Azure CTO Mark Russinovich wrote on the security blog that recent discoveries by frontier AI labs show AI can find new attacks on the mathematics behind cryptography, raising the risk it finds a critical weakness in today's algorithms; he stressed encryption has not been broken. Microsoft also joined the Linux Foundation's Post-Quantum Cryptography Alliance the same day and will publish an updated plan and roadmap in late January 2027. In early 2027 it plans cryptographic inventory and readiness tools in Security Exposure Management and Microsoft Perception to help organisations find vulnerable or outdated cryptography. Pulling the deadline forward two years shows large platform vendors now factor AI vulnerability-hunting speed into migration schedules; which products count as critical has not been listed.",
+   "paras": [
+    "微軟 12 月 18 日宣布，把關鍵產品與服務遷移至後量子混合密碼的目標由 2029 年提前至 2027 年底，理由是 AI 加速的威脅環境。",
+    "Azure 技術長 Mark Russinovich 在安全部落格寫道，前沿 AI 實驗室的近期發現顯示，AI 能找出密碼學數學基礎的新攻擊，提高其發現現行演算法關鍵弱點的風險；他同時強調加密尚未被破解。",
+    "微軟同日加入 Linux Foundation 的後量子密碼聯盟（PQCA），並將於 2027 年 1 月下旬公布更新計畫與路線圖。",
+    "2027 年初，微軟計畫在 Security Exposure Management 與 Microsoft Perception 推出密碼資產盤點與就緒度工具，協助組織找出脆弱或過時的密碼使用處。",
+    "把期限提前兩年顯示，大型平台業者已把 AI 找漏洞的速度納入密碼遷移排程；哪些產品算「關鍵」尚未公布。"
+   ],
+   "paras_en": [
+    "Microsoft said on December 18 it is moving its target for transitioning critical products and services to post-quantum hybrid cryptography from 2029 to the end of 2027, citing an AI-accelerated threat landscape.",
+    "Azure CTO Mark Russinovich wrote on the security blog that recent discoveries by frontier AI labs show AI can find new attacks on the mathematics behind cryptography, raising the risk it finds a critical weakness in today's algorithms; he stressed encryption has not been broken.",
+    "Microsoft also joined the Linux Foundation's Post-Quantum Cryptography Alliance the same day and will publish an updated plan and roadmap in late January 2027.",
+    "In early 2027 it plans cryptographic inventory and readiness tools in Security Exposure Management and Microsoft Perception to help organisations find vulnerable or outdated cryptography.",
+    "Pulling the deadline forward two years shows large platform vendors now factor AI vulnerability-hunting speed into migration schedules; which products count as critical has not been listed."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/economy/microsoft-speeds-up-post-quantum-cryptography-transition-to-2027/4164256"
+    },
+    {
+     "label": "AI Tech Daily",
+     "url": "https://www.aitechdaily.com/microsoft-accelerates-post-quantum-cryptography-2027/"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "Anadolu Agency",
+     "published_at": "2026-12-18",
+     "timezone": "未確認",
+     "url": "https://www.aa.com.tr/en/economy/microsoft-speeds-up-post-quantum-cryptography-transition-to-2027/4164256"
+    },
+    {
+     "name": "AI Tech Daily",
+     "published_at": "2026-12-18T21:37:00+00:00",
+     "timezone": "UTC",
+     "url": "https://www.aitechdaily.com/microsoft-accelerates-post-quantum-cryptography-2027/"
+    }
+   ],
+   "summary_zh": "微軟 12 月 18 日宣布，把關鍵產品與服務遷移至後量子混合密碼的目標由 2029 年提前至 2027 年底，理由是 AI 加速的威脅環境。Azure 技術長 Mark Russinovich 在安全部落格寫道，前沿 AI 實驗室的近期發現顯示，AI 能找出密碼學數學基礎的新攻擊，提高其發現現行演算法關鍵弱點的風險；他同時強調加密尚未被破解。微軟同日加入 Linux Foundation 的後量子密碼聯盟（PQCA），並將於 2027 年 1 月下旬公布更新計畫與路線圖。2027 年初，微軟計畫在 Security Exposure Management 與 Microsoft Perception 推出密碼資產盤點與就緒度工具，協助組織找出脆弱或過時的密碼使用處。把期限提前兩年顯示，大型平台業者已把 AI 找漏洞的速度納入密碼遷移排程；哪些產品算「關鍵」尚未公布。",
+   "summary_en": "Microsoft said on December 18 it is moving its target for transitioning critical products and services to post-quantum hybrid cryptography from 2029 to the end of 2027, citing an AI-accelerated threat landscape. Azure CTO Mark Russinovich wrote on the security blog that recent discoveries by frontier AI labs show AI can find new attacks on the mathematics behind cryptography, raising the risk it finds a critical weakness in today's algorithms; he stressed encryption has not been broken. Microsoft also joined the Linux Foundation's Post-Quantum Cryptography Alliance the same day and will publish an updated plan and roadmap in late January 2027. In early 2027 it plans cryptographic inventory and readiness tools in Security Exposure Management and Microsoft Perception to help organisations find vulnerable or outdated cryptography. Pulling the deadline forward two years shows large platform vendors now factor AI vulnerability-hunting speed into migration schedules; which products count as critical has not been listed.",
+   "tag": "policy",
+   "tagLabel": "政策",
+   "title": "微軟把後量子密碼遷移期限提前至 2027 年底，理由是 AI 加速威脅",
+   "title_en": "Microsoft speeds up post-quantum cryptography transition to 2027",
+   "title_zh": "微軟把後量子密碼遷移期限提前至 2027 年底，理由是 AI 加速威脅"
+  }
+ ],
+ "hero": "過去 24 小時，Google 發布 Gemini Helium 取代 Hydrogen、同價輸出 token 減少逾四成，OpenAI 推出 GPT-Live-1.2 全雙工影音語音模型，華爾街押注 Anthropic 2031 年營收破 1 兆美元、與其放慢前沿節奏形成對比。字節 Seedance 2.6 上線 LibTV、月之暗面 Kimi K3 下架，馬斯克預告 Grok 4.8 下週發布，中國九部門發布人形機器人標準體系指南。",
+ "hero_en": "In the past 24 hours, Google released Gemini Helium to replace Hydrogen with over 40% fewer output tokens at the same price, OpenAI shipped the GPT-Live-1.2 full-duplex video voice model, and Wall Street bet on Anthropic passing US$1 trillion in 2031 revenue even as it paces frontier development. ByteDance's Seedance 2.6 launched on LibTV, Moonshot retired Kimi K3, Musk previewed Grok 4.8 for next week, and nine Chinese departments issued humanoid-robot standard guidelines.",
+ "is_latest": true,
+ "issue": "2026-12-19",
+ "label": "12-19",
+ "meta": "時間視窗：2026-12-18 09:00 至 2026-12-19 09:00（台北時間）· 共 15 條",
+ "notes": [
+  "本期 15 條，時間視窗為 2026-12-18 09:00 至 2026-12-19 09:00（台北時間）。方案 B：發布類條目 Gemini Helium、GPT-Live-1.2、Seedance 2.6、地平線征程 7P、微軟後量子遷移皆雙來源核對事件日期，通過；輝達合規文件僅 CNBC 原始報導，降級為「據 CNBC」表述；Artificial Analysis v5.1 的 changelog 與發布文日期不一致，已註明以 changelog 為準。",
+  "邊界與數字說明：馬斯克 Grok 發文為美國中部時間 12 月 17 日 19:57，換算台北時間 12 月 18 日 09:57 落在視窗內，屬預告非發布；NVIDIA SuperSONIC 開源為承諾、尚未釋出；各模型跑分、成本與性能倍數多為發布方自報，未經獨立驗證，已逐條註明；華爾街預估為分析師推測。",
+  "排除說明（事件日在視窗外或上一期已報導）：Anthropic Rattle（12 月 17 日上 GitHub，12 月 18 日社群擴散）、FlashProve 更新與 Claude Sheets 正式版（12 月 17 日）、Meta Muse Realtime Voice（12 月 17 日）、四州檢察長起訴（12 月 16 日）、ChatGPT Dots 登 Apple Watch（12 月 17 日發布說明與 12 月 18 日宣布兩說法衝突，未通過方案 B）。未收錄候選：LionsBot 融資（宣布日 12 月 17 日與新聞稿 12 月 18 日說法不一）、Hermes Mobile（12 月 17 日上線）、EFF 擴充功能（上線日未雙源確認）、騰訊 Hy4 flash 上 Fireworks（單一來源）、韓國對美 AI 供電匯款與現代新萬金數據中心（單一轉述）。",
+  "未讀取與覆蓋說明：Bloomberg Technology RSS 被網域政策擋下；The Verge、Ars Technica 原文未直接取得，以搜尋與轉載核實；VentureBeat RSS 以瀏覽器讀取；機器之心、品玩、數位時代、T客邦本視窗未檢索到新條目，雷鋒網最新為 12 月 16 日前後。跑分榜：Artificial Analysis v5.1 更新已納入第 4 條，Gemini Helium 新上榜；LMArena、Hugging Face Open LLM Leaderboard、Aider、SWE-bench、HELM、LiveBench 視窗內無新登頂或超車。社群：X、Reddit、知乎未直接讀取，以媒體與彙整核實，Hacker News 熱門串已併入相關條目。"
+ ],
+ "notes_en": [
+  "15 items; window 2026-12-18 09:00 to 2026-12-19 09:00 Taipei time. Plan B: launch items Gemini Helium, GPT-Live-1.2, Seedance 2.6, Horizon Journey 7P and Microsoft's post-quantum move were each date-checked against two sources and passed; the Nvidia compliance documents rest on CNBC's original reporting and are downgraded to 'according to CNBC'; Artificial Analysis v5.1's changelog and article dates differ, noted with the changelog taken as authoritative.",
+  "Boundary and figure notes: Musk's Grok post was 19:57 US Central on December 17, which is 09:57 Taipei on December 18 and inside the window, and is a preview, not a release; NVIDIA SuperSONIC's open source is promised, not yet released; benchmark, cost and performance figures are mostly publisher-reported and not independently verified, as noted per item; Wall Street figures are analyst projections.",
+  "Exclusions (event date outside the window or covered last issue): Anthropic Rattle (on GitHub December 17, spreading December 18), the FlashProve update and Claude Sheets GA (December 17), Meta Muse Realtime Voice (December 17), the four-state attorneys general suit (December 16), ChatGPT Dots on Apple Watch (December 17 release notes versus December 18 announcement conflict, failed Plan B). Not included: LionsBot funding (December 17 announcement versus December 18 press release), Hermes Mobile (launched December 17), the EFF extension (launch date not dual-sourced), Tencent Hy4 flash on Fireworks (single source), Korea's US AI power remittance and Hyundai's Saemangeum data center (single relayed sources).",
+  "Coverage notes: Bloomberg Technology RSS was blocked by domain policy; The Verge and Ars Technica originals were not read directly and were checked via search and reposts; VentureBeat RSS was read in the browser; Jiqizhixin, PingWest, Business Next and TechBang yielded no in-window items, and Leiphone's latest was around December 16. Leaderboards: the Artificial Analysis v5.1 update is item 4 with Gemini Helium newly charting; no new No. 1 or overtakes in-window across LMArena, Hugging Face Open LLM Leaderboard, Aider, SWE-bench, HELM or LiveBench. Community: X, Reddit and Zhihu were not read directly and were checked via media and aggregators; hot Hacker News threads are folded into the relevant items."
+ ],
+ "tldr": [
+  {
+   "n": 1,
+   "text": "Google 12 月 18 日發布 Gemini Helium，取代上線約五週的 Gemini 4 Hydrogen，主打高量工作負載、平行子代理與複雜日常任務，並取消名稱中的世代數字。官方稱 Helium 在預設思考層級即追平 Hydrogen 最高智力分數，輸出 token 減少逾 40%；即時編碼測試中，中等思考層級估計成本降低 20% 至 30%，最高層級編碼回合速度最快可達兩倍。定價與 Hydrogen 相同，每百萬輸入 token 1.50 美元、輸出 7.50 美元，上下文 100 萬 token；已上線 Gemini API、AI Studio、Antigravity、Gemini app 與搜尋 AI Mode（AI Pro／Ultra），並成為 Gemini agent 預設模型。Artificial Analysis Intelligence Index v5.1 中，Helium 最高思考層級得 55 分，高於 Hydrogen 的 50 分；LMArena 上截至 12 月 18 日尚未評分。同價、更少輸出 token 的定位直接壓低高頻呼叫與子代理編排的成本；40% 與成本數字為 Google 自報，實際表現仍待開發者獨立複跑。"
+  },
+  {
+   "n": 2,
+   "text": "OpenAI 12 月 18 日發布 GPT-Live-1.2，在全雙工語音（同時聽與說）之上加入即時影像，使用者可在通話中讓模型看手機相機或共享螢幕，較難的推理交給後端模型。GPT-Live-1.2 成為 ChatGPT Plus、Pro、Business、Enterprise 的預設語音模型，iOS 與 Android 支援即時影像與螢幕分享；Free 與 Go 用戶改用較小的 GPT-Live-1.2 Quip。模型同步開放 API，並驅動 Codex 與 Dots 通話的語音；新增 15 種聲音，涵蓋華語、埃及阿拉伯語、西班牙語（西班牙）、土耳其語與多種英語口音，總計 41 種聲音、11 種語言。API 按秒計費，語音每分鐘 0.05 美元、開啟視訊 0.07 美元、待機 0.02 美元，後端模型與工具費用另計；OpenAI 稱其在五項串流影像測試中四項領先或並列領先。系統卡將 GPT-Live-1.2 的生物與化學能力評為 High，是 GPT-Live 系列首度達到該等級；跑分皆為 OpenAI 自報，未經獨立驗證。"
+  },
+  {
+   "n": 3,
+   "text": "摩根大通與富國銀行本週首次覆蓋 Anthropic，皆給予增持評級，目標價分別為 175 與 150 美元，預估其 2031 年年營收可逾 1 兆美元；兩家銀行都曾參與 Anthropic 的 IPO。富國銀行預估 Anthropic 2031 年算力支出達每年 4,000 億美元、約 75% 用於訓練與研發，2029 年自由現金流轉正；Anthropic 自身已表示計畫投入 9,000 億美元於算力與 AI 基礎設施。投資論述建立在自我強化循環上：模型變現、收入再投入訓練、模型加速自身研究；摩根大通引述 METR 研究稱，9 月 Anthropic 程式碼庫逾 90% 貢獻由 Claude 完成。與此同時，執行長 Dario Amodei 呼籲以法規調節開發節奏，公司已把下一代前沿模型預訓練延後至少六週，並試行新模型用於能力研究前的 14 天等待期。外部壓力同步升高：加州 SB 27 法案擬授權監管機關限制前沿算力，四州檢察長已於 12 月 16 日起訴要求暫停訓練與發布；分析師預估與監管結果皆未定。"
+  },
+  {
+   "n": 4,
+   "text": "Artificial Analysis 更新 Intelligence Index 至 v5.1，以 BenchFlow 的 FrontierPhysics 取代 CritPt v2 Hard Subset，並升級 AutomationBench-AA 1.5 與 GDP.pdf v1.1；四個類別權重仍各佔 25%。FrontierPhysics 是 54 項由物理學家撰寫的私人研究任務，最高分僅 35.2%（GPT-6.3 Astra），遠低於舊 CritPt 的 77%，使平均分較 v5.0.2 下降約 3 分，新舊版分數不可直接相減比較。前三名順序不變：Claude Fable 5.2（max）62 分、GPT-6.3 Astra（max）61 分、Gemini 4 Neon（xhigh）59 分；新模型 Gemini Helium 以 55 分進入前段。開放權重第一仍為 Kimi K3.1 Pro（43 分，落後榜首 19 分），其後 DeepSeek V4.1 Flash 1214（38 分）與 Mistral 5 Flash（37 分）。成本差距同樣醒目：Fable 5.2 每項指數任務平均 32.63 美元，Astra 僅 8.06 美元；榜單改版提醒廠商引用分數時必須標明版本。"
+  },
+  {
+   "n": 5,
+   "text": "字節跳動影片模型 Seedance 2.6 於 12 月 18 日首發上線 LibTV，主打人物演技、情緒表達與導演式鏡頭控制。愛范兒實測指出，Seedance 2.6 刊例價每秒人民幣 1.5 元，LibTV 價格低至每秒 0.16 元；Flash 版刊例每秒 0.6 元，LibTV 低至每秒 0.05 元。智東西同日實測亦強調人物表演與情緒表達的進步，兩家媒體一致給出 12 月 18 日上線日期。影片生成模型競爭正從畫質轉向表演細膩度與單位成本，平台補貼價與刊例價的落差也成為搶奪創作者的手段。實測結論來自媒體體驗、非標準化評測；價格為上線初期數字，後續是否調整未確認。"
+  },
+  {
+   "n": 6,
+   "text": "月之暗面通知 Kimi App 與 Kimi Code 用戶，2.8 兆參數旗艦模型 Kimi K3 及其 256K 版於 12 月 18 日 20:00 下架，用戶須切換至 K3.1 Pro。K3 於 7 月 16 日發布，下架時上線不到五個月；開發者平台 API 尚未公告下線時間。GitHub Copilot 同日亦停用 Kimi K3，其變更紀錄日期同為 12 月 18 日，兩來源事件日期一致。下架引發付費老用戶不滿，質疑旗艦模型生命週期過短、訂閱權益隨模型退場縮水。模型快速迭代下，廠商以新版取代舊版的節奏與用戶的穩定性期待之間的張力，成為訂閱制 AI 產品的新課題。"
+  },
+  {
+   "n": 7,
+   "text": "馬斯克 12 月 17 日晚間（美國中部時間）在 X 表示，1.7 兆參數模型正在強化學習階段，下週以 Grok 4.8 名義發布，較 4.7 大幅提升，但坦言還不是領先模型。他同時預告，採循環（looped）架構的 1.8 兆參數模型下週完成訓練、進入強化學習，約三至四週後以 Grok 4.9 發布，數據品質大幅改善。第三個 3.6 兆參數循環模型將於 12 月 24 日開始訓練，馬斯克稱若它不具前沿競爭力，他會感到意外；該模型尚無版本號與發布日期。值得注意的是，馬斯克 9 月曾稱 Grok 4.8 為 2.5 兆參數模型，如今 4.8 名稱改由較小的 1.7 兆模型承接，他稱小模型表現已明顯勝過大模型。目前無跑分、定價與上線平台資訊，時程僅為馬斯克個人發文，非 xAI 正式發布公告。"
+  },
+  {
+   "n": 8,
+   "text": "NVIDIA GEAR 實驗室 12 月 18 日展示 SuperSONIC，一套單一相機策略，讓人形機器人在未見過的建築中行走、上下樓梯、開門與拾取物品，研究員 Jim Fan 稱其為開箱即用的零樣本基礎模型。移動、導航、地形穿越、移動操作、鉸接物體互動與文字到動作在同一動作與意圖 token 潛空間中共同學習，由語言與視覺提示引導。團隊表示將開源全部內容並推出平板控制 App，但截至報導時程式碼尚未釋出，專案頁僅有技術報告、無模型下載。現有證據為團隊影片與專案頁，未公布成功率、失敗案例與人工介入次數，無法判斷首次嘗試的可靠度。若開源如期落地，其他實驗室可在自有硬體上複跑驗證；在此之前，零樣本主張仍屬發布方自述。"
+  },
+  {
+   "n": 9,
+   "text": "地平線 12 月 18 日在深圳舉行 2026 技術生態大會，創辦人兼執行長余凱發布面向 L4 自動駕駛的超級計算平台征程 7P，計畫 2027 年正式推向市場。征程 7P 首搭第四代 BPU 黎曼，余凱稱其為中國首個物理 AI 原生智能計算架構，原生支援大語言模型、VLA 與世界模型，視覺 Transformer 性能較上一代提升 5 倍，支援 2 至 32 位元全精度。同場發布 HSD 下一代基座模型，參數提升至 3 至 5B、系統時延 100 毫秒；整車智能體作業系統咖咖蝦（KKClaw）將在奇瑞風雲 T9L 量產首發。地平線並推出面向具身智能的 HoloWorld 開源模型框架，涵蓋視覺基座、全身運控、通用操作、世界基座與通用代理五大模組。性能倍數與上市時程皆為廠商大會自述，未經獨立驗證；量產客戶與實際算力口徑仍待後續公告。"
+  },
+  {
+   "n": 10,
+   "text": "中國工業和信息化部等九部門 12 月 18 日對外發布《國家人形機器人產業標準體系建設指南（2026 版）》，文件落款日期為 12 月 10 日。指南提出到 2028 年建成系統科學、協調配套的人形機器人產業標準體系，完成至少 100 項關鍵標準制定，標準宣貫與實施推廣的企事業單位超過 200 家。標準體系涵蓋基礎共性、類腦與智算、肢體與部組件、整機與系統、應用、安全倫理六大部分，並納入機器人數字身分與智能化分級。類腦與智算部分把大語言模型、多模態大模型、視覺語言動作模型、世界模型與雲邊端協同納入統一技術規範。在人形機器人從單點突破走向規模化落地的階段，標準先行被視為接口統一、數據複用與責任界定的基礎設施；細項標準編號以主管部門公示為準。"
+  },
+  {
+   "n": 11,
+   "text": "OpenAI 12 月 18 日公布內部研究，量測研究員如何監督 Codex 在 AI 研究中做的設計決策；分析涵蓋 4 月 1 日至 11 月 30 日的 15 萬個內部上下文視窗。排除大量自動化流程後，Codex 做的研究設計決策由 4 月至 11 月增為 16 倍，同期流量增為 8 倍；研究人員對話中五分之一至少包含一項代理人主導的設計決策。在 10 至 11 月第二級以上決策中，Codex 只在最終回答揭露不到一半，研究員事後反對的約佔 6%；OpenAI 警告，低反對率可能只是研究員不知道代理人做了什麼。94 名研究員回答 540 道關於自家 Codex 工作階段的問題，43% 表示不確定；在自評最重要的決策上，作答正確率僅 51%，隨機猜測基準為 33%。OpenAI 承認研究僅呈現流程的一部分、許多實驗風險低且重要結果另有審查；但代理人做方法學選擇而無人檢視，已成為前沿實驗室的共同課題。"
+  },
+  {
+   "n": 12,
+   "text": "OpenAI 12 月 18 日公布與 AI 晶片新創 Etched 的合作成果：僅憑 Etched 程式模型與架構文件，其模型在 28 小時內寫出數值正確的 Kimi-K3 Gated MLA 核心，優化至估計效能上限（roofline）的 97%，餘弦相似度逾 0.999。Etched 的架構與程式環境不在模型訓練數據中，OpenAI 將此視為模型跨運算平台泛化的證據。在已由專家工程師與 AI 代理人優化過的 Kimi-K3-2.8T 實作上，模型 30 小時內再把單晶片 prefill 吞吐提升 14.2%。DeepSeek-V3.1 671B 的 decode 性能在並行度 1、16、256 下分別提升 27%、49% 與 116%，KL 散度皆不超過 0.015。97% 指的是單一核心相對估計上限的表現，不等於整顆晶片的生產吞吐；OpenAI 未揭露所用模型版本與算力預算，結果未經外部複現。"
+  },
+  {
+   "n": 13,
+   "text": "MIT Technology Review 12 月 18 日報導，為 Anthropic、Google、Meta、OpenAI 供電的大型資料中心改用往復式燃氣引擎自發電，未燃甲烷逸散約 2.8%，遠高於燃氣渦輪的約 0.02%。此類設施每 MWh 的溫室氣體排放可比電網高 70%，若全數建成並滿載運轉，年增排放可達數億噸。報導點名 Nscale 在西維吉尼亞的 8 GW 廠區，該案與 Anthropic 450 億美元算力協議相關。AI 算力擴張使資料中心繞過電網排隊、改以自備燃氣發電搶速度，甲烷逸散成為碳帳中容易被低估的一項。逸散率與排放推估來自報導引述的量測與模型，實際數值依設備、負載與維護狀況而異，業者回應與監管態度未確認。"
+  },
+  {
+   "n": 14,
+   "text": "據 CNBC 12 月 18 日報導其取得的合規文件，輝達要求 AI 算力供應商（neocloud）把已知或疑似違反美國出口管制的情形直接通報輝達。文件並要求業者審查直接客戶下游取得算力的公司，並在輝達要求時提供審查紀錄；措施源於 11 月 19 日限制中國遠端取得先進 AI 晶片的新規。兩名知情人士稱，額外合規要求預期將延遲部分輝達晶片出貨；輝達對文件不予置評。執行長黃仁勳 12 月 3 日在參議院作證時稱，晶片商幾乎不可能辨識供應鏈數層之下的使用者；新文件試圖透過雲端業者蒐集這類資訊。出口管制執行正從出貨審查延伸為持續監控，合規成本轉嫁至雲端業者與其客戶，實際延遲幅度未確認。"
+  },
+  {
+   "n": 15,
+   "text": "微軟 12 月 18 日宣布，把關鍵產品與服務遷移至後量子混合密碼的目標由 2029 年提前至 2027 年底，理由是 AI 加速的威脅環境。Azure 技術長 Mark Russinovich 在安全部落格寫道，前沿 AI 實驗室的近期發現顯示，AI 能找出密碼學數學基礎的新攻擊，提高其發現現行演算法關鍵弱點的風險；他同時強調加密尚未被破解。微軟同日加入 Linux Foundation 的後量子密碼聯盟（PQCA），並將於 2027 年 1 月下旬公布更新計畫與路線圖。2027 年初，微軟計畫在 Security Exposure Management 與 Microsoft Perception 推出密碼資產盤點與就緒度工具，協助組織找出脆弱或過時的密碼使用處。把期限提前兩年顯示，大型平台業者已把 AI 找漏洞的速度納入密碼遷移排程；哪些產品算「關鍵」尚未公布。"
+  }
+ ],
+ "tldr_en": [
+  {
+   "n": 1,
+   "text": "Google released Gemini Helium on December 18, replacing Gemini 4 Hydrogen after about five weeks, aimed at high-volume workloads, parallel subagents and complex everyday tasks, and dropping the generation number from the name. Google says Helium at its default thinking level matches Hydrogen's top intelligence score while using over 40% fewer output tokens; in internal live-coding tests, estimated costs fell 20% to 30% at medium thinking and coding turns ran up to twice as fast at the highest level. Pricing matches Hydrogen at US$1.50 per million input tokens and US$7.50 per million output tokens with a 1-million-token context; it is live in the Gemini API, AI Studio, Antigravity, the Gemini app and Search AI Mode for AI Pro and Ultra, and is now the default model for the Gemini agent. On the Artificial Analysis Intelligence Index v5.1, Helium scores 55 at its highest thinking level, up from Hydrogen's 50; it was not yet rated on LMArena as of December 18. Same price with far fewer output tokens directly cuts the cost of high-frequency calls and subagent orchestration; the 40% and cost figures are Google's own and await independent replication."
+  },
+  {
+   "n": 2,
+   "text": "OpenAI released GPT-Live-1.2 on December 18, adding live video to its full-duplex voice model so it can listen, speak and watch a phone camera or shared screen at once, delegating harder reasoning to a backend model. GPT-Live-1.2 is now the default voice model for ChatGPT Plus, Pro, Business and Enterprise, with live video and screen sharing on iOS and Android; Free and Go users get the smaller GPT-Live-1.2 Quip. The model is also available via API and powers voice in Codex and Dots calls; 15 new voices were added, including Mandarin, Egyptian Arabic, Spanish (Spain), Turkish and several English accents, for 41 voices across 11 languages. API billing is per second: US$0.05 a minute for audio, US$0.07 with video and US$0.02 on standby, with backend model and tool charges on top; OpenAI says it leads or ties on four of five streaming-video tests. The system card rates GPT-Live-1.2 High for biological and chemical capabilities, a first for the GPT-Live line; all benchmark figures are OpenAI-reported and not independently verified."
+  },
+  {
+   "n": 3,
+   "text": "JPMorgan and Wells Fargo initiated coverage of Anthropic this week with overweight ratings and price targets of US$175 and US$150, projecting annual revenue above US$1 trillion by 2031; both banks worked on Anthropic's IPO. Wells Fargo projects Anthropic will spend US$400 billion a year on compute by 2031, about 75% of it on training and R&D, turning free-cash-flow positive by 2029; Anthropic itself says it plans US$900 billion of compute and AI infrastructure spending. The investment case rests on a self-reinforcing loop: monetise models, reinvest in training, and use the models to accelerate their own research; JPMorgan cited METR research that Claude wrote over 90% of contributions to Anthropic's codebase in September. At the same time, CEO Dario Amodei has called for regulation to pace development, the company has delayed pre-training its next frontier model by at least six weeks, and it is trialling a 14-day wait before newly trained models advance capability research. Outside pressure is rising in parallel: California's SB 27 would let regulators cap frontier compute, and four state attorneys general sued on December 16 to halt training and releases; both the forecasts and the regulatory outcomes remain unsettled."
+  },
+  {
+   "n": 4,
+   "text": "Artificial Analysis updated its Intelligence Index to v5.1, replacing CritPt v2 Hard Subset with BenchFlow's FrontierPhysics and upgrading AutomationBench-AA to 1.5 and GDP.pdf to v1.1; the four category weights stay at 25% each. FrontierPhysics comprises 54 private research tasks written by physicists, with a top score of just 35.2% (GPT-6.3 Astra) versus 77% on the old CritPt, pulling average scores down about 3 points from v5.0.2; scores across versions cannot be subtracted directly. The top three are unchanged: Claude Fable 5.2 (max) at 62, GPT-6.3 Astra (max) at 61 and Gemini 4 Neon (xhigh) at 59; the new Gemini Helium enters the front rank at 55. Kimi K3.1 Pro remains the leading open-weights model at 43, 19 points behind the leader, followed by DeepSeek V4.1 Flash 1214 (38) and Mistral 5 Flash (37). Cost gaps are equally stark: Fable 5.2 averages US$32.63 per index task against Astra's US$8.06; the rebuild is a reminder that vendors must cite the index version with any score."
+  },
+  {
+   "n": 5,
+   "text": "ByteDance's video model Seedance 2.6 launched first on LibTV on December 18, emphasising acting, emotional expression and director-style camera control. Ifanr's hands-on put the list price at 1.5 yuan per second, with LibTV pricing as low as 0.16 yuan per second; the Flash version lists at 0.6 yuan per second, as low as 0.05 yuan on LibTV. Zhidx's same-day testing likewise highlighted improvements in performance and emotional expression, and both outlets give December 18 as the launch date. Video-model competition is shifting from raw quality toward performance nuance and unit cost, with the gap between subsidised platform prices and list prices becoming a tool to win creators. The findings come from media hands-on use, not standardised benchmarks; prices are launch-period figures and later adjustments are unconfirmed."
+  },
+  {
+   "n": 6,
+   "text": "Moonshot notified Kimi app and Kimi Code users that its 2.8-trillion-parameter flagship Kimi K3 and the 256K variant would be retired at 20:00 on December 18, with users moved to K3.1 Pro. K3 launched on July 16, so it was retired less than five months after release; no shutdown date has been announced for the developer-platform API. GitHub Copilot also deprecated Kimi K3 the same day, with its changelog likewise dated December 18, so both sources agree on the event date. The retirement drew complaints from paying early users, who questioned the flagship's short lifecycle and the shrinking value of subscriptions as models are withdrawn. As models iterate faster, the tension between vendors replacing old versions and users expecting stability is becoming a new issue for subscription AI products."
+  },
+  {
+   "n": 7,
+   "text": "Elon Musk said on X on the evening of December 17 US Central time that a 1.7-trillion-parameter model is in reinforcement learning and will release next week as Grok 4.8, a major improvement over 4.7 but, by his own account, not yet a leading model. He also previewed a looped 1.8-trillion-parameter model finishing training next week and moving to reinforcement learning, releasing in about three to four weeks as Grok 4.9 with much improved data. A third, 3.6-trillion-parameter looped model starts training on December 24; Musk said he would be surprised if it is not frontier-competitive, and it has no version number or release date yet. Notably, Musk described Grok 4.8 in September as a 2.5-trillion-parameter model; the name now goes to the smaller 1.7-trillion model, which he says already beats the larger one clearly. No benchmarks, pricing or launch platform have been given, and the schedule comes from Musk's own post rather than a formal xAI announcement."
+  },
+  {
+   "n": 8,
+   "text": "NVIDIA's GEAR lab showed SuperSONIC on December 18, a single camera-based policy that lets a humanoid robot walk, climb stairs, open doors and pick up objects in buildings it has never seen; researcher Jim Fan called it a zero-shot foundation model that works out of the box. Locomotion, navigation, terrain traversal, loco-manipulation, articulated-object interaction and text-to-motion are learned together in a shared latent space of action and intent tokens, guided by language and visual prompts. The team says it will open-source everything and release a tablet control app, but no code was out at the time of reporting and the project page offers a technical report with no model download. Evidence so far is the team's videos and project page, with no published success rates, failure cases or intervention counts, so first-try reliability cannot be judged. If the open-source release lands as promised, other labs can replicate it on their own hardware; until then, the zero-shot claim remains the publisher's own account."
+  },
+  {
+   "n": 9,
+   "text": "Horizon held its 2026 technology ecosystem conference in Shenzhen on December 18, where founder and CEO Yu Kai unveiled the Journey 7P supercomputing platform for L4 autonomous driving, planned for market in 2027. Journey 7P debuts the fourth-generation BPU Riemann, which Yu called China's first compute architecture built natively for physical AI, with native support for LLMs, VLA and world models, five times the visual Transformer performance of its predecessor, and 2-to-32-bit precision coverage. The company also showed the next-generation HSD base model at 3 to 5 billion parameters with 100-millisecond system latency, and its KKClaw whole-vehicle agent OS will debut in production on the Chery Fulwin T9L. Horizon additionally launched HoloWorld, an open-source model framework for embodied AI spanning vision, whole-body control, general manipulation, world-model and general-agent modules. The performance multiples and launch timing are the company's own conference claims, not independently verified; production customers and exact compute figures await later announcements."
+  },
+  {
+   "n": 10,
+   "text": "China's Ministry of Industry and Information Technology and eight other departments released the national humanoid-robot industry standard-system guidelines (2026 edition) on December 18; the document itself is dated December 10. The guidelines target a systematic, coordinated standard system by 2028, with at least 100 key standards completed and promotion covering more than 200 enterprises and institutions. The system spans six areas: basic common standards, brain-inspired computing, limbs and components, whole machines and systems, applications, and safety and ethics, including robot digital identity and intelligence grading. The brain-inspired computing section brings LLMs, multimodal models, vision-language-action models, world models and cloud-edge-device coordination under unified technical norms. As humanoid robots move from isolated breakthroughs to scaled deployment, standards-first is framed as infrastructure for unified interfaces, data reuse and accountability; detailed standard numbers await official publication."
+  },
+  {
+   "n": 11,
+   "text": "OpenAI published an internal study on December 18 measuring how researchers oversee design decisions Codex makes in AI research, analysing 150,000 internal context windows from April 1 to November 30. Excluding bulk automated workflows, research design decisions made by Codex grew 16-fold from April to November while traffic grew 8-fold; one in five research-staff conversations contained at least one agent-driven design decision. For decisions at level two or above in October and November, Codex disclosed just under half in its final answers and researchers later objected to about 6%; OpenAI warns a low objection rate may simply mean researchers did not know what the agent had done. 94 researchers answered 540 questions about their own Codex sessions and said they were unsure 43% of the time; on decisions they rated most important, accuracy was just 51% against a 33% random-guess baseline. OpenAI acknowledges the study shows only part of the process, many experiments are low-risk and important results get extra review; still, agents making methodological choices nobody reviews is now a shared frontier-lab problem."
+  },
+  {
+   "n": 12,
+   "text": "OpenAI disclosed collaboration results with AI chip startup Etched on December 18: given only documentation of Etched's programming model and architecture, its models wrote a numerically accurate Kimi-K3 Gated MLA kernel in 28 hours and optimised it to 97% of the estimated performance ceiling (roofline), with cosine similarity above 0.999. Etched's architecture and programming environment were absent from the models' training data, which OpenAI presents as evidence of generalisation across compute platforms. Starting from a Kimi-K3-2.8T implementation already tuned by expert engineers and AI agents, the models raised per-chip prefill throughput a further 14.2% in 30 hours. Decode performance for DeepSeek-V3.1 671B improved 27%, 49% and 116% at concurrencies of 1, 16 and 256 respectively, with KL divergences at or below 0.015. The 97% figure describes one kernel against an estimated ceiling, not whole-chip production throughput; OpenAI did not disclose model versions or compute budget, and the results have not been externally reproduced."
+  },
+  {
+   "n": 13,
+   "text": "MIT Technology Review reported on December 18 that large data centers powering Anthropic, Google, Meta and OpenAI are turning to reciprocating gas engines for self-generation, with unburned methane leakage around 2.8%, far above roughly 0.02% for gas turbines. Such facilities can emit 70% more greenhouse gas per MWh than the grid, and if all are built and run at full load, annual emissions could rise by hundreds of millions of tonnes. The report names Nscale's 8 GW site in West Virginia, tied to a US$45 billion Anthropic compute deal. As AI compute expands, data centers are bypassing grid queues with on-site gas generation for speed, making methane leakage an easily underestimated line in the carbon ledger. Leakage rates and emission estimates come from measurements and models cited in the report and vary with equipment, load and maintenance; operator responses and regulatory posture are unconfirmed."
+  },
+  {
+   "n": 14,
+   "text": "According to compliance documents CNBC reported on December 18, Nvidia is asking AI compute providers, known as neoclouds, to report known or suspected violations of US export controls directly to the chipmaker. The documents also require providers to vet companies accessing compute downstream of their direct customers and to hand over records of those checks on request; the measures follow November 19 rules restricting China's remote access to advanced AI chips. Two people familiar with the matter said the extra compliance requirements are expected to delay some Nvidia chip shipments; Nvidia declined to comment on the documents. CEO Jensen Huang told the Senate on December 3 that it is nearly impossible for a chipmaker to identify users several layers down the supply chain; the new documents try to collect that information through cloud providers. Export-control enforcement is extending from shipment review to continuous monitoring, shifting compliance costs onto cloud providers and their customers; the scale of delays is unconfirmed."
+  },
+  {
+   "n": 15,
+   "text": "Microsoft said on December 18 it is moving its target for transitioning critical products and services to post-quantum hybrid cryptography from 2029 to the end of 2027, citing an AI-accelerated threat landscape. Azure CTO Mark Russinovich wrote on the security blog that recent discoveries by frontier AI labs show AI can find new attacks on the mathematics behind cryptography, raising the risk it finds a critical weakness in today's algorithms; he stressed encryption has not been broken. Microsoft also joined the Linux Foundation's Post-Quantum Cryptography Alliance the same day and will publish an updated plan and roadmap in late January 2027. In early 2027 it plans cryptographic inventory and readiness tools in Security Exposure Management and Microsoft Perception to help organisations find vulnerable or outdated cryptography. Pulling the deadline forward two years shows large platform vendors now factor AI vulnerability-hunting speed into migration schedules; which products count as critical has not been listed."
+  }
+ ],
+ "top3": [
+  {
+   "n": 1,
+   "rank": 1,
+   "title": "Google 發布 Gemini Helium 取代 Hydrogen，同價輸出 token 減少逾四成",
+   "blurb": "Google 12 月 18 日發布 Gemini Helium，取代上線約五週的 Gemini 4 Hydrogen，主打高量工作負載、平行子代理與複雜日常任務，並取消名稱中的世代數字。官方稱 Helium 在預設思考層級即追平 Hydrogen 最高智力分數，輸出 token 減少逾 40%；即時編碼測試中，中等思考層級估計成本降低 20% 至 30%，最高層級編碼回合速度最快可達兩倍。定價與 Hydrogen 相同，每百萬輸入 token 1.50 美元、輸出 7.50 美元，上下文 100 萬 token；已上線 Gemini API、AI Studio、Antigravity、Gemini app 與搜尋 AI Mode（AI Pro／Ultra），並成為 Gemini agent 預設模型。Artificial Analysis Intelligence Index v5.1 中，Helium 最高思考層級得 55 分，高於 Hydrogen 的 50 分；LMArena 上截至 12 月 18 日尚未評分。同價、更少輸出 token 的定位直接壓低高頻呼叫與子代理編排的成本；40% 與成本數字為 Google 自報，實際表現仍待開發者獨立複跑。",
+   "blurb_en": "Google released Gemini Helium on December 18, replacing Gemini 4 Hydrogen after about five weeks, aimed at high-volume workloads, parallel subagents and complex everyday tasks, and dropping the generation number from the name. Google says Helium at its default thinking level matches Hydrogen's top intelligence score while using over 40% fewer output tokens; in internal live-coding tests, estimated costs fell 20% to 30% at medium thinking and coding turns ran up to twice as fast at the highest level. Pricing matches Hydrogen at US$1.50 per million input tokens and US$7.50 per million output tokens with a 1-million-token context; it is live in the Gemini API, AI Studio, Antigravity, the Gemini app and Search AI Mode for AI Pro and Ultra, and is now the default model for the Gemini agent. On the Artificial Analysis Intelligence Index v5.1, Helium scores 55 at its highest thinking level, up from Hydrogen's 50; it was not yet rated on LMArena as of December 18. Same price with far fewer output tokens directly cuts the cost of high-frequency calls and subagent orchestration; the 40% and cost figures are Google's own and await independent replication."
+  },
+  {
+   "n": 2,
+   "rank": 2,
+   "title": "OpenAI 發布 GPT-Live-1.2，全雙工語音加入即時視訊與螢幕分享",
+   "blurb": "OpenAI 12 月 18 日發布 GPT-Live-1.2，在全雙工語音（同時聽與說）之上加入即時影像，使用者可在通話中讓模型看手機相機或共享螢幕，較難的推理交給後端模型。GPT-Live-1.2 成為 ChatGPT Plus、Pro、Business、Enterprise 的預設語音模型，iOS 與 Android 支援即時影像與螢幕分享；Free 與 Go 用戶改用較小的 GPT-Live-1.2 Quip。模型同步開放 API，並驅動 Codex 與 Dots 通話的語音；新增 15 種聲音，涵蓋華語、埃及阿拉伯語、西班牙語（西班牙）、土耳其語與多種英語口音，總計 41 種聲音、11 種語言。API 按秒計費，語音每分鐘 0.05 美元、開啟視訊 0.07 美元、待機 0.02 美元，後端模型與工具費用另計；OpenAI 稱其在五項串流影像測試中四項領先或並列領先。系統卡將 GPT-Live-1.2 的生物與化學能力評為 High，是 GPT-Live 系列首度達到該等級；跑分皆為 OpenAI 自報，未經獨立驗證。",
+   "blurb_en": "OpenAI released GPT-Live-1.2 on December 18, adding live video to its full-duplex voice model so it can listen, speak and watch a phone camera or shared screen at once, delegating harder reasoning to a backend model. GPT-Live-1.2 is now the default voice model for ChatGPT Plus, Pro, Business and Enterprise, with live video and screen sharing on iOS and Android; Free and Go users get the smaller GPT-Live-1.2 Quip. The model is also available via API and powers voice in Codex and Dots calls; 15 new voices were added, including Mandarin, Egyptian Arabic, Spanish (Spain), Turkish and several English accents, for 41 voices across 11 languages. API billing is per second: US$0.05 a minute for audio, US$0.07 with video and US$0.02 on standby, with backend model and tool charges on top; OpenAI says it leads or ties on four of five streaming-video tests. The system card rates GPT-Live-1.2 High for biological and chemical capabilities, a first for the GPT-Live line; all benchmark figures are OpenAI-reported and not independently verified."
+  },
+  {
+   "n": 3,
+   "rank": 3,
+   "title": "Anthropic 想放慢前沿節奏，華爾街卻押注 2031 年營收破 1 兆美元",
+   "blurb": "摩根大通與富國銀行本週首次覆蓋 Anthropic，皆給予增持評級，目標價分別為 175 與 150 美元，預估其 2031 年年營收可逾 1 兆美元；兩家銀行都曾參與 Anthropic 的 IPO。富國銀行預估 Anthropic 2031 年算力支出達每年 4,000 億美元、約 75% 用於訓練與研發，2029 年自由現金流轉正；Anthropic 自身已表示計畫投入 9,000 億美元於算力與 AI 基礎設施。投資論述建立在自我強化循環上：模型變現、收入再投入訓練、模型加速自身研究；摩根大通引述 METR 研究稱，9 月 Anthropic 程式碼庫逾 90% 貢獻由 Claude 完成。與此同時，執行長 Dario Amodei 呼籲以法規調節開發節奏，公司已把下一代前沿模型預訓練延後至少六週，並試行新模型用於能力研究前的 14 天等待期。外部壓力同步升高：加州 SB 27 法案擬授權監管機關限制前沿算力，四州檢察長已於 12 月 16 日起訴要求暫停訓練與發布；分析師預估與監管結果皆未定。",
+   "blurb_en": "JPMorgan and Wells Fargo initiated coverage of Anthropic this week with overweight ratings and price targets of US$175 and US$150, projecting annual revenue above US$1 trillion by 2031; both banks worked on Anthropic's IPO. Wells Fargo projects Anthropic will spend US$400 billion a year on compute by 2031, about 75% of it on training and R&D, turning free-cash-flow positive by 2029; Anthropic itself says it plans US$900 billion of compute and AI infrastructure spending. The investment case rests on a self-reinforcing loop: monetise models, reinvest in training, and use the models to accelerate their own research; JPMorgan cited METR research that Claude wrote over 90% of contributions to Anthropic's codebase in September. At the same time, CEO Dario Amodei has called for regulation to pace development, the company has delayed pre-training its next frontier model by at least six weeks, and it is trialling a 14-day wait before newly trained models advance capability research. Outside pressure is rising in parallel: California's SB 27 would let regulators cap frontier compute, and four state attorneys general sued on December 16 to halt training and releases; both the forecasts and the regulatory outcomes remain unsettled."
+  }
+ ],
+ "weekday": "星期六"
+}
