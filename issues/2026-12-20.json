@@ -1,0 +1,998 @@
+{
+ "_說明": "AI 每日早報 2026-12-20 第四十一期真實資料。時間視窗：2026-12-19 09:00 至 2026-12-20 09:00（台北時間）。本期 15 條；發布類條目依方案 B 以兩個獨立來源核對事件日期，單一來源者已降級為「據報導」並於備註說明。",
+ "dateline": "2026 年 12 月 20 日 · 星期日",
+ "dayLine": "SUNDAY · 台北時間",
+ "entries": [
+  {
+   "anchor": "card-1",
+   "category": "政策",
+   "en": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+   "entryNo": 1,
+   "is_top3": true,
+   "n": 1,
+   "note": "公告日 12 月 18 日經 Reuters 轉載與 The Hindu 兩來源一致確認；12 月 19 日社群反彈經兩家媒體與 Hacker News 核實。",
+   "one_line_summary": "Anthropic 共同創辦人 Sam McCandlish 12 月 18 日宣布，下一代 Opus 將封鎖 LLM 預訓練相關研究，涵蓋資料、tokenizer、架構、最佳化器與 scaling，不分模型大小。被擋下的請求在自家應用中會可見地退回舊模型，API 開發者可選擇加入退回機制；但 Anthropic 內部研究模型不受限制。公司同時自 Claude Fable 5.2 起調整公開模型訓練，使其在 LLM 研究上進步較慢，並延後下一次大型預訓練至少六週、試行 14 天等待期。12 月 19 日反彈在 X 匯聚為 #declaude，Yann LeCun、Elon Musk 與 Hugging Face 執行長 Clement Delangue 相繼批評，焦點在「內部豁免」造成的能力集中；Hacker News 相關討論串累積近兩千分。爭議核心是安全措施與競爭打壓的界線：Anthropic 主張放慢前沿節奏，批評者則認為封鎖外部研究、保留內部優勢，將進一步集中前沿能力。",
+   "one_line_summary_en": "Anthropic co-founder Sam McCandlish announced on December 18 that the next Opus will block LLM pretraining research, covering data, tokenizers, architectures, optimisers and scaling, regardless of model size. Blocked requests will visibly fall back to an older model in Anthropic's own apps, and API developers can opt into the fallback; Anthropic's internal research models are exempt. The company is also adjusting public-model training from Claude Fable 5.2 onward so models improve more slowly at LLM research, delaying its next large pretraining run by at least six weeks and trialling a 14-day wait. On December 19 the backlash coalesced on X as #declaude, with Yann LeCun, Elon Musk and Hugging Face CEO Clement Delangue criticising the internal exemption as concentrating capability; a Hacker News thread drew nearly 2,000 points. The dispute is over where safety ends and competitive suppression begins: Anthropic says it is pacing the frontier, while critics argue blocking outside research while keeping internal advantages concentrates frontier capability further.",
+   "paras": [
+    "Anthropic 共同創辦人 Sam McCandlish 12 月 18 日宣布，下一代 Opus 將封鎖 LLM 預訓練相關研究，涵蓋資料、tokenizer、架構、最佳化器與 scaling，不分模型大小。",
+    "被擋下的請求在自家應用中會可見地退回舊模型，API 開發者可選擇加入退回機制；但 Anthropic 內部研究模型不受限制。",
+    "公司同時自 Claude Fable 5.2 起調整公開模型訓練，使其在 LLM 研究上進步較慢，並延後下一次大型預訓練至少六週、試行 14 天等待期。",
+    "12 月 19 日反彈在 X 匯聚為 #declaude，Yann LeCun、Elon Musk 與 Hugging Face 執行長 Clement Delangue 相繼批評，焦點在「內部豁免」造成的能力集中；Hacker News 相關討論串累積近兩千分。",
+    "爭議核心是安全措施與競爭打壓的界線：Anthropic 主張放慢前沿節奏，批評者則認為封鎖外部研究、保留內部優勢，將進一步集中前沿能力。"
+   ],
+   "paras_en": [
+    "Anthropic co-founder Sam McCandlish announced on December 18 that the next Opus will block LLM pretraining research, covering data, tokenizers, architectures, optimisers and scaling, regardless of model size.",
+    "Blocked requests will visibly fall back to an older model in Anthropic's own apps, and API developers can opt into the fallback; Anthropic's internal research models are exempt.",
+    "The company is also adjusting public-model training from Claude Fable 5.2 onward so models improve more slowly at LLM research, delaying its next large pretraining run by at least six weeks and trialling a 14-day wait.",
+    "On December 19 the backlash coalesced on X as #declaude, with Yann LeCun, Elon Musk and Hugging Face CEO Clement Delangue criticising the internal exemption as concentrating capability; a Hacker News thread drew nearly 2,000 points.",
+    "The dispute is over where safety ends and competitive suppression begins: Anthropic says it is pacing the frontier, while critics argue blocking outside research while keeping internal advantages concentrates frontier capability further."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "Moneycontrol（Reuters）",
+     "url": "https://www.moneycontrol.com/news/business/anthropic-tightens-claude-safeguards-delays-next-major-ai-training-run-by-six-weeks-14107658.html"
+    },
+    {
+     "label": "The Hindu",
+     "url": "https://www.thehindu.com/sci-tech/technology/anthropic-expands-claude-safeguards-to-block-pretraining-research/article71833973.ece"
+    },
+    {
+     "label": "AI Frontier Post",
+     "url": "https://aifrontierpost.com/articles/declaude-backlash-lecun-musk-anthropic-pretraining-block-dec19/"
+    },
+    {
+     "label": "Hacker News",
+     "url": "https://news.ycombinator.com/"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "Moneycontrol（Reuters）",
+     "published_at": "2026-12-19T19:56:00+05:30",
+     "timezone": "IST",
+     "url": "https://www.moneycontrol.com/news/business/anthropic-tightens-claude-safeguards-delays-next-major-ai-training-run-by-six-weeks-14107658.html"
+    },
+    {
+     "name": "The Hindu",
+     "published_at": "2026-12-19T10:05:00+05:30",
+     "timezone": "IST",
+     "url": "https://www.thehindu.com/sci-tech/technology/anthropic-expands-claude-safeguards-to-block-pretraining-research/article71833973.ece"
+    },
+    {
+     "name": "AI Frontier Post",
+     "published_at": "2026-12-19",
+     "timezone": "未確認",
+     "url": "https://aifrontierpost.com/articles/declaude-backlash-lecun-musk-anthropic-pretraining-block-dec19/"
+    },
+    {
+     "name": "Hacker News",
+     "published_at": "2026-12-20",
+     "timezone": "UTC",
+     "url": "https://news.ycombinator.com/"
+    }
+   ],
+   "summary_zh": "Anthropic 共同創辦人 Sam McCandlish 12 月 18 日宣布，下一代 Opus 將封鎖 LLM 預訓練相關研究，涵蓋資料、tokenizer、架構、最佳化器與 scaling，不分模型大小。被擋下的請求在自家應用中會可見地退回舊模型，API 開發者可選擇加入退回機制；但 Anthropic 內部研究模型不受限制。公司同時自 Claude Fable 5.2 起調整公開模型訓練，使其在 LLM 研究上進步較慢，並延後下一次大型預訓練至少六週、試行 14 天等待期。12 月 19 日反彈在 X 匯聚為 #declaude，Yann LeCun、Elon Musk 與 Hugging Face 執行長 Clement Delangue 相繼批評，焦點在「內部豁免」造成的能力集中；Hacker News 相關討論串累積近兩千分。爭議核心是安全措施與競爭打壓的界線：Anthropic 主張放慢前沿節奏，批評者則認為封鎖外部研究、保留內部優勢，將進一步集中前沿能力。",
+   "summary_en": "Anthropic co-founder Sam McCandlish announced on December 18 that the next Opus will block LLM pretraining research, covering data, tokenizers, architectures, optimisers and scaling, regardless of model size. Blocked requests will visibly fall back to an older model in Anthropic's own apps, and API developers can opt into the fallback; Anthropic's internal research models are exempt. The company is also adjusting public-model training from Claude Fable 5.2 onward so models improve more slowly at LLM research, delaying its next large pretraining run by at least six weeks and trialling a 14-day wait. On December 19 the backlash coalesced on X as #declaude, with Yann LeCun, Elon Musk and Hugging Face CEO Clement Delangue criticising the internal exemption as concentrating capability; a Hacker News thread drew nearly 2,000 points. The dispute is over where safety ends and competitive suppression begins: Anthropic says it is pacing the frontier, while critics argue blocking outside research while keeping internal advantages concentrates frontier capability further.",
+   "tag": "policy",
+   "tagLabel": "政策",
+   "title": "Anthropic 下一代 Opus 將封鎖預訓練研究，#declaude 反彈延燒",
+   "title_en": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+   "title_zh": "Anthropic 下一代 Opus 將封鎖預訓練研究，#declaude 反彈延燒"
+  },
+  {
+   "anchor": "card-2",
+   "category": "政策",
+   "en": "China’s Wang Warns Against Unchecked AI Development, Competition",
+   "entryNo": 2,
+   "is_top3": true,
+   "n": 2,
+   "note": "Bloomberg Technology RSS 與聯合早報兩來源一致確認 12 月 19 日會議日期。",
+   "one_line_summary": "中國外長王毅 12 月 19 日在上海出席世界人工智慧合作組織理事會全體會議，警告勿無序發展 AI、勿陷入無序競爭。王毅提出全球治理、互利合作、安全與能力建設四項主張，呼籲加強技術監測、風險預警與緊急應變。會議通過理事會議事規則等文件並任命首任秘書長，組織開始實質運作。此舉顯示中國正把 AI 治理主張制度化，與美國主導的出口管制與安全框架形成對照。組織的成員構成、決策權重與實際約束力仍待後續文件與運作驗證。",
+   "one_line_summary_en": "Chinese Foreign Minister Wang Yi warned against unchecked AI development and disorderly competition at the World Artificial Intelligence Cooperation Organization council meeting in Shanghai on December 19. Wang put forward four priorities — global governance, mutually beneficial cooperation, safety and capacity building — and called for stronger technology monitoring, risk early-warning and emergency response. The meeting adopted council rules and appointed the organisation's first secretary-general, marking the start of substantive operations. The move institutionalises China's AI governance pitch, in contrast to the US-led export-control and safety framework. The organisation's membership, decision weights and actual binding force await further documents and practice.",
+   "paras": [
+    "中國外長王毅 12 月 19 日在上海出席世界人工智慧合作組織理事會全體會議，警告勿無序發展 AI、勿陷入無序競爭。",
+    "王毅提出全球治理、互利合作、安全與能力建設四項主張，呼籲加強技術監測、風險預警與緊急應變。",
+    "會議通過理事會議事規則等文件並任命首任秘書長，組織開始實質運作。",
+    "此舉顯示中國正把 AI 治理主張制度化，與美國主導的出口管制與安全框架形成對照。",
+    "組織的成員構成、決策權重與實際約束力仍待後續文件與運作驗證。"
+   ],
+   "paras_en": [
+    "Chinese Foreign Minister Wang Yi warned against unchecked AI development and disorderly competition at the World Artificial Intelligence Cooperation Organization council meeting in Shanghai on December 19.",
+    "Wang put forward four priorities — global governance, mutually beneficial cooperation, safety and capacity building — and called for stronger technology monitoring, risk early-warning and emergency response.",
+    "The meeting adopted council rules and appointed the organisation's first secretary-general, marking the start of substantive operations.",
+    "The move institutionalises China's AI governance pitch, in contrast to the US-led export-control and safety framework.",
+    "The organisation's membership, decision weights and actual binding force await further documents and practice."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-19/china-s-wang-warns-against-unchecked-ai-development-competition"
+    },
+    {
+     "label": "聯合早報",
+     "url": "https://www.zaobao.com.sg/en/news/china/wang-yi-calls-joint-efforts-build-ai-safety-guardrails-and-prevent-unchecked-development-and"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "Bloomberg",
+     "published_at": "2026-12-19T11:03:54+00:00",
+     "timezone": "GMT",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-19/china-s-wang-warns-against-unchecked-ai-development-competition"
+    },
+    {
+     "name": "聯合早報",
+     "published_at": "2026-12-19",
+     "timezone": "未確認",
+     "url": "https://www.zaobao.com.sg/en/news/china/wang-yi-calls-joint-efforts-build-ai-safety-guardrails-and-prevent-unchecked-development-and"
+    }
+   ],
+   "summary_zh": "中國外長王毅 12 月 19 日在上海出席世界人工智慧合作組織理事會全體會議，警告勿無序發展 AI、勿陷入無序競爭。王毅提出全球治理、互利合作、安全與能力建設四項主張，呼籲加強技術監測、風險預警與緊急應變。會議通過理事會議事規則等文件並任命首任秘書長，組織開始實質運作。此舉顯示中國正把 AI 治理主張制度化，與美國主導的出口管制與安全框架形成對照。組織的成員構成、決策權重與實際約束力仍待後續文件與運作驗證。",
+   "summary_en": "Chinese Foreign Minister Wang Yi warned against unchecked AI development and disorderly competition at the World Artificial Intelligence Cooperation Organization council meeting in Shanghai on December 19. Wang put forward four priorities — global governance, mutually beneficial cooperation, safety and capacity building — and called for stronger technology monitoring, risk early-warning and emergency response. The meeting adopted council rules and appointed the organisation's first secretary-general, marking the start of substantive operations. The move institutionalises China's AI governance pitch, in contrast to the US-led export-control and safety framework. The organisation's membership, decision weights and actual binding force await further documents and practice.",
+   "tag": "policy",
+   "tagLabel": "政策",
+   "title": "王毅警告勿無序發展 AI，世界人工智慧合作組織在上海正式運作",
+   "title_en": "China’s Wang Warns Against Unchecked AI Development, Competition",
+   "title_zh": "王毅警告勿無序發展 AI，世界人工智慧合作組織在上海正式運作"
+  },
+  {
+   "anchor": "card-3",
+   "category": "政策",
+   "en": "Taiwan to Probe Firms Sanctioned by US Over Chip Diversion",
+   "entryNo": 3,
+   "is_top3": true,
+   "n": 3,
+   "note": "Bloomberg 與 Focus Taiwan 兩來源一致確認經濟部 12 月 19 日聲明。",
+   "one_line_summary": "美國商務部 12 月 18 日將 47 個實體列入 Entity List，其中台灣有 10 家企業與 2 名個人，涉先進晶片與伺服器轉運。台灣經濟部 12 月 19 日表示將訪查相關企業、檢視出口紀錄，確認是否違反國內規定。經濟部並表示將與美方合作打擊非法轉運；部分被列名者已在台被起訴，另有企業表示將申請除名。此案把台灣供應鏈推到美中 AI 晶片管制的第一線，企業合規與出口審查壓力同步升高。調查結果與除名申請進展尚未公布，涉案企業的實際角色仍待官方認定。",
+   "one_line_summary_en": "The US Commerce Department added 47 entities to its Entity List on December 18, including 10 Taiwanese companies and two individuals, over diversion of advanced chips and servers. Taiwan's Ministry of Economic Affairs said on December 19 it will visit the firms and review export records to check for violations of domestic rules. The ministry said it will cooperate with the US against illegal diversion; some listed parties already face prosecution in Taiwan, while others say they will seek removal. The case puts Taiwan's supply chain on the front line of US–China AI chip controls, raising compliance and export-screening pressure. Investigation findings and delisting progress have not been published, and the firms' actual roles await official determination.",
+   "paras": [
+    "美國商務部 12 月 18 日將 47 個實體列入 Entity List，其中台灣有 10 家企業與 2 名個人，涉先進晶片與伺服器轉運。",
+    "台灣經濟部 12 月 19 日表示將訪查相關企業、檢視出口紀錄，確認是否違反國內規定。",
+    "經濟部並表示將與美方合作打擊非法轉運；部分被列名者已在台被起訴，另有企業表示將申請除名。",
+    "此案把台灣供應鏈推到美中 AI 晶片管制的第一線，企業合規與出口審查壓力同步升高。",
+    "調查結果與除名申請進展尚未公布，涉案企業的實際角色仍待官方認定。"
+   ],
+   "paras_en": [
+    "The US Commerce Department added 47 entities to its Entity List on December 18, including 10 Taiwanese companies and two individuals, over diversion of advanced chips and servers.",
+    "Taiwan's Ministry of Economic Affairs said on December 19 it will visit the firms and review export records to check for violations of domestic rules.",
+    "The ministry said it will cooperate with the US against illegal diversion; some listed parties already face prosecution in Taiwan, while others say they will seek removal.",
+    "The case puts Taiwan's supply chain on the front line of US–China AI chip controls, raising compliance and export-screening pressure.",
+    "Investigation findings and delisting progress have not been published, and the firms' actual roles await official determination."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-19/taiwan-to-investigate-firms-sanctioned-by-us-over-chip-diversion"
+    },
+    {
+     "label": "Focus Taiwan",
+     "url": "https://focustaiwan.tw/business/202612190006"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "Bloomberg",
+     "published_at": "2026-12-19T08:44:06+00:00",
+     "timezone": "GMT",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-19/taiwan-to-investigate-firms-sanctioned-by-us-over-chip-diversion"
+    },
+    {
+     "name": "Focus Taiwan",
+     "published_at": "2026-12-19T15:27:00+08:00",
+     "timezone": "Asia/Taipei",
+     "url": "https://focustaiwan.tw/business/202612190006"
+    }
+   ],
+   "summary_zh": "美國商務部 12 月 18 日將 47 個實體列入 Entity List，其中台灣有 10 家企業與 2 名個人，涉先進晶片與伺服器轉運。台灣經濟部 12 月 19 日表示將訪查相關企業、檢視出口紀錄，確認是否違反國內規定。經濟部並表示將與美方合作打擊非法轉運；部分被列名者已在台被起訴，另有企業表示將申請除名。此案把台灣供應鏈推到美中 AI 晶片管制的第一線，企業合規與出口審查壓力同步升高。調查結果與除名申請進展尚未公布，涉案企業的實際角色仍待官方認定。",
+   "summary_en": "The US Commerce Department added 47 entities to its Entity List on December 18, including 10 Taiwanese companies and two individuals, over diversion of advanced chips and servers. Taiwan's Ministry of Economic Affairs said on December 19 it will visit the firms and review export records to check for violations of domestic rules. The ministry said it will cooperate with the US against illegal diversion; some listed parties already face prosecution in Taiwan, while others say they will seek removal. The case puts Taiwan's supply chain on the front line of US–China AI chip controls, raising compliance and export-screening pressure. Investigation findings and delisting progress have not been published, and the firms' actual roles await official determination.",
+   "tag": "policy",
+   "tagLabel": "政策",
+   "title": "台灣經濟部將調查被美國列入實體清單的本地企業",
+   "title_en": "Taiwan to Probe Firms Sanctioned by US Over Chip Diversion",
+   "title_zh": "台灣經濟部將調查被美國列入實體清單的本地企業"
+  },
+  {
+   "anchor": "card-4",
+   "category": "研究",
+   "en": "Leading Google DeepMind researcher Neel Nanda resigns, warns AI 'going too fast'",
+   "entryNo": 4,
+   "is_top3": false,
+   "n": 4,
+   "note": "邊界條目：事件在 12 月 18 日、視窗內廣泛報導，兩來源一致；離職確切日期兩說並存已註明。",
+   "one_line_summary": "領導 Google DeepMind 機制可解釋性團隊三年的 Neel Nanda 宣布辭職，認為領域來不及解決 AI 安全與可解釋性問題。他呼籲放慢開發、加速安全研究，並將加入獨立評估組織 METR。Nanda 估計思維鏈監測可能只剩數月至一年有效期，並警告「AI 車諾比」式的事故風險。他的離職與 Anthropic 同期放慢前沿節奏的主張互相呼應，顯示安全陣營的焦慮正從評論走向人事行動。辭職公告在 12 月 18 日、實際離職日有報導稱 12 月 17 日，兩說並存，未確認。",
+   "one_line_summary_en": "Neel Nanda, who led Google DeepMind's mechanistic interpretability team for three years, has resigned, saying the field cannot solve AI safety and interpretability in time. He called for slowing development and accelerating safety research, and will join the independent evaluator METR. Nanda estimates chain-of-thought monitoring may remain effective for only months to a year, and warned of an 'AI Chernobyl' style accident. His departure echoes Anthropic's concurrent push to pace the frontier, showing safety-camp anxiety moving from commentary to personnel decisions. The announcement came on December 18; some reports put his actual departure on December 17, and the discrepancy is unconfirmed.",
+   "paras": [
+    "領導 Google DeepMind 機制可解釋性團隊三年的 Neel Nanda 宣布辭職，認為領域來不及解決 AI 安全與可解釋性問題。",
+    "他呼籲放慢開發、加速安全研究，並將加入獨立評估組織 METR。",
+    "Nanda 估計思維鏈監測可能只剩數月至一年有效期，並警告「AI 車諾比」式的事故風險。",
+    "他的離職與 Anthropic 同期放慢前沿節奏的主張互相呼應，顯示安全陣營的焦慮正從評論走向人事行動。",
+    "辭職公告在 12 月 18 日、實際離職日有報導稱 12 月 17 日，兩說並存，未確認。"
+   ],
+   "paras_en": [
+    "Neel Nanda, who led Google DeepMind's mechanistic interpretability team for three years, has resigned, saying the field cannot solve AI safety and interpretability in time.",
+    "He called for slowing development and accelerating safety research, and will join the independent evaluator METR.",
+    "Nanda estimates chain-of-thought monitoring may remain effective for only months to a year, and warned of an 'AI Chernobyl' style accident.",
+    "His departure echoes Anthropic's concurrent push to pace the frontier, showing safety-camp anxiety moving from commentary to personnel decisions.",
+    "The announcement came on December 18; some reports put his actual departure on December 17, and the discrepancy is unconfirmed."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "Moneycontrol",
+     "url": "https://www.moneycontrol.com/artificial-intelligence/leading-google-deepmind-researcher-neel-nanda-resigns-warns-ai-going-too-fast-article-14107400.html/amp"
+    },
+    {
+     "label": "The Statesman",
+     "url": "https://www.thestatesman.com/technology/google-deepmind-researcher-neel-nanda-resigns-warns-of-potential-ai-chernobyl-1503676237.html"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "Moneycontrol",
+     "published_at": "2026-12-19T08:24:00+05:30",
+     "timezone": "IST",
+     "url": "https://www.moneycontrol.com/artificial-intelligence/leading-google-deepmind-researcher-neel-nanda-resigns-warns-ai-going-too-fast-article-14107400.html/amp"
+    },
+    {
+     "name": "The Statesman",
+     "published_at": "2026-12-19T04:44:00+00:00",
+     "timezone": "UTC",
+     "url": "https://www.thestatesman.com/technology/google-deepmind-researcher-neel-nanda-resigns-warns-of-potential-ai-chernobyl-1503676237.html"
+    }
+   ],
+   "summary_zh": "領導 Google DeepMind 機制可解釋性團隊三年的 Neel Nanda 宣布辭職，認為領域來不及解決 AI 安全與可解釋性問題。他呼籲放慢開發、加速安全研究，並將加入獨立評估組織 METR。Nanda 估計思維鏈監測可能只剩數月至一年有效期，並警告「AI 車諾比」式的事故風險。他的離職與 Anthropic 同期放慢前沿節奏的主張互相呼應，顯示安全陣營的焦慮正從評論走向人事行動。辭職公告在 12 月 18 日、實際離職日有報導稱 12 月 17 日，兩說並存，未確認。",
+   "summary_en": "Neel Nanda, who led Google DeepMind's mechanistic interpretability team for three years, has resigned, saying the field cannot solve AI safety and interpretability in time. He called for slowing development and accelerating safety research, and will join the independent evaluator METR. Nanda estimates chain-of-thought monitoring may remain effective for only months to a year, and warned of an 'AI Chernobyl' style accident. His departure echoes Anthropic's concurrent push to pace the frontier, showing safety-camp anxiety moving from commentary to personnel decisions. The announcement came on December 18; some reports put his actual departure on December 17, and the discrepancy is unconfirmed.",
+   "tag": "research",
+   "tagLabel": "研究",
+   "title": "DeepMind 可解釋性團隊負責人 Neel Nanda 辭職，警告 AI「太快了」",
+   "title_en": "Leading Google DeepMind researcher Neel Nanda resigns, warns AI 'going too fast'",
+   "title_zh": "DeepMind 可解釋性團隊負責人 Neel Nanda 辭職，警告 AI「太快了」"
+  },
+  {
+   "anchor": "card-5",
+   "category": "融資",
+   "en": "Anthropic closes above $2 trillion market cap ahead of Nasdaq-100 entry",
+   "entryNo": 5,
+   "is_top3": false,
+   "n": 5,
+   "note": "邊界條目：12 月 18 日美股收盤事件，科技新報與 Business Today 兩來源一致；被動買盤金額為估計。",
+   "one_line_summary": "Anthropic 股價 12 月 18 日上漲約 12.78% 至紀錄 155.07 美元，以流通股計算市值約 2.07 兆美元，首度收盤站上 2 兆美元。其市值躍居美國第七大企業，超越博通、台積電與 Meta。公司將於 12 月 21 日美股開盤前正式納入那斯達克 100 指數，被動資金配置需求被視為漲勢推力之一，買盤估計各家不一。Piper Sandler 首度給予買進評等、目標價每股 170 美元。市值與指數納入推升的是資金面定價，與公司同日主張放慢前沿開發節奏形成鮮明對比。",
+   "one_line_summary_en": "Anthropic shares rose about 12.78% on December 18 to a record US$155.07, putting its market capitalisation near US$2.07 trillion and closing above US$2 trillion for the first time. It became the seventh-largest US company by market value, ahead of Broadcom, TSMC and Meta. The company joins the Nasdaq-100 before the open on December 21, and expected passive-fund buying — estimates vary — is seen as one driver of the rally. Piper Sandler initiated coverage with a buy rating and a US$170 price target. The market-cap milestone prices in capital flows, in sharp contrast to the company's same-week argument for pacing frontier development.",
+   "paras": [
+    "Anthropic 股價 12 月 18 日上漲約 12.78% 至紀錄 155.07 美元，以流通股計算市值約 2.07 兆美元，首度收盤站上 2 兆美元。",
+    "其市值躍居美國第七大企業，超越博通、台積電與 Meta。",
+    "公司將於 12 月 21 日美股開盤前正式納入那斯達克 100 指數，被動資金配置需求被視為漲勢推力之一，買盤估計各家不一。",
+    "Piper Sandler 首度給予買進評等、目標價每股 170 美元。",
+    "市值與指數納入推升的是資金面定價，與公司同日主張放慢前沿開發節奏形成鮮明對比。"
+   ],
+   "paras_en": [
+    "Anthropic shares rose about 12.78% on December 18 to a record US$155.07, putting its market capitalisation near US$2.07 trillion and closing above US$2 trillion for the first time.",
+    "It became the seventh-largest US company by market value, ahead of Broadcom, TSMC and Meta.",
+    "The company joins the Nasdaq-100 before the open on December 21, and expected passive-fund buying — estimates vary — is seen as one driver of the rally.",
+    "Piper Sandler initiated coverage with a buy rating and a US$170 price target.",
+    "The market-cap milestone prices in capital flows, in sharp contrast to the company's same-week argument for pacing frontier development."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "科技新報",
+     "url": "https://finance.technews.tw/2026/12/19/anthropics-market-cap-surpasses-2-trillion/"
+    },
+    {
+     "label": "Business Today",
+     "url": "https://www.businesstoday.in/markets/story/anthropic-tops-2-trillion-valuation-ahead-of-nasdaq-100-debut-overtakes-meta-tsmc-574486-2026-12-19"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "科技新報",
+     "published_at": "2026-12-19",
+     "timezone": "Asia/Taipei",
+     "url": "https://finance.technews.tw/2026/12/19/anthropics-market-cap-surpasses-2-trillion/"
+    },
+    {
+     "name": "Business Today",
+     "published_at": "2026-12-19",
+     "timezone": "未確認",
+     "url": "https://www.businesstoday.in/markets/story/anthropic-tops-2-trillion-valuation-ahead-of-nasdaq-100-debut-overtakes-meta-tsmc-574486-2026-12-19"
+    }
+   ],
+   "summary_zh": "Anthropic 股價 12 月 18 日上漲約 12.78% 至紀錄 155.07 美元，以流通股計算市值約 2.07 兆美元，首度收盤站上 2 兆美元。其市值躍居美國第七大企業，超越博通、台積電與 Meta。公司將於 12 月 21 日美股開盤前正式納入那斯達克 100 指數，被動資金配置需求被視為漲勢推力之一，買盤估計各家不一。Piper Sandler 首度給予買進評等、目標價每股 170 美元。市值與指數納入推升的是資金面定價，與公司同日主張放慢前沿開發節奏形成鮮明對比。",
+   "summary_en": "Anthropic shares rose about 12.78% on December 18 to a record US$155.07, putting its market capitalisation near US$2.07 trillion and closing above US$2 trillion for the first time. It became the seventh-largest US company by market value, ahead of Broadcom, TSMC and Meta. The company joins the Nasdaq-100 before the open on December 21, and expected passive-fund buying — estimates vary — is seen as one driver of the rally. Piper Sandler initiated coverage with a buy rating and a US$170 price target. The market-cap milestone prices in capital flows, in sharp contrast to the company's same-week argument for pacing frontier development.",
+   "tag": "funding",
+   "tagLabel": "融資",
+   "title": "Anthropic 市值首度收盤突破 2 兆美元，將納入那斯達克 100 指數",
+   "title_en": "Anthropic closes above $2 trillion market cap ahead of Nasdaq-100 entry",
+   "title_zh": "Anthropic 市值首度收盤突破 2 兆美元，將納入那斯達克 100 指數"
+  },
+  {
+   "anchor": "card-6",
+   "category": "開源",
+   "en": "未確認",
+   "entryNo": 6,
+   "is_top3": false,
+   "n": 6,
+   "note": "發布類方案 B：兩獨立來源一致給出 12 月 18 日發布日，通過。",
+   "one_line_summary": "Meta Superintelligence Labs 12 月 18 日以 Apache 2.0 釋出約 29.6B 參數多模態模型 Muse Glimmer 1.5。模型支援文字、影像與影片輸入，上下文逾 100 萬 token，主打本地 agent 使用。4-bit 版本宣稱可在 24GB 顯卡或 32GB Mac 上本地運行，並附開源推論引擎 muse-inference。本地可跑的 30B 級 agent 模型降低了隱私敏感與離線場景的部署門檻，也加劇開源權重競爭。效能與硬體需求為發布方說法，獨立複跑結果仍待社群驗證。",
+   "one_line_summary_en": "Meta Superintelligence Labs released Muse Glimmer 1.5, a roughly 29.6B-parameter multimodal model, under Apache 2.0 on December 18. The model accepts text, image and video input with a context window over one million tokens, aimed at local agent use. The 4-bit build is claimed to run locally on a 24GB GPU or a 32GB Mac, alongside the open-source muse-inference engine. A locally runnable 30B-class agent model lowers deployment barriers for privacy-sensitive and offline use, and intensifies open-weights competition. Performance and hardware claims are the publisher's; independent replication is still pending.",
+   "paras": [
+    "Meta Superintelligence Labs 12 月 18 日以 Apache 2.0 釋出約 29.6B 參數多模態模型 Muse Glimmer 1.5。",
+    "模型支援文字、影像與影片輸入，上下文逾 100 萬 token，主打本地 agent 使用。",
+    "4-bit 版本宣稱可在 24GB 顯卡或 32GB Mac 上本地運行，並附開源推論引擎 muse-inference。",
+    "本地可跑的 30B 級 agent 模型降低了隱私敏感與離線場景的部署門檻，也加劇開源權重競爭。",
+    "效能與硬體需求為發布方說法，獨立複跑結果仍待社群驗證。"
+   ],
+   "paras_en": [
+    "Meta Superintelligence Labs released Muse Glimmer 1.5, a roughly 29.6B-parameter multimodal model, under Apache 2.0 on December 18.",
+    "The model accepts text, image and video input with a context window over one million tokens, aimed at local agent use.",
+    "The 4-bit build is claimed to run locally on a 24GB GPU or a 32GB Mac, alongside the open-source muse-inference engine.",
+    "A locally runnable 30B-class agent model lowers deployment barriers for privacy-sensitive and offline use, and intensifies open-weights competition.",
+    "Performance and hardware claims are the publisher's; independent replication is still pending."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "NeuralBrew",
+     "url": "https://neuralbrew.ai/en/articles/2026/12/meta-muse-glimmer-1-5-30b-apache-local-muse-inference/"
+    },
+    {
+     "label": "AI Scout Daily",
+     "url": "https://aiscoutdaily.com/news/meta-muse-glimmer-1-5-30b-open-weights-local-benchmarks"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "NeuralBrew",
+     "published_at": "2026-12-19T07:22:00+01:00",
+     "timezone": "CET",
+     "url": "https://neuralbrew.ai/en/articles/2026/12/meta-muse-glimmer-1-5-30b-apache-local-muse-inference/"
+    },
+    {
+     "name": "AI Scout Daily",
+     "published_at": "2026-12-19",
+     "timezone": "未確認",
+     "url": "https://aiscoutdaily.com/news/meta-muse-glimmer-1-5-30b-open-weights-local-benchmarks"
+    }
+   ],
+   "summary_zh": "Meta Superintelligence Labs 12 月 18 日以 Apache 2.0 釋出約 29.6B 參數多模態模型 Muse Glimmer 1.5。模型支援文字、影像與影片輸入，上下文逾 100 萬 token，主打本地 agent 使用。4-bit 版本宣稱可在 24GB 顯卡或 32GB Mac 上本地運行，並附開源推論引擎 muse-inference。本地可跑的 30B 級 agent 模型降低了隱私敏感與離線場景的部署門檻，也加劇開源權重競爭。效能與硬體需求為發布方說法，獨立複跑結果仍待社群驗證。",
+   "summary_en": "Meta Superintelligence Labs released Muse Glimmer 1.5, a roughly 29.6B-parameter multimodal model, under Apache 2.0 on December 18. The model accepts text, image and video input with a context window over one million tokens, aimed at local agent use. The 4-bit build is claimed to run locally on a 24GB GPU or a 32GB Mac, alongside the open-source muse-inference engine. A locally runnable 30B-class agent model lowers deployment barriers for privacy-sensitive and offline use, and intensifies open-weights competition. Performance and hardware claims are the publisher's; independent replication is still pending.",
+   "tag": "oss",
+   "tagLabel": "開源",
+   "title": "Meta 開源 Muse Glimmer 1.5：30B 本地 agent 模型",
+   "title_en": "未確認",
+   "title_zh": "Meta 開源 Muse Glimmer 1.5：30B 本地 agent 模型"
+  },
+  {
+   "anchor": "card-7",
+   "category": "開源",
+   "en": "未確認",
+   "entryNo": 7,
+   "is_top3": false,
+   "n": 7,
+   "note": "發布類方案 B：兩來源一致給出 12 月 18 日上架日，通過；跑分為自報。",
+   "one_line_summary": "NVIDIA 12 月 18 日釋出 Nemotron-Labs Cascade-3，30B MoE 架構、每 token 啟用約 3B，開源權重主打 agent 編碼。NVIDIA 自報 Terminal-Bench 2.1 得分 85.3、SWE-bench Verified 75.7。模型已上架 Hugging Face，技術報告尚未發布。以小啟用參數換取編碼 agent 效能，是開源模型在推論成本上對閉源前沿的直接回應。跑分皆為 NVIDIA 自報、未經獨立複現，引用時須註明。",
+   "one_line_summary_en": "NVIDIA released Nemotron-Labs Cascade-3 on December 18, a 30B MoE model activating about 3B parameters per token, with open weights aimed at coding agents. NVIDIA reports 85.3 on Terminal-Bench 2.1 and 75.7 on SWE-bench Verified. The model is on Hugging Face; the technical report has not yet been published. Trading small active parameters for coding-agent performance is open models' direct answer to closed frontier systems on inference cost. All benchmark figures are NVIDIA-reported and not independently replicated.",
+   "paras": [
+    "NVIDIA 12 月 18 日釋出 Nemotron-Labs Cascade-3，30B MoE 架構、每 token 啟用約 3B，開源權重主打 agent 編碼。",
+    "NVIDIA 自報 Terminal-Bench 2.1 得分 85.3、SWE-bench Verified 75.7。",
+    "模型已上架 Hugging Face，技術報告尚未發布。",
+    "以小啟用參數換取編碼 agent 效能，是開源模型在推論成本上對閉源前沿的直接回應。",
+    "跑分皆為 NVIDIA 自報、未經獨立複現，引用時須註明。"
+   ],
+   "paras_en": [
+    "NVIDIA released Nemotron-Labs Cascade-3 on December 18, a 30B MoE model activating about 3B parameters per token, with open weights aimed at coding agents.",
+    "NVIDIA reports 85.3 on Terminal-Bench 2.1 and 75.7 on SWE-bench Verified.",
+    "The model is on Hugging Face; the technical report has not yet been published.",
+    "Trading small active parameters for coding-agent performance is open models' direct answer to closed frontier systems on inference cost.",
+    "All benchmark figures are NVIDIA-reported and not independently replicated."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "Growth Engineer",
+     "url": "https://growthengineer.ai/news/nvidia-releases-nemotron-cascade-3-open-30b-coding-agent-model"
+    },
+    {
+     "label": "Hugging Face",
+     "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "Growth Engineer",
+     "published_at": "2026-12-19",
+     "timezone": "未確認",
+     "url": "https://growthengineer.ai/news/nvidia-releases-nemotron-cascade-3-open-30b-coding-agent-model"
+    },
+    {
+     "name": "Hugging Face",
+     "published_at": "2026-12-18",
+     "timezone": "未確認",
+     "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
+    }
+   ],
+   "summary_zh": "NVIDIA 12 月 18 日釋出 Nemotron-Labs Cascade-3，30B MoE 架構、每 token 啟用約 3B，開源權重主打 agent 編碼。NVIDIA 自報 Terminal-Bench 2.1 得分 85.3、SWE-bench Verified 75.7。模型已上架 Hugging Face，技術報告尚未發布。以小啟用參數換取編碼 agent 效能，是開源模型在推論成本上對閉源前沿的直接回應。跑分皆為 NVIDIA 自報、未經獨立複現，引用時須註明。",
+   "summary_en": "NVIDIA released Nemotron-Labs Cascade-3 on December 18, a 30B MoE model activating about 3B parameters per token, with open weights aimed at coding agents. NVIDIA reports 85.3 on Terminal-Bench 2.1 and 75.7 on SWE-bench Verified. The model is on Hugging Face; the technical report has not yet been published. Trading small active parameters for coding-agent performance is open models' direct answer to closed frontier systems on inference cost. All benchmark figures are NVIDIA-reported and not independently replicated.",
+   "tag": "oss",
+   "tagLabel": "開源",
+   "title": "NVIDIA 開源 Nemotron-Labs Cascade-3 編碼模型",
+   "title_en": "未確認",
+   "title_zh": "NVIDIA 開源 Nemotron-Labs Cascade-3 編碼模型"
+  },
+  {
+   "anchor": "card-8",
+   "category": "開源",
+   "en": "Ollama 0.40.25 runs Mistral 5 Nano and Flash",
+   "entryNo": 8,
+   "is_top3": false,
+   "n": 8,
+   "note": "發布類方案 B：兩來源一致給出 12 月 19 日發布日，通過。",
+   "one_line_summary": "Ollama 0.40.25 於 12 月 19 日發布，MLX 引擎新增 Mistral 5（代號 NemoChonk）支援。GGUF 與 Mac MLX 版皆可跑 Nano（95B、啟用約 7B，4-bit 下載約 53GB）與 Flash（422B、啟用約 24B，約 232GB），兩者皆標示 100 萬 token 上下文。Meta 的 Muse Glimmer 1.5 亦由預覽轉入穩定版目錄。新模型發布後數日內即進入主流本地運行工具，顯示本地推論生態的跟進速度已成為開源競爭的一部分。Ollama 頁面描述影像輸入、但標籤表僅列文字，視覺支援未確認。",
+   "one_line_summary_en": "Ollama 0.40.25 shipped on December 19, adding Mistral 5 (codename NemoChonk) support to its MLX engine. Both GGUF and Mac MLX builds can run Nano (95B, about 7B active, roughly 53GB at 4-bit) and Flash (422B, about 24B active, roughly 232GB), each listed with a one-million-token context. Meta's Muse Glimmer 1.5 also moved from preview into the stable catalogue. New models reaching mainstream local runtimes within days shows follow-through speed in the local-inference ecosystem is now part of open-source competition. Ollama's page describes image input while its tag table lists text only; vision support is unconfirmed.",
+   "paras": [
+    "Ollama 0.40.25 於 12 月 19 日發布，MLX 引擎新增 Mistral 5（代號 NemoChonk）支援。",
+    "GGUF 與 Mac MLX 版皆可跑 Nano（95B、啟用約 7B，4-bit 下載約 53GB）與 Flash（422B、啟用約 24B，約 232GB），兩者皆標示 100 萬 token 上下文。",
+    "Meta 的 Muse Glimmer 1.5 亦由預覽轉入穩定版目錄。",
+    "新模型發布後數日內即進入主流本地運行工具，顯示本地推論生態的跟進速度已成為開源競爭的一部分。",
+    "Ollama 頁面描述影像輸入、但標籤表僅列文字，視覺支援未確認。"
+   ],
+   "paras_en": [
+    "Ollama 0.40.25 shipped on December 19, adding Mistral 5 (codename NemoChonk) support to its MLX engine.",
+    "Both GGUF and Mac MLX builds can run Nano (95B, about 7B active, roughly 53GB at 4-bit) and Flash (422B, about 24B active, roughly 232GB), each listed with a one-million-token context.",
+    "Meta's Muse Glimmer 1.5 also moved from preview into the stable catalogue.",
+    "New models reaching mainstream local runtimes within days shows follow-through speed in the local-inference ecosystem is now part of open-source competition.",
+    "Ollama's page describes image input while its tag table lists text only; vision support is unconfirmed."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "GeekByte",
+     "url": "https://geekbyte.com/post/ollama-0-40-25-mistral-5-nano-flash/"
+    },
+    {
+     "label": "VersionUpdates",
+     "url": "https://versionupdates.com/posts/ollama-0-40-25-release-notes"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "GeekByte",
+     "published_at": "2026-12-20T00:24:00+00:00",
+     "timezone": "UTC",
+     "url": "https://geekbyte.com/post/ollama-0-40-25-mistral-5-nano-flash/"
+    },
+    {
+     "name": "VersionUpdates",
+     "published_at": "2026-12-19",
+     "timezone": "未確認",
+     "url": "https://versionupdates.com/posts/ollama-0-40-25-release-notes"
+    }
+   ],
+   "summary_zh": "Ollama 0.40.25 於 12 月 19 日發布，MLX 引擎新增 Mistral 5（代號 NemoChonk）支援。GGUF 與 Mac MLX 版皆可跑 Nano（95B、啟用約 7B，4-bit 下載約 53GB）與 Flash（422B、啟用約 24B，約 232GB），兩者皆標示 100 萬 token 上下文。Meta 的 Muse Glimmer 1.5 亦由預覽轉入穩定版目錄。新模型發布後數日內即進入主流本地運行工具，顯示本地推論生態的跟進速度已成為開源競爭的一部分。Ollama 頁面描述影像輸入、但標籤表僅列文字，視覺支援未確認。",
+   "summary_en": "Ollama 0.40.25 shipped on December 19, adding Mistral 5 (codename NemoChonk) support to its MLX engine. Both GGUF and Mac MLX builds can run Nano (95B, about 7B active, roughly 53GB at 4-bit) and Flash (422B, about 24B active, roughly 232GB), each listed with a one-million-token context. Meta's Muse Glimmer 1.5 also moved from preview into the stable catalogue. New models reaching mainstream local runtimes within days shows follow-through speed in the local-inference ecosystem is now part of open-source competition. Ollama's page describes image input while its tag table lists text only; vision support is unconfirmed.",
+   "tag": "oss",
+   "tagLabel": "開源",
+   "title": "Ollama 0.40.25 發布，支援 Mistral 5 與 Muse Glimmer 1.5 本地運行",
+   "title_en": "Ollama 0.40.25 runs Mistral 5 Nano and Flash",
+   "title_zh": "Ollama 0.40.25 發布，支援 Mistral 5 與 Muse Glimmer 1.5 本地運行"
+  },
+  {
+   "anchor": "card-9",
+   "category": "研究",
+   "en": "Three bugs in Anthropic's verified Rattle parser",
+   "entryNo": 9,
+   "is_top3": false,
+   "n": 9,
+   "note": "bug 公布日 12 月 19 日經原文與彙整兩來源一致；Rattle 開源日為 12 月 17 日，未寫成當日發布。",
+   "one_line_summary": "Anthropic 形式化驗證語言 Rattle 於 12 月 17 日以研究預覽形式開源，主打 parser 經形式化驗證。12 月 19 日，開發者 Modestas Valauskas 公布三個可重現的誤拒案例，每個都附僅差一個 token 的對照組。關鍵在於證明並未失效：parser 忠實執行了 AnTT 文法規格，錯誤出在規格本身。截至 12 月 19 日，repo 仍停在初始 commit，三處皆未修復，Anthropic 亦未公開回應。此案提醒：形式化驗證保證的是「實作符合規格」，規格寫錯時，證明越嚴格、錯誤越被忠實執行。",
+   "one_line_summary_en": "Anthropic's formally verified language Rattle was open-sourced as a research preview on December 17, touting a verified parser. On December 19, developer Modestas Valauskas published three reproducible false-rejection cases, each with a control differing by a single token. The proofs did not fail: the parser faithfully implements the AnTT grammar specification, and the errors are in the specification itself. As of December 19 the repository remains at its initial commit, none of the three is fixed, and Anthropic has not publicly responded. The case is a reminder that formal verification guarantees implementation matches specification — when the specification is wrong, stricter proofs execute the error more faithfully.",
+   "paras": [
+    "Anthropic 形式化驗證語言 Rattle 於 12 月 17 日以研究預覽形式開源，主打 parser 經形式化驗證。",
+    "12 月 19 日，開發者 Modestas Valauskas 公布三個可重現的誤拒案例，每個都附僅差一個 token 的對照組。",
+    "關鍵在於證明並未失效：parser 忠實執行了 AnTT 文法規格，錯誤出在規格本身。",
+    "截至 12 月 19 日，repo 仍停在初始 commit，三處皆未修復，Anthropic 亦未公開回應。",
+    "此案提醒：形式化驗證保證的是「實作符合規格」，規格寫錯時，證明越嚴格、錯誤越被忠實執行。"
+   ],
+   "paras_en": [
+    "Anthropic's formally verified language Rattle was open-sourced as a research preview on December 17, touting a verified parser.",
+    "On December 19, developer Modestas Valauskas published three reproducible false-rejection cases, each with a control differing by a single token.",
+    "The proofs did not fail: the parser faithfully implements the AnTT grammar specification, and the errors are in the specification itself.",
+    "As of December 19 the repository remains at its initial commit, none of the three is fixed, and Anthropic has not publicly responded.",
+    "The case is a reminder that formal verification guarantees implementation matches specification — when the specification is wrong, stricter proofs execute the error more faithfully."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "Modestas Valauskas",
+     "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/"
+    },
+    {
+     "label": "sysnote",
+     "url": "https://sysnote.net/news/three-bugs-in-anthropic-s-verified-rattle-parser-trace-back-to-its-antt-grammar"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "Modestas Valauskas",
+     "published_at": "2026-12-19",
+     "timezone": "未確認",
+     "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/"
+    },
+    {
+     "name": "sysnote",
+     "published_at": "2026-12-19T05:18:00+00:00",
+     "timezone": "UTC",
+     "url": "https://sysnote.net/news/three-bugs-in-anthropic-s-verified-rattle-parser-trace-back-to-its-antt-grammar"
+    }
+   ],
+   "summary_zh": "Anthropic 形式化驗證語言 Rattle 於 12 月 17 日以研究預覽形式開源，主打 parser 經形式化驗證。12 月 19 日，開發者 Modestas Valauskas 公布三個可重現的誤拒案例，每個都附僅差一個 token 的對照組。關鍵在於證明並未失效：parser 忠實執行了 AnTT 文法規格，錯誤出在規格本身。截至 12 月 19 日，repo 仍停在初始 commit，三處皆未修復，Anthropic 亦未公開回應。此案提醒：形式化驗證保證的是「實作符合規格」，規格寫錯時，證明越嚴格、錯誤越被忠實執行。",
+   "summary_en": "Anthropic's formally verified language Rattle was open-sourced as a research preview on December 17, touting a verified parser. On December 19, developer Modestas Valauskas published three reproducible false-rejection cases, each with a control differing by a single token. The proofs did not fail: the parser faithfully implements the AnTT grammar specification, and the errors are in the specification itself. As of December 19 the repository remains at its initial commit, none of the three is fixed, and Anthropic has not publicly responded. The case is a reminder that formal verification guarantees implementation matches specification — when the specification is wrong, stricter proofs execute the error more faithfully.",
+   "tag": "research",
+   "tagLabel": "研究",
+   "title": "Anthropic 形式化驗證語言 Rattle 被找出三個 parser bug",
+   "title_en": "Three bugs in Anthropic's verified Rattle parser",
+   "title_zh": "Anthropic 形式化驗證語言 Rattle 被找出三個 parser bug"
+  },
+  {
+   "anchor": "card-10",
+   "category": "應用",
+   "en": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+   "entryNo": 10,
+   "is_top3": false,
+   "n": 10,
+   "note": "單一媒體報導，內文以「據 TechCrunch 報導」表述，不寫斷言日期。",
+   "one_line_summary": "美國聯邦航空總署航管人員 Michael Rejent 向國會揭露，AI 工具 SMART 倉促整合後，多次建議與地方專家判斷相矛盾。TechCrunch 12 月 19 日報導指出，FAA 署長正推動由 AI 承擔部分航管職責，包括高空航空器監督。吹哨者稱倉促上線令航管人員「困惑且挫折」。此案凸顯安全關鍵場域導入 AI 的驗證、責任歸屬與人機分工問題。揭露的確切日期與 FAA 正式回應未確認。",
+   "one_line_summary_en": "FAA air traffic controller Michael Rejent told Congress that the hastily integrated AI tool SMART repeatedly contradicted local expert judgement. TechCrunch reported on December 19 that the FAA administrator is pushing for AI to take on some controller duties, including high-altitude aircraft oversight. The whistleblower says the rushed rollout left controllers 'confused and frustrated'. The case highlights validation, accountability and human–machine division of labour when AI enters safety-critical work. The exact disclosure date and the FAA's formal response are unconfirmed.",
+   "paras": [
+    "美國聯邦航空總署航管人員 Michael Rejent 向國會揭露，AI 工具 SMART 倉促整合後，多次建議與地方專家判斷相矛盾。",
+    "TechCrunch 12 月 19 日報導指出，FAA 署長正推動由 AI 承擔部分航管職責，包括高空航空器監督。",
+    "吹哨者稱倉促上線令航管人員「困惑且挫折」。",
+    "此案凸顯安全關鍵場域導入 AI 的驗證、責任歸屬與人機分工問題。",
+    "揭露的確切日期與 FAA 正式回應未確認。"
+   ],
+   "paras_en": [
+    "FAA air traffic controller Michael Rejent told Congress that the hastily integrated AI tool SMART repeatedly contradicted local expert judgement.",
+    "TechCrunch reported on December 19 that the FAA administrator is pushing for AI to take on some controller duties, including high-altitude aircraft oversight.",
+    "The whistleblower says the rushed rollout left controllers 'confused and frustrated'.",
+    "The case highlights validation, accountability and human–machine division of labour when AI enters safety-critical work.",
+    "The exact disclosure date and the FAA's formal response are unconfirmed."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "TechCrunch",
+     "published_at": "2026-12-19T12:43:00-08:00",
+     "timezone": "PST",
+     "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+    }
+   ],
+   "summary_zh": "美國聯邦航空總署航管人員 Michael Rejent 向國會揭露，AI 工具 SMART 倉促整合後，多次建議與地方專家判斷相矛盾。TechCrunch 12 月 19 日報導指出，FAA 署長正推動由 AI 承擔部分航管職責，包括高空航空器監督。吹哨者稱倉促上線令航管人員「困惑且挫折」。此案凸顯安全關鍵場域導入 AI 的驗證、責任歸屬與人機分工問題。揭露的確切日期與 FAA 正式回應未確認。",
+   "summary_en": "FAA air traffic controller Michael Rejent told Congress that the hastily integrated AI tool SMART repeatedly contradicted local expert judgement. TechCrunch reported on December 19 that the FAA administrator is pushing for AI to take on some controller duties, including high-altitude aircraft oversight. The whistleblower says the rushed rollout left controllers 'confused and frustrated'. The case highlights validation, accountability and human–machine division of labour when AI enters safety-critical work. The exact disclosure date and the FAA's formal response are unconfirmed.",
+   "tag": "app",
+   "tagLabel": "應用",
+   "title": "FAA 吹哨者：AI 系統倉促上線令航管人員困惑挫折",
+   "title_en": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+   "title_zh": "FAA 吹哨者：AI 系統倉促上線令航管人員困惑挫折"
+  },
+  {
+   "anchor": "card-11",
+   "category": "研究",
+   "en": "Right answers scored 0 across several HELM leaderboards",
+   "entryNo": 11,
+   "is_top3": false,
+   "n": 11,
+   "note": "單一來源一手技術報告，降級為「據報告者重算」表述。",
+   "one_line_summary": "研究者 Anuja-Khatri 12 月 19 日在 GitHub 公布重算結果，指出 HELM 多個榜單的答案抽取器漏讀多種正確答案格式，導致答對給 0 分。Capabilities 的 MMLU-Pro 有 664 個正確答案未被讀取，Gemini 2.5 Flash-Lite 重算後由 0.537 升至 0.780、排名 55 升至 27。SEA-HELM 的 LINDSEA 有 5,740 筆同類問題，Llama 3.1 405B 重算後可由第 13 名升至第 1 名。公布的算術本身正確，問題出在答案抽取環節；HELM 自 2026 年 6 月起進入維護模式、不再新增官方評測。目前僅有此一手報告，HELM 團隊尚未回應，數字須以「據報告者重算」看待。",
+   "one_line_summary_en": "Researcher Anuja-Khatri published a recomputation on GitHub on December 19 showing HELM's answer extractor misses many correct-answer formats across several leaderboards, scoring right answers as zero. On Capabilities MMLU-Pro, 664 correct answers went unread; Gemini 2.5 Flash-Lite rises from 0.537 to 0.780 and from rank 55 to 27 after recomputation. SEA-HELM's LINDSEA has 5,740 such cases, and Llama 3.1 405B would move from 13th to 1st. The published arithmetic is correct; the fault is in answer extraction. HELM entered maintenance mode in June 2026 and no longer adds official evaluations. This is a single first-hand report and the HELM team has not yet responded; figures should be read as the reporter's recomputation.",
+   "paras": [
+    "研究者 Anuja-Khatri 12 月 19 日在 GitHub 公布重算結果，指出 HELM 多個榜單的答案抽取器漏讀多種正確答案格式，導致答對給 0 分。",
+    "Capabilities 的 MMLU-Pro 有 664 個正確答案未被讀取，Gemini 2.5 Flash-Lite 重算後由 0.537 升至 0.780、排名 55 升至 27。",
+    "SEA-HELM 的 LINDSEA 有 5,740 筆同類問題，Llama 3.1 405B 重算後可由第 13 名升至第 1 名。",
+    "公布的算術本身正確，問題出在答案抽取環節；HELM 自 2026 年 6 月起進入維護模式、不再新增官方評測。",
+    "目前僅有此一手報告，HELM 團隊尚未回應，數字須以「據報告者重算」看待。"
+   ],
+   "paras_en": [
+    "Researcher Anuja-Khatri published a recomputation on GitHub on December 19 showing HELM's answer extractor misses many correct-answer formats across several leaderboards, scoring right answers as zero.",
+    "On Capabilities MMLU-Pro, 664 correct answers went unread; Gemini 2.5 Flash-Lite rises from 0.537 to 0.780 and from rank 55 to 27 after recomputation.",
+    "SEA-HELM's LINDSEA has 5,740 such cases, and Llama 3.1 405B would move from 13th to 1st.",
+    "The published arithmetic is correct; the fault is in answer extraction. HELM entered maintenance mode in June 2026 and no longer adds official evaluations.",
+    "This is a single first-hand report and the HELM team has not yet responded; figures should be read as the reporter's recomputation."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "GitHub（stanford-crfm/helm）",
+     "url": "https://github.com/stanford-crfm/helm/issues/4398"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "GitHub（stanford-crfm/helm）",
+     "published_at": "2026-12-19T08:20:00+00:00",
+     "timezone": "UTC",
+     "url": "https://github.com/stanford-crfm/helm/issues/4398"
+    }
+   ],
+   "summary_zh": "研究者 Anuja-Khatri 12 月 19 日在 GitHub 公布重算結果，指出 HELM 多個榜單的答案抽取器漏讀多種正確答案格式，導致答對給 0 分。Capabilities 的 MMLU-Pro 有 664 個正確答案未被讀取，Gemini 2.5 Flash-Lite 重算後由 0.537 升至 0.780、排名 55 升至 27。SEA-HELM 的 LINDSEA 有 5,740 筆同類問題，Llama 3.1 405B 重算後可由第 13 名升至第 1 名。公布的算術本身正確，問題出在答案抽取環節；HELM 自 2026 年 6 月起進入維護模式、不再新增官方評測。目前僅有此一手報告，HELM 團隊尚未回應，數字須以「據報告者重算」看待。",
+   "summary_en": "Researcher Anuja-Khatri published a recomputation on GitHub on December 19 showing HELM's answer extractor misses many correct-answer formats across several leaderboards, scoring right answers as zero. On Capabilities MMLU-Pro, 664 correct answers went unread; Gemini 2.5 Flash-Lite rises from 0.537 to 0.780 and from rank 55 to 27 after recomputation. SEA-HELM's LINDSEA has 5,740 such cases, and Llama 3.1 405B would move from 13th to 1st. The published arithmetic is correct; the fault is in answer extraction. HELM entered maintenance mode in June 2026 and no longer adds official evaluations. This is a single first-hand report and the HELM team has not yet responded; figures should be read as the reporter's recomputation.",
+   "tag": "research",
+   "tagLabel": "研究",
+   "title": "HELM 多個榜單被指「答對卻給 0 分」，重算後排名大幅變動",
+   "title_en": "Right answers scored 0 across several HELM leaderboards",
+   "title_zh": "HELM 多個榜單被指「答對卻給 0 分」，重算後排名大幅變動"
+  },
+  {
+   "anchor": "card-12",
+   "category": "應用",
+   "en": "未確認",
+   "entryNo": 12,
+   "is_top3": false,
+   "n": 12,
+   "note": "發布類單一來源，方案 B 未通過，降級為「據 36氪報導」且不寫斷言日期。",
+   "one_line_summary": "據 36氪 12 月 19 日報導，騰訊辦公智能體 WorkBuddy 宣布內置模型已接入 Qwen4-Max。報導稱 Qwen4-Max 為新一代千問大模型、2.4 兆參數、具原生視覺能力並支援 100 萬 token 上下文。因資源緊張，訂閱用戶優先調用，未來有資源再逐步向所有用戶開放。辦公智能體接入旗艦模型顯示，中國大廠正以模型規格作為辦公產品的差異化賣點。參數與能力數字為報導轉述，未經第二來源或官方公告核實。",
+   "one_line_summary_en": "According to 36Kr on December 19, Tencent's office agent WorkBuddy has integrated Qwen4-Max as a built-in model. The report describes Qwen4-Max as a new-generation Qwen model with 2.4 trillion parameters, native vision and a one-million-token context. With capacity tight, subscribers get priority access, expanding to all users as resources allow. Flagship models inside office agents show Chinese majors using model specs to differentiate workplace products. Parameter and capability figures are relayed reporting, not verified by a second source or official announcement.",
+   "paras": [
+    "據 36氪 12 月 19 日報導，騰訊辦公智能體 WorkBuddy 宣布內置模型已接入 Qwen4-Max。",
+    "報導稱 Qwen4-Max 為新一代千問大模型、2.4 兆參數、具原生視覺能力並支援 100 萬 token 上下文。",
+    "因資源緊張，訂閱用戶優先調用，未來有資源再逐步向所有用戶開放。",
+    "辦公智能體接入旗艦模型顯示，中國大廠正以模型規格作為辦公產品的差異化賣點。",
+    "參數與能力數字為報導轉述，未經第二來源或官方公告核實。"
+   ],
+   "paras_en": [
+    "According to 36Kr on December 19, Tencent's office agent WorkBuddy has integrated Qwen4-Max as a built-in model.",
+    "The report describes Qwen4-Max as a new-generation Qwen model with 2.4 trillion parameters, native vision and a one-million-token context.",
+    "With capacity tight, subscribers get priority access, expanding to all users as resources allow.",
+    "Flagship models inside office agents show Chinese majors using model specs to differentiate workplace products.",
+    "Parameter and capability figures are relayed reporting, not verified by a second source or official announcement."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "36氪",
+     "url": "https://36kr.com/newsflashes/4118772085903360"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "36氪",
+     "published_at": "2026-12-19T14:31:00+08:00",
+     "timezone": "Asia/Shanghai",
+     "url": "https://36kr.com/newsflashes/4118772085903360"
+    }
+   ],
+   "summary_zh": "據 36氪 12 月 19 日報導，騰訊辦公智能體 WorkBuddy 宣布內置模型已接入 Qwen4-Max。報導稱 Qwen4-Max 為新一代千問大模型、2.4 兆參數、具原生視覺能力並支援 100 萬 token 上下文。因資源緊張，訂閱用戶優先調用，未來有資源再逐步向所有用戶開放。辦公智能體接入旗艦模型顯示，中國大廠正以模型規格作為辦公產品的差異化賣點。參數與能力數字為報導轉述，未經第二來源或官方公告核實。",
+   "summary_en": "According to 36Kr on December 19, Tencent's office agent WorkBuddy has integrated Qwen4-Max as a built-in model. The report describes Qwen4-Max as a new-generation Qwen model with 2.4 trillion parameters, native vision and a one-million-token context. With capacity tight, subscribers get priority access, expanding to all users as resources allow. Flagship models inside office agents show Chinese majors using model specs to differentiate workplace products. Parameter and capability figures are relayed reporting, not verified by a second source or official announcement.",
+   "tag": "app",
+   "tagLabel": "應用",
+   "title": "據 36氪報導，騰訊 WorkBuddy 內置模型接入 Qwen4-Max",
+   "title_en": "未確認",
+   "title_zh": "據 36氪報導，騰訊 WorkBuddy 內置模型接入 Qwen4-Max"
+  },
+  {
+   "anchor": "card-13",
+   "category": "政策",
+   "en": "未確認",
+   "entryNo": 13,
+   "is_top3": false,
+   "n": 13,
+   "note": "同源轉載單一來源，降級為「據報導」表述，上線日期未確認。",
+   "one_line_summary": "據 36氪轉引報導，由韓國政府與 SK 電訊、KT、Kakao 打造的公共 AI 服務「AI for All」上線三天累計下載 120 萬次。平均日活躍用戶達 203 萬。韓國政府計劃依各服務使用數據與表現，差異化分配明年用於 GPU 租賃成本的 1,700 億韓元預算。以用戶數分配算力補貼，把公共 AI 從建設競賽推向使用成效競賽。服務上線確切日期未明示，數字為同源轉載，未經第二來源核實。",
+   "one_line_summary_en": "According to 36Kr relaying Korean reporting, the public AI service 'AI for All', built by the Korean government with SK Telecom, KT and Kakao, reached 1.2 million downloads in three days. Average daily active users reached 2.03 million. The government plans to allocate next year's 170 billion won GPU-rental budget differentially based on each service's usage and performance. Tying compute subsidies to user numbers shifts public AI from a build-out race to a usage-effectiveness race. The exact launch date was not stated and figures come from a single relayed source.",
+   "paras": [
+    "據 36氪轉引報導，由韓國政府與 SK 電訊、KT、Kakao 打造的公共 AI 服務「AI for All」上線三天累計下載 120 萬次。",
+    "平均日活躍用戶達 203 萬。",
+    "韓國政府計劃依各服務使用數據與表現，差異化分配明年用於 GPU 租賃成本的 1,700 億韓元預算。",
+    "以用戶數分配算力補貼，把公共 AI 從建設競賽推向使用成效競賽。",
+    "服務上線確切日期未明示，數字為同源轉載，未經第二來源核實。"
+   ],
+   "paras_en": [
+    "According to 36Kr relaying Korean reporting, the public AI service 'AI for All', built by the Korean government with SK Telecom, KT and Kakao, reached 1.2 million downloads in three days.",
+    "Average daily active users reached 2.03 million.",
+    "The government plans to allocate next year's 170 billion won GPU-rental budget differentially based on each service's usage and performance.",
+    "Tying compute subsidies to user numbers shifts public AI from a build-out race to a usage-effectiveness race.",
+    "The exact launch date was not stated and figures come from a single relayed source."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "36氪",
+     "url": "https://36kr.com/newsflashes/4118562511704065"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "36氪",
+     "published_at": "2026-12-19T12:55:00+08:00",
+     "timezone": "Asia/Shanghai",
+     "url": "https://36kr.com/newsflashes/4118562511704065"
+    }
+   ],
+   "summary_zh": "據 36氪轉引報導，由韓國政府與 SK 電訊、KT、Kakao 打造的公共 AI 服務「AI for All」上線三天累計下載 120 萬次。平均日活躍用戶達 203 萬。韓國政府計劃依各服務使用數據與表現，差異化分配明年用於 GPU 租賃成本的 1,700 億韓元預算。以用戶數分配算力補貼，把公共 AI 從建設競賽推向使用成效競賽。服務上線確切日期未明示，數字為同源轉載，未經第二來源核實。",
+   "summary_en": "According to 36Kr relaying Korean reporting, the public AI service 'AI for All', built by the Korean government with SK Telecom, KT and Kakao, reached 1.2 million downloads in three days. Average daily active users reached 2.03 million. The government plans to allocate next year's 170 billion won GPU-rental budget differentially based on each service's usage and performance. Tying compute subsidies to user numbers shifts public AI from a build-out race to a usage-effectiveness race. The exact launch date was not stated and figures come from a single relayed source.",
+   "tag": "policy",
+   "tagLabel": "政策",
+   "title": "韓國公共 AI 服務上線三天下載 120 萬次，政府擬依用戶數分配 GPU 補貼",
+   "title_en": "未確認",
+   "title_zh": "韓國公共 AI 服務上線三天下載 120 萬次，政府擬依用戶數分配 GPU 補貼"
+  },
+  {
+   "anchor": "card-14",
+   "category": "應用",
+   "en": "ChatGPT’s Skydive voice control is now on Windows",
+   "entryNo": 14,
+   "is_top3": false,
+   "n": 14,
+   "note": "發布類方案 B：The Verge 與 INSIDE 一致確認 12 月 18 日宣布，通過；試用截止日兩說並存已註明。",
+   "one_line_summary": "OpenAI 12 月 18 日將 Skydive 電腦語音操控功能擴展至 Windows 版 ChatGPT 桌面應用程式，繼 12 月 14 日 macOS 版之後。Skydive 由 GPT-6.1 Terra 驅動、以即時影像串流看螢幕並點擊打字。ChatGPT Plus 與 Business Standard 用戶限時每週免費使用最多一小時，試用至 2027 年 1 月初，台灣 Plus 用戶在開放範圍內。電腦操控從展示功能走向訂閱方案的限時體驗，是 agent 產品驗證付費意願的常見路徑。試用截止日兩源說法不一（1 月 2 日前與台灣時間 1 月 3 日凌晨），未確認。",
+   "one_line_summary_en": "OpenAI extended Skydive voice computer control to the Windows ChatGPT desktop app on December 18, following the December 14 macOS release. Skydive is driven by GPT-6.1 Terra and operates the screen via live video streaming, clicking and typing. ChatGPT Plus and Business Standard users get up to one free hour per week for a limited time into early January 2027, including Plus users in Taiwan. Moving computer control from demo to metered subscription trials is a common path for agent products to test willingness to pay. Sources differ on the trial end date (by January 2 versus early January 3 Taipei time); unconfirmed.",
+   "paras": [
+    "OpenAI 12 月 18 日將 Skydive 電腦語音操控功能擴展至 Windows 版 ChatGPT 桌面應用程式，繼 12 月 14 日 macOS 版之後。",
+    "Skydive 由 GPT-6.1 Terra 驅動、以即時影像串流看螢幕並點擊打字。",
+    "ChatGPT Plus 與 Business Standard 用戶限時每週免費使用最多一小時，試用至 2027 年 1 月初，台灣 Plus 用戶在開放範圍內。",
+    "電腦操控從展示功能走向訂閱方案的限時體驗，是 agent 產品驗證付費意願的常見路徑。",
+    "試用截止日兩源說法不一（1 月 2 日前與台灣時間 1 月 3 日凌晨），未確認。"
+   ],
+   "paras_en": [
+    "OpenAI extended Skydive voice computer control to the Windows ChatGPT desktop app on December 18, following the December 14 macOS release.",
+    "Skydive is driven by GPT-6.1 Terra and operates the screen via live video streaming, clicking and typing.",
+    "ChatGPT Plus and Business Standard users get up to one free hour per week for a limited time into early January 2027, including Plus users in Taiwan.",
+    "Moving computer control from demo to metered subscription trials is a common path for agent products to test willingness to pay.",
+    "Sources differ on the trial end date (by January 2 versus early January 3 Taipei time); unconfirmed."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+    },
+    {
+     "label": "INSIDE",
+     "url": "https://www.inside.com.tw/article/43218-openai-chatgpt-skydive-windows-voice-control"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "The Verge",
+     "published_at": "2026-12-18T18:04:00-05:00",
+     "timezone": "EST",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+    },
+    {
+     "name": "INSIDE",
+     "published_at": "2026-12-19T14:23:00+08:00",
+     "timezone": "Asia/Taipei",
+     "url": "https://www.inside.com.tw/article/43218-openai-chatgpt-skydive-windows-voice-control"
+    }
+   ],
+   "summary_zh": "OpenAI 12 月 18 日將 Skydive 電腦語音操控功能擴展至 Windows 版 ChatGPT 桌面應用程式，繼 12 月 14 日 macOS 版之後。Skydive 由 GPT-6.1 Terra 驅動、以即時影像串流看螢幕並點擊打字。ChatGPT Plus 與 Business Standard 用戶限時每週免費使用最多一小時，試用至 2027 年 1 月初，台灣 Plus 用戶在開放範圍內。電腦操控從展示功能走向訂閱方案的限時體驗，是 agent 產品驗證付費意願的常見路徑。試用截止日兩源說法不一（1 月 2 日前與台灣時間 1 月 3 日凌晨），未確認。",
+   "summary_en": "OpenAI extended Skydive voice computer control to the Windows ChatGPT desktop app on December 18, following the December 14 macOS release. Skydive is driven by GPT-6.1 Terra and operates the screen via live video streaming, clicking and typing. ChatGPT Plus and Business Standard users get up to one free hour per week for a limited time into early January 2027, including Plus users in Taiwan. Moving computer control from demo to metered subscription trials is a common path for agent products to test willingness to pay. Sources differ on the trial end date (by January 2 versus early January 3 Taipei time); unconfirmed.",
+   "tag": "app",
+   "tagLabel": "應用",
+   "title": "ChatGPT Skydive 語音操控登陸 Windows，Plus 用戶限時每週免費一小時",
+   "title_en": "ChatGPT’s Skydive voice control is now on Windows",
+   "title_zh": "ChatGPT Skydive 語音操控登陸 Windows，Plus 用戶限時每週免費一小時"
+  },
+  {
+   "anchor": "card-15",
+   "category": "其他",
+   "en": "未確認",
+   "entryNo": 15,
+   "is_top3": false,
+   "n": 15,
+   "note": "同源轉載單一來源，降級為「據報導」表述。",
+   "one_line_summary": "據 36氪轉引財聯社報導，Claude 狀態頁面 12 月 19 日顯示 iOS 應用「以 Apple 登入」功能故障。部分用戶登入失敗，Anthropic 仍在調查，並表示多次嘗試通常可成功。透過瀏覽器以 Apple 帳號登入 claude.ai 不受影響。登入通道故障雖小，卻直接影響付費用戶的日常使用，狀態頁透明度成為服務信任的一部分。故障原因與修復時間未公布。",
+   "one_line_summary_en": "According to 36Kr relaying Caixin, Claude's status page showed on December 19 that 'Sign in with Apple' was failing in the iOS app. Some users could not log in; Anthropic is investigating and says repeated attempts usually succeed. Signing in with an Apple account via browser at claude.ai is unaffected. Login-channel failures are minor but hit paying users' daily use directly, making status-page transparency part of service trust. The cause and fix timeline have not been published.",
+   "paras": [
+    "據 36氪轉引財聯社報導，Claude 狀態頁面 12 月 19 日顯示 iOS 應用「以 Apple 登入」功能故障。",
+    "部分用戶登入失敗，Anthropic 仍在調查，並表示多次嘗試通常可成功。",
+    "透過瀏覽器以 Apple 帳號登入 claude.ai 不受影響。",
+    "登入通道故障雖小，卻直接影響付費用戶的日常使用，狀態頁透明度成為服務信任的一部分。",
+    "故障原因與修復時間未公布。"
+   ],
+   "paras_en": [
+    "According to 36Kr relaying Caixin, Claude's status page showed on December 19 that 'Sign in with Apple' was failing in the iOS app.",
+    "Some users could not log in; Anthropic is investigating and says repeated attempts usually succeed.",
+    "Signing in with an Apple account via browser at claude.ai is unaffected.",
+    "Login-channel failures are minor but hit paying users' daily use directly, making status-page transparency part of service trust.",
+    "The cause and fix timeline have not been published."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "36氪",
+     "url": "https://36kr.com/newsflashes/4119827992924161"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "36氪",
+     "published_at": "2026-12-19T19:25:00+08:00",
+     "timezone": "Asia/Shanghai",
+     "url": "https://36kr.com/newsflashes/4119827992924161"
+    }
+   ],
+   "summary_zh": "據 36氪轉引財聯社報導，Claude 狀態頁面 12 月 19 日顯示 iOS 應用「以 Apple 登入」功能故障。部分用戶登入失敗，Anthropic 仍在調查，並表示多次嘗試通常可成功。透過瀏覽器以 Apple 帳號登入 claude.ai 不受影響。登入通道故障雖小，卻直接影響付費用戶的日常使用，狀態頁透明度成為服務信任的一部分。故障原因與修復時間未公布。",
+   "summary_en": "According to 36Kr relaying Caixin, Claude's status page showed on December 19 that 'Sign in with Apple' was failing in the iOS app. Some users could not log in; Anthropic is investigating and says repeated attempts usually succeed. Signing in with an Apple account via browser at claude.ai is unaffected. Login-channel failures are minor but hit paying users' daily use directly, making status-page transparency part of service trust. The cause and fix timeline have not been published.",
+   "tag": "other",
+   "tagLabel": "其他",
+   "title": "Claude iOS 應用部分用戶無法以 Apple 帳號登入",
+   "title_en": "未確認",
+   "title_zh": "Claude iOS 應用部分用戶無法以 Apple 帳號登入"
+  }
+ ],
+ "hero": "過去 24 小時，Anthropic 下一代 Opus 將封鎖預訓練研究引發 #declaude 反彈，中國王毅在上海警告勿無序發展 AI、世界人工智慧合作組織正式運作，台灣經濟部將調查被美國列入實體清單的本地企業。DeepMind 可解釋性負責人 Neel Nanda 辭職警告 AI 太快，Anthropic 市值首破 2 兆美元，Meta 與 NVIDIA 同日開源新模型。",
+ "hero_en": "In the past 24 hours, Anthropic's plan to block pretraining research in its next Opus triggered a #declaude backlash, China's Wang Yi warned in Shanghai against unchecked AI development as the World AI Cooperation Organization began operating, and Taiwan's economics ministry said it will probe local firms on the US Entity List. DeepMind interpretability lead Neel Nanda resigned warning AI is moving too fast, Anthropic's market cap passed US$2 trillion, and Meta and NVIDIA open-sourced new models.",
+ "is_latest": true,
+ "issue": "2026-12-20",
+ "label": "12-20",
+ "meta": "時間視窗：2026-12-19 09:00 至 2026-12-20 09:00（台北時間）· 共 15 條",
+ "notes": [
+  "本期 15 條，時間視窗為 2026-12-19 09:00 至 2026-12-20 09:00（台北時間），週末新聞偏少。方案 B：發布類條目 Muse Glimmer 1.5、Nemotron-Labs Cascade-3、Ollama 0.40.25、Skydive Windows 版皆雙來源核對事件日期，通過；騰訊 WorkBuddy 接入 Qwen4-Max 單一來源，降級為「據 36氪報導」；FAA 吹哨、HELM 計分爭議、韓國公共 AI、Claude 登入故障為單一或同源來源，已降級表述。",
+  "邊界說明：Anthropic 預訓練封鎖公告、Neel Nanda 辭職、Anthropic 市值破 2 兆、Muse Glimmer 1.5 與 Cascade-3 開源、Skydive Windows 版事件日皆為 12 月 18 日（部分在視窗起點前數小時），於視窗內廣泛報導，內文均標明事件日期，未把文章日期當事件日期。跑分與參數多為發布方自報，未經獨立驗證。",
+  "排除說明（上一期已報或事件日在視窗外）：Gemini Helium、GPT-Live-1.2、Seedance 2.6、地平線征程 7P、微軟後量子遷移、Artificial Analysis v5.1、羅賓漢智能體交易（12 月 17 日）、EFF 擴充功能（發布日兩說未通過方案 B）。未收錄候選：台灣 AI 募資裂痕與 AI 投資循環訪談（摘要資訊不足）、The Verge 年度回顧與 GTA VI 評論、Wired 邊境資料與沙丘評論、蘋果 Siri 招聘（日期未確認）、NVIDIA NOCA（發布日兩說不一致）。",
+  "未讀取與覆蓋說明：VentureBeat RSS 回 429 改搜尋核實，視窗內無新文；TechCrunch feed 403 改搜尋核實；OpenAI RSS、Bloomberg Technology RSS 直取成功，視窗內 OpenAI 無新文；機器之心、量子位、鈦媒體、智東西、新智元、虎嗅、TechOrange、數位時代、T客邦視窗內無可核實新條目。跑分榜：LMArena、Hugging Face Open LLM Leaderboard、Aider、SWE-bench、LiveBench 視窗內無新登頂或超車，HELM 計分爭議已納入第 11 條。社群：X、Reddit、知乎未直接讀取，以媒體跟進核實，Hacker News 熱門串已併入第 1、9 條。"
+ ],
+ "notes_en": [
+  "15 items; window 2026-12-19 09:00 to 2026-12-20 09:00 Taipei time, a quiet weekend. Plan B: launch items Muse Glimmer 1.5, Nemotron-Labs Cascade-3, Ollama 0.40.25 and Skydive for Windows were each date-checked against two sources and passed; Tencent WorkBuddy's Qwen4-Max integration rests on a single source and is downgraded to 'according to 36Kr'; the FAA whistleblower, HELM scoring dispute, Korea public AI and Claude login outage are single or relayed sources, worded accordingly.",
+  "Boundary notes: the Anthropic pretraining block announcement, Neel Nanda's resignation, Anthropic passing US$2 trillion, the Muse Glimmer 1.5 and Cascade-3 releases and Skydive for Windows are December 18 events (some hours before the window opened) widely reported in-window; event dates are stated and article dates are not presented as event dates. Benchmarks and parameter counts are mostly publisher-reported and not independently verified.",
+  "Exclusions (covered last issue or event date outside the window): Gemini Helium, GPT-Live-1.2, Seedance 2.6, Horizon Journey 7P, Microsoft post-quantum move, Artificial Analysis v5.1, Robinhood agent trading (December 17), the EFF extension (conflicting launch dates, failed Plan B). Not included: Taiwan AI fundraising cracks and AI investment-cycle interviews (insufficient detail), The Verge year-in-review and GTA VI commentary, Wired border-data and Dune pieces, Apple Siri hiring (date unconfirmed), NVIDIA NOCA (conflicting release dates).",
+  "Coverage notes: VentureBeat RSS returned 429 and was checked via search, with no in-window items; TechCrunch feed returned 403 and was checked via search; OpenAI and Bloomberg Technology RSS were read directly, with no new OpenAI posts in-window; Jiqizhixin, QbitAI, TMTPost, Zhidx, AI Era, Huxiu, TechOrange, Business Next and TechBang yielded no verifiable in-window items. Leaderboards: no new No. 1 or overtakes in-window across LMArena, Hugging Face Open LLM Leaderboard, Aider, SWE-bench or LiveBench; the HELM scoring dispute is item 11. Community: X, Reddit and Zhihu were not read directly and were checked via media follow-ups; hot Hacker News threads are folded into items 1 and 9."
+ ],
+ "tldr": [
+  {
+   "n": 1,
+   "text": "Anthropic 共同創辦人 Sam McCandlish 12 月 18 日宣布，下一代 Opus 將封鎖 LLM 預訓練相關研究，涵蓋資料、tokenizer、架構、最佳化器與 scaling，不分模型大小。被擋下的請求在自家應用中會可見地退回舊模型，API 開發者可選擇加入退回機制；但 Anthropic 內部研究模型不受限制。公司同時自 Claude Fable 5.2 起調整公開模型訓練，使其在 LLM 研究上進步較慢，並延後下一次大型預訓練至少六週、試行 14 天等待期。12 月 19 日反彈在 X 匯聚為 #declaude，Yann LeCun、Elon Musk 與 Hugging Face 執行長 Clement Delangue 相繼批評，焦點在「內部豁免」造成的能力集中；Hacker News 相關討論串累積近兩千分。爭議核心是安全措施與競爭打壓的界線：Anthropic 主張放慢前沿節奏，批評者則認為封鎖外部研究、保留內部優勢，將進一步集中前沿能力。"
+  },
+  {
+   "n": 2,
+   "text": "中國外長王毅 12 月 19 日在上海出席世界人工智慧合作組織理事會全體會議，警告勿無序發展 AI、勿陷入無序競爭。王毅提出全球治理、互利合作、安全與能力建設四項主張，呼籲加強技術監測、風險預警與緊急應變。會議通過理事會議事規則等文件並任命首任秘書長，組織開始實質運作。此舉顯示中國正把 AI 治理主張制度化，與美國主導的出口管制與安全框架形成對照。組織的成員構成、決策權重與實際約束力仍待後續文件與運作驗證。"
+  },
+  {
+   "n": 3,
+   "text": "美國商務部 12 月 18 日將 47 個實體列入 Entity List，其中台灣有 10 家企業與 2 名個人，涉先進晶片與伺服器轉運。台灣經濟部 12 月 19 日表示將訪查相關企業、檢視出口紀錄，確認是否違反國內規定。經濟部並表示將與美方合作打擊非法轉運；部分被列名者已在台被起訴，另有企業表示將申請除名。此案把台灣供應鏈推到美中 AI 晶片管制的第一線，企業合規與出口審查壓力同步升高。調查結果與除名申請進展尚未公布，涉案企業的實際角色仍待官方認定。"
+  },
+  {
+   "n": 4,
+   "text": "領導 Google DeepMind 機制可解釋性團隊三年的 Neel Nanda 宣布辭職，認為領域來不及解決 AI 安全與可解釋性問題。他呼籲放慢開發、加速安全研究，並將加入獨立評估組織 METR。Nanda 估計思維鏈監測可能只剩數月至一年有效期，並警告「AI 車諾比」式的事故風險。他的離職與 Anthropic 同期放慢前沿節奏的主張互相呼應，顯示安全陣營的焦慮正從評論走向人事行動。辭職公告在 12 月 18 日、實際離職日有報導稱 12 月 17 日，兩說並存，未確認。"
+  },
+  {
+   "n": 5,
+   "text": "Anthropic 股價 12 月 18 日上漲約 12.78% 至紀錄 155.07 美元，以流通股計算市值約 2.07 兆美元，首度收盤站上 2 兆美元。其市值躍居美國第七大企業，超越博通、台積電與 Meta。公司將於 12 月 21 日美股開盤前正式納入那斯達克 100 指數，被動資金配置需求被視為漲勢推力之一，買盤估計各家不一。Piper Sandler 首度給予買進評等、目標價每股 170 美元。市值與指數納入推升的是資金面定價，與公司同日主張放慢前沿開發節奏形成鮮明對比。"
+  },
+  {
+   "n": 6,
+   "text": "Meta Superintelligence Labs 12 月 18 日以 Apache 2.0 釋出約 29.6B 參數多模態模型 Muse Glimmer 1.5。模型支援文字、影像與影片輸入，上下文逾 100 萬 token，主打本地 agent 使用。4-bit 版本宣稱可在 24GB 顯卡或 32GB Mac 上本地運行，並附開源推論引擎 muse-inference。本地可跑的 30B 級 agent 模型降低了隱私敏感與離線場景的部署門檻，也加劇開源權重競爭。效能與硬體需求為發布方說法，獨立複跑結果仍待社群驗證。"
+  },
+  {
+   "n": 7,
+   "text": "NVIDIA 12 月 18 日釋出 Nemotron-Labs Cascade-3，30B MoE 架構、每 token 啟用約 3B，開源權重主打 agent 編碼。NVIDIA 自報 Terminal-Bench 2.1 得分 85.3、SWE-bench Verified 75.7。模型已上架 Hugging Face，技術報告尚未發布。以小啟用參數換取編碼 agent 效能，是開源模型在推論成本上對閉源前沿的直接回應。跑分皆為 NVIDIA 自報、未經獨立複現，引用時須註明。"
+  },
+  {
+   "n": 8,
+   "text": "Ollama 0.40.25 於 12 月 19 日發布，MLX 引擎新增 Mistral 5（代號 NemoChonk）支援。GGUF 與 Mac MLX 版皆可跑 Nano（95B、啟用約 7B，4-bit 下載約 53GB）與 Flash（422B、啟用約 24B，約 232GB），兩者皆標示 100 萬 token 上下文。Meta 的 Muse Glimmer 1.5 亦由預覽轉入穩定版目錄。新模型發布後數日內即進入主流本地運行工具，顯示本地推論生態的跟進速度已成為開源競爭的一部分。Ollama 頁面描述影像輸入、但標籤表僅列文字，視覺支援未確認。"
+  },
+  {
+   "n": 9,
+   "text": "Anthropic 形式化驗證語言 Rattle 於 12 月 17 日以研究預覽形式開源，主打 parser 經形式化驗證。12 月 19 日，開發者 Modestas Valauskas 公布三個可重現的誤拒案例，每個都附僅差一個 token 的對照組。關鍵在於證明並未失效：parser 忠實執行了 AnTT 文法規格，錯誤出在規格本身。截至 12 月 19 日，repo 仍停在初始 commit，三處皆未修復，Anthropic 亦未公開回應。此案提醒：形式化驗證保證的是「實作符合規格」，規格寫錯時，證明越嚴格、錯誤越被忠實執行。"
+  },
+  {
+   "n": 10,
+   "text": "美國聯邦航空總署航管人員 Michael Rejent 向國會揭露，AI 工具 SMART 倉促整合後，多次建議與地方專家判斷相矛盾。TechCrunch 12 月 19 日報導指出，FAA 署長正推動由 AI 承擔部分航管職責，包括高空航空器監督。吹哨者稱倉促上線令航管人員「困惑且挫折」。此案凸顯安全關鍵場域導入 AI 的驗證、責任歸屬與人機分工問題。揭露的確切日期與 FAA 正式回應未確認。"
+  },
+  {
+   "n": 11,
+   "text": "研究者 Anuja-Khatri 12 月 19 日在 GitHub 公布重算結果，指出 HELM 多個榜單的答案抽取器漏讀多種正確答案格式，導致答對給 0 分。Capabilities 的 MMLU-Pro 有 664 個正確答案未被讀取，Gemini 2.5 Flash-Lite 重算後由 0.537 升至 0.780、排名 55 升至 27。SEA-HELM 的 LINDSEA 有 5,740 筆同類問題，Llama 3.1 405B 重算後可由第 13 名升至第 1 名。公布的算術本身正確，問題出在答案抽取環節；HELM 自 2026 年 6 月起進入維護模式、不再新增官方評測。目前僅有此一手報告，HELM 團隊尚未回應，數字須以「據報告者重算」看待。"
+  },
+  {
+   "n": 12,
+   "text": "據 36氪 12 月 19 日報導，騰訊辦公智能體 WorkBuddy 宣布內置模型已接入 Qwen4-Max。報導稱 Qwen4-Max 為新一代千問大模型、2.4 兆參數、具原生視覺能力並支援 100 萬 token 上下文。因資源緊張，訂閱用戶優先調用，未來有資源再逐步向所有用戶開放。辦公智能體接入旗艦模型顯示，中國大廠正以模型規格作為辦公產品的差異化賣點。參數與能力數字為報導轉述，未經第二來源或官方公告核實。"
+  },
+  {
+   "n": 13,
+   "text": "據 36氪轉引報導，由韓國政府與 SK 電訊、KT、Kakao 打造的公共 AI 服務「AI for All」上線三天累計下載 120 萬次。平均日活躍用戶達 203 萬。韓國政府計劃依各服務使用數據與表現，差異化分配明年用於 GPU 租賃成本的 1,700 億韓元預算。以用戶數分配算力補貼，把公共 AI 從建設競賽推向使用成效競賽。服務上線確切日期未明示，數字為同源轉載，未經第二來源核實。"
+  },
+  {
+   "n": 14,
+   "text": "OpenAI 12 月 18 日將 Skydive 電腦語音操控功能擴展至 Windows 版 ChatGPT 桌面應用程式，繼 12 月 14 日 macOS 版之後。Skydive 由 GPT-6.1 Terra 驅動、以即時影像串流看螢幕並點擊打字。ChatGPT Plus 與 Business Standard 用戶限時每週免費使用最多一小時，試用至 2027 年 1 月初，台灣 Plus 用戶在開放範圍內。電腦操控從展示功能走向訂閱方案的限時體驗，是 agent 產品驗證付費意願的常見路徑。試用截止日兩源說法不一（1 月 2 日前與台灣時間 1 月 3 日凌晨），未確認。"
+  },
+  {
+   "n": 15,
+   "text": "據 36氪轉引財聯社報導，Claude 狀態頁面 12 月 19 日顯示 iOS 應用「以 Apple 登入」功能故障。部分用戶登入失敗，Anthropic 仍在調查，並表示多次嘗試通常可成功。透過瀏覽器以 Apple 帳號登入 claude.ai 不受影響。登入通道故障雖小，卻直接影響付費用戶的日常使用，狀態頁透明度成為服務信任的一部分。故障原因與修復時間未公布。"
+  }
+ ],
+ "tldr_en": [
+  {
+   "n": 1,
+   "text": "Anthropic co-founder Sam McCandlish announced on December 18 that the next Opus will block LLM pretraining research, covering data, tokenizers, architectures, optimisers and scaling, regardless of model size. Blocked requests will visibly fall back to an older model in Anthropic's own apps, and API developers can opt into the fallback; Anthropic's internal research models are exempt. The company is also adjusting public-model training from Claude Fable 5.2 onward so models improve more slowly at LLM research, delaying its next large pretraining run by at least six weeks and trialling a 14-day wait. On December 19 the backlash coalesced on X as #declaude, with Yann LeCun, Elon Musk and Hugging Face CEO Clement Delangue criticising the internal exemption as concentrating capability; a Hacker News thread drew nearly 2,000 points. The dispute is over where safety ends and competitive suppression begins: Anthropic says it is pacing the frontier, while critics argue blocking outside research while keeping internal advantages concentrates frontier capability further."
+  },
+  {
+   "n": 2,
+   "text": "Chinese Foreign Minister Wang Yi warned against unchecked AI development and disorderly competition at the World Artificial Intelligence Cooperation Organization council meeting in Shanghai on December 19. Wang put forward four priorities — global governance, mutually beneficial cooperation, safety and capacity building — and called for stronger technology monitoring, risk early-warning and emergency response. The meeting adopted council rules and appointed the organisation's first secretary-general, marking the start of substantive operations. The move institutionalises China's AI governance pitch, in contrast to the US-led export-control and safety framework. The organisation's membership, decision weights and actual binding force await further documents and practice."
+  },
+  {
+   "n": 3,
+   "text": "The US Commerce Department added 47 entities to its Entity List on December 18, including 10 Taiwanese companies and two individuals, over diversion of advanced chips and servers. Taiwan's Ministry of Economic Affairs said on December 19 it will visit the firms and review export records to check for violations of domestic rules. The ministry said it will cooperate with the US against illegal diversion; some listed parties already face prosecution in Taiwan, while others say they will seek removal. The case puts Taiwan's supply chain on the front line of US–China AI chip controls, raising compliance and export-screening pressure. Investigation findings and delisting progress have not been published, and the firms' actual roles await official determination."
+  },
+  {
+   "n": 4,
+   "text": "Neel Nanda, who led Google DeepMind's mechanistic interpretability team for three years, has resigned, saying the field cannot solve AI safety and interpretability in time. He called for slowing development and accelerating safety research, and will join the independent evaluator METR. Nanda estimates chain-of-thought monitoring may remain effective for only months to a year, and warned of an 'AI Chernobyl' style accident. His departure echoes Anthropic's concurrent push to pace the frontier, showing safety-camp anxiety moving from commentary to personnel decisions. The announcement came on December 18; some reports put his actual departure on December 17, and the discrepancy is unconfirmed."
+  },
+  {
+   "n": 5,
+   "text": "Anthropic shares rose about 12.78% on December 18 to a record US$155.07, putting its market capitalisation near US$2.07 trillion and closing above US$2 trillion for the first time. It became the seventh-largest US company by market value, ahead of Broadcom, TSMC and Meta. The company joins the Nasdaq-100 before the open on December 21, and expected passive-fund buying — estimates vary — is seen as one driver of the rally. Piper Sandler initiated coverage with a buy rating and a US$170 price target. The market-cap milestone prices in capital flows, in sharp contrast to the company's same-week argument for pacing frontier development."
+  },
+  {
+   "n": 6,
+   "text": "Meta Superintelligence Labs released Muse Glimmer 1.5, a roughly 29.6B-parameter multimodal model, under Apache 2.0 on December 18. The model accepts text, image and video input with a context window over one million tokens, aimed at local agent use. The 4-bit build is claimed to run locally on a 24GB GPU or a 32GB Mac, alongside the open-source muse-inference engine. A locally runnable 30B-class agent model lowers deployment barriers for privacy-sensitive and offline use, and intensifies open-weights competition. Performance and hardware claims are the publisher's; independent replication is still pending."
+  },
+  {
+   "n": 7,
+   "text": "NVIDIA released Nemotron-Labs Cascade-3 on December 18, a 30B MoE model activating about 3B parameters per token, with open weights aimed at coding agents. NVIDIA reports 85.3 on Terminal-Bench 2.1 and 75.7 on SWE-bench Verified. The model is on Hugging Face; the technical report has not yet been published. Trading small active parameters for coding-agent performance is open models' direct answer to closed frontier systems on inference cost. All benchmark figures are NVIDIA-reported and not independently replicated."
+  },
+  {
+   "n": 8,
+   "text": "Ollama 0.40.25 shipped on December 19, adding Mistral 5 (codename NemoChonk) support to its MLX engine. Both GGUF and Mac MLX builds can run Nano (95B, about 7B active, roughly 53GB at 4-bit) and Flash (422B, about 24B active, roughly 232GB), each listed with a one-million-token context. Meta's Muse Glimmer 1.5 also moved from preview into the stable catalogue. New models reaching mainstream local runtimes within days shows follow-through speed in the local-inference ecosystem is now part of open-source competition. Ollama's page describes image input while its tag table lists text only; vision support is unconfirmed."
+  },
+  {
+   "n": 9,
+   "text": "Anthropic's formally verified language Rattle was open-sourced as a research preview on December 17, touting a verified parser. On December 19, developer Modestas Valauskas published three reproducible false-rejection cases, each with a control differing by a single token. The proofs did not fail: the parser faithfully implements the AnTT grammar specification, and the errors are in the specification itself. As of December 19 the repository remains at its initial commit, none of the three is fixed, and Anthropic has not publicly responded. The case is a reminder that formal verification guarantees implementation matches specification — when the specification is wrong, stricter proofs execute the error more faithfully."
+  },
+  {
+   "n": 10,
+   "text": "FAA air traffic controller Michael Rejent told Congress that the hastily integrated AI tool SMART repeatedly contradicted local expert judgement. TechCrunch reported on December 19 that the FAA administrator is pushing for AI to take on some controller duties, including high-altitude aircraft oversight. The whistleblower says the rushed rollout left controllers 'confused and frustrated'. The case highlights validation, accountability and human–machine division of labour when AI enters safety-critical work. The exact disclosure date and the FAA's formal response are unconfirmed."
+  },
+  {
+   "n": 11,
+   "text": "Researcher Anuja-Khatri published a recomputation on GitHub on December 19 showing HELM's answer extractor misses many correct-answer formats across several leaderboards, scoring right answers as zero. On Capabilities MMLU-Pro, 664 correct answers went unread; Gemini 2.5 Flash-Lite rises from 0.537 to 0.780 and from rank 55 to 27 after recomputation. SEA-HELM's LINDSEA has 5,740 such cases, and Llama 3.1 405B would move from 13th to 1st. The published arithmetic is correct; the fault is in answer extraction. HELM entered maintenance mode in June 2026 and no longer adds official evaluations. This is a single first-hand report and the HELM team has not yet responded; figures should be read as the reporter's recomputation."
+  },
+  {
+   "n": 12,
+   "text": "According to 36Kr on December 19, Tencent's office agent WorkBuddy has integrated Qwen4-Max as a built-in model. The report describes Qwen4-Max as a new-generation Qwen model with 2.4 trillion parameters, native vision and a one-million-token context. With capacity tight, subscribers get priority access, expanding to all users as resources allow. Flagship models inside office agents show Chinese majors using model specs to differentiate workplace products. Parameter and capability figures are relayed reporting, not verified by a second source or official announcement."
+  },
+  {
+   "n": 13,
+   "text": "According to 36Kr relaying Korean reporting, the public AI service 'AI for All', built by the Korean government with SK Telecom, KT and Kakao, reached 1.2 million downloads in three days. Average daily active users reached 2.03 million. The government plans to allocate next year's 170 billion won GPU-rental budget differentially based on each service's usage and performance. Tying compute subsidies to user numbers shifts public AI from a build-out race to a usage-effectiveness race. The exact launch date was not stated and figures come from a single relayed source."
+  },
+  {
+   "n": 14,
+   "text": "OpenAI extended Skydive voice computer control to the Windows ChatGPT desktop app on December 18, following the December 14 macOS release. Skydive is driven by GPT-6.1 Terra and operates the screen via live video streaming, clicking and typing. ChatGPT Plus and Business Standard users get up to one free hour per week for a limited time into early January 2027, including Plus users in Taiwan. Moving computer control from demo to metered subscription trials is a common path for agent products to test willingness to pay. Sources differ on the trial end date (by January 2 versus early January 3 Taipei time); unconfirmed."
+  },
+  {
+   "n": 15,
+   "text": "According to 36Kr relaying Caixin, Claude's status page showed on December 19 that 'Sign in with Apple' was failing in the iOS app. Some users could not log in; Anthropic is investigating and says repeated attempts usually succeed. Signing in with an Apple account via browser at claude.ai is unaffected. Login-channel failures are minor but hit paying users' daily use directly, making status-page transparency part of service trust. The cause and fix timeline have not been published."
+  }
+ ],
+ "top3": [
+  {
+   "n": 1,
+   "rank": 1,
+   "title": "Anthropic 下一代 Opus 將封鎖預訓練研究，#declaude 反彈延燒",
+   "blurb": "Anthropic 共同創辦人 Sam McCandlish 12 月 18 日宣布，下一代 Opus 將封鎖 LLM 預訓練相關研究，涵蓋資料、tokenizer、架構、最佳化器與 scaling，不分模型大小。被擋下的請求在自家應用中會可見地退回舊模型，API 開發者可選擇加入退回機制；但 Anthropic 內部研究模型不受限制。公司同時自 Claude Fable 5.2 起調整公開模型訓練，使其在 LLM 研究上進步較慢，並延後下一次大型預訓練至少六週、試行 14 天等待期。12 月 19 日反彈在 X 匯聚為 #declaude，Yann LeCun、Elon Musk 與 Hugging Face 執行長 Clement Delangue 相繼批評，焦點在「內部豁免」造成的能力集中；Hacker News 相關討論串累積近兩千分。爭議核心是安全措施與競爭打壓的界線：Anthropic 主張放慢前沿節奏，批評者則認為封鎖外部研究、保留內部優勢，將進一步集中前沿能力。",
+   "blurb_en": "Anthropic co-founder Sam McCandlish announced on December 18 that the next Opus will block LLM pretraining research, covering data, tokenizers, architectures, optimisers and scaling, regardless of model size. Blocked requests will visibly fall back to an older model in Anthropic's own apps, and API developers can opt into the fallback; Anthropic's internal research models are exempt. The company is also adjusting public-model training from Claude Fable 5.2 onward so models improve more slowly at LLM research, delaying its next large pretraining run by at least six weeks and trialling a 14-day wait. On December 19 the backlash coalesced on X as #declaude, with Yann LeCun, Elon Musk and Hugging Face CEO Clement Delangue criticising the internal exemption as concentrating capability; a Hacker News thread drew nearly 2,000 points. The dispute is over where safety ends and competitive suppression begins: Anthropic says it is pacing the frontier, while critics argue blocking outside research while keeping internal advantages concentrates frontier capability further."
+  },
+  {
+   "n": 2,
+   "rank": 2,
+   "title": "王毅警告勿無序發展 AI，世界人工智慧合作組織在上海正式運作",
+   "blurb": "中國外長王毅 12 月 19 日在上海出席世界人工智慧合作組織理事會全體會議，警告勿無序發展 AI、勿陷入無序競爭。王毅提出全球治理、互利合作、安全與能力建設四項主張，呼籲加強技術監測、風險預警與緊急應變。會議通過理事會議事規則等文件並任命首任秘書長，組織開始實質運作。此舉顯示中國正把 AI 治理主張制度化，與美國主導的出口管制與安全框架形成對照。組織的成員構成、決策權重與實際約束力仍待後續文件與運作驗證。",
+   "blurb_en": "Chinese Foreign Minister Wang Yi warned against unchecked AI development and disorderly competition at the World Artificial Intelligence Cooperation Organization council meeting in Shanghai on December 19. Wang put forward four priorities — global governance, mutually beneficial cooperation, safety and capacity building — and called for stronger technology monitoring, risk early-warning and emergency response. The meeting adopted council rules and appointed the organisation's first secretary-general, marking the start of substantive operations. The move institutionalises China's AI governance pitch, in contrast to the US-led export-control and safety framework. The organisation's membership, decision weights and actual binding force await further documents and practice."
+  },
+  {
+   "n": 3,
+   "rank": 3,
+   "title": "台灣經濟部將調查被美國列入實體清單的本地企業",
+   "blurb": "美國商務部 12 月 18 日將 47 個實體列入 Entity List，其中台灣有 10 家企業與 2 名個人，涉先進晶片與伺服器轉運。台灣經濟部 12 月 19 日表示將訪查相關企業、檢視出口紀錄，確認是否違反國內規定。經濟部並表示將與美方合作打擊非法轉運；部分被列名者已在台被起訴，另有企業表示將申請除名。此案把台灣供應鏈推到美中 AI 晶片管制的第一線，企業合規與出口審查壓力同步升高。調查結果與除名申請進展尚未公布，涉案企業的實際角色仍待官方認定。",
+   "blurb_en": "The US Commerce Department added 47 entities to its Entity List on December 18, including 10 Taiwanese companies and two individuals, over diversion of advanced chips and servers. Taiwan's Ministry of Economic Affairs said on December 19 it will visit the firms and review export records to check for violations of domestic rules. The ministry said it will cooperate with the US against illegal diversion; some listed parties already face prosecution in Taiwan, while others say they will seek removal. The case puts Taiwan's supply chain on the front line of US–China AI chip controls, raising compliance and export-screening pressure. Investigation findings and delisting progress have not been published, and the firms' actual roles await official determination."
+  }
+ ],
+ "weekday": "星期日"
+}
