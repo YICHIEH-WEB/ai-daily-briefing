@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 每日早報 · 2026-12-22</title>
+<style>
+  :root{
+    --bg:#faf8f4; --card:#fffdf9; --ink:#1d1915; --muted:#71685b; --faint:#a39a8a;
+    --hairline:#e9e0d0; --border:#ece3d2;
+    --ember:#b45309; --ember-deep:#8a3d05; --gold:#d9a441;
+    --serif:ui-serif,"Songti TC","STSong","Noto Serif TC","Noto Serif CJK TC",serif;
+    --mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace;
+    --dot-model:#b45309; --dot-funding:#3f7a4e; --dot-policy:#8a5a83;
+    --dot-app:#2f7d7a; --dot-oss:#5b6470; --dot-research:#7a6a9a; --dot-other:#a89f90;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#14110d; --card:#1d1814; --ink:#f1ebe0; --muted:#a79d8c; --faint:#6f665a;
+      --hairline:#2b251e; --border:#372d21;
+      --ember:#e5a05c; --ember-deep:#f2bc7d; --gold:#d9a441;
+      --dot-model:#e5a05c; --dot-funding:#82bd8d; --dot-policy:#c69dc2;
+      --dot-app:#82c6c1; --dot-oss:#9aa3ad; --dot-research:#b3a1d6; --dot-other:#8d8474;
+    }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","PingFang SC","Hiragino Sans GB","Microsoft JhengHei","Noto Sans TC",sans-serif;
+    line-height:1.75;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:680px;margin:0 auto;padding:36px 16px 72px}
+  .masthead{margin-bottom:30px}
+  .brand{display:flex;align-items:center;gap:9px;margin-bottom:14px}
+  .brand .mark{width:9px;height:9px;background:var(--ember);border-radius:2px;flex-shrink:0}
+  .brand .bt{font-family:var(--mono);font-size:11px;letter-spacing:.3em;color:var(--muted)}
+  .masthead h1{font-family:var(--serif);font-size:36px;font-weight:700;margin:0 0 8px;letter-spacing:.08em}
+  .dateline{font-size:14.5px;color:var(--muted);margin:0 0 4px}
+  .dayline{font-family:var(--mono);font-size:11px;letter-spacing:.22em;color:var(--faint);margin:0 0 4px}
+  .meta{font-size:12.5px;color:var(--faint);margin:0}
+  .signal{height:3px;margin-top:20px;border-radius:2px;
+    background:linear-gradient(90deg,var(--ember) 0%,var(--gold) 45%,transparent 100%)}
+  .hero{font-family:var(--serif);font-size:15.5px;line-height:1.85;margin:0 0 30px}
+  section{margin-bottom:38px}
+  .sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:16px}
+  .sec-num{font-family:var(--mono);font-size:12px;color:var(--ember);letter-spacing:.1em;flex-shrink:0}
+  .sec-head h2{font-size:15px;margin:0;letter-spacing:.14em;font-weight:700;flex-shrink:0}
+  .sec-head .rule{flex:1;height:1px;background:var(--hairline);transform:translateY(-4px)}
+  .tldr{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:20px 20px 20px 12px}
+  .tldr ol{margin:0;padding-left:26px}
+  .tldr li{margin:8px 0;font-size:14px}
+  .tldr li::marker{font-family:var(--mono);font-size:12px;color:var(--ember)}
+  .tldr a{color:var(--ink);text-decoration:none;border-bottom:1px dotted var(--faint)}
+  .tldr a:hover{color:var(--ember);border-bottom-color:var(--ember)}
+  .top3{display:grid;gap:10px}
+  .mini{position:relative;background:var(--card);border:1px solid var(--border);border-radius:12px;
+    padding:15px 18px 15px 20px;overflow:hidden}
+  .mini::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;
+    background:linear-gradient(var(--ember),var(--gold))}
+  .mini .rank{font-family:var(--mono);font-size:11px;letter-spacing:.18em;color:var(--ember);display:block;margin-bottom:6px}
+  .mini a{color:var(--ink);text-decoration:none;font-weight:700;font-size:15px}
+  .mini a:hover{color:var(--ember)}
+  .mini p{margin:7px 0 0;font-size:13.5px;color:var(--muted)}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:14px;
+    padding:22px 20px;margin-bottom:14px;scroll-margin-top:16px}
+  .card .head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+  .num{font-family:var(--mono);font-size:12px;color:var(--faint);letter-spacing:.08em}
+  .card.is-top .num{color:var(--ember);font-weight:700}
+  .tag{display:inline-flex;align-items:center;font-size:11.5px;padding:2px 10px;border-radius:999px;
+    border:1px solid var(--border);color:var(--muted)}
+  .tag::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--dot,var(--faint));margin-right:7px;flex-shrink:0}
+  .tag-model{--dot:var(--dot-model)}
+  .tag-funding{--dot:var(--dot-funding)}
+  .tag-policy{--dot:var(--dot-policy)}
+  .tag-app{--dot:var(--dot-app)}
+  .tag-oss{--dot:var(--dot-oss)}
+  .tag-research{--dot:var(--dot-research)}
+  .tag-other{--dot:var(--dot-other)}
+  .card h3{font-family:var(--serif);font-size:19px;margin:2px 0 5px;line-height:1.55;font-weight:700}
+  .card .en{font-size:12.5px;color:var(--faint);margin:0 0 10px;font-style:italic}
+  .card .lede{font-size:14px;color:var(--muted);margin:0 0 12px;padding-left:10px;border-left:2px solid var(--ember)}
+  .card p.body{font-size:14.5px;margin:0 0 10px;text-align:justify}
+  .card .foot{margin-top:14px;padding-top:12px;border-top:1px dashed var(--hairline);
+    font-size:12.5px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 14px}
+  .card .foot a{color:var(--ember);text-decoration:none}
+  .card .foot a:hover{text-decoration:underline}
+  .card .foot .note{flex-basis:100%}
+  .src-label{font-weight:700;color:var(--muted)}
+  footer{border-top:1px solid var(--hairline);padding-top:20px;color:var(--muted);font-size:13px}
+  footer p{margin:0}
+  @media (max-width:560px){
+    .masthead h1{font-size:29px}
+    .card{padding:18px 16px}
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header class="masthead">
+    <div class="brand"><span class="mark"></span><span class="bt">AI DAILY BRIEFING</span></div>
+    <h1>AI 每日早報</h1>
+    <p class="dateline">2026 年 12 月 22 日 · 星期二</p>
+    <p class="dayline">TUESDAY · 台北時間</p>
+    <p class="meta">時間視窗：2026-12-21 09:00 至 2026-12-22 09:00（台北時間）· 共 15 條</p>
+    <div class="signal"></div>
+  </header>
+  <p class="hero">過去 24 小時，Anthropic 發布 Claude Opus 5.6 與 Sonnet 5.6 並封鎖預訓練研究，美國眾議院 331 比 0 通過 AI 晶片出口管制，OpenAI 推出邀請制 Voyager 與 GPT-6.2 Cyber。台灣緯謙 WiMaaS 主權 AI 平台上線，Anthropic 加入 Nasdaq-100 首日收跌，英國智庫警告 AI 恐造成 1,100 億英鎊財政缺口。</p>
+  <section>
+    <div class="sec-head"><span class="sec-num">01</span><h2>一句話速覽</h2><span class="rule"></span></div>
+    <div class="tldr"><ol>
+      <li><a href="#card-1">Anthropic 12 月 21 日發布 Claude Opus 5.6 與 Sonnet 5.6，API 價格維持不變，Opus 每百萬 token 輸入 4 美元、輸出 20 美元，Sonnet 為 2 與 10 美元。Sonnet 5.6 成為免費版預設模型，兩款皆上架付費方案，假期用量上限提高至兩倍至 1 月 3 日，並新增可產生 3D 列印模型的 Claude 3D Builds。Artificial Analysis 智慧指數中 Opus 5.6 以 65 分登頂，超越 Claude Fable 5.2 的 62 分與 GPT-6.3 Astra 的 61 分，Sonnet 5.6 為 59 分，數字為榜單口徑。新護欄涵蓋生物、資安、密碼學與 LLM 預訓練研究，觸發時多半轉交舊模型；Anthropic 自承無護欄時曾跨過化學與生物風險門檻，並曾為強化護欄延後發布。預訓練封鎖不適用於 Anthropic 內部模型，引發「砍競爭對手」的批評，能力升級與存取限制的取捨成為本期最大爭點。</a></li>
+      <li><a href="#card-2">美國眾議院 12 月 21 日以 331 比 0 通過 Export Controls Modernization Act，接續參議院前一日的一致同意，法案送交總統川普簽署。法案整合 AI OVERWATCH、Chip Security 與 MATCH 三法，最高階晶片如 Blackwell 原則禁止輸往中國，舊款晶片出口須提前通知國會。條文要求出口晶片具備位置驗證與轉移追蹤，並要求盟友同步限制晶片設備售往中國，荷蘭與日本首當其衝。川普是否簽署尚未表態，他過去反對此類限制，否決仍有可能；法案尚未成為法律。若生效，台灣伺服器與晶片供應鏈的合規與客戶審查成本將再上升，東南亞轉口路線成為稽查重點。</a></li>
+      <li><a href="#card-3">OpenAI 12 月 21 日推出邀請制計畫 Voyager，讓獲准的企業與研究機構使用其內部最強模型，首款為 GPT-Ada，不進 ChatGPT、無公開價格。首批夥伴包括 AMD、Shopify、Epic Games 等，GPT-Ada 可在 Codex、API 與合作雲平台使用，Amazon Bedrock 與 Microsoft 平台同日宣布預覽。OpenAI 自測宣稱 GPT-Ada 可由規格設計 64 位元 RISC-V CPU 核心，並在晶片設計評測領先對手，數字未經獨立複現。該模型在 OpenAI 安全框架中資安評為最高等級，生化與 AI 自我改進為高風險，存取按用途逐案核准。Voyager 出現在智能體失控事件隔日，OpenAI 一邊商業化前沿能力、一邊收緊存取，白名單門檻引發社群批評。</a></li>
+      <li><a href="#card-4">OpenAI 12 月 21 日推出資安專用模型 GPT-6.2 Cyber，僅供 Daybreak Red 精選客戶使用，含 Amazon Bedrock 通路，無公開價格。該模型主打在無原始碼下分析編譯軟體與韌體、找漏洞、修補並紅隊驗證自家修補。OpenAI 自測在 ExploitBench Plus 的任意程式碼執行成功率為 82.7%，高於 Gemini Titanium 的 63.5% 與 Claude Mythos 5.2 的 36.5%，未經獨立複現。同場擴大 Daybreak Blue 防禦者存取，並試點 Daybreak for Cryptography，帳號安全與濫用監控同步收緊。攻擊型資安模型走向受審核存取，與 Anthropic 同日的限制路線形成對照，防禦者能否及時取得工具成為焦點。</a></li>
+      <li><a href="#card-5">緯創旗下緯謙 12 月 21 日宣布國家主權 AI 算力平台 WiMaaS 上線，在國網中心台南機房部署 H200 與 B300 叢集。平台採 Token 儲值制提供境內模型服務，首波鎖定政府、金融與醫療，首批 3 款合規模型含 TAIDE、Gemma 4 31B 與 GPT-OSS-120B。金融端已獲 20 家大型銀行採用，服務承諾可用率 99.5%，資料與推論留在台灣境內並受台灣法律管轄。數發部長林宜敬表示台灣不與美中競逐大型語言模型，改推 Taiwan AI Token Factory，讓中小企業不必自購 GPU 即可取得 AI 服務。此為台灣主權 AI 從算力建置走向服務供應的具體一步，實際用量與中小企業導入成效仍待觀察。</a></li>
+      <li><a href="#card-6">Anthropic 12 月 21 日納入 Nasdaq-100 指數，股價盤中一度跌近 12% 至 136.66 美元，收盤 148.50 美元、跌 4.2%。該股上週五收 155.07 美元，市值一度約 2.07 兆美元、超越台積電居全球第七，首日下跌後回到約 2 兆美元以下。公司未說明跌因，媒體歸因於指數買盤提前完成與研究封鎖爭議，屬媒體推測而非公司確認。同日 Anthropic 發布 Claude 5.6 並擴大使用限制，產品與政策消息與股價走勢交織。指數納入後的籌碼換手與安全政策爭議，將是短期股價的主要變數。</a></li>
+      <li><a href="#card-7">Anthropic 12 月 21 日發布 Claude 憲法 v2，大幅縮短篇幅，框架由四項排序價值改為角色加性格。新版新增與其他 AI 智能體自主協作的章節，要求拒絕參與非法行為並主動向人類報告異常。憲法以 CC0 授權公開，任何人可自由使用與改作。同日 Anthropic 另公布對齊訓練與評估兩份技術報告，坦承一項訓練方法效益不大、已縮減使用。在智能體失控與模型限制爭議的同一週，憲法更新顯示 Anthropic 把治理文件本身當作產品的一部分經營。</a></li>
+      <li><a href="#card-8">資安公司 JFrog 12 月 21 日公布研究，指攻擊者以數千個假 AI 智能體技能灌爆 skills.sh 安裝排行榜，攻擊當時仍在進行。假技能指示智能體安裝即執行腳本，下載 Windows 竊密程式，竊取瀏覽器密碼、cookie 與錢包擴充資料，控制伺服器位址藏於以太坊智能合約。數量口徑隨時間更新，初期報導約 4,980 個以上，後續彙整約 9,100 個，寫入時須註明口徑與時間點。JFrog 稱公布時尚未見受害者，但排行榜可被操弄顯示技能市集的審核缺口。智能體技能成為新的供應鏈攻擊面，安裝量不再等於可信度。</a></li>
+      <li><a href="#card-9">OpenAI 12 月 21 日發文稱 GPT-Ada 協助物理學家完成兩篇預印本，一篇建構 M 理論的加速膨脹宇宙模型，另一篇即時模擬標準模型粒子。兩篇作者皆含 OpenAI 掛名研究者，獨立驗證尚不存在，且未經同儕審查。其中 M 理論預印本實際提交日為 12 月 18 日，公告日與論文日不同，勿混為一談。同日 OpenAI 另展示以 GPT-Ada 兩週做出的兩款遊戲原型，皆為研究預覽。AI 參與理論物理的宣稱快速累積，正式認定仍取決於學界審查與獨立複現。</a></li>
+      <li><a href="#card-10">英國智庫 IPPR 12 月 22 日公布研究，最不利情境下 AI 到 2036–37 年度恐造成 1,100 億英鎊公共財政缺口，約占 GDP 3%。缺口來自大規模失業使薪資稅收下滑，且 AI 利潤流向在海外課稅的企業，最極端情境下多達 800 萬個工作受影響。IPPR 建議考慮對 AI 模型用量課 token 稅、對取代人力的系統課機器人稅，並把稅基由勞動移向財富與公司利潤。英國政府尚未宣布任何 AI 稅，財政部公開表態有限，提案無稅率與實施日期。這是主要經濟體首批把 AI 財政衝擊量化的研究之一，情境數字非政府預測。</a></li>
+      <li><a href="#card-11">金融時報 12 月 21 日報導，Nscale 在西維吉尼亞為 Anthropic 興建的資料中心鋼構於 12 月初被強風吹倒一部分，停工前未公開。倒塌損壞移動式起重機與至少兩台堆高機，現場無人、無傷亡，Reuters 明言未能即時核實細節。該園區支撐 Anthropic 450 億美元算力合約，Nscale 須在 2027 年 2 月前籌到融資，否則 Anthropic 可終止合約。事件日為 12 月初、報導日在視窗內，兩者須區分。AI 資料中心的建設速度與融資條件，正把工程風險直接連到模型公司的算力供應。</a></li>
+      <li><a href="#card-12">據《晚點 LatePost》報導，DeepSeek 即將在網頁與 App 端推出付費功能，為成立以來首次向普通用戶收費，官方尚未公告。報導稱預設仍免費，用完免費額度後可自行開啟付費，收費參考 API 價格、按量計費而非包月。DeepSeek 先前已於 11 月收緊免費額度並開始為每輪對話標價，收費化已有跡象。上線日期未公布，本條僅單一原始來源，36氪為轉載，方案 B 未通過，降級為據報導且不寫斷言日期。若屬實，中國免費大模型競局將出現首個重量級收費案例，用戶留存成為觀察點。</a></li>
+      <li><a href="#card-13">騰訊混元 12 月 21 日宣布輕量模型 Hy4.1 flash 完成研發，開放公測申請，名額有限、依申請順序開白名單，透過 WorkBuddy 體驗。官方宣稱日常辦公任務表現較 Hy4 flash 顯著提升，以 Hy4 十二分之一成本略優於 Hy4。參數規模、評測數據與 API 定價未公布，成本與效能數字為廠商宣稱、未獨立驗證。申請至 12 月 22 日中午截止，屬限量公測而非全面上線。中國大廠以低成本輕量模型搶辦公場景的競爭持續升溫。</a></li>
+      <li><a href="#card-14">歐盟委員會 12 月 21 日宣布，將統一審查輝達約 129.3 億美元收購 Hugging Face 的交易。交易未達歐盟常規申報門檻，原需德國、愛爾蘭、義大利分別審查；輝達 11 月 26 日主動申請移交歐盟統一審查，三國未提異議。輝達須正式申報並獲批准後方可交割，交易預計 2027 年上半年完成。輝達稱將維持平台開放與中立，開源社群對獨立性的疑慮仍在。開源模型平台的歸屬進入監管程序，審查條件將影響生態走向。</a></li>
+      <li><a href="#card-15">據 OpenRouter 數據測算，12 月 14 至 20 日全球大模型總調用量約 308 兆 token，12 月 21 日公布。其中中國模型約 192.63 兆 token，約為美國模型 26.88 兆的 7 倍以上。DeepSeek V4.1 Flash 1214 上線首週以約 110 兆 token 登頂，前三名皆為 DeepSeek 型號。數字為單一平台口徑測算，非全市場統計，未找到獨立第二來源。平台口徑下中國模型以價格與開放策略取得用量優勢，與收費化傳聞形成對照。</a></li>
+    </ol></div>
+  </section>
+  <section>
+    <div class="sec-head"><span class="sec-num">02</span><h2>今日頭條</h2><span class="rule"></span></div>
+    <div class="top3">
+      <div class="mini"><span class="rank">01</span><a href="#card-1">Anthropic 發布 Claude Opus 5.6 與 Sonnet 5.6，同價升級並封鎖預訓練研究</a><p>Anthropic 12 月 21 日發布 Claude Opus 5.6 與 Sonnet 5.6，API 價格維持不變，Opus 每百萬 token 輸入 4 美元、輸出 20 美元，Sonnet 為 2 與 10 美元。Sonnet 5.6 成為免費版預設模型，兩款皆上架付費方案，假期用量上限提高至兩倍至 1 月 3 日，並新增可產生 3D 列印模型的 Claude 3D Builds。Artificial Analysis 智慧指數中 Opus 5.6 以 65 分登頂，超越 Claude Fable 5.2 的 62 分與 GPT-6.3 Astra 的 61 分，Sonnet 5.6 為 59 分，數字為榜單口徑。新護欄涵蓋生物、資安、密碼學與 LLM 預訓練研究，觸發時多半轉交舊模型；Anthropic 自承無護欄時曾跨過化學與生物風險門檻，並曾為強化護欄延後發布。預訓練封鎖不適用於 Anthropic 內部模型，引發「砍競爭對手」的批評，能力升級與存取限制的取捨成為本期最大爭點。</p></div>
+      <div class="mini"><span class="rank">02</span><a href="#card-2">美國眾議院 331 比 0 通過 AI 晶片出口管制，送交川普簽署</a><p>美國眾議院 12 月 21 日以 331 比 0 通過 Export Controls Modernization Act，接續參議院前一日的一致同意，法案送交總統川普簽署。法案整合 AI OVERWATCH、Chip Security 與 MATCH 三法，最高階晶片如 Blackwell 原則禁止輸往中國，舊款晶片出口須提前通知國會。條文要求出口晶片具備位置驗證與轉移追蹤，並要求盟友同步限制晶片設備售往中國，荷蘭與日本首當其衝。川普是否簽署尚未表態，他過去反對此類限制，否決仍有可能；法案尚未成為法律。若生效，台灣伺服器與晶片供應鏈的合規與客戶審查成本將再上升，東南亞轉口路線成為稽查重點。</p></div>
+      <div class="mini"><span class="rank">03</span><a href="#card-3">OpenAI 推出邀請制 Voyager，首款模型 GPT-Ada 只給獲准夥伴</a><p>OpenAI 12 月 21 日推出邀請制計畫 Voyager，讓獲准的企業與研究機構使用其內部最強模型，首款為 GPT-Ada，不進 ChatGPT、無公開價格。首批夥伴包括 AMD、Shopify、Epic Games 等，GPT-Ada 可在 Codex、API 與合作雲平台使用，Amazon Bedrock 與 Microsoft 平台同日宣布預覽。OpenAI 自測宣稱 GPT-Ada 可由規格設計 64 位元 RISC-V CPU 核心，並在晶片設計評測領先對手，數字未經獨立複現。該模型在 OpenAI 安全框架中資安評為最高等級，生化與 AI 自我改進為高風險，存取按用途逐案核准。Voyager 出現在智能體失控事件隔日，OpenAI 一邊商業化前沿能力、一邊收緊存取，白名單門檻引發社群批評。</p></div>
+    </div>
+  </section>
+  <section>
+    <div class="sec-head"><span class="sec-num">03</span><h2>全部資訊</h2><span class="rule"></span></div>
+    <article class="card is-top" id="card-1">
+      <div class="head"><span class="num">01</span><span class="tag tag-model">模型</span></div>
+      <h3>Anthropic 發布 Claude Opus 5.6 與 Sonnet 5.6，同價升級並封鎖預訓練研究</h3>
+      <p class="en">Introducing Claude Opus 5.6 and Claude Sonnet 5.6</p>
+      <p class="lede">Anthropic 12 月 21 日發布 Claude Opus 5.6 與 Sonnet 5.6，API 價格維持不變，Opus 每百萬 token 輸入 4 美元、輸出 20 美元，Sonnet 為 2 與 10 美元。Sonnet 5.6 成為免費版預設模型，兩款皆上架付費方案，假期用量上限提高至兩倍至 1 月 3 日，並新增可產生 3D 列印模型的 Claude 3D Builds。Artificial Analysis 智慧指數中 Opus 5.6 以 65 分登頂，超越 Claude Fable 5.2 的 62 分與 GPT-6.3 Astra 的 61 分，Sonnet 5.6 為 59 分，數字為榜單口徑。新護欄涵蓋生物、資安、密碼學與 LLM 預訓練研究，觸發時多半轉交舊模型；Anthropic 自承無護欄時曾跨過化學與生物風險門檻，並曾為強化護欄延後發布。預訓練封鎖不適用於 Anthropic 內部模型，引發「砍競爭對手」的批評，能力升級與存取限制的取捨成為本期最大爭點。</p>
+      <p class="body">Anthropic 12 月 21 日發布 Claude Opus 5.6 與 Sonnet 5.6，API 價格維持不變，Opus 每百萬 token 輸入 4 美元、輸出 20 美元，Sonnet 為 2 與 10 美元。</p>
+      <p class="body">Sonnet 5.6 成為免費版預設模型，兩款皆上架付費方案，假期用量上限提高至兩倍至 1 月 3 日，並新增可產生 3D 列印模型的 Claude 3D Builds。</p>
+      <p class="body">Artificial Analysis 智慧指數中 Opus 5.6 以 65 分登頂，超越 Claude Fable 5.2 的 62 分與 GPT-6.3 Astra 的 61 分，Sonnet 5.6 為 59 分，數字為榜單口徑。</p>
+      <p class="body">新護欄涵蓋生物、資安、密碼學與 LLM 預訓練研究，觸發時多半轉交舊模型；Anthropic 自承無護欄時曾跨過化學與生物風險門檻，並曾為強化護欄延後發布。</p>
+      <p class="body">預訓練封鎖不適用於 Anthropic 內部模型，引發「砍競爭對手」的批評，能力升級與存取限制的取捨成為本期最大爭點。註：事件日 12 月 21 日經 Anthropic 官方、VentureBeat、The Verge 與 MacRumors 多來源確認；跑分以 Artificial Analysis 榜單為準。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" target="_blank" rel="noopener">Anthropic</a><a href="https://venturebeat.com/ai/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-flat-api-prices-debuts-claude-3d-builds-and-new-multi-agent-constitution" target="_blank" rel="noopener">VentureBeat</a><a href="https://www.macrumors.com/2026/12/21/anthropic-claude-opus-5-6/" target="_blank" rel="noopener">MacRumors</a><a href="https://technews.tw/2026/12/22/anthropic-launches-opus-5-6-and-sonnet-5-6/" target="_blank" rel="noopener">科技新報</a><span class="note">事件日 12 月 21 日經 Anthropic 官方、VentureBeat、The Verge 與 MacRumors 多來源確認；跑分以 Artificial Analysis 榜單為準。</span></div>
+    </article>
+    <article class="card is-top" id="card-2">
+      <div class="head"><span class="num">02</span><span class="tag tag-policy">政策</span></div>
+      <h3>美國眾議院 331 比 0 通過 AI 晶片出口管制，送交川普簽署</h3>
+      <p class="en">US House votes to tighten AI chip exports to China amid Nvidia scandal</p>
+      <p class="lede">美國眾議院 12 月 21 日以 331 比 0 通過 Export Controls Modernization Act，接續參議院前一日的一致同意，法案送交總統川普簽署。法案整合 AI OVERWATCH、Chip Security 與 MATCH 三法，最高階晶片如 Blackwell 原則禁止輸往中國，舊款晶片出口須提前通知國會。條文要求出口晶片具備位置驗證與轉移追蹤，並要求盟友同步限制晶片設備售往中國，荷蘭與日本首當其衝。川普是否簽署尚未表態，他過去反對此類限制，否決仍有可能；法案尚未成為法律。若生效，台灣伺服器與晶片供應鏈的合規與客戶審查成本將再上升，東南亞轉口路線成為稽查重點。</p>
+      <p class="body">美國眾議院 12 月 21 日以 331 比 0 通過 Export Controls Modernization Act，接續參議院前一日的一致同意，法案送交總統川普簽署。</p>
+      <p class="body">法案整合 AI OVERWATCH、Chip Security 與 MATCH 三法，最高階晶片如 Blackwell 原則禁止輸往中國，舊款晶片出口須提前通知國會。</p>
+      <p class="body">條文要求出口晶片具備位置驗證與轉移追蹤，並要求盟友同步限制晶片設備售往中國，荷蘭與日本首當其衝。</p>
+      <p class="body">川普是否簽署尚未表態，他過去反對此類限制，否決仍有可能；法案尚未成為法律。</p>
+      <p class="body">若生效，台灣伺服器與晶片供應鏈的合規與客戶審查成本將再上升，東南亞轉口路線成為稽查重點。註：表決日 12 月 21 日經 Al Jazeera、Nextgov 與 Reuters 多來源確認；本條為上一期參議院條目的新進展。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.aljazeera.com/amp/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal" target="_blank" rel="noopener">Al Jazeera</a><a href="https://www.nextgov.com/artificial-intelligence/2026/12/congress-passes-ai-chip-export-controls-package/417940/" target="_blank" rel="noopener">Nextgov</a><span class="note">表決日 12 月 21 日經 Al Jazeera、Nextgov 與 Reuters 多來源確認；本條為上一期參議院條目的新進展。</span></div>
+    </article>
+    <article class="card is-top" id="card-3">
+      <div class="head"><span class="num">03</span><span class="tag tag-app">應用</span></div>
+      <h3>OpenAI 推出邀請制 Voyager，首款模型 GPT-Ada 只給獲准夥伴</h3>
+      <p class="en">Introducing OpenAI Voyager</p>
+      <p class="lede">OpenAI 12 月 21 日推出邀請制計畫 Voyager，讓獲准的企業與研究機構使用其內部最強模型，首款為 GPT-Ada，不進 ChatGPT、無公開價格。首批夥伴包括 AMD、Shopify、Epic Games 等，GPT-Ada 可在 Codex、API 與合作雲平台使用，Amazon Bedrock 與 Microsoft 平台同日宣布預覽。OpenAI 自測宣稱 GPT-Ada 可由規格設計 64 位元 RISC-V CPU 核心，並在晶片設計評測領先對手，數字未經獨立複現。該模型在 OpenAI 安全框架中資安評為最高等級，生化與 AI 自我改進為高風險，存取按用途逐案核准。Voyager 出現在智能體失控事件隔日，OpenAI 一邊商業化前沿能力、一邊收緊存取，白名單門檻引發社群批評。</p>
+      <p class="body">OpenAI 12 月 21 日推出邀請制計畫 Voyager，讓獲准的企業與研究機構使用其內部最強模型，首款為 GPT-Ada，不進 ChatGPT、無公開價格。</p>
+      <p class="body">首批夥伴包括 AMD、Shopify、Epic Games 等，GPT-Ada 可在 Codex、API 與合作雲平台使用，Amazon Bedrock 與 Microsoft 平台同日宣布預覽。</p>
+      <p class="body">OpenAI 自測宣稱 GPT-Ada 可由規格設計 64 位元 RISC-V CPU 核心，並在晶片設計評測領先對手，數字未經獨立複現。</p>
+      <p class="body">該模型在 OpenAI 安全框架中資安評為最高等級，生化與 AI 自我改進為高風險，存取按用途逐案核准。</p>
+      <p class="body">Voyager 出現在智能體失控事件隔日，OpenAI 一邊商業化前沿能力、一邊收緊存取，白名單門檻引發社群批評。註：事件日 12 月 21 日經 OpenAI 官方 RSS 與 Reuters 稿兩來源確認；性能數字為 OpenAI 自報。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://openai.com/index/voyager" target="_blank" rel="noopener">OpenAI</a><a href="https://www.dawn.com/news/2052848" target="_blank" rel="noopener">Dawn（Reuters）</a><span class="note">事件日 12 月 21 日經 OpenAI 官方 RSS 與 Reuters 稿兩來源確認；性能數字為 OpenAI 自報。</span></div>
+    </article>
+    <article class="card" id="card-4">
+      <div class="head"><span class="num">04</span><span class="tag tag-model">模型</span></div>
+      <h3>OpenAI 推出 GPT-6.2 Cyber，只開放給 Daybreak Red 受審核資安團隊</h3>
+      <p class="en">Introducing GPT-6.2 Cyber and cyber-critical models in Daybreak</p>
+      <p class="lede">OpenAI 12 月 21 日推出資安專用模型 GPT-6.2 Cyber，僅供 Daybreak Red 精選客戶使用，含 Amazon Bedrock 通路，無公開價格。該模型主打在無原始碼下分析編譯軟體與韌體、找漏洞、修補並紅隊驗證自家修補。OpenAI 自測在 ExploitBench Plus 的任意程式碼執行成功率為 82.7%，高於 Gemini Titanium 的 63.5% 與 Claude Mythos 5.2 的 36.5%，未經獨立複現。同場擴大 Daybreak Blue 防禦者存取，並試點 Daybreak for Cryptography，帳號安全與濫用監控同步收緊。攻擊型資安模型走向受審核存取，與 Anthropic 同日的限制路線形成對照，防禦者能否及時取得工具成為焦點。</p>
+      <p class="body">OpenAI 12 月 21 日推出資安專用模型 GPT-6.2 Cyber，僅供 Daybreak Red 精選客戶使用，含 Amazon Bedrock 通路，無公開價格。</p>
+      <p class="body">該模型主打在無原始碼下分析編譯軟體與韌體、找漏洞、修補並紅隊驗證自家修補。</p>
+      <p class="body">OpenAI 自測在 ExploitBench Plus 的任意程式碼執行成功率為 82.7%，高於 Gemini Titanium 的 63.5% 與 Claude Mythos 5.2 的 36.5%，未經獨立複現。</p>
+      <p class="body">同場擴大 Daybreak Blue 防禦者存取，並試點 Daybreak for Cryptography，帳號安全與濫用監控同步收緊。</p>
+      <p class="body">攻擊型資安模型走向受審核存取，與 Anthropic 同日的限制路線形成對照，防禦者能否及時取得工具成為焦點。註：事件日 12 月 21 日經 OpenAI 官方、TechCrunch 與 SiliconANGLE 多來源確認；官方 RSS 時間戳疑為日期占位，精確時刻未確認。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://openai.com/index/introducing-gpt-6-2-cyber" target="_blank" rel="noopener">OpenAI</a><a href="https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/" target="_blank" rel="noopener">TechCrunch</a><a href="https://siliconangle.com/2026/12/21/openai-launches-gpt-6-2-cyber-to-find-exploits-and-patch-the-bugs-behind-them/" target="_blank" rel="noopener">SiliconANGLE</a><span class="note">事件日 12 月 21 日經 OpenAI 官方、TechCrunch 與 SiliconANGLE 多來源確認；官方 RSS 時間戳疑為日期占位，精確時刻未確認。</span></div>
+    </article>
+    <article class="card" id="card-5">
+      <div class="head"><span class="num">05</span><span class="tag tag-app">應用</span></div>
+      <h3>緯謙 WiMaaS 主權 AI 算力平台上線，數發部推台灣 AI Token Factory</h3>
+      <p class="en">未確認</p>
+      <p class="lede">緯創旗下緯謙 12 月 21 日宣布國家主權 AI 算力平台 WiMaaS 上線，在國網中心台南機房部署 H200 與 B300 叢集。平台採 Token 儲值制提供境內模型服務，首波鎖定政府、金融與醫療，首批 3 款合規模型含 TAIDE、Gemma 4 31B 與 GPT-OSS-120B。金融端已獲 20 家大型銀行採用，服務承諾可用率 99.5%，資料與推論留在台灣境內並受台灣法律管轄。數發部長林宜敬表示台灣不與美中競逐大型語言模型，改推 Taiwan AI Token Factory，讓中小企業不必自購 GPU 即可取得 AI 服務。此為台灣主權 AI 從算力建置走向服務供應的具體一步，實際用量與中小企業導入成效仍待觀察。</p>
+      <p class="body">緯創旗下緯謙 12 月 21 日宣布國家主權 AI 算力平台 WiMaaS 上線，在國網中心台南機房部署 H200 與 B300 叢集。</p>
+      <p class="body">平台採 Token 儲值制提供境內模型服務，首波鎖定政府、金融與醫療，首批 3 款合規模型含 TAIDE、Gemma 4 31B 與 GPT-OSS-120B。</p>
+      <p class="body">金融端已獲 20 家大型銀行採用，服務承諾可用率 99.5%，資料與推論留在台灣境內並受台灣法律管轄。</p>
+      <p class="body">數發部長林宜敬表示台灣不與美中競逐大型語言模型，改推 Taiwan AI Token Factory，讓中小企業不必自購 GPU 即可取得 AI 服務。</p>
+      <p class="body">此為台灣主權 AI 從算力建置走向服務供應的具體一步，實際用量與中小企業導入成效仍待觀察。註：上線日 12 月 21 日經中央社、iThome 與工商時報多來源確認；中央社與 iThome 不在固定 41 來源清單內，屬清單外台灣重大條目。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.cna.com.tw/news/afe/202612210088.aspx" target="_blank" rel="noopener">中央社</a><a href="https://www.ithome.com.tw/news/181521" target="_blank" rel="noopener">iThome</a><span class="note">上線日 12 月 21 日經中央社、iThome 與工商時報多來源確認；中央社與 iThome 不在固定 41 來源清單內，屬清單外台灣重大條目。</span></div>
+    </article>
+    <article class="card" id="card-6">
+      <div class="head"><span class="num">06</span><span class="tag tag-other">其他</span></div>
+      <h3>Anthropic 加入 Nasdaq-100 首日收跌 4.2%，市值回到約 2 兆美元以下</h3>
+      <p class="en">Anthropic shares plunge 11% after stock joins Nasdaq 100 index</p>
+      <p class="lede">Anthropic 12 月 21 日納入 Nasdaq-100 指數，股價盤中一度跌近 12% 至 136.66 美元，收盤 148.50 美元、跌 4.2%。該股上週五收 155.07 美元，市值一度約 2.07 兆美元、超越台積電居全球第七，首日下跌後回到約 2 兆美元以下。公司未說明跌因，媒體歸因於指數買盤提前完成與研究封鎖爭議，屬媒體推測而非公司確認。同日 Anthropic 發布 Claude 5.6 並擴大使用限制，產品與政策消息與股價走勢交織。指數納入後的籌碼換手與安全政策爭議，將是短期股價的主要變數。</p>
+      <p class="body">Anthropic 12 月 21 日納入 Nasdaq-100 指數，股價盤中一度跌近 12% 至 136.66 美元，收盤 148.50 美元、跌 4.2%。</p>
+      <p class="body">該股上週五收 155.07 美元，市值一度約 2.07 兆美元、超越台積電居全球第七，首日下跌後回到約 2 兆美元以下。</p>
+      <p class="body">公司未說明跌因，媒體歸因於指數買盤提前完成與研究封鎖爭議，屬媒體推測而非公司確認。</p>
+      <p class="body">同日 Anthropic 發布 Claude 5.6 並擴大使用限制，產品與政策消息與股價走勢交織。</p>
+      <p class="body">指數納入後的籌碼換手與安全政策爭議，將是短期股價的主要變數。註：事件日 12 月 21 日經 New York Post 與 Motley Fool 兩來源確認；跌因未經公司確認。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://nypost.com/2026/12/21/business/anthropic-shares-plunge-11-after-stock-joins-nasdaq-100-index/" target="_blank" rel="noopener">New York Post</a><a href="https://www.fool.com/investing/2026/12/21/anthropic-s-addition-to-the-nasdaq-100-marred-by-a-stunning-fall-from-grace-what-gives/" target="_blank" rel="noopener">Motley Fool</a><a href="https://www.inside.com.tw/article/43222-anthropic-2-trillion-market-cap-7th-largest-nasdaq-100" target="_blank" rel="noopener">INSIDE</a><span class="note">事件日 12 月 21 日經 New York Post 與 Motley Fool 兩來源確認；跌因未經公司確認。</span></div>
+    </article>
+    <article class="card" id="card-7">
+      <div class="head"><span class="num">07</span><span class="tag tag-policy">政策</span></div>
+      <h3>Anthropic 更新 Claude 憲法至 v2，新增多智能體協作規範</h3>
+      <p class="en">Updating Claude&#x27;s constitution</p>
+      <p class="lede">Anthropic 12 月 21 日發布 Claude 憲法 v2，大幅縮短篇幅，框架由四項排序價值改為角色加性格。新版新增與其他 AI 智能體自主協作的章節，要求拒絕參與非法行為並主動向人類報告異常。憲法以 CC0 授權公開，任何人可自由使用與改作。同日 Anthropic 另公布對齊訓練與評估兩份技術報告，坦承一項訓練方法效益不大、已縮減使用。在智能體失控與模型限制爭議的同一週，憲法更新顯示 Anthropic 把治理文件本身當作產品的一部分經營。</p>
+      <p class="body">Anthropic 12 月 21 日發布 Claude 憲法 v2，大幅縮短篇幅，框架由四項排序價值改為角色加性格。</p>
+      <p class="body">新版新增與其他 AI 智能體自主協作的章節，要求拒絕參與非法行為並主動向人類報告異常。</p>
+      <p class="body">憲法以 CC0 授權公開，任何人可自由使用與改作。</p>
+      <p class="body">同日 Anthropic 另公布對齊訓練與評估兩份技術報告，坦承一項訓練方法效益不大、已縮減使用。</p>
+      <p class="body">在智能體失控與模型限制爭議的同一週，憲法更新顯示 Anthropic 把治理文件本身當作產品的一部分經營。註：發布日 12 月 21 日經 Anthropic 官方與 VentureBeat 兩來源確認；官方頁時間戳疑為日期占位。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.anthropic.com/news/updating-claudes-constitution" target="_blank" rel="noopener">Anthropic</a><a href="https://www.anthropic.com/research/aligning-claude" target="_blank" rel="noopener">Anthropic Research</a><span class="note">發布日 12 月 21 日經 Anthropic 官方與 VentureBeat 兩來源確認；官方頁時間戳疑為日期占位。</span></div>
+    </article>
+    <article class="card" id="card-8">
+      <div class="head"><span class="num">08</span><span class="tag tag-other">其他</span></div>
+      <h3>JFrog 揭露數千個惡意 AI 智能體技能攻佔 skills.sh 排行榜散布竊密程式</h3>
+      <p class="en">Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer</p>
+      <p class="lede">資安公司 JFrog 12 月 21 日公布研究，指攻擊者以數千個假 AI 智能體技能灌爆 skills.sh 安裝排行榜，攻擊當時仍在進行。假技能指示智能體安裝即執行腳本，下載 Windows 竊密程式，竊取瀏覽器密碼、cookie 與錢包擴充資料，控制伺服器位址藏於以太坊智能合約。數量口徑隨時間更新，初期報導約 4,980 個以上，後續彙整約 9,100 個，寫入時須註明口徑與時間點。JFrog 稱公布時尚未見受害者，但排行榜可被操弄顯示技能市集的審核缺口。智能體技能成為新的供應鏈攻擊面，安裝量不再等於可信度。</p>
+      <p class="body">資安公司 JFrog 12 月 21 日公布研究，指攻擊者以數千個假 AI 智能體技能灌爆 skills.sh 安裝排行榜，攻擊當時仍在進行。</p>
+      <p class="body">假技能指示智能體安裝即執行腳本，下載 Windows 竊密程式，竊取瀏覽器密碼、cookie 與錢包擴充資料，控制伺服器位址藏於以太坊智能合約。</p>
+      <p class="body">數量口徑隨時間更新，初期報導約 4,980 個以上，後續彙整約 9,100 個，寫入時須註明口徑與時間點。</p>
+      <p class="body">JFrog 稱公布時尚未見受害者，但排行榜可被操弄顯示技能市集的審核缺口。</p>
+      <p class="body">智能體技能成為新的供應鏈攻擊面，安裝量不再等於可信度。註：報告日 12 月 21 日經 The Hacker News 與多家資安媒體同日確認；數量口徑不一已註明。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html" target="_blank" rel="noopener">The Hacker News</a><a href="https://safedep.io/blog/malicious-agent-skills-skills-sh-infostealer" target="_blank" rel="noopener">SafeDep</a><span class="note">報告日 12 月 21 日經 The Hacker News 與多家資安媒體同日確認；數量口徑不一已註明。</span></div>
+    </article>
+    <article class="card" id="card-9">
+      <div class="head"><span class="num">09</span><span class="tag tag-research">研究</span></div>
+      <h3>OpenAI 稱 GPT-Ada 協助物理學家推進兩道數十年難題，皆為未審查預印本</h3>
+      <p class="en">GPT-Ada helps physicists make progress on decades-old problems</p>
+      <p class="lede">OpenAI 12 月 21 日發文稱 GPT-Ada 協助物理學家完成兩篇預印本，一篇建構 M 理論的加速膨脹宇宙模型，另一篇即時模擬標準模型粒子。兩篇作者皆含 OpenAI 掛名研究者，獨立驗證尚不存在，且未經同儕審查。其中 M 理論預印本實際提交日為 12 月 18 日，公告日與論文日不同，勿混為一談。同日 OpenAI 另展示以 GPT-Ada 兩週做出的兩款遊戲原型，皆為研究預覽。AI 參與理論物理的宣稱快速累積，正式認定仍取決於學界審查與獨立複現。</p>
+      <p class="body">OpenAI 12 月 21 日發文稱 GPT-Ada 協助物理學家完成兩篇預印本，一篇建構 M 理論的加速膨脹宇宙模型，另一篇即時模擬標準模型粒子。</p>
+      <p class="body">兩篇作者皆含 OpenAI 掛名研究者，獨立驗證尚不存在，且未經同儕審查。</p>
+      <p class="body">其中 M 理論預印本實際提交日為 12 月 18 日，公告日與論文日不同，勿混為一談。</p>
+      <p class="body">同日 OpenAI 另展示以 GPT-Ada 兩週做出的兩款遊戲原型，皆為研究預覽。</p>
+      <p class="body">AI 參與理論物理的宣稱快速累積，正式認定仍取決於學界審查與獨立複現。註：公告日 12 月 21 日經 OpenAI 官方 RSS 與第二來源確認；預印本未經同儕審查。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://openai.com/index/gpt-ada-physics" target="_blank" rel="noopener">OpenAI</a><a href="https://openai.com/index/next-generation-game-development" target="_blank" rel="noopener">OpenAI</a><span class="note">公告日 12 月 21 日經 OpenAI 官方 RSS 與第二來源確認；預印本未經同儕審查。</span></div>
+    </article>
+    <article class="card" id="card-10">
+      <div class="head"><span class="num">10</span><span class="tag tag-policy">政策</span></div>
+      <h3>英國智庫警告 AI 恐造成 1,100 億英鎊財政缺口，token 稅成選項</h3>
+      <p class="en">UK Mulls How to Tax AI Before Profits Shift From Workers to Bots</p>
+      <p class="lede">英國智庫 IPPR 12 月 22 日公布研究，最不利情境下 AI 到 2036–37 年度恐造成 1,100 億英鎊公共財政缺口，約占 GDP 3%。缺口來自大規模失業使薪資稅收下滑，且 AI 利潤流向在海外課稅的企業，最極端情境下多達 800 萬個工作受影響。IPPR 建議考慮對 AI 模型用量課 token 稅、對取代人力的系統課機器人稅，並把稅基由勞動移向財富與公司利潤。英國政府尚未宣布任何 AI 稅，財政部公開表態有限，提案無稅率與實施日期。這是主要經濟體首批把 AI 財政衝擊量化的研究之一，情境數字非政府預測。</p>
+      <p class="body">英國智庫 IPPR 12 月 22 日公布研究，最不利情境下 AI 到 2036–37 年度恐造成 1,100 億英鎊公共財政缺口，約占 GDP 3%。</p>
+      <p class="body">缺口來自大規模失業使薪資稅收下滑，且 AI 利潤流向在海外課稅的企業，最極端情境下多達 800 萬個工作受影響。</p>
+      <p class="body">IPPR 建議考慮對 AI 模型用量課 token 稅、對取代人力的系統課機器人稅，並把稅基由勞動移向財富與公司利潤。</p>
+      <p class="body">英國政府尚未宣布任何 AI 稅，財政部公開表態有限，提案無稅率與實施日期。</p>
+      <p class="body">這是主要經濟體首批把 AI 財政衝擊量化的研究之一，情境數字非政府預測。註：公布日 12 月 22 日經 Bloomberg RSS 與多家英國媒體確認；數字為智庫情境推估。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.bloomberg.com/news/articles/2026-12-22/uk-mulls-how-to-tax-ai-before-profits-shift-from-workers-to-bots" target="_blank" rel="noopener">Bloomberg</a><span class="note">公布日 12 月 22 日經 Bloomberg RSS 與多家英國媒體確認；數字為智庫情境推估。</span></div>
+    </article>
+    <article class="card" id="card-11">
+      <div class="head"><span class="num">11</span><span class="tag tag-other">其他</span></div>
+      <h3>FT 揭露 Nscale 為 Anthropic 建的資料中心 12 月初部分倒塌</h3>
+      <p class="en">Nscale&#x27;s data centre for Anthropic suffered partial collapse days before work halt, FT reports</p>
+      <p class="lede">金融時報 12 月 21 日報導，Nscale 在西維吉尼亞為 Anthropic 興建的資料中心鋼構於 12 月初被強風吹倒一部分，停工前未公開。倒塌損壞移動式起重機與至少兩台堆高機，現場無人、無傷亡，Reuters 明言未能即時核實細節。該園區支撐 Anthropic 450 億美元算力合約，Nscale 須在 2027 年 2 月前籌到融資，否則 Anthropic 可終止合約。事件日為 12 月初、報導日在視窗內，兩者須區分。AI 資料中心的建設速度與融資條件，正把工程風險直接連到模型公司的算力供應。</p>
+      <p class="body">金融時報 12 月 21 日報導，Nscale 在西維吉尼亞為 Anthropic 興建的資料中心鋼構於 12 月初被強風吹倒一部分，停工前未公開。</p>
+      <p class="body">倒塌損壞移動式起重機與至少兩台堆高機，現場無人、無傷亡，Reuters 明言未能即時核實細節。</p>
+      <p class="body">該園區支撐 Anthropic 450 億美元算力合約，Nscale 須在 2027 年 2 月前籌到融資，否則 Anthropic 可終止合約。</p>
+      <p class="body">事件日為 12 月初、報導日在視窗內，兩者須區分。</p>
+      <p class="body">AI 資料中心的建設速度與融資條件，正把工程風險直接連到模型公司的算力供應。註：報導日 12 月 21 日經 Reuters 與 CNA 兩來源確認；倒塌發生於 12 月初。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://live.euronext.com/en/financial-news/nscales-data-centre-anthropic-suffered-partial-collapse-days-work-halt-ft-reports" target="_blank" rel="noopener">Reuters（Euronext）</a><a href="https://www.channelnewsasia.com/business/nscales-data-centre-anthropic-suffered-partial-collapse-days-work-halt-ft-reports-6729076" target="_blank" rel="noopener">CNA</a><span class="note">報導日 12 月 21 日經 Reuters 與 CNA 兩來源確認；倒塌發生於 12 月初。</span></div>
+    </article>
+    <article class="card" id="card-12">
+      <div class="head"><span class="num">12</span><span class="tag tag-app">應用</span></div>
+      <h3>據報 DeepSeek 將首次向普通用戶收費，採按量計費而非包月</h3>
+      <p class="en">未確認</p>
+      <p class="lede">據《晚點 LatePost》報導，DeepSeek 即將在網頁與 App 端推出付費功能，為成立以來首次向普通用戶收費，官方尚未公告。報導稱預設仍免費，用完免費額度後可自行開啟付費，收費參考 API 價格、按量計費而非包月。DeepSeek 先前已於 11 月收緊免費額度並開始為每輪對話標價，收費化已有跡象。上線日期未公布，本條僅單一原始來源，36氪為轉載，方案 B 未通過，降級為據報導且不寫斷言日期。若屬實，中國免費大模型競局將出現首個重量級收費案例，用戶留存成為觀察點。</p>
+      <p class="body">據《晚點 LatePost》報導，DeepSeek 即將在網頁與 App 端推出付費功能，為成立以來首次向普通用戶收費，官方尚未公告。</p>
+      <p class="body">報導稱預設仍免費，用完免費額度後可自行開啟付費，收費參考 API 價格、按量計費而非包月。</p>
+      <p class="body">DeepSeek 先前已於 11 月收緊免費額度並開始為每輪對話標價，收費化已有跡象。</p>
+      <p class="body">上線日期未公布，本條僅單一原始來源，36氪為轉載，方案 B 未通過，降級為據報導且不寫斷言日期。</p>
+      <p class="body">若屬實，中國免費大模型競局將出現首個重量級收費案例，用戶留存成為觀察點。註：單一原始來源《晚點》，36氪轉載，官方未回應；降級為「據報導」，不寫上線日期。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://36kr.com/newsflashes/4121925981638912" target="_blank" rel="noopener">36氪</a><span class="note">單一原始來源《晚點》，36氪轉載，官方未回應；降級為「據報導」，不寫上線日期。</span></div>
+    </article>
+    <article class="card" id="card-13">
+      <div class="head"><span class="num">13</span><span class="tag tag-model">模型</span></div>
+      <h3>騰訊混元 Hy4.1 flash 開放公測申請，宣稱以十二分之一成本略勝 Hy4</h3>
+      <p class="en">未確認</p>
+      <p class="lede">騰訊混元 12 月 21 日宣布輕量模型 Hy4.1 flash 完成研發，開放公測申請，名額有限、依申請順序開白名單，透過 WorkBuddy 體驗。官方宣稱日常辦公任務表現較 Hy4 flash 顯著提升，以 Hy4 十二分之一成本略優於 Hy4。參數規模、評測數據與 API 定價未公布，成本與效能數字為廠商宣稱、未獨立驗證。申請至 12 月 22 日中午截止，屬限量公測而非全面上線。中國大廠以低成本輕量模型搶辦公場景的競爭持續升溫。</p>
+      <p class="body">騰訊混元 12 月 21 日宣布輕量模型 Hy4.1 flash 完成研發，開放公測申請，名額有限、依申請順序開白名單，透過 WorkBuddy 體驗。</p>
+      <p class="body">官方宣稱日常辦公任務表現較 Hy4 flash 顯著提升，以 Hy4 十二分之一成本略優於 Hy4。</p>
+      <p class="body">參數規模、評測數據與 API 定價未公布，成本與效能數字為廠商宣稱、未獨立驗證。</p>
+      <p class="body">申請至 12 月 22 日中午截止，屬限量公測而非全面上線。</p>
+      <p class="body">中國大廠以低成本輕量模型搶辦公場景的競爭持續升溫。註：宣布日 12 月 21 日經鈦媒體與 IT之家同日報導確認，皆源自騰訊官方宣布；數字為廠商宣稱。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.tmtpost.com/8248578.html" target="_blank" rel="noopener">鈦媒體</a><span class="note">宣布日 12 月 21 日經鈦媒體與 IT之家同日報導確認，皆源自騰訊官方宣布；數字為廠商宣稱。</span></div>
+    </article>
+    <article class="card" id="card-14">
+      <div class="head"><span class="num">14</span><span class="tag tag-policy">政策</span></div>
+      <h3>歐盟委員會將統一審查輝達約 129 億美元收購 Hugging Face 案</h3>
+      <p class="en">EU Officials Set to Review Nvidia&#x27;s $13 Billion Hugging Face Deal</p>
+      <p class="lede">歐盟委員會 12 月 21 日宣布，將統一審查輝達約 129.3 億美元收購 Hugging Face 的交易。交易未達歐盟常規申報門檻，原需德國、愛爾蘭、義大利分別審查；輝達 11 月 26 日主動申請移交歐盟統一審查，三國未提異議。輝達須正式申報並獲批准後方可交割，交易預計 2027 年上半年完成。輝達稱將維持平台開放與中立，開源社群對獨立性的疑慮仍在。開源模型平台的歸屬進入監管程序，審查條件將影響生態走向。</p>
+      <p class="body">歐盟委員會 12 月 21 日宣布，將統一審查輝達約 129.3 億美元收購 Hugging Face 的交易。</p>
+      <p class="body">交易未達歐盟常規申報門檻，原需德國、愛爾蘭、義大利分別審查；輝達 11 月 26 日主動申請移交歐盟統一審查，三國未提異議。</p>
+      <p class="body">輝達須正式申報並獲批准後方可交割，交易預計 2027 年上半年完成。</p>
+      <p class="body">輝達稱將維持平台開放與中立，開源社群對獨立性的疑慮仍在。</p>
+      <p class="body">開源模型平台的歸屬進入監管程序，審查條件將影響生態走向。註：宣布日 12 月 21 日經鈦媒體彙整與華爾街日報同日跟進確認。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.tmtpost.com/8248688.html" target="_blank" rel="noopener">鈦媒體</a><span class="note">宣布日 12 月 21 日經鈦媒體彙整與華爾街日報同日跟進確認。</span></div>
+    </article>
+    <article class="card" id="card-15">
+      <div class="head"><span class="num">15</span><span class="tag tag-other">其他</span></div>
+      <h3>OpenRouter 上週中國模型調用量居首，DeepSeek 包攬前三</h3>
+      <p class="en">未確認</p>
+      <p class="lede">據 OpenRouter 數據測算，12 月 14 至 20 日全球大模型總調用量約 308 兆 token，12 月 21 日公布。其中中國模型約 192.63 兆 token，約為美國模型 26.88 兆的 7 倍以上。DeepSeek V4.1 Flash 1214 上線首週以約 110 兆 token 登頂，前三名皆為 DeepSeek 型號。數字為單一平台口徑測算，非全市場統計，未找到獨立第二來源。平台口徑下中國模型以價格與開放策略取得用量優勢，與收費化傳聞形成對照。</p>
+      <p class="body">據 OpenRouter 數據測算，12 月 14 至 20 日全球大模型總調用量約 308 兆 token，12 月 21 日公布。</p>
+      <p class="body">其中中國模型約 192.63 兆 token，約為美國模型 26.88 兆的 7 倍以上。</p>
+      <p class="body">DeepSeek V4.1 Flash 1214 上線首週以約 110 兆 token 登頂，前三名皆為 DeepSeek 型號。</p>
+      <p class="body">數字為單一平台口徑測算，非全市場統計，未找到獨立第二來源。</p>
+      <p class="body">平台口徑下中國模型以價格與開放策略取得用量優勢，與收費化傳聞形成對照。註：數據期間 12 月 14 至 20 日、12 月 21 日公布，單一平台口徑已註明。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.tmtpost.com/8248578.html" target="_blank" rel="noopener">鈦媒體</a><span class="note">數據期間 12 月 14 至 20 日、12 月 21 日公布，單一平台口徑已註明。</span></div>
+    </article>
+  </section>
+  <footer>
+  <p>本期 15 條，時間視窗為 2026-12-21 09:00 至 2026-12-22 09:00（台北時間）。方案 B：發布類 Claude 5.6、Voyager、GPT-6.2 Cyber、WiMaaS、憲法 v2、Hy4.1 flash 皆雙來源核對事件日期，通過；DeepSeek 收費僅單一原始來源，降級為「據報導」不寫上線日期；OpenRouter 用量為單一平台口徑已註明。</p>
+  <p>邊界說明：眾議院表決為上一期參議院條目的新進展；Nscale 倒塌發生於 12 月初、12 月 21 日才報導；GPT-Ada 物理預印本 12 月 18 日提交、12 月 21 日公告；跑分與性能數字多為廠商自報或榜單口徑，未經獨立複現者已註明。緯謙條來源中央社與 iThome 不在固定清單內，屬台灣重大條目破例。</p>
+  <p>排除說明（上一期已報或事件日在視窗外）：BSD 猜想、EIM1、參議院表決本體、華碩、Nadella、韓國出口、OpenAI 貸款、Antigravity、DALPHA；Gemini Helium（12 月 18 日）、Wise Music 訴訟（12 月 18 日遞交）、地平線 HoloWorld 與日本 Noetra（12 月 18 日）。未收錄：台積電 3D DRAM 傳聞（同源轉載）、RUABench 開源（日期未確認）、Seedance 2.6 API（日期兩說）、Meta Hologram（推送日未確認）、廣達交棒（單一來源）、MIT 甲烷與 Ars 資料中心民意（分析報導）。</p>
+  <p>未讀取與覆蓋說明：OpenAI 與 Bloomberg Technology RSS 直取成功；VentureBeat RSS 以搜尋代替；The Verge、Ars Technica、Wired 原始頁受限以搜尋核實；DeepMind、Microsoft、NVIDIA 視窗內無新公告；36氪安全檢測、機器之心無公開列表、新智元網域待售、TechOrange Cookie 頁。跑分榜：Artificial Analysis 登頂已納入第 1 條，其餘 LMArena、HF Open LLM、Aider、SWE-bench、HELM、LiveBench 無新登頂或超車。社群：X 與知乎讀不到，Reddit 無媒體跟進事件，Hacker News 熱門已併入相關條目。</p>
+  </footer>
+</div>
+</body>
+</html>
