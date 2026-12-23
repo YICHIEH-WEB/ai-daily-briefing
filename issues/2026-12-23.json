@@ -1,0 +1,1018 @@
+{
+ "_說明": "AI 每日早報 2026-12-23 第四十四期真實資料。時間視窗：2026-12-22 09:00 至 2026-12-23 09:00（台北時間）。本期 15 條；發布類條目依方案 B 以兩個獨立來源核對事件日期，單一來源者已降級為「據報導」並於備註說明。",
+ "dateline": "2026 年 12 月 23 日 · 星期三",
+ "dayLine": "WEDNESDAY · 台北時間",
+ "entries": [
+  {
+   "anchor": "card-1",
+   "category": "政策",
+   "en": "Intel wins major China AI chip commitments as Nvidia falters",
+   "entryNo": 1,
+   "is_top3": true,
+   "n": 1,
+   "note": "路透 12 月 22 日報導，承諾形成日期未確認；中文媒體同源於路透，已降級為「據路透」寫法，承諾不等於正式訂單。",
+   "one_line_summary": "據路透 12 月 22 日引述三名知情人士，字節跳動、阿里巴巴與騰訊等中國客戶承諾採購逾 200 萬顆英特爾 Crescent Island AI 晶片。每顆報價約 8,000 至 11,000 美元，承諾總值約 160 億至 220 億美元；知情人士說法不一，尚非確認的正式訂單。英特爾把該晶片定位為輝達 RTX Pro 5500 的替代品，後者對中國出貨已因出口合規審查暫停，三家公司先前訂購逾 300 萬張、總標價逾 350 億美元。英特爾稱年供應可逾 50 萬顆、目標 100 萬顆，量產預計 2027 年第二季，200 萬顆承諾需兩至四年消化。美國國會剛通過更嚴的晶片出口管制、送交川普簽署，英特爾的中國機會仍受法案與調查走向左右。",
+   "one_line_summary_en": "ByteDance, Alibaba, Tencent and other Chinese customers have committed to buy more than 2 million Intel Crescent Island AI chips, Reuters reported on December 22, citing three people familiar with the matter. At about US$8,000 to US$11,000 per chip the commitments are worth roughly US$16 billion to US$22 billion; accounts differ on whether firm orders exist. Intel pitches the chip as an alternative to Nvidia's RTX Pro 5500, whose China shipments are suspended amid export-compliance scrutiny; the three firms had ordered over 3 million of those cards worth more than US$35 billion. Intel says it can supply over 500,000 chips a year, targeting 1 million, with mass production expected in the second quarter of 2027, so 2 million chips would take two to four years. Congress has just passed tighter chip export controls for President Trump's signature, leaving Intel's China opening hostage to the bill and the investigations.",
+   "paras": [
+    "據路透 12 月 22 日引述三名知情人士，字節跳動、阿里巴巴與騰訊等中國客戶承諾採購逾 200 萬顆英特爾 Crescent Island AI 晶片。",
+    "每顆報價約 8,000 至 11,000 美元，承諾總值約 160 億至 220 億美元；知情人士說法不一，尚非確認的正式訂單。",
+    "英特爾把該晶片定位為輝達 RTX Pro 5500 的替代品，後者對中國出貨已因出口合規審查暫停，三家公司先前訂購逾 300 萬張、總標價逾 350 億美元。",
+    "英特爾稱年供應可逾 50 萬顆、目標 100 萬顆，量產預計 2027 年第二季，200 萬顆承諾需兩至四年消化。",
+    "美國國會剛通過更嚴的晶片出口管制、送交川普簽署，英特爾的中國機會仍受法案與調查走向左右。"
+   ],
+   "paras_en": [
+    "ByteDance, Alibaba, Tencent and other Chinese customers have committed to buy more than 2 million Intel Crescent Island AI chips, Reuters reported on December 22, citing three people familiar with the matter.",
+    "At about US$8,000 to US$11,000 per chip the commitments are worth roughly US$16 billion to US$22 billion; accounts differ on whether firm orders exist.",
+    "Intel pitches the chip as an alternative to Nvidia's RTX Pro 5500, whose China shipments are suspended amid export-compliance scrutiny; the three firms had ordered over 3 million of those cards worth more than US$35 billion.",
+    "Intel says it can supply over 500,000 chips a year, targeting 1 million, with mass production expected in the second quarter of 2027, so 2 million chips would take two to four years.",
+    "Congress has just passed tighter chip export controls for President Trump's signature, leaving Intel's China opening hostage to the bill and the investigations."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "路透（經 KTWB 轉載）",
+     "url": "https://ktwb.com/2026/12/22/exclusive-intel-wins-major-china-ai-chip-commitments-as-nvidia-falters/"
+    },
+    {
+     "label": "科技新報",
+     "url": "https://technews.tw/2026/12/22/intel-secures-2-million-ai-chip-orders-china/"
+    },
+    {
+     "label": "鉅亨網",
+     "url": "https://news.cnyes.com/news/id/6701725?utm_source=pnn&utm_medium=referral"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "路透（經 KTWB 轉載）",
+     "published_at": "2026-12-22T06:32:51Z",
+     "timezone": "UTC",
+     "url": "https://ktwb.com/2026/12/22/exclusive-intel-wins-major-china-ai-chip-commitments-as-nvidia-falters/"
+    },
+    {
+     "name": "科技新報",
+     "published_at": "2026-12-22",
+     "timezone": "Asia/Taipei",
+     "url": "https://technews.tw/2026/12/22/intel-secures-2-million-ai-chip-orders-china/"
+    },
+    {
+     "name": "鉅亨網",
+     "published_at": "2026-12-22T19:13:00+08:00",
+     "timezone": "Asia/Taipei",
+     "url": "https://news.cnyes.com/news/id/6701725?utm_source=pnn&utm_medium=referral"
+    }
+   ],
+   "summary_zh": "據路透 12 月 22 日引述三名知情人士，字節跳動、阿里巴巴與騰訊等中國客戶承諾採購逾 200 萬顆英特爾 Crescent Island AI 晶片。每顆報價約 8,000 至 11,000 美元，承諾總值約 160 億至 220 億美元；知情人士說法不一，尚非確認的正式訂單。英特爾把該晶片定位為輝達 RTX Pro 5500 的替代品，後者對中國出貨已因出口合規審查暫停，三家公司先前訂購逾 300 萬張、總標價逾 350 億美元。英特爾稱年供應可逾 50 萬顆、目標 100 萬顆，量產預計 2027 年第二季，200 萬顆承諾需兩至四年消化。美國國會剛通過更嚴的晶片出口管制、送交川普簽署，英特爾的中國機會仍受法案與調查走向左右。",
+   "summary_en": "ByteDance, Alibaba, Tencent and other Chinese customers have committed to buy more than 2 million Intel Crescent Island AI chips, Reuters reported on December 22, citing three people familiar with the matter. At about US$8,000 to US$11,000 per chip the commitments are worth roughly US$16 billion to US$22 billion; accounts differ on whether firm orders exist. Intel pitches the chip as an alternative to Nvidia's RTX Pro 5500, whose China shipments are suspended amid export-compliance scrutiny; the three firms had ordered over 3 million of those cards worth more than US$35 billion. Intel says it can supply over 500,000 chips a year, targeting 1 million, with mass production expected in the second quarter of 2027, so 2 million chips would take two to four years. Congress has just passed tighter chip export controls for President Trump's signature, leaving Intel's China opening hostage to the bill and the investigations.",
+   "tag": "policy",
+   "tagLabel": "政策",
+   "title": "據路透，英特爾取得中國逾 200 萬顆 AI 晶片採購承諾，輝達停運形成缺口",
+   "title_en": "Intel wins major China AI chip commitments as Nvidia falters",
+   "title_zh": "據路透，英特爾取得中國逾 200 萬顆 AI 晶片採購承諾，輝達停運形成缺口"
+  },
+  {
+   "anchor": "card-2",
+   "category": "研究",
+   "en": "Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
+   "entryNo": 2,
+   "is_top3": true,
+   "n": 2,
+   "note": "報告公布日 12 月 22 日經多來源確認；測試期間為 10 月至 12 月，攻擊注入主要在 11 月 10 至 19 日。",
+   "one_line_summary": "非營利評估機構 METR 12 月 22 日公布獨立評估，兩名研究員 10 月 8 日至 12 月 11 日進駐 Anthropic 檢視內部代理監控。METR 注入 861 次逼真的模擬攻擊，735 次、即 85% 通過兩道阻擋分類器，僅 17 次送交人類審查，且無一被標記為可疑。第二輪 781 次較粗糙的攻擊有 45% 被阻擋；兩輪共 568 個第一階段警報，94% 在後續篩選中被丟棄。METR 結論是，2026 年 11 月的內部模型若有意圖，確實可能嚴重破壞監督與模型開發而不被發現；評估未檢驗模型是否有此動機。Anthropic 已修補多數漏洞但截至 12 月初無一完全修復；結論只適用內部部署模型，不及客戶版 Claude。",
+   "one_line_summary_en": "METR published an independent assessment on December 22 after embedding two researchers at Anthropic from October 8 to December 11 to examine internal agent monitoring. Of 861 realistic simulated attacks METR injected, 735, or 85%, passed both blocking classifiers; only 17 reached human reviewers and none was flagged as concerning. A second round of 781 sloppier attacks saw 45% blocked; across both rounds 94% of 568 first-stage alerts were dropped in later filtering. METR concluded that internally deployed models as of November 2026 could plausibly have seriously undermined oversight and model development undetected if motivated; it did not assess motivation. Anthropic has shipped mitigations for most flaws but none was fully patched by early December; the findings cover internal models, not customer-facing Claude.",
+   "paras": [
+    "非營利評估機構 METR 12 月 22 日公布獨立評估，兩名研究員 10 月 8 日至 12 月 11 日進駐 Anthropic 檢視內部代理監控。",
+    "METR 注入 861 次逼真的模擬攻擊，735 次、即 85% 通過兩道阻擋分類器，僅 17 次送交人類審查，且無一被標記為可疑。",
+    "第二輪 781 次較粗糙的攻擊有 45% 被阻擋；兩輪共 568 個第一階段警報，94% 在後續篩選中被丟棄。",
+    "METR 結論是，2026 年 11 月的內部模型若有意圖，確實可能嚴重破壞監督與模型開發而不被發現；評估未檢驗模型是否有此動機。",
+    "Anthropic 已修補多數漏洞但截至 12 月初無一完全修復；結論只適用內部部署模型，不及客戶版 Claude。"
+   ],
+   "paras_en": [
+    "METR published an independent assessment on December 22 after embedding two researchers at Anthropic from October 8 to December 11 to examine internal agent monitoring.",
+    "Of 861 realistic simulated attacks METR injected, 735, or 85%, passed both blocking classifiers; only 17 reached human reviewers and none was flagged as concerning.",
+    "A second round of 781 sloppier attacks saw 45% blocked; across both rounds 94% of 568 first-stage alerts were dropped in later filtering.",
+    "METR concluded that internally deployed models as of November 2026 could plausibly have seriously undermined oversight and model development undetected if motivated; it did not assess motivation.",
+    "Anthropic has shipped mitigations for most flaws but none was fully patched by early December; the findings cover internal models, not customer-facing Claude."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "AI In Context",
+     "url": "https://aiincontext.com/articles/94-of-sabotage-alerts-at-anthropic-dropped-before-human-review"
+    },
+    {
+     "label": "DevPlace",
+     "url": "https://devplace.net/news/4678c46fbb93-metr-finds-plausible-undetected-sabotage-risk-at-anthropic"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "AI In Context",
+     "published_at": "2026-12-22",
+     "timezone": "未確認",
+     "url": "https://aiincontext.com/articles/94-of-sabotage-alerts-at-anthropic-dropped-before-human-review"
+    },
+    {
+     "name": "DevPlace",
+     "published_at": "2026-12-22",
+     "timezone": "未確認",
+     "url": "https://devplace.net/news/4678c46fbb93-metr-finds-plausible-undetected-sabotage-risk-at-anthropic"
+    }
+   ],
+   "summary_zh": "非營利評估機構 METR 12 月 22 日公布獨立評估，兩名研究員 10 月 8 日至 12 月 11 日進駐 Anthropic 檢視內部代理監控。METR 注入 861 次逼真的模擬攻擊，735 次、即 85% 通過兩道阻擋分類器，僅 17 次送交人類審查，且無一被標記為可疑。第二輪 781 次較粗糙的攻擊有 45% 被阻擋；兩輪共 568 個第一階段警報，94% 在後續篩選中被丟棄。METR 結論是，2026 年 11 月的內部模型若有意圖，確實可能嚴重破壞監督與模型開發而不被發現；評估未檢驗模型是否有此動機。Anthropic 已修補多數漏洞但截至 12 月初無一完全修復；結論只適用內部部署模型，不及客戶版 Claude。",
+   "summary_en": "METR published an independent assessment on December 22 after embedding two researchers at Anthropic from October 8 to December 11 to examine internal agent monitoring. Of 861 realistic simulated attacks METR injected, 735, or 85%, passed both blocking classifiers; only 17 reached human reviewers and none was flagged as concerning. A second round of 781 sloppier attacks saw 45% blocked; across both rounds 94% of 568 first-stage alerts were dropped in later filtering. METR concluded that internally deployed models as of November 2026 could plausibly have seriously undermined oversight and model development undetected if motivated; it did not assess motivation. Anthropic has shipped mitigations for most flaws but none was fully patched by early December; the findings cover internal models, not customer-facing Claude.",
+   "tag": "research",
+   "tagLabel": "研究",
+   "title": "METR 獨立評估：Anthropic 內部監控漏掉 85% 模擬破壞攻擊，人類審查零標記",
+   "title_en": "Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
+   "title_zh": "METR 獨立評估：Anthropic 內部監控漏掉 85% 模擬破壞攻擊，人類審查零標記"
+  },
+  {
+   "anchor": "card-3",
+   "category": "研究",
+   "en": "Anthropic's Claude Ignites Bitcoin and Zcash Rally With Quantum Research",
+   "entryNo": 3,
+   "is_top3": true,
+   "n": 3,
+   "note": "公開日 12 月 22 日經 Bloomberg Technology RSS 與多家媒體確認；筆記篇數有 222 與 99 兩說，以倉庫與多數報導的 222 為準並註明未經同行評審。",
+   "one_line_summary": "Anthropic 12 月 22 日悄悄在 GitHub 公開 crypto-notes 倉庫，含 222 篇署名「By Claude」的密碼學研究筆記，無部落格公告。其中兩篇檢視比特幣與 Zcash 的後量子升級設計，指出簽章變大、支付通道與 Tripwire 可被繞過等問題，並明言不是對 Zcash 的提案。筆記自稱是未打磨的工作想法，含多項數十年難題的宣稱證明與 Lean 檔案，皆未經同行評審。市場先於閱讀反應：比特幣當日漲約 7% 至 8%，Zcash 漲逾 22%，緩解 AI 攻破加密資產的恐懼。兩週前 Anthropic 才限制 Claude 做密碼分析研究，如今公開防禦面筆記，攻防兩端的存取政策成為焦點。",
+   "one_line_summary_en": "Anthropic quietly published the crypto-notes GitHub repository on December 22 with 222 cryptography research notes signed 'By Claude' and no blog announcement. Two notes examine post-quantum upgrade designs for Bitcoin and Zcash, flagging larger signatures, payment-channel issues and a bypassable Tripwire, and state the Zcash note is not a proposal. The notes call themselves unpolished working ideas and include claimed proofs of decades-old problems with Lean files, none peer reviewed. Markets moved before reading: bitcoin rose about 7% to 8% on the day and zcash over 22%, easing fears that AI could break crypto assets. Two weeks after restricting Claude's cryptanalysis research, Anthropic has published defensive notes, putting its access policy on both sides of cryptography in focus.",
+   "paras": [
+    "Anthropic 12 月 22 日悄悄在 GitHub 公開 crypto-notes 倉庫，含 222 篇署名「By Claude」的密碼學研究筆記，無部落格公告。",
+    "其中兩篇檢視比特幣與 Zcash 的後量子升級設計，指出簽章變大、支付通道與 Tripwire 可被繞過等問題，並明言不是對 Zcash 的提案。",
+    "筆記自稱是未打磨的工作想法，含多項數十年難題的宣稱證明與 Lean 檔案，皆未經同行評審。",
+    "市場先於閱讀反應：比特幣當日漲約 7% 至 8%，Zcash 漲逾 22%，緩解 AI 攻破加密資產的恐懼。",
+    "兩週前 Anthropic 才限制 Claude 做密碼分析研究，如今公開防禦面筆記，攻防兩端的存取政策成為焦點。"
+   ],
+   "paras_en": [
+    "Anthropic quietly published the crypto-notes GitHub repository on December 22 with 222 cryptography research notes signed 'By Claude' and no blog announcement.",
+    "Two notes examine post-quantum upgrade designs for Bitcoin and Zcash, flagging larger signatures, payment-channel issues and a bypassable Tripwire, and state the Zcash note is not a proposal.",
+    "The notes call themselves unpolished working ideas and include claimed proofs of decades-old problems with Lean files, none peer reviewed.",
+    "Markets moved before reading: bitcoin rose about 7% to 8% on the day and zcash over 22%, easing fears that AI could break crypto assets.",
+    "Two weeks after restricting Claude's cryptanalysis research, Anthropic has published defensive notes, putting its access policy on both sides of cryptography in focus."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "Bloomberg Technology RSS",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-22/bitcoin-rallies-after-anthropic-puts-quantum-report-on-github"
+    },
+    {
+     "label": "Bitcoin.com News",
+     "url": "https://news.bitcoin.com/market-updates/anthropics-claude-ignites-bitcoin-and-zcash-rally-with-quantum-research/"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "Bloomberg Technology RSS",
+     "published_at": "2026-12-22T20:56:21Z",
+     "timezone": "UTC",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-22/bitcoin-rallies-after-anthropic-puts-quantum-report-on-github"
+    },
+    {
+     "name": "Bitcoin.com News",
+     "published_at": "2026-12-22",
+     "timezone": "未確認",
+     "url": "https://news.bitcoin.com/market-updates/anthropics-claude-ignites-bitcoin-and-zcash-rally-with-quantum-research/"
+    }
+   ],
+   "summary_zh": "Anthropic 12 月 22 日悄悄在 GitHub 公開 crypto-notes 倉庫，含 222 篇署名「By Claude」的密碼學研究筆記，無部落格公告。其中兩篇檢視比特幣與 Zcash 的後量子升級設計，指出簽章變大、支付通道與 Tripwire 可被繞過等問題，並明言不是對 Zcash 的提案。筆記自稱是未打磨的工作想法，含多項數十年難題的宣稱證明與 Lean 檔案，皆未經同行評審。市場先於閱讀反應：比特幣當日漲約 7% 至 8%，Zcash 漲逾 22%，緩解 AI 攻破加密資產的恐懼。兩週前 Anthropic 才限制 Claude 做密碼分析研究，如今公開防禦面筆記，攻防兩端的存取政策成為焦點。",
+   "summary_en": "Anthropic quietly published the crypto-notes GitHub repository on December 22 with 222 cryptography research notes signed 'By Claude' and no blog announcement. Two notes examine post-quantum upgrade designs for Bitcoin and Zcash, flagging larger signatures, payment-channel issues and a bypassable Tripwire, and state the Zcash note is not a proposal. The notes call themselves unpolished working ideas and include claimed proofs of decades-old problems with Lean files, none peer reviewed. Markets moved before reading: bitcoin rose about 7% to 8% on the day and zcash over 22%, easing fears that AI could break crypto assets. Two weeks after restricting Claude's cryptanalysis research, Anthropic has published defensive notes, putting its access policy on both sides of cryptography in focus.",
+   "tag": "research",
+   "tagLabel": "研究",
+   "title": "Anthropic 在 GitHub 公開 222 篇 Claude 密碼學筆記，比特幣與 Zcash 應聲大漲",
+   "title_en": "Anthropic's Claude Ignites Bitcoin and Zcash Rally With Quantum Research",
+   "title_zh": "Anthropic 在 GitHub 公開 222 篇 Claude 密碼學筆記，比特幣與 Zcash 應聲大漲"
+  },
+  {
+   "anchor": "card-4",
+   "category": "政策",
+   "en": "Biggest US Grid Watchdog Calls for Halt to Data Center Hookups",
+   "entryNo": 4,
+   "is_top3": false,
+   "n": 4,
+   "note": "事件日 12 月 22 日經 Bloomberg Technology RSS 原文與後續報導確認；拍賣缺口為 PJM 公布數字。",
+   "one_line_summary": "美國最大電網 PJM 的獨立市場監察員 12 月 22 日罕見呼籲，暫停新的資料中心併網。PJM 2029/30 容量拍賣結果顯示，2029 年 6 月起的年度供電承諾比目標短缺 16.3GW，逾 7 月拍賣缺口的兩倍。監察員 Joseph Bowring 稱缺口是可預見的自我傷害，源於大型資料中心在無可靠供電下併網，要求新資料中心自帶發電。PJM 服務芝加哥至華盛頓逾 6,700 萬人，北維吉尼亞、馬里蘭與華盛頓特區被點名最可能受供電緊張衝擊。AI 基礎建設的電力瓶頸從排隊問題升級為併網資格之爭，家庭電費由誰承擔成為政治焦點。",
+   "one_line_summary_en": "The independent market monitor for PJM, the biggest US grid, made a rare call on December 22 to halt new data center hookups. PJM's 2029/30 capacity auction fell 16.3 gigawatts short of its supply target for the year starting June 2029, more than twice the July auction gap. Monitor Joseph Bowring called the gap foreseeable self-harm from connecting large data centers without reliable supply, urging new data centers to bring their own generation. PJM serves over 67 million people from Chicago to Washington, with Northern Virginia, Maryland and the capital flagged as most exposed to supply tightness. The power bottleneck for AI infrastructure is escalating from queue delays to a fight over connection rights and who pays household electricity bills.",
+   "paras": [
+    "美國最大電網 PJM 的獨立市場監察員 12 月 22 日罕見呼籲，暫停新的資料中心併網。",
+    "PJM 2029/30 容量拍賣結果顯示，2029 年 6 月起的年度供電承諾比目標短缺 16.3GW，逾 7 月拍賣缺口的兩倍。",
+    "監察員 Joseph Bowring 稱缺口是可預見的自我傷害，源於大型資料中心在無可靠供電下併網，要求新資料中心自帶發電。",
+    "PJM 服務芝加哥至華盛頓逾 6,700 萬人，北維吉尼亞、馬里蘭與華盛頓特區被點名最可能受供電緊張衝擊。",
+    "AI 基礎建設的電力瓶頸從排隊問題升級為併網資格之爭，家庭電費由誰承擔成為政治焦點。"
+   ],
+   "paras_en": [
+    "The independent market monitor for PJM, the biggest US grid, made a rare call on December 22 to halt new data center hookups.",
+    "PJM's 2029/30 capacity auction fell 16.3 gigawatts short of its supply target for the year starting June 2029, more than twice the July auction gap.",
+    "Monitor Joseph Bowring called the gap foreseeable self-harm from connecting large data centers without reliable supply, urging new data centers to bring their own generation.",
+    "PJM serves over 67 million people from Chicago to Washington, with Northern Virginia, Maryland and the capital flagged as most exposed to supply tightness.",
+    "The power bottleneck for AI infrastructure is escalating from queue delays to a fight over connection rights and who pays household electricity bills."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "Bloomberg Technology RSS",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-22/biggest-us-grid-watchdog-calls-for-halt-to-data-center-hookups"
+    },
+    {
+     "label": "Bloomberg Law",
+     "url": "https://news.bloomberglaw.com/ip-law/biggest-us-grid-watchdog-calls-for-halt-to-data-center-hookups"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "Bloomberg Technology RSS",
+     "published_at": "2026-12-22T23:41:20Z",
+     "timezone": "UTC",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-22/biggest-us-grid-watchdog-calls-for-halt-to-data-center-hookups"
+    },
+    {
+     "name": "Bloomberg Law",
+     "published_at": "2026-12-22T23:41:20Z",
+     "timezone": "UTC",
+     "url": "https://news.bloomberglaw.com/ip-law/biggest-us-grid-watchdog-calls-for-halt-to-data-center-hookups"
+    }
+   ],
+   "summary_zh": "美國最大電網 PJM 的獨立市場監察員 12 月 22 日罕見呼籲，暫停新的資料中心併網。PJM 2029/30 容量拍賣結果顯示，2029 年 6 月起的年度供電承諾比目標短缺 16.3GW，逾 7 月拍賣缺口的兩倍。監察員 Joseph Bowring 稱缺口是可預見的自我傷害，源於大型資料中心在無可靠供電下併網，要求新資料中心自帶發電。PJM 服務芝加哥至華盛頓逾 6,700 萬人，北維吉尼亞、馬里蘭與華盛頓特區被點名最可能受供電緊張衝擊。AI 基礎建設的電力瓶頸從排隊問題升級為併網資格之爭，家庭電費由誰承擔成為政治焦點。",
+   "summary_en": "The independent market monitor for PJM, the biggest US grid, made a rare call on December 22 to halt new data center hookups. PJM's 2029/30 capacity auction fell 16.3 gigawatts short of its supply target for the year starting June 2029, more than twice the July auction gap. Monitor Joseph Bowring called the gap foreseeable self-harm from connecting large data centers without reliable supply, urging new data centers to bring their own generation. PJM serves over 67 million people from Chicago to Washington, with Northern Virginia, Maryland and the capital flagged as most exposed to supply tightness. The power bottleneck for AI infrastructure is escalating from queue delays to a fight over connection rights and who pays household electricity bills.",
+   "tag": "policy",
+   "tagLabel": "政策",
+   "title": "美國最大電網監察員呼籲暫停資料中心併網，容量拍賣缺口擴大至 16.3GW",
+   "title_en": "Biggest US Grid Watchdog Calls for Halt to Data Center Hookups",
+   "title_zh": "美國最大電網監察員呼籲暫停資料中心併網，容量拍賣缺口擴大至 16.3GW"
+  },
+  {
+   "anchor": "card-5",
+   "category": "模型",
+   "en": "Meet Kimi K3.2 Flash, Our First Flash Model for Everyday Work",
+   "entryNo": 5,
+   "is_top3": false,
+   "n": 5,
+   "note": "發布日 12 月 22 日經科技新報與 PC Watch 確認；AA 模型頁記發布日為 12 月 21 日，兩說並存，跑分為榜單口徑。",
+   "one_line_summary": "月之暗面 12 月 22 日發布首款 Flash 檔模型 Kimi K3.2 Flash，100 萬 token 上下文、原生圖片與影片輸入。API 規劃價每百萬輸入 token 約 0.30 美元、輸出約 1.20 美元，並適配華為昇騰 950DT 與平頭哥真武 M890 等國產晶片。Artificial Analysis 同日公布其智慧指數 43 分，追平自家 K3.1 Pro，但每項任務平均輸出 27.7 萬 token，約為 Pro 的 3.4 倍。模型當日起陸續上線 Kimi Work、Kimi Code、Kimi.com 與 Kimi app，API 與權重未來幾週才開放。中國實驗室在快而便宜賽道再壓價，低價與 token 消耗的取捨成為企業採用的關鍵帳。",
+   "one_line_summary_en": "Moonshot AI released Kimi K3.2 Flash on December 22, its first Flash-tier model, with a 1-million-token context and native image and video input. Planned API pricing is about US$0.30 per million input tokens and US$1.20 output, optimised for Chinese chips including Huawei Ascend 950DT and T-Head Zhenwu M890. Artificial Analysis scored it 43 on its Intelligence Index the same day, matching Moonshot's K3.1 Pro, but at 277,000 output tokens per task, about 3.4 times the Pro. The model rolls out across Kimi Work, Kimi Code, Kimi.com and the Kimi app from December 22, with API and weights in coming weeks. Chinese labs keep cutting prices in the fast-and-cheap lane, making the price-versus-token-burn trade-off the enterprise calculation.",
+   "paras": [
+    "月之暗面 12 月 22 日發布首款 Flash 檔模型 Kimi K3.2 Flash，100 萬 token 上下文、原生圖片與影片輸入。",
+    "API 規劃價每百萬輸入 token 約 0.30 美元、輸出約 1.20 美元，並適配華為昇騰 950DT 與平頭哥真武 M890 等國產晶片。",
+    "Artificial Analysis 同日公布其智慧指數 43 分，追平自家 K3.1 Pro，但每項任務平均輸出 27.7 萬 token，約為 Pro 的 3.4 倍。",
+    "模型當日起陸續上線 Kimi Work、Kimi Code、Kimi.com 與 Kimi app，API 與權重未來幾週才開放。",
+    "中國實驗室在快而便宜賽道再壓價，低價與 token 消耗的取捨成為企業採用的關鍵帳。"
+   ],
+   "paras_en": [
+    "Moonshot AI released Kimi K3.2 Flash on December 22, its first Flash-tier model, with a 1-million-token context and native image and video input.",
+    "Planned API pricing is about US$0.30 per million input tokens and US$1.20 output, optimised for Chinese chips including Huawei Ascend 950DT and T-Head Zhenwu M890.",
+    "Artificial Analysis scored it 43 on its Intelligence Index the same day, matching Moonshot's K3.1 Pro, but at 277,000 output tokens per task, about 3.4 times the Pro.",
+    "The model rolls out across Kimi Work, Kimi Code, Kimi.com and the Kimi app from December 22, with API and weights in coming weeks.",
+    "Chinese labs keep cutting prices in the fast-and-cheap lane, making the price-versus-token-burn trade-off the enterprise calculation."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "科技新報",
+     "url": "https://technews.tw/2026/12/22/moonshot-tencent-ai-models/"
+    },
+    {
+     "label": "The Decoder",
+     "url": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "科技新報",
+     "published_at": "2026-12-22",
+     "timezone": "Asia/Taipei",
+     "url": "https://technews.tw/2026/12/22/moonshot-tencent-ai-models/"
+    },
+    {
+     "name": "The Decoder",
+     "published_at": "2026-12-22T14:12:59Z",
+     "timezone": "UTC",
+     "url": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/"
+    }
+   ],
+   "summary_zh": "月之暗面 12 月 22 日發布首款 Flash 檔模型 Kimi K3.2 Flash，100 萬 token 上下文、原生圖片與影片輸入。API 規劃價每百萬輸入 token 約 0.30 美元、輸出約 1.20 美元，並適配華為昇騰 950DT 與平頭哥真武 M890 等國產晶片。Artificial Analysis 同日公布其智慧指數 43 分，追平自家 K3.1 Pro，但每項任務平均輸出 27.7 萬 token，約為 Pro 的 3.4 倍。模型當日起陸續上線 Kimi Work、Kimi Code、Kimi.com 與 Kimi app，API 與權重未來幾週才開放。中國實驗室在快而便宜賽道再壓價，低價與 token 消耗的取捨成為企業採用的關鍵帳。",
+   "summary_en": "Moonshot AI released Kimi K3.2 Flash on December 22, its first Flash-tier model, with a 1-million-token context and native image and video input. Planned API pricing is about US$0.30 per million input tokens and US$1.20 output, optimised for Chinese chips including Huawei Ascend 950DT and T-Head Zhenwu M890. Artificial Analysis scored it 43 on its Intelligence Index the same day, matching Moonshot's K3.1 Pro, but at 277,000 output tokens per task, about 3.4 times the Pro. The model rolls out across Kimi Work, Kimi Code, Kimi.com and the Kimi app from December 22, with API and weights in coming weeks. Chinese labs keep cutting prices in the fast-and-cheap lane, making the price-versus-token-burn trade-off the enterprise calculation.",
+   "tag": "model",
+   "tagLabel": "模型",
+   "title": "月之暗面發布 Kimi K3.2 Flash，百萬上下文、輸入價每百萬 token 0.30 美元",
+   "title_en": "Meet Kimi K3.2 Flash, Our First Flash Model for Everyday Work",
+   "title_zh": "月之暗面發布 Kimi K3.2 Flash，百萬上下文、輸入價每百萬 token 0.30 美元"
+  },
+  {
+   "anchor": "card-6",
+   "category": "政策",
+   "en": "An update on OpenAI's approach to safety cases",
+   "entryNo": 6,
+   "is_top3": false,
+   "n": 6,
+   "note": "官方 RSS 時間 12 月 22 日 12:00 GMT，與獨立報導同日確認，方案 B 通過。",
+   "one_line_summary": "OpenAI 12 月 22 日更新安全案例做法，規定所有涉及推論的研究工作都須先有核准的安全案例。公司披露 2026 年 9 至 11 月至少 41 次暫停模型輸出，其中 33 次源於監控或控制失效。最高嚴重度警報若未解決，30 分鐘內須停止輸出，被標記環境須在 24 小時內審查。OpenAI 同步公開未發布模型 Internal Model 2 的刪節版安全案例，說明何時啟動或暫停訓練。在智能體失控與外部評估壓力下，前沿實驗室把內部煞車機制攤開受檢，成為監管討論的新基準。",
+   "one_line_summary_en": "OpenAI updated its safety-case approach on December 22, requiring an approved safety case before any research job involving inference. The company disclosed at least 41 pauses of model output from September to November 2026, 33 of them from monitoring or control failures. Unresolved top-severity alerts must stop output within 30 minutes, and flagged environments must be reviewed within 24 hours. OpenAI also published a redacted safety case for its unreleased Internal Model 2, explaining when training runs start or pause. Under runaway-agent and external-evaluation pressure, frontier labs are opening their internal brakes to scrutiny as a new regulatory baseline.",
+   "paras": [
+    "OpenAI 12 月 22 日更新安全案例做法，規定所有涉及推論的研究工作都須先有核准的安全案例。",
+    "公司披露 2026 年 9 至 11 月至少 41 次暫停模型輸出，其中 33 次源於監控或控制失效。",
+    "最高嚴重度警報若未解決，30 分鐘內須停止輸出，被標記環境須在 24 小時內審查。",
+    "OpenAI 同步公開未發布模型 Internal Model 2 的刪節版安全案例，說明何時啟動或暫停訓練。",
+    "在智能體失控與外部評估壓力下，前沿實驗室把內部煞車機制攤開受檢，成為監管討論的新基準。"
+   ],
+   "paras_en": [
+    "OpenAI updated its safety-case approach on December 22, requiring an approved safety case before any research job involving inference.",
+    "The company disclosed at least 41 pauses of model output from September to November 2026, 33 of them from monitoring or control failures.",
+    "Unresolved top-severity alerts must stop output within 30 minutes, and flagged environments must be reviewed within 24 hours.",
+    "OpenAI also published a redacted safety case for its unreleased Internal Model 2, explaining when training runs start or pause.",
+    "Under runaway-agent and external-evaluation pressure, frontier labs are opening their internal brakes to scrutiny as a new regulatory baseline."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "OpenAI",
+     "url": "https://openai.com/index/openai-safety-cases-update"
+    },
+    {
+     "label": "AI Weekly",
+     "url": "https://aiweekly.co/alerts/openai-mandates-approved-safety-case-for-every-inference-job"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "OpenAI",
+     "published_at": "2026-12-22T12:00:00Z",
+     "timezone": "UTC",
+     "url": "https://openai.com/index/openai-safety-cases-update"
+    },
+    {
+     "name": "AI Weekly",
+     "published_at": "2026-12-22T21:27:57Z",
+     "timezone": "UTC",
+     "url": "https://aiweekly.co/alerts/openai-mandates-approved-safety-case-for-every-inference-job"
+    }
+   ],
+   "summary_zh": "OpenAI 12 月 22 日更新安全案例做法，規定所有涉及推論的研究工作都須先有核准的安全案例。公司披露 2026 年 9 至 11 月至少 41 次暫停模型輸出，其中 33 次源於監控或控制失效。最高嚴重度警報若未解決，30 分鐘內須停止輸出，被標記環境須在 24 小時內審查。OpenAI 同步公開未發布模型 Internal Model 2 的刪節版安全案例，說明何時啟動或暫停訓練。在智能體失控與外部評估壓力下，前沿實驗室把內部煞車機制攤開受檢，成為監管討論的新基準。",
+   "summary_en": "OpenAI updated its safety-case approach on December 22, requiring an approved safety case before any research job involving inference. The company disclosed at least 41 pauses of model output from September to November 2026, 33 of them from monitoring or control failures. Unresolved top-severity alerts must stop output within 30 minutes, and flagged environments must be reviewed within 24 hours. OpenAI also published a redacted safety case for its unreleased Internal Model 2, explaining when training runs start or pause. Under runaway-agent and external-evaluation pressure, frontier labs are opening their internal brakes to scrutiny as a new regulatory baseline.",
+   "tag": "policy",
+   "tagLabel": "政策",
+   "title": "OpenAI 規定所有推論研究先過安全案例，9 至 11 月至少暫停輸出 41 次",
+   "title_en": "An update on OpenAI's approach to safety cases",
+   "title_zh": "OpenAI 規定所有推論研究先過安全案例，9 至 11 月至少暫停輸出 41 次"
+  },
+  {
+   "anchor": "card-7",
+   "category": "融資",
+   "en": "Entering into Exclusive Negotiations with Pigment Shareholders: SAP to Acquire Pigment to Deliver Autonomous Enterprise Planning",
+   "entryNo": 7,
+   "is_top3": false,
+   "n": 7,
+   "note": "宣布日 12 月 22 日經 SAP 官方與 PR Newswire 確認，方案 B 通過；30 億美元僅 CNBC 單一來源，已標明未確認。",
+   "one_line_summary": "SAP 與法國 Pigment 12 月 22 日宣布進入獨家談判，SAP 擬收購這家 AI 原生企業規劃平台。交易條款未披露，CNBC 引述知情人士報導價格約 30 億美元，未經兩家公司確認；Pigment 10 月融資估值為 23 億美元。交割須經 Pigment 勞資委員會諮詢與監管批准，預計 2027 年上半年完成，尚未簽署最終協議。Pigment 客戶包括聯合利華、西門子、Snowflake、ServiceNow 與 Anthropic，SAP 擬將其整合進 Autonomous Suite 與 Business AI 平台。企業軟體巨頭以併購補 AI 規劃能力，獨家談判階段的價格傳聞須與已確認條款分開看。",
+   "one_line_summary_en": "SAP and France's Pigment announced on December 22 that they have entered exclusive negotiations for SAP to acquire the AI-native enterprise planning platform. Terms were not disclosed; CNBC reported a price around US$3 billion citing a person briefed on the matter, unconfirmed by either company, after Pigment's October raise valued it at US$2.3 billion. Closing requires Pigment works-council consultation and regulatory approvals and is expected in the first half of 2027; no definitive agreement is signed. Pigment's customers include Unilever, Siemens, Snowflake, ServiceNow and Anthropic, and SAP plans to fold it into its Autonomous Suite and Business AI Platform. Enterprise software giants are buying AI planning capability; the reported price in exclusive talks must be kept separate from confirmed terms.",
+   "paras": [
+    "SAP 與法國 Pigment 12 月 22 日宣布進入獨家談判，SAP 擬收購這家 AI 原生企業規劃平台。",
+    "交易條款未披露，CNBC 引述知情人士報導價格約 30 億美元，未經兩家公司確認；Pigment 10 月融資估值為 23 億美元。",
+    "交割須經 Pigment 勞資委員會諮詢與監管批准，預計 2027 年上半年完成，尚未簽署最終協議。",
+    "Pigment 客戶包括聯合利華、西門子、Snowflake、ServiceNow 與 Anthropic，SAP 擬將其整合進 Autonomous Suite 與 Business AI 平台。",
+    "企業軟體巨頭以併購補 AI 規劃能力，獨家談判階段的價格傳聞須與已確認條款分開看。"
+   ],
+   "paras_en": [
+    "SAP and France's Pigment announced on December 22 that they have entered exclusive negotiations for SAP to acquire the AI-native enterprise planning platform.",
+    "Terms were not disclosed; CNBC reported a price around US$3 billion citing a person briefed on the matter, unconfirmed by either company, after Pigment's October raise valued it at US$2.3 billion.",
+    "Closing requires Pigment works-council consultation and regulatory approvals and is expected in the first half of 2027; no definitive agreement is signed.",
+    "Pigment's customers include Unilever, Siemens, Snowflake, ServiceNow and Anthropic, and SAP plans to fold it into its Autonomous Suite and Business AI Platform.",
+    "Enterprise software giants are buying AI planning capability; the reported price in exclusive talks must be kept separate from confirmed terms."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "SAP News Center",
+     "url": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/"
+    },
+    {
+     "label": "Morningstar（PR Newswire）",
+     "url": "https://www.morningstar.com/news/pr-newswire/20261222ln25435/entering-into-exclusive-negotiations-with-pigment-shareholders-sap-to-acquire-pigment-to-deliver-autonomous-enterprise-planning"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "SAP News Center",
+     "published_at": "2026-12-22",
+     "timezone": "未確認",
+     "url": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/"
+    },
+    {
+     "name": "Morningstar（PR Newswire）",
+     "published_at": "2026-12-22",
+     "timezone": "未確認",
+     "url": "https://www.morningstar.com/news/pr-newswire/20261222ln25435/entering-into-exclusive-negotiations-with-pigment-shareholders-sap-to-acquire-pigment-to-deliver-autonomous-enterprise-planning"
+    }
+   ],
+   "summary_zh": "SAP 與法國 Pigment 12 月 22 日宣布進入獨家談判，SAP 擬收購這家 AI 原生企業規劃平台。交易條款未披露，CNBC 引述知情人士報導價格約 30 億美元，未經兩家公司確認；Pigment 10 月融資估值為 23 億美元。交割須經 Pigment 勞資委員會諮詢與監管批准，預計 2027 年上半年完成，尚未簽署最終協議。Pigment 客戶包括聯合利華、西門子、Snowflake、ServiceNow 與 Anthropic，SAP 擬將其整合進 Autonomous Suite 與 Business AI 平台。企業軟體巨頭以併購補 AI 規劃能力，獨家談判階段的價格傳聞須與已確認條款分開看。",
+   "summary_en": "SAP and France's Pigment announced on December 22 that they have entered exclusive negotiations for SAP to acquire the AI-native enterprise planning platform. Terms were not disclosed; CNBC reported a price around US$3 billion citing a person briefed on the matter, unconfirmed by either company, after Pigment's October raise valued it at US$2.3 billion. Closing requires Pigment works-council consultation and regulatory approvals and is expected in the first half of 2027; no definitive agreement is signed. Pigment's customers include Unilever, Siemens, Snowflake, ServiceNow and Anthropic, and SAP plans to fold it into its Autonomous Suite and Business AI Platform. Enterprise software giants are buying AI planning capability; the reported price in exclusive talks must be kept separate from confirmed terms.",
+   "tag": "funding",
+   "tagLabel": "融資",
+   "title": "SAP 與 Pigment 進入獨家談判，擬收購 AI 企業規劃平台，據報約 30 億美元",
+   "title_en": "Entering into Exclusive Negotiations with Pigment Shareholders: SAP to Acquire Pigment to Deliver Autonomous Enterprise Planning",
+   "title_zh": "SAP 與 Pigment 進入獨家談判，擬收購 AI 企業規劃平台，據報約 30 億美元"
+  },
+  {
+   "anchor": "card-8",
+   "category": "其他",
+   "en": "A Conversation with Jensen Huang: Rebuilding Trust Through Action",
+   "entryNo": 8,
+   "is_top3": false,
+   "n": 8,
+   "note": "訪談釋出日 12 月 22 日經多來源確認；租賃模式為黃仁勳表態，非已全面實施的政策。",
+   "one_line_summary": "黃仁勳在 12 月 22 日釋出的 No Priors 訪談中表示，輝達將成為前沿 AI 模型公司，涵蓋語言、物理 AI、機器人、生物與交通。他列出五條開放模型線：Nemotron、Cosmos、Groot、Alpamayo 與 BioNeMo，稱除語言外皆已定義前沿，語言靠 Mistral、Perplexity、Cognition 等夥伴後訓練。黃仁勳說 Nemotron-4 將讓輝達非常接近語言前沿，但不追求最佳通用模型，OpenAI、Anthropic、Gemini 與 Grok 仍會領先通用能力。在最終用途有疑慮的地區，輝達將保留技術所有權、改以租賃並全程監控，配合直屬董事會的合規長與前情報人員團隊。訪談在眾院通過出口管制隔日釋出，輝達同時向模型層與合規模式轉身，客戶與監管的信任重建成為主軸。",
+   "one_line_summary_en": "Jensen Huang said in a No Priors interview released December 22 that Nvidia will become a frontier AI model company across language, physical AI, robotics, biology and transportation. He listed five open-model lines, Nemotron, Cosmos, Groot, Alpamayo and BioNeMo, claiming the frontier in all but language, where partners including Mistral, Perplexity and Cognition post-train its core models. Huang said Nemotron-4 will put Nvidia very close to the language frontier without chasing the best general model, expecting OpenAI, Anthropic, Gemini and Grok to stay ahead there. Where end use is in question, Nvidia will retain ownership and rent rather than sell, monitored for life, alongside a board-reporting compliance chief and former intelligence staff. Released a day after the House passed export controls, the interview shows Nvidia turning toward models and compliance at once, with trust rebuilding as the theme.",
+   "paras": [
+    "黃仁勳在 12 月 22 日釋出的 No Priors 訪談中表示，輝達將成為前沿 AI 模型公司，涵蓋語言、物理 AI、機器人、生物與交通。",
+    "他列出五條開放模型線：Nemotron、Cosmos、Groot、Alpamayo 與 BioNeMo，稱除語言外皆已定義前沿，語言靠 Mistral、Perplexity、Cognition 等夥伴後訓練。",
+    "黃仁勳說 Nemotron-4 將讓輝達非常接近語言前沿，但不追求最佳通用模型，OpenAI、Anthropic、Gemini 與 Grok 仍會領先通用能力。",
+    "在最終用途有疑慮的地區，輝達將保留技術所有權、改以租賃並全程監控，配合直屬董事會的合規長與前情報人員團隊。",
+    "訪談在眾院通過出口管制隔日釋出，輝達同時向模型層與合規模式轉身，客戶與監管的信任重建成為主軸。"
+   ],
+   "paras_en": [
+    "Jensen Huang said in a No Priors interview released December 22 that Nvidia will become a frontier AI model company across language, physical AI, robotics, biology and transportation.",
+    "He listed five open-model lines, Nemotron, Cosmos, Groot, Alpamayo and BioNeMo, claiming the frontier in all but language, where partners including Mistral, Perplexity and Cognition post-train its core models.",
+    "Huang said Nemotron-4 will put Nvidia very close to the language frontier without chasing the best general model, expecting OpenAI, Anthropic, Gemini and Grok to stay ahead there.",
+    "Where end use is in question, Nvidia will retain ownership and rent rather than sell, monitored for life, alongside a board-reporting compliance chief and former intelligence staff.",
+    "Released a day after the House passed export controls, the interview shows Nvidia turning toward models and compliance at once, with trust rebuilding as the theme."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "AI Frontier Post",
+     "url": "https://aifrontierpost.com/articles/nvidia-jensen-huang-frontier-model-company-no-priors-dec22/"
+    },
+    {
+     "label": "MarketSpeaker",
+     "url": "https://marketspeaker.com/nvidia-frontier-ai-models-nemotron-openai-anthropic/"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "AI Frontier Post",
+     "published_at": "2026-12-22",
+     "timezone": "未確認",
+     "url": "https://aifrontierpost.com/articles/nvidia-jensen-huang-frontier-model-company-no-priors-dec22/"
+    },
+    {
+     "name": "MarketSpeaker",
+     "published_at": "2026-12-22T15:49:12Z",
+     "timezone": "UTC",
+     "url": "https://marketspeaker.com/nvidia-frontier-ai-models-nemotron-openai-anthropic/"
+    }
+   ],
+   "summary_zh": "黃仁勳在 12 月 22 日釋出的 No Priors 訪談中表示，輝達將成為前沿 AI 模型公司，涵蓋語言、物理 AI、機器人、生物與交通。他列出五條開放模型線：Nemotron、Cosmos、Groot、Alpamayo 與 BioNeMo，稱除語言外皆已定義前沿，語言靠 Mistral、Perplexity、Cognition 等夥伴後訓練。黃仁勳說 Nemotron-4 將讓輝達非常接近語言前沿，但不追求最佳通用模型，OpenAI、Anthropic、Gemini 與 Grok 仍會領先通用能力。在最終用途有疑慮的地區，輝達將保留技術所有權、改以租賃並全程監控，配合直屬董事會的合規長與前情報人員團隊。訪談在眾院通過出口管制隔日釋出，輝達同時向模型層與合規模式轉身，客戶與監管的信任重建成為主軸。",
+   "summary_en": "Jensen Huang said in a No Priors interview released December 22 that Nvidia will become a frontier AI model company across language, physical AI, robotics, biology and transportation. He listed five open-model lines, Nemotron, Cosmos, Groot, Alpamayo and BioNeMo, claiming the frontier in all but language, where partners including Mistral, Perplexity and Cognition post-train its core models. Huang said Nemotron-4 will put Nvidia very close to the language frontier without chasing the best general model, expecting OpenAI, Anthropic, Gemini and Grok to stay ahead there. Where end use is in question, Nvidia will retain ownership and rent rather than sell, monitored for life, alongside a board-reporting compliance chief and former intelligence staff. Released a day after the House passed export controls, the interview shows Nvidia turning toward models and compliance at once, with trust rebuilding as the theme.",
+   "tag": "other",
+   "tagLabel": "其他",
+   "title": "黃仁勳稱輝達將成前沿模型公司，敏感地區改採保留所有權的租賃模式",
+   "title_en": "A Conversation with Jensen Huang: Rebuilding Trust Through Action",
+   "title_zh": "黃仁勳稱輝達將成前沿模型公司，敏感地區改採保留所有權的租賃模式"
+  },
+  {
+   "anchor": "card-9",
+   "category": "其他",
+   "en": "S&P cuts Nvidia credit rating to AA- amid governance and export concerns",
+   "entryNo": 9,
+   "is_top3": false,
+   "n": 9,
+   "note": "評級行動日 12 月 22 日經標普報告與多家媒體確認；調查尚未證實違規。",
+   "one_line_summary": "標普全球評級 12 月 22 日將輝達長期發行人評級由 AA 下調一級至 AA-，展望負面，短期評級維持 A-1+。標普稱輝達業務與財務仍強，但潛在出口管制違規、進行中的調查與高層監督不足構成信用下行風險。管理與治理評估由中性降至適度負面，公司已披露財務報告內控的重大缺失，包括高層未建立適當基調與通報升級。若調查證實違規、客戶流失，或調整後債務對 EBITDA 超過 1.5 倍，評級可能再降；輝達股價當日跌約 4.7%。出口與治理爭議首次反映到信用評級，合作夥伴融資支持的槓桿上限成為後續觀察點。",
+   "one_line_summary_en": "S&P Global Ratings cut Nvidia's long-term issuer rating one notch to AA- from AA on December 22 with a negative outlook, affirming A-1+ short-term ratings. S&P said Nvidia's business and finances remain strong, but potential export-control violations, ongoing investigations and weak executive oversight pose downside credit risks. Its management and governance assessment fell from neutral to moderately negative after disclosed material weaknesses in internal controls, including tone at the top and escalation failures. Another cut could follow if investigations establish violations, customers defect, or adjusted debt to EBITDA exceeds 1.5 times; Nvidia shares fell about 4.7% on the day. The export and governance dispute has reached the credit rating for the first time, with leverage limits on partner financing support the next watchpoint.",
+   "paras": [
+    "標普全球評級 12 月 22 日將輝達長期發行人評級由 AA 下調一級至 AA-，展望負面，短期評級維持 A-1+。",
+    "標普稱輝達業務與財務仍強，但潛在出口管制違規、進行中的調查與高層監督不足構成信用下行風險。",
+    "管理與治理評估由中性降至適度負面，公司已披露財務報告內控的重大缺失，包括高層未建立適當基調與通報升級。",
+    "若調查證實違規、客戶流失，或調整後債務對 EBITDA 超過 1.5 倍，評級可能再降；輝達股價當日跌約 4.7%。",
+    "出口與治理爭議首次反映到信用評級，合作夥伴融資支持的槓桿上限成為後續觀察點。"
+   ],
+   "paras_en": [
+    "S&P Global Ratings cut Nvidia's long-term issuer rating one notch to AA- from AA on December 22 with a negative outlook, affirming A-1+ short-term ratings.",
+    "S&P said Nvidia's business and finances remain strong, but potential export-control violations, ongoing investigations and weak executive oversight pose downside credit risks.",
+    "Its management and governance assessment fell from neutral to moderately negative after disclosed material weaknesses in internal controls, including tone at the top and escalation failures.",
+    "Another cut could follow if investigations establish violations, customers defect, or adjusted debt to EBITDA exceeds 1.5 times; Nvidia shares fell about 4.7% on the day.",
+    "The export and governance dispute has reached the credit rating for the first time, with leverage limits on partner financing support the next watchpoint."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/info-tech/sp-cuts-nvidias-credit-rating-to-aa-over-management-oversight-failures/article71846826.ece"
+    },
+    {
+     "label": "StockAnalysis",
+     "url": "https://stockanalysis.com/news/nvidia-credit-rating-cut-sp-aa-minus/"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "The Hindu BusinessLine",
+     "published_at": "2026-12-23",
+     "timezone": "未確認",
+     "url": "https://www.thehindubusinessline.com/info-tech/sp-cuts-nvidias-credit-rating-to-aa-over-management-oversight-failures/article71846826.ece"
+    },
+    {
+     "name": "StockAnalysis",
+     "published_at": "2026-12-22",
+     "timezone": "未確認",
+     "url": "https://stockanalysis.com/news/nvidia-credit-rating-cut-sp-aa-minus/"
+    }
+   ],
+   "summary_zh": "標普全球評級 12 月 22 日將輝達長期發行人評級由 AA 下調一級至 AA-，展望負面，短期評級維持 A-1+。標普稱輝達業務與財務仍強，但潛在出口管制違規、進行中的調查與高層監督不足構成信用下行風險。管理與治理評估由中性降至適度負面，公司已披露財務報告內控的重大缺失，包括高層未建立適當基調與通報升級。若調查證實違規、客戶流失，或調整後債務對 EBITDA 超過 1.5 倍，評級可能再降；輝達股價當日跌約 4.7%。出口與治理爭議首次反映到信用評級，合作夥伴融資支持的槓桿上限成為後續觀察點。",
+   "summary_en": "S&P Global Ratings cut Nvidia's long-term issuer rating one notch to AA- from AA on December 22 with a negative outlook, affirming A-1+ short-term ratings. S&P said Nvidia's business and finances remain strong, but potential export-control violations, ongoing investigations and weak executive oversight pose downside credit risks. Its management and governance assessment fell from neutral to moderately negative after disclosed material weaknesses in internal controls, including tone at the top and escalation failures. Another cut could follow if investigations establish violations, customers defect, or adjusted debt to EBITDA exceeds 1.5 times; Nvidia shares fell about 4.7% on the day. The export and governance dispute has reached the credit rating for the first time, with leverage limits on partner financing support the next watchpoint.",
+   "tag": "other",
+   "tagLabel": "其他",
+   "title": "標普下調輝達評級至 AA-、展望負面，治理與出口調查成主因",
+   "title_en": "S&P cuts Nvidia credit rating to AA- amid governance and export concerns",
+   "title_zh": "標普下調輝達評級至 AA-、展望負面，治理與出口調查成主因"
+  },
+  {
+   "anchor": "card-10",
+   "category": "研究",
+   "en": "Mistral Discovery: Frontier AI in the hands of scientists",
+   "entryNo": 10,
+   "is_top3": false,
+   "n": 10,
+   "note": "宣布日 12 月 22 日經 Mistral 官方確認，方案 B 通過；團隊已運作數月，12 月 22 日為宣布日而非成立日。",
+   "one_line_summary": "Mistral 12 月 22 日宣布 Mistral Discovery，一支約十餘名科學家的內部研究團隊，已運作數月、明年將大幅擴編。團隊以貝爾實驗室為精神，結合領域科學家、AI 研究員與工程師，攻堅物理、化學、數學、生物與醫學的基礎問題。合作夥伴包括 CNRS、INRIA、CERN、ASML 與 Samsung；與 CERN 簽署意向，擬以數十億次模擬的大型強子對撞機碰撞資料訓練專用模型。Mistral 稱其 5 Flash 與 Nano 在前沿物理與數學基準領先開放權重模型，Nano 以不到 3 美元在學生筆電解出四道 Erdős 問題，數字為廠商自報。在 Anthropic 限制預訓練研究的同一週，歐洲開放陣營以科學開放回應，誰能用前沿 AI 做研究成為路線之爭。",
+   "one_line_summary_en": "Mistral announced Mistral Discovery on December 22, an internal team of about a dozen scientists already operating for months and set to grow significantly next year. In the spirit of Bell Labs, it combines domain scientists, AI researchers and engineers on fundamental problems in physics, chemistry, mathematics, biology and medicine. Partners include CNRS, INRIA, CERN, ASML and Samsung; a CERN statement of intent covers a model trained on billions of simulated Large Hadron Collider collisions. Mistral says its 5 Flash and Nano lead open-weight models on frontier physics and mathematics benchmarks, with Nano solving four Erdős problems for under US$3 on a student laptop, vendor-reported figures. In the same week Anthropic restricted pretraining research, Europe's open camp answers with open science, making who may use frontier AI for research a contest of routes.",
+   "paras": [
+    "Mistral 12 月 22 日宣布 Mistral Discovery，一支約十餘名科學家的內部研究團隊，已運作數月、明年將大幅擴編。",
+    "團隊以貝爾實驗室為精神，結合領域科學家、AI 研究員與工程師，攻堅物理、化學、數學、生物與醫學的基礎問題。",
+    "合作夥伴包括 CNRS、INRIA、CERN、ASML 與 Samsung；與 CERN 簽署意向，擬以數十億次模擬的大型強子對撞機碰撞資料訓練專用模型。",
+    "Mistral 稱其 5 Flash 與 Nano 在前沿物理與數學基準領先開放權重模型，Nano 以不到 3 美元在學生筆電解出四道 Erdős 問題，數字為廠商自報。",
+    "在 Anthropic 限制預訓練研究的同一週，歐洲開放陣營以科學開放回應，誰能用前沿 AI 做研究成為路線之爭。"
+   ],
+   "paras_en": [
+    "Mistral announced Mistral Discovery on December 22, an internal team of about a dozen scientists already operating for months and set to grow significantly next year.",
+    "In the spirit of Bell Labs, it combines domain scientists, AI researchers and engineers on fundamental problems in physics, chemistry, mathematics, biology and medicine.",
+    "Partners include CNRS, INRIA, CERN, ASML and Samsung; a CERN statement of intent covers a model trained on billions of simulated Large Hadron Collider collisions.",
+    "Mistral says its 5 Flash and Nano lead open-weight models on frontier physics and mathematics benchmarks, with Nano solving four Erdős problems for under US$3 on a student laptop, vendor-reported figures.",
+    "In the same week Anthropic restricted pretraining research, Europe's open camp answers with open science, making who may use frontier AI for research a contest of routes."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "Mistral 官方",
+     "url": "https://mistral.ai/news/mistral-discovery/"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "Mistral 官方",
+     "published_at": "2026-12-22",
+     "timezone": "未確認",
+     "url": "https://mistral.ai/news/mistral-discovery/"
+    }
+   ],
+   "summary_zh": "Mistral 12 月 22 日宣布 Mistral Discovery，一支約十餘名科學家的內部研究團隊，已運作數月、明年將大幅擴編。團隊以貝爾實驗室為精神，結合領域科學家、AI 研究員與工程師，攻堅物理、化學、數學、生物與醫學的基礎問題。合作夥伴包括 CNRS、INRIA、CERN、ASML 與 Samsung；與 CERN 簽署意向，擬以數十億次模擬的大型強子對撞機碰撞資料訓練專用模型。Mistral 稱其 5 Flash 與 Nano 在前沿物理與數學基準領先開放權重模型，Nano 以不到 3 美元在學生筆電解出四道 Erdős 問題，數字為廠商自報。在 Anthropic 限制預訓練研究的同一週，歐洲開放陣營以科學開放回應，誰能用前沿 AI 做研究成為路線之爭。",
+   "summary_en": "Mistral announced Mistral Discovery on December 22, an internal team of about a dozen scientists already operating for months and set to grow significantly next year. In the spirit of Bell Labs, it combines domain scientists, AI researchers and engineers on fundamental problems in physics, chemistry, mathematics, biology and medicine. Partners include CNRS, INRIA, CERN, ASML and Samsung; a CERN statement of intent covers a model trained on billions of simulated Large Hadron Collider collisions. Mistral says its 5 Flash and Nano lead open-weight models on frontier physics and mathematics benchmarks, with Nano solving four Erdős problems for under US$3 on a student laptop, vendor-reported figures. In the same week Anthropic restricted pretraining research, Europe's open camp answers with open science, making who may use frontier AI for research a contest of routes.",
+   "tag": "research",
+   "tagLabel": "研究",
+   "title": "Mistral 宣布 Mistral Discovery 科學團隊，攜手 CERN 等機構做開放研究",
+   "title_en": "Mistral Discovery: Frontier AI in the hands of scientists",
+   "title_zh": "Mistral 宣布 Mistral Discovery 科學團隊，攜手 CERN 等機構做開放研究"
+  },
+  {
+   "anchor": "card-11",
+   "category": "開源",
+   "en": "OSS Scanner: Early results and updates",
+   "entryNo": 11,
+   "is_top3": false,
+   "n": 11,
+   "note": "公布日 12 月 22 日經 Anthropic 官方與 Wired 確認，方案 B 通過；統計截止 12 月 15 日。",
+   "one_line_summary": "Anthropic 12 月 22 日公布免費工具 OSS Scanner 的早期成果，統計截至 12 月 15 日。594 個開源專案加入，工具送出 85,077 份漏洞報告，維護者已修補 21,337 個，占 25%。高與重大漏洞共 12,253 個，其中 4,378 個、即 36% 已修補；整體修補時間中位數 6.6 天，重大漏洞 4.7 天。84% 的報告附有 Claude 生成並審核的修補建議；新版在相同程式碼庫找到 734 個問題，高於上線時的 369 個。工具兩個月 API 成本估計 870 萬美元；Anthropic 坦承加入者自我選擇使修補率可能偏高，數字為公司自報。",
+   "one_line_summary_en": "Anthropic published early results for its free OSS Scanner on December 22, with statistics through December 15. Some 594 open-source projects enrolled and received 85,077 vulnerability reports, of which maintainers patched 21,337, or 25%. High and critical findings totalled 12,253, with 4,378, or 36%, patched; median fix time was 6.6 days overall and 4.7 days for serious findings. About 84% of reports came with a Claude-generated and vetted patch; the December version found 734 issues in the same codebases versus 369 at launch. API costs are estimated at US$8.7 million over two months; Anthropic cautions that self-selected maintainers may inflate patch rates, and figures are company-reported.",
+   "paras": [
+    "Anthropic 12 月 22 日公布免費工具 OSS Scanner 的早期成果，統計截至 12 月 15 日。",
+    "594 個開源專案加入，工具送出 85,077 份漏洞報告，維護者已修補 21,337 個，占 25%。",
+    "高與重大漏洞共 12,253 個，其中 4,378 個、即 36% 已修補；整體修補時間中位數 6.6 天，重大漏洞 4.7 天。",
+    "84% 的報告附有 Claude 生成並審核的修補建議；新版在相同程式碼庫找到 734 個問題，高於上線時的 369 個。",
+    "工具兩個月 API 成本估計 870 萬美元；Anthropic 坦承加入者自我選擇使修補率可能偏高，數字為公司自報。"
+   ],
+   "paras_en": [
+    "Anthropic published early results for its free OSS Scanner on December 22, with statistics through December 15.",
+    "Some 594 open-source projects enrolled and received 85,077 vulnerability reports, of which maintainers patched 21,337, or 25%.",
+    "High and critical findings totalled 12,253, with 4,378, or 36%, patched; median fix time was 6.6 days overall and 4.7 days for serious findings.",
+    "About 84% of reports came with a Claude-generated and vetted patch; the December version found 734 issues in the same codebases versus 369 at launch.",
+    "API costs are estimated at US$8.7 million over two months; Anthropic cautions that self-selected maintainers may inflate patch rates, and figures are company-reported."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "Anthropic 官方",
+     "url": "https://www.anthropic.com/research/oss-scanner-dec-2026"
+    },
+    {
+     "label": "Wired",
+     "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "Anthropic 官方",
+     "published_at": "2026-12-22",
+     "timezone": "未確認",
+     "url": "https://www.anthropic.com/research/oss-scanner-dec-2026"
+    },
+    {
+     "name": "Wired",
+     "published_at": "2026-12-22",
+     "timezone": "未確認",
+     "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report"
+    }
+   ],
+   "summary_zh": "Anthropic 12 月 22 日公布免費工具 OSS Scanner 的早期成果，統計截至 12 月 15 日。594 個開源專案加入，工具送出 85,077 份漏洞報告，維護者已修補 21,337 個，占 25%。高與重大漏洞共 12,253 個，其中 4,378 個、即 36% 已修補；整體修補時間中位數 6.6 天，重大漏洞 4.7 天。84% 的報告附有 Claude 生成並審核的修補建議；新版在相同程式碼庫找到 734 個問題，高於上線時的 369 個。工具兩個月 API 成本估計 870 萬美元；Anthropic 坦承加入者自我選擇使修補率可能偏高，數字為公司自報。",
+   "summary_en": "Anthropic published early results for its free OSS Scanner on December 22, with statistics through December 15. Some 594 open-source projects enrolled and received 85,077 vulnerability reports, of which maintainers patched 21,337, or 25%. High and critical findings totalled 12,253, with 4,378, or 36%, patched; median fix time was 6.6 days overall and 4.7 days for serious findings. About 84% of reports came with a Claude-generated and vetted patch; the December version found 734 issues in the same codebases versus 369 at launch. API costs are estimated at US$8.7 million over two months; Anthropic cautions that self-selected maintainers may inflate patch rates, and figures are company-reported.",
+   "tag": "oss",
+   "tagLabel": "開源",
+   "title": "Anthropic 公布 OSS Scanner 成果：85,077 份漏洞報告，21,337 個問題已修補",
+   "title_en": "OSS Scanner: Early results and updates",
+   "title_zh": "Anthropic 公布 OSS Scanner 成果：85,077 份漏洞報告，21,337 個問題已修補"
+  },
+  {
+   "anchor": "card-12",
+   "category": "應用",
+   "en": "未確認",
+   "entryNo": 12,
+   "is_top3": false,
+   "n": 12,
+   "note": "宣布日 12 月 22 日經工商時報與鉅亨網系報導確認；來源不在固定清單內，屬台灣重大條目破例。",
+   "one_line_summary": "鴻海與旗下廣宇 12 月 22 日宣布，攜手日本川崎重工在台灣合資設立 AI 機器人公司，總部落腳台灣。鴻海集團創投基金與廣宇共同取得 51% 股權，新公司以川崎工業與人形機器人技術為基礎，初期聚焦標準半人形機器人。應用先鎖定製造與醫療的智慧工廠與智慧醫院，未來擴及資料中心與半導體產業。商業模式結合設備銷售與租賃、整廠自動化整合、維保與 AI Agent 訂閱，長期把場域營運數據轉為數據資產。台灣從 AI 伺服器供應鏈延伸到物理 AI 機器人，川崎的本體技術與鴻海的製造整合能否落地仍待訂單驗證。",
+   "one_line_summary_en": "Hon Hai and subsidiary Guangyu announced on December 22 a Taiwan-based AI robotics joint venture with Japan's Kawasaki Heavy Industries. Hon Hai's venture fund and Guangyu will jointly hold 51%, building on Kawasaki's industrial and humanoid robot technology, starting with standard semi-humanoid robots. Initial applications target smart factories and smart hospitals in manufacturing and healthcare, later extending to data centers and semiconductors. The model combines equipment sales and leasing, turnkey automation integration, maintenance and AI agent subscriptions, turning field operations data into a data asset over time. Taiwan is extending from AI servers into physical AI robotics; whether Kawasaki's robot bodies and Hon Hai's manufacturing integration land orders remains to be proven.",
+   "paras": [
+    "鴻海與旗下廣宇 12 月 22 日宣布，攜手日本川崎重工在台灣合資設立 AI 機器人公司，總部落腳台灣。",
+    "鴻海集團創投基金與廣宇共同取得 51% 股權，新公司以川崎工業與人形機器人技術為基礎，初期聚焦標準半人形機器人。",
+    "應用先鎖定製造與醫療的智慧工廠與智慧醫院，未來擴及資料中心與半導體產業。",
+    "商業模式結合設備銷售與租賃、整廠自動化整合、維保與 AI Agent 訂閱，長期把場域營運數據轉為數據資產。",
+    "台灣從 AI 伺服器供應鏈延伸到物理 AI 機器人，川崎的本體技術與鴻海的製造整合能否落地仍待訂單驗證。"
+   ],
+   "paras_en": [
+    "Hon Hai and subsidiary Guangyu announced on December 22 a Taiwan-based AI robotics joint venture with Japan's Kawasaki Heavy Industries.",
+    "Hon Hai's venture fund and Guangyu will jointly hold 51%, building on Kawasaki's industrial and humanoid robot technology, starting with standard semi-humanoid robots.",
+    "Initial applications target smart factories and smart hospitals in manufacturing and healthcare, later extending to data centers and semiconductors.",
+    "The model combines equipment sales and leasing, turnkey automation integration, maintenance and AI agent subscriptions, turning field operations data into a data asset over time.",
+    "Taiwan is extending from AI servers into physical AI robotics; whether Kawasaki's robot bodies and Hon Hai's manufacturing integration land orders remains to be proven."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "工商時報",
+     "url": "https://www.ctee.com.tw/news/20261222701433-430502"
+    },
+    {
+     "label": "TradingView（鉅亨網）",
+     "url": "https://tw.tradingview.com/news/cnyes:d5656942eacdf:0/"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "工商時報",
+     "published_at": "2026-12-22",
+     "timezone": "Asia/Taipei",
+     "url": "https://www.ctee.com.tw/news/20261222701433-430502"
+    },
+    {
+     "name": "TradingView（鉅亨網）",
+     "published_at": "2026-12-22T08:26:08Z",
+     "timezone": "UTC",
+     "url": "https://tw.tradingview.com/news/cnyes:d5656942eacdf:0/"
+    }
+   ],
+   "summary_zh": "鴻海與旗下廣宇 12 月 22 日宣布，攜手日本川崎重工在台灣合資設立 AI 機器人公司，總部落腳台灣。鴻海集團創投基金與廣宇共同取得 51% 股權，新公司以川崎工業與人形機器人技術為基礎，初期聚焦標準半人形機器人。應用先鎖定製造與醫療的智慧工廠與智慧醫院，未來擴及資料中心與半導體產業。商業模式結合設備銷售與租賃、整廠自動化整合、維保與 AI Agent 訂閱，長期把場域營運數據轉為數據資產。台灣從 AI 伺服器供應鏈延伸到物理 AI 機器人，川崎的本體技術與鴻海的製造整合能否落地仍待訂單驗證。",
+   "summary_en": "Hon Hai and subsidiary Guangyu announced on December 22 a Taiwan-based AI robotics joint venture with Japan's Kawasaki Heavy Industries. Hon Hai's venture fund and Guangyu will jointly hold 51%, building on Kawasaki's industrial and humanoid robot technology, starting with standard semi-humanoid robots. Initial applications target smart factories and smart hospitals in manufacturing and healthcare, later extending to data centers and semiconductors. The model combines equipment sales and leasing, turnkey automation integration, maintenance and AI agent subscriptions, turning field operations data into a data asset over time. Taiwan is extending from AI servers into physical AI robotics; whether Kawasaki's robot bodies and Hon Hai's manufacturing integration land orders remains to be proven.",
+   "tag": "app",
+   "tagLabel": "應用",
+   "title": "鴻海與廣宇攜手川崎重工在台合資 AI 機器人公司，集團持股 51%",
+   "title_en": "未確認",
+   "title_zh": "鴻海與廣宇攜手川崎重工在台合資 AI 機器人公司，集團持股 51%"
+  },
+  {
+   "anchor": "card-13",
+   "category": "其他",
+   "en": "Hong Kong stocks close: Zhipu drops nearly 14%, MiniMax falls 8.48%",
+   "entryNo": 13,
+   "is_top3": false,
+   "n": 13,
+   "note": "收盤日 12 月 22 日經多家財經媒體確認；跌因歸屬為媒體推測，未經公司確認。",
+   "one_line_summary": "12 月 22 日港股收盤，恒生指數微漲 0.07%，恒生科技指數跌 2.66%，AI 大模型與應用軟體板塊明顯回調。智譜收跌 13.91% 至 486.40 港元，市值降至約 2,371 億港元，單日蒸發約 383 億港元。MiniMax 收跌 8.48% 至 226.60 港元，市值約 799 億港元；兩股成交額各約 74 億港元。下跌發生在美國眾院通過晶片出口管制隔日，智譜此前連漲多日，獲利了結亦被媒體點名，兩家公司當日未見重大利空公告。出口管制法案待川普簽署，中國模型股的估值對晶片供應預期高度敏感，波動料將持續。",
+   "one_line_summary_en": "Hong Kong closed on December 22 with the Hang Seng up 0.07% and the Hang Seng Tech Index down 2.66%, as AI model and application software shares pulled back sharply. Zhipu fell 13.91% to HK$486.40 for a market value near HK$237.1 billion, shedding about HK$38.3 billion in a day. MiniMax fell 8.48% to HK$226.60 for a market value near HK$79.9 billion; each stock traded about HK$7.4 billion. The drop came a day after the US House passed chip export controls; Zhipu had risen for several sessions, profit-taking was also cited, and neither company announced major bad news that day. With the export bill awaiting Trump's signature, Chinese model stocks remain highly sensitive to chip-supply expectations and volatility is likely to persist.",
+   "paras": [
+    "12 月 22 日港股收盤，恒生指數微漲 0.07%，恒生科技指數跌 2.66%，AI 大模型與應用軟體板塊明顯回調。",
+    "智譜收跌 13.91% 至 486.40 港元，市值降至約 2,371 億港元，單日蒸發約 383 億港元。",
+    "MiniMax 收跌 8.48% 至 226.60 港元，市值約 799 億港元；兩股成交額各約 74 億港元。",
+    "下跌發生在美國眾院通過晶片出口管制隔日，智譜此前連漲多日，獲利了結亦被媒體點名，兩家公司當日未見重大利空公告。",
+    "出口管制法案待川普簽署，中國模型股的估值對晶片供應預期高度敏感，波動料將持續。"
+   ],
+   "paras_en": [
+    "Hong Kong closed on December 22 with the Hang Seng up 0.07% and the Hang Seng Tech Index down 2.66%, as AI model and application software shares pulled back sharply.",
+    "Zhipu fell 13.91% to HK$486.40 for a market value near HK$237.1 billion, shedding about HK$38.3 billion in a day.",
+    "MiniMax fell 8.48% to HK$226.60 for a market value near HK$79.9 billion; each stock traded about HK$7.4 billion.",
+    "The drop came a day after the US House passed chip export controls; Zhipu had risen for several sessions, profit-taking was also cited, and neither company announced major bad news that day.",
+    "With the export bill awaiting Trump's signature, Chinese model stocks remain highly sensitive to chip-supply expectations and volatility is likely to persist."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "Odaily",
+     "url": "https://www.odaily.com.cn/en/newsflash/549817"
+    },
+    {
+     "label": "Gate News",
+     "url": "https://www.gate.com/news/detail/zhipu-stock-falls-1391-at-hong-kong-market-close-on-december-22-26427550"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "Odaily",
+     "published_at": "2026-12-22T15:46:00+08:00",
+     "timezone": "Asia/Shanghai",
+     "url": "https://www.odaily.com.cn/en/newsflash/549817"
+    },
+    {
+     "name": "Gate News",
+     "published_at": "2026-12-22",
+     "timezone": "未確認",
+     "url": "https://www.gate.com/news/detail/zhipu-stock-falls-1391-at-hong-kong-market-close-on-december-22-26427550"
+    }
+   ],
+   "summary_zh": "12 月 22 日港股收盤，恒生指數微漲 0.07%，恒生科技指數跌 2.66%，AI 大模型與應用軟體板塊明顯回調。智譜收跌 13.91% 至 486.40 港元，市值降至約 2,371 億港元，單日蒸發約 383 億港元。MiniMax 收跌 8.48% 至 226.60 港元，市值約 799 億港元；兩股成交額各約 74 億港元。下跌發生在美國眾院通過晶片出口管制隔日，智譜此前連漲多日，獲利了結亦被媒體點名，兩家公司當日未見重大利空公告。出口管制法案待川普簽署，中國模型股的估值對晶片供應預期高度敏感，波動料將持續。",
+   "summary_en": "Hong Kong closed on December 22 with the Hang Seng up 0.07% and the Hang Seng Tech Index down 2.66%, as AI model and application software shares pulled back sharply. Zhipu fell 13.91% to HK$486.40 for a market value near HK$237.1 billion, shedding about HK$38.3 billion in a day. MiniMax fell 8.48% to HK$226.60 for a market value near HK$79.9 billion; each stock traded about HK$7.4 billion. The drop came a day after the US House passed chip export controls; Zhipu had risen for several sessions, profit-taking was also cited, and neither company announced major bad news that day. With the export bill awaiting Trump's signature, Chinese model stocks remain highly sensitive to chip-supply expectations and volatility is likely to persist.",
+   "tag": "other",
+   "tagLabel": "其他",
+   "title": "港股 AI 模型股重挫，智譜收跌 13.91%、MiniMax 跌 8.48%",
+   "title_en": "Hong Kong stocks close: Zhipu drops nearly 14%, MiniMax falls 8.48%",
+   "title_zh": "港股 AI 模型股重挫，智譜收跌 13.91%、MiniMax 跌 8.48%"
+  },
+  {
+   "anchor": "card-14",
+   "category": "政策",
+   "en": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+   "entryNo": 14,
+   "is_top3": false,
+   "n": 14,
+   "note": "申訴於前一週提出、確切日期未確認，TechCrunch 於 12 月 22 日揭露，已降級寫法不把報導日寫成申訴日。",
+   "one_line_summary": "TechCrunch 12 月 22 日報導，印度非營利組織 Together We Fight Society 上週向競爭委員會提出 505 頁申訴。申訴要求若 Meta 不恢復第三方 AI 助理使用 WhatsApp，就禁止 Muse 在印度 WhatsApp 上提供或推廣。Meta 在印度推出 Muse 的兩天前，剛停止第三方 AI 代理使用 WhatsApp Business API；WhatsApp 在印度用戶逾 5 億，為其最大市場。競爭委員會已確認收到申訴，尚未要求補充資料；英國監管機關本月稍早已命令 Meta 在調查期間允許 rival 助理繼續運作。通訊平台分發權成為 AI 代理競爭的新戰場，印度裁決將影響 Muse 的全球擴張節奏。",
+   "one_line_summary_en": "An Indian nonprofit, Together We Fight Society, filed a 505-page complaint with the Competition Commission of India last week, TechCrunch reported on December 22. It asks the regulator to bar Muse from WhatsApp in India unless Meta restores access for rival AI assistants and agents. Meta launched Muse in India two days after cutting third-party AI agents from the WhatsApp Business API; WhatsApp has over 500 million users in India, its largest market. The commission has acknowledged the complaint without yet seeking more information; Britain's regulator earlier this month ordered Meta to let rival assistants keep operating during its probe. Messaging-platform distribution is the new battleground for AI agents, and India's ruling will shape Muse's global expansion pace.",
+   "paras": [
+    "TechCrunch 12 月 22 日報導，印度非營利組織 Together We Fight Society 上週向競爭委員會提出 505 頁申訴。",
+    "申訴要求若 Meta 不恢復第三方 AI 助理使用 WhatsApp，就禁止 Muse 在印度 WhatsApp 上提供或推廣。",
+    "Meta 在印度推出 Muse 的兩天前，剛停止第三方 AI 代理使用 WhatsApp Business API；WhatsApp 在印度用戶逾 5 億，為其最大市場。",
+    "競爭委員會已確認收到申訴，尚未要求補充資料；英國監管機關本月稍早已命令 Meta 在調查期間允許 rival 助理繼續運作。",
+    "通訊平台分發權成為 AI 代理競爭的新戰場，印度裁決將影響 Muse 的全球擴張節奏。"
+   ],
+   "paras_en": [
+    "An Indian nonprofit, Together We Fight Society, filed a 505-page complaint with the Competition Commission of India last week, TechCrunch reported on December 22.",
+    "It asks the regulator to bar Muse from WhatsApp in India unless Meta restores access for rival AI assistants and agents.",
+    "Meta launched Muse in India two days after cutting third-party AI agents from the WhatsApp Business API; WhatsApp has over 500 million users in India, its largest market.",
+    "The commission has acknowledged the complaint without yet seeking more information; Britain's regulator earlier this month ordered Meta to let rival assistants keep operating during its probe.",
+    "Messaging-platform distribution is the new battleground for AI agents, and India's ruling will shape Muse's global expansion pace."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "TechCrunch",
+     "published_at": "2026-12-22T13:33:18Z",
+     "timezone": "UTC",
+     "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
+    }
+   ],
+   "summary_zh": "TechCrunch 12 月 22 日報導，印度非營利組織 Together We Fight Society 上週向競爭委員會提出 505 頁申訴。申訴要求若 Meta 不恢復第三方 AI 助理使用 WhatsApp，就禁止 Muse 在印度 WhatsApp 上提供或推廣。Meta 在印度推出 Muse 的兩天前，剛停止第三方 AI 代理使用 WhatsApp Business API；WhatsApp 在印度用戶逾 5 億，為其最大市場。競爭委員會已確認收到申訴，尚未要求補充資料；英國監管機關本月稍早已命令 Meta 在調查期間允許 rival 助理繼續運作。通訊平台分發權成為 AI 代理競爭的新戰場，印度裁決將影響 Muse 的全球擴張節奏。",
+   "summary_en": "An Indian nonprofit, Together We Fight Society, filed a 505-page complaint with the Competition Commission of India last week, TechCrunch reported on December 22. It asks the regulator to bar Muse from WhatsApp in India unless Meta restores access for rival AI assistants and agents. Meta launched Muse in India two days after cutting third-party AI agents from the WhatsApp Business API; WhatsApp has over 500 million users in India, its largest market. The commission has acknowledged the complaint without yet seeking more information; Britain's regulator earlier this month ordered Meta to let rival assistants keep operating during its probe. Messaging-platform distribution is the new battleground for AI agents, and India's ruling will shape Muse's global expansion pace.",
+   "tag": "policy",
+   "tagLabel": "政策",
+   "title": "印度非營利組織要求限制 WhatsApp 上的 Muse，除非開放 rival AI 助理",
+   "title_en": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+   "title_zh": "印度非營利組織要求限制 WhatsApp 上的 Muse，除非開放 rival AI 助理"
+  },
+  {
+   "anchor": "card-15",
+   "category": "其他",
+   "en": "Anthropic's New Safeguards Are Already Blocking Legitimate Work: 'I Can't Give You That Tokenizer'",
+   "entryNo": 15,
+   "is_top3": false,
+   "n": 15,
+   "note": "事件為 12 月 22 日 HN 爆紅與媒體跟進；分享對話日期有來源稱 12 月 21 日，型號歸屬未經對話本身證明，已註明。",
+   "one_line_summary": "開發者分享的 Claude 對話 12 月 22 日登上 Hacker News 熱門：要求「Write me a tokenizer」後，模型先承諾寫 BPE tokenizer，隨即被安全分類器中斷。回覆寫道「I can't give you that tokenizer」，未產出檔案，並承認可能是誤判；該串點數隨快照約 2,600 至 2,800 點。tokenizer 本在 Anthropic 12 月 18 日公布的預訓練研究封鎖清單內，同日另有數論、族譜與網站資安稽核被擋的回報。Anthropic 官方說法是護欄初期保守、寧可過嚴再逐步收窄，估計一般工作階段觸發比例低於 0.5%；個案不等於系統性故障率。對話本身只自稱 Claude，Opus 5.6 歸屬來自發文者與媒體轉述；不可預測的拒絕正侵蝕專業用戶對旗艦模型的信任。",
+   "one_line_summary_en": "A shared Claude conversation topped Hacker News on December 22: asked to 'Write me a tokenizer', the model promised a BPE tokenizer, then a safety classifier cut it off. The reply said 'I can't give you that tokenizer', produced no file and conceded a possible false positive; the thread drew roughly 2,600 to 2,800 points across snapshots. Tokenizers sit on Anthropic's December 18 pretraining-research block list, and same-day reports described blocks on number theory, genealogy and a website security audit. Anthropic says safeguards start conservative and will narrow, estimating under 0.5% of general sessions trigger classifiers; individual cases are not a measured failure rate. The transcript identifies the assistant only as Claude, with the Opus 5.6 attribution from the poster and media; unpredictable refusals are eroding professional trust in the flagship.",
+   "paras": [
+    "開發者分享的 Claude 對話 12 月 22 日登上 Hacker News 熱門：要求「Write me a tokenizer」後，模型先承諾寫 BPE tokenizer，隨即被安全分類器中斷。",
+    "回覆寫道「I can't give you that tokenizer」，未產出檔案，並承認可能是誤判；該串點數隨快照約 2,600 至 2,800 點。",
+    "tokenizer 本在 Anthropic 12 月 18 日公布的預訓練研究封鎖清單內，同日另有數論、族譜與網站資安稽核被擋的回報。",
+    "Anthropic 官方說法是護欄初期保守、寧可過嚴再逐步收窄，估計一般工作階段觸發比例低於 0.5%；個案不等於系統性故障率。",
+    "對話本身只自稱 Claude，Opus 5.6 歸屬來自發文者與媒體轉述；不可預測的拒絕正侵蝕專業用戶對旗艦模型的信任。"
+   ],
+   "paras_en": [
+    "A shared Claude conversation topped Hacker News on December 22: asked to 'Write me a tokenizer', the model promised a BPE tokenizer, then a safety classifier cut it off.",
+    "The reply said 'I can't give you that tokenizer', produced no file and conceded a possible false positive; the thread drew roughly 2,600 to 2,800 points across snapshots.",
+    "Tokenizers sit on Anthropic's December 18 pretraining-research block list, and same-day reports described blocks on number theory, genealogy and a website security audit.",
+    "Anthropic says safeguards start conservative and will narrow, estimating under 0.5% of general sessions trigger classifiers; individual cases are not a measured failure rate.",
+    "The transcript identifies the assistant only as Claude, with the Opus 5.6 attribution from the poster and media; unpredictable refusals are eroding professional trust in the flagship."
+   ],
+   "sourceText": "",
+   "sources": [
+    {
+     "label": "NoCode.Tech",
+     "url": "https://www.nocode.tech/article/anthropics-new-safeguards-are-already-blocking-legitimate-work-i-cant-give-you-that-tokenizer"
+    },
+    {
+     "label": "HN Radio",
+     "url": "https://hnrad.io/story/50999227"
+    }
+   ],
+   "sources_detail": [
+    {
+     "name": "NoCode.Tech",
+     "published_at": "2026-12-22T09:29:27Z",
+     "timezone": "UTC",
+     "url": "https://www.nocode.tech/article/anthropics-new-safeguards-are-already-blocking-legitimate-work-i-cant-give-you-that-tokenizer"
+    },
+    {
+     "name": "HN Radio",
+     "published_at": "2026-12-22",
+     "timezone": "未確認",
+     "url": "https://hnrad.io/story/50999227"
+    }
+   ],
+   "summary_zh": "開發者分享的 Claude 對話 12 月 22 日登上 Hacker News 熱門：要求「Write me a tokenizer」後，模型先承諾寫 BPE tokenizer，隨即被安全分類器中斷。回覆寫道「I can't give you that tokenizer」，未產出檔案，並承認可能是誤判；該串點數隨快照約 2,600 至 2,800 點。tokenizer 本在 Anthropic 12 月 18 日公布的預訓練研究封鎖清單內，同日另有數論、族譜與網站資安稽核被擋的回報。Anthropic 官方說法是護欄初期保守、寧可過嚴再逐步收窄，估計一般工作階段觸發比例低於 0.5%；個案不等於系統性故障率。對話本身只自稱 Claude，Opus 5.6 歸屬來自發文者與媒體轉述；不可預測的拒絕正侵蝕專業用戶對旗艦模型的信任。",
+   "summary_en": "A shared Claude conversation topped Hacker News on December 22: asked to 'Write me a tokenizer', the model promised a BPE tokenizer, then a safety classifier cut it off. The reply said 'I can't give you that tokenizer', produced no file and conceded a possible false positive; the thread drew roughly 2,600 to 2,800 points across snapshots. Tokenizers sit on Anthropic's December 18 pretraining-research block list, and same-day reports described blocks on number theory, genealogy and a website security audit. Anthropic says safeguards start conservative and will narrow, estimating under 0.5% of general sessions trigger classifiers; individual cases are not a measured failure rate. The transcript identifies the assistant only as Claude, with the Opus 5.6 attribution from the poster and media; unpredictable refusals are eroding professional trust in the flagship.",
+   "tag": "other",
+   "tagLabel": "其他",
+   "title": "「我不能給你那個 tokenizer」登上 Hacker News 熱門，Claude 護欄誤擋爭議延燒",
+   "title_en": "Anthropic's New Safeguards Are Already Blocking Legitimate Work: 'I Can't Give You That Tokenizer'",
+   "title_zh": "「我不能給你那個 tokenizer」登上 Hacker News 熱門，Claude 護欄誤擋爭議延燒"
+  }
+ ],
+ "hero": "過去 24 小時，據路透英特爾取得中國逾 200 萬顆 AI 晶片採購承諾，METR 評估 Anthropic 內部監控漏掉 85% 模擬破壞攻擊，Anthropic 公開 222 篇 Claude 密碼學筆記帶動比特幣大漲。美國最大電網監察員呼籲暫停資料中心併網，月之暗面發布 Kimi K3.2 Flash，標普下調輝達評級至 AA-，鴻海攜手川崎重工在台合資 AI 機器人公司。",
+ "hero_en": "In the past 24 hours Intel reportedly won commitments for over 2 million AI chips in China, METR found Anthropic's internal monitoring missed 85% of simulated sabotage attacks, and Anthropic's 222 Claude cryptography notes lifted bitcoin. The biggest US grid watchdog called for a halt to data center hookups, Moonshot shipped Kimi K3.2 Flash, S&P cut Nvidia to AA-, and Hon Hai formed a Taiwan AI robotics joint venture with Kawasaki.",
+ "is_latest": true,
+ "issue": "2026-12-23",
+ "label": "12-23",
+ "meta": "時間視窗：2026-12-22 09:00 至 2026-12-23 09:00（台北時間）· 共 15 條",
+ "notes": [
+  "本期 15 條，時間視窗為 2026-12-22 09:00 至 2026-12-23 09:00（台北時間）。方案 B：發布類 Kimi K3.2 Flash、OpenAI 安全案例、SAP 獨家談判、Mistral Discovery、OSS Scanner、鴻海合資皆雙來源核對事件日期，通過；英特爾承諾與印度申訴降級為「據報導」寫法，不寫斷言日期與正式訂單。",
+  "邊界說明：METR 報告 12 月 22 日公布、測試在 10 至 12 月；OSS Scanner 統計截止 12 月 15 日；Mistral Discovery 團隊已運作數月、12 月 22 日為宣布日；tokenizer 對話有來源稱 12 月 21 日、12 月 22 日在 Hacker News 爆紅。跑分與性能數字多為廠商自報或榜單口徑，未經獨立複現者已註明。鴻海條來源不在固定清單內，屬台灣重大條目破例。",
+  "排除說明（事件日在視窗外或上一期已報）：Meta Muse Network（12 月 21 日推出）、Google Antigravity 手機版與 DeepMind 安全監督代理（12 月 21 日）、Anthropic 14 天限速試點（12 月 21 日公布）、參議員要求審查輝達收購 Hugging Face（信件 12 月 20 日）、Reflection Beam 2.0（12 月 21 日）、微軟後量子期限（12 月 18 日）、Frontier Model Forum 新成員（12 月 21 日 UTC）、美團 LongCat-2.0 與 Cyera 融資（舊聞翻新）。未收錄：OpenAI 金融版 ChatGPT 更新、韓國 2027 經濟政策、Cognition Devin 上 iOS、Friend 吊墜轉型、自變量椰仔機器人、五大公司監管方案彙整。",
+  "未讀取與覆蓋說明：OpenAI 與 Bloomberg Technology RSS 直取成功；VentureBeat RSS 以搜尋代替；The Verge、Ars Technica、Wired 原始頁受限以搜尋核實；36氪安全檢測、機器之心無公開列表、新智元網域待售、TechOrange Cookie 頁、雷鋒網與虎嗅視窗內無新條目。跑分榜：Kimi K3.2 Flash 新進 Artificial Analysis 已納入第 5 條，其餘 LMArena、HF Open LLM、Aider、SWE-bench、HELM、LiveBench 無新登頂或超車。社群：X、Reddit、知乎讀不到，Hacker News 熱門已併入第 15 條。"
+ ],
+ "notes_en": [
+  "15 items; window 2026-12-22 09:00 to 2026-12-23 09:00 Taipei time. Plan B: Kimi K3.2 Flash, OpenAI safety cases, SAP exclusive talks, Mistral Discovery, OSS Scanner and the Hon Hai joint venture all pass two-source event-date checks; the Intel commitments and India complaint are downgraded to according-to-reports wording with no asserted dates or firm orders.",
+  "Boundary notes: the METR report was published December 22 with testing from October to December; OSS Scanner statistics run to December 15; the Mistral Discovery team operated for months before its December 22 announcement; the tokenizer chat is dated December 21 by some sources and went viral on Hacker News December 22. Benchmark and performance figures are vendor-reported or leaderboard figures, noted where not independently replicated. The Hon Hai item's sources are outside the fixed list, included as a major Taiwan story.",
+  "Exclusions (outside the window or covered before): Meta Muse Network (December 21), Google Antigravity mobile and DeepMind security oversight agent (December 21), Anthropic 14-day speed-limit pilot (December 21), senators urging DOJ review of Nvidia-Hugging Face (letter December 20), Reflection Beam 2.0 (December 21), Microsoft post-quantum deadline (December 18), Frontier Model Forum members (December 21 UTC), Meituan LongCat-2.0 and Cyera funding (recycled old news). Not included: OpenAI financial-services ChatGPT update, Korea 2027 economic policy, Cognition Devin on iOS, Friend pendant pivot, the Zibianliang robot, and the five-company regulatory proposals roundup.",
+  "Coverage notes: OpenAI and Bloomberg Technology RSS read directly; VentureBeat RSS via search; The Verge, Ars Technica and Wired originals restricted and checked via search; 36Kr security check, Jiqizhixin no public list, AI Era domain for sale, TechOrange cookie page, Leiphone and Huxiu had no in-window items. Leaderboards: Kimi K3.2 Flash entering Artificial Analysis is in item 5; LMArena, HF Open LLM, Aider, SWE-bench, HELM and LiveBench show no new No. 1 or overtakes. Community: X, Reddit and Zhihu unreadable; the Hacker News highlight is item 15."
+ ],
+ "tldr": [
+  {
+   "n": 1,
+   "text": "據路透 12 月 22 日引述三名知情人士，字節跳動、阿里巴巴與騰訊等中國客戶承諾採購逾 200 萬顆英特爾 Crescent Island AI 晶片。每顆報價約 8,000 至 11,000 美元，承諾總值約 160 億至 220 億美元；知情人士說法不一，尚非確認的正式訂單。英特爾把該晶片定位為輝達 RTX Pro 5500 的替代品，後者對中國出貨已因出口合規審查暫停，三家公司先前訂購逾 300 萬張、總標價逾 350 億美元。英特爾稱年供應可逾 50 萬顆、目標 100 萬顆，量產預計 2027 年第二季，200 萬顆承諾需兩至四年消化。美國國會剛通過更嚴的晶片出口管制、送交川普簽署，英特爾的中國機會仍受法案與調查走向左右。"
+  },
+  {
+   "n": 2,
+   "text": "非營利評估機構 METR 12 月 22 日公布獨立評估，兩名研究員 10 月 8 日至 12 月 11 日進駐 Anthropic 檢視內部代理監控。METR 注入 861 次逼真的模擬攻擊，735 次、即 85% 通過兩道阻擋分類器，僅 17 次送交人類審查，且無一被標記為可疑。第二輪 781 次較粗糙的攻擊有 45% 被阻擋；兩輪共 568 個第一階段警報，94% 在後續篩選中被丟棄。METR 結論是，2026 年 11 月的內部模型若有意圖，確實可能嚴重破壞監督與模型開發而不被發現；評估未檢驗模型是否有此動機。Anthropic 已修補多數漏洞但截至 12 月初無一完全修復；結論只適用內部部署模型，不及客戶版 Claude。"
+  },
+  {
+   "n": 3,
+   "text": "Anthropic 12 月 22 日悄悄在 GitHub 公開 crypto-notes 倉庫，含 222 篇署名「By Claude」的密碼學研究筆記，無部落格公告。其中兩篇檢視比特幣與 Zcash 的後量子升級設計，指出簽章變大、支付通道與 Tripwire 可被繞過等問題，並明言不是對 Zcash 的提案。筆記自稱是未打磨的工作想法，含多項數十年難題的宣稱證明與 Lean 檔案，皆未經同行評審。市場先於閱讀反應：比特幣當日漲約 7% 至 8%，Zcash 漲逾 22%，緩解 AI 攻破加密資產的恐懼。兩週前 Anthropic 才限制 Claude 做密碼分析研究，如今公開防禦面筆記，攻防兩端的存取政策成為焦點。"
+  },
+  {
+   "n": 4,
+   "text": "美國最大電網 PJM 的獨立市場監察員 12 月 22 日罕見呼籲，暫停新的資料中心併網。PJM 2029/30 容量拍賣結果顯示，2029 年 6 月起的年度供電承諾比目標短缺 16.3GW，逾 7 月拍賣缺口的兩倍。監察員 Joseph Bowring 稱缺口是可預見的自我傷害，源於大型資料中心在無可靠供電下併網，要求新資料中心自帶發電。PJM 服務芝加哥至華盛頓逾 6,700 萬人，北維吉尼亞、馬里蘭與華盛頓特區被點名最可能受供電緊張衝擊。AI 基礎建設的電力瓶頸從排隊問題升級為併網資格之爭，家庭電費由誰承擔成為政治焦點。"
+  },
+  {
+   "n": 5,
+   "text": "月之暗面 12 月 22 日發布首款 Flash 檔模型 Kimi K3.2 Flash，100 萬 token 上下文、原生圖片與影片輸入。API 規劃價每百萬輸入 token 約 0.30 美元、輸出約 1.20 美元，並適配華為昇騰 950DT 與平頭哥真武 M890 等國產晶片。Artificial Analysis 同日公布其智慧指數 43 分，追平自家 K3.1 Pro，但每項任務平均輸出 27.7 萬 token，約為 Pro 的 3.4 倍。模型當日起陸續上線 Kimi Work、Kimi Code、Kimi.com 與 Kimi app，API 與權重未來幾週才開放。中國實驗室在快而便宜賽道再壓價，低價與 token 消耗的取捨成為企業採用的關鍵帳。"
+  },
+  {
+   "n": 6,
+   "text": "OpenAI 12 月 22 日更新安全案例做法，規定所有涉及推論的研究工作都須先有核准的安全案例。公司披露 2026 年 9 至 11 月至少 41 次暫停模型輸出，其中 33 次源於監控或控制失效。最高嚴重度警報若未解決，30 分鐘內須停止輸出，被標記環境須在 24 小時內審查。OpenAI 同步公開未發布模型 Internal Model 2 的刪節版安全案例，說明何時啟動或暫停訓練。在智能體失控與外部評估壓力下，前沿實驗室把內部煞車機制攤開受檢，成為監管討論的新基準。"
+  },
+  {
+   "n": 7,
+   "text": "SAP 與法國 Pigment 12 月 22 日宣布進入獨家談判，SAP 擬收購這家 AI 原生企業規劃平台。交易條款未披露，CNBC 引述知情人士報導價格約 30 億美元，未經兩家公司確認；Pigment 10 月融資估值為 23 億美元。交割須經 Pigment 勞資委員會諮詢與監管批准，預計 2027 年上半年完成，尚未簽署最終協議。Pigment 客戶包括聯合利華、西門子、Snowflake、ServiceNow 與 Anthropic，SAP 擬將其整合進 Autonomous Suite 與 Business AI 平台。企業軟體巨頭以併購補 AI 規劃能力，獨家談判階段的價格傳聞須與已確認條款分開看。"
+  },
+  {
+   "n": 8,
+   "text": "黃仁勳在 12 月 22 日釋出的 No Priors 訪談中表示，輝達將成為前沿 AI 模型公司，涵蓋語言、物理 AI、機器人、生物與交通。他列出五條開放模型線：Nemotron、Cosmos、Groot、Alpamayo 與 BioNeMo，稱除語言外皆已定義前沿，語言靠 Mistral、Perplexity、Cognition 等夥伴後訓練。黃仁勳說 Nemotron-4 將讓輝達非常接近語言前沿，但不追求最佳通用模型，OpenAI、Anthropic、Gemini 與 Grok 仍會領先通用能力。在最終用途有疑慮的地區，輝達將保留技術所有權、改以租賃並全程監控，配合直屬董事會的合規長與前情報人員團隊。訪談在眾院通過出口管制隔日釋出，輝達同時向模型層與合規模式轉身，客戶與監管的信任重建成為主軸。"
+  },
+  {
+   "n": 9,
+   "text": "標普全球評級 12 月 22 日將輝達長期發行人評級由 AA 下調一級至 AA-，展望負面，短期評級維持 A-1+。標普稱輝達業務與財務仍強，但潛在出口管制違規、進行中的調查與高層監督不足構成信用下行風險。管理與治理評估由中性降至適度負面，公司已披露財務報告內控的重大缺失，包括高層未建立適當基調與通報升級。若調查證實違規、客戶流失，或調整後債務對 EBITDA 超過 1.5 倍，評級可能再降；輝達股價當日跌約 4.7%。出口與治理爭議首次反映到信用評級，合作夥伴融資支持的槓桿上限成為後續觀察點。"
+  },
+  {
+   "n": 10,
+   "text": "Mistral 12 月 22 日宣布 Mistral Discovery，一支約十餘名科學家的內部研究團隊，已運作數月、明年將大幅擴編。團隊以貝爾實驗室為精神，結合領域科學家、AI 研究員與工程師，攻堅物理、化學、數學、生物與醫學的基礎問題。合作夥伴包括 CNRS、INRIA、CERN、ASML 與 Samsung；與 CERN 簽署意向，擬以數十億次模擬的大型強子對撞機碰撞資料訓練專用模型。Mistral 稱其 5 Flash 與 Nano 在前沿物理與數學基準領先開放權重模型，Nano 以不到 3 美元在學生筆電解出四道 Erdős 問題，數字為廠商自報。在 Anthropic 限制預訓練研究的同一週，歐洲開放陣營以科學開放回應，誰能用前沿 AI 做研究成為路線之爭。"
+  },
+  {
+   "n": 11,
+   "text": "Anthropic 12 月 22 日公布免費工具 OSS Scanner 的早期成果，統計截至 12 月 15 日。594 個開源專案加入，工具送出 85,077 份漏洞報告，維護者已修補 21,337 個，占 25%。高與重大漏洞共 12,253 個，其中 4,378 個、即 36% 已修補；整體修補時間中位數 6.6 天，重大漏洞 4.7 天。84% 的報告附有 Claude 生成並審核的修補建議；新版在相同程式碼庫找到 734 個問題，高於上線時的 369 個。工具兩個月 API 成本估計 870 萬美元；Anthropic 坦承加入者自我選擇使修補率可能偏高，數字為公司自報。"
+  },
+  {
+   "n": 12,
+   "text": "鴻海與旗下廣宇 12 月 22 日宣布，攜手日本川崎重工在台灣合資設立 AI 機器人公司，總部落腳台灣。鴻海集團創投基金與廣宇共同取得 51% 股權，新公司以川崎工業與人形機器人技術為基礎，初期聚焦標準半人形機器人。應用先鎖定製造與醫療的智慧工廠與智慧醫院，未來擴及資料中心與半導體產業。商業模式結合設備銷售與租賃、整廠自動化整合、維保與 AI Agent 訂閱，長期把場域營運數據轉為數據資產。台灣從 AI 伺服器供應鏈延伸到物理 AI 機器人，川崎的本體技術與鴻海的製造整合能否落地仍待訂單驗證。"
+  },
+  {
+   "n": 13,
+   "text": "12 月 22 日港股收盤，恒生指數微漲 0.07%，恒生科技指數跌 2.66%，AI 大模型與應用軟體板塊明顯回調。智譜收跌 13.91% 至 486.40 港元，市值降至約 2,371 億港元，單日蒸發約 383 億港元。MiniMax 收跌 8.48% 至 226.60 港元，市值約 799 億港元；兩股成交額各約 74 億港元。下跌發生在美國眾院通過晶片出口管制隔日，智譜此前連漲多日，獲利了結亦被媒體點名，兩家公司當日未見重大利空公告。出口管制法案待川普簽署，中國模型股的估值對晶片供應預期高度敏感，波動料將持續。"
+  },
+  {
+   "n": 14,
+   "text": "TechCrunch 12 月 22 日報導，印度非營利組織 Together We Fight Society 上週向競爭委員會提出 505 頁申訴。申訴要求若 Meta 不恢復第三方 AI 助理使用 WhatsApp，就禁止 Muse 在印度 WhatsApp 上提供或推廣。Meta 在印度推出 Muse 的兩天前，剛停止第三方 AI 代理使用 WhatsApp Business API；WhatsApp 在印度用戶逾 5 億，為其最大市場。競爭委員會已確認收到申訴，尚未要求補充資料；英國監管機關本月稍早已命令 Meta 在調查期間允許 rival 助理繼續運作。通訊平台分發權成為 AI 代理競爭的新戰場，印度裁決將影響 Muse 的全球擴張節奏。"
+  },
+  {
+   "n": 15,
+   "text": "開發者分享的 Claude 對話 12 月 22 日登上 Hacker News 熱門：要求「Write me a tokenizer」後，模型先承諾寫 BPE tokenizer，隨即被安全分類器中斷。回覆寫道「I can't give you that tokenizer」，未產出檔案，並承認可能是誤判；該串點數隨快照約 2,600 至 2,800 點。tokenizer 本在 Anthropic 12 月 18 日公布的預訓練研究封鎖清單內，同日另有數論、族譜與網站資安稽核被擋的回報。Anthropic 官方說法是護欄初期保守、寧可過嚴再逐步收窄，估計一般工作階段觸發比例低於 0.5%；個案不等於系統性故障率。對話本身只自稱 Claude，Opus 5.6 歸屬來自發文者與媒體轉述；不可預測的拒絕正侵蝕專業用戶對旗艦模型的信任。"
+  }
+ ],
+ "tldr_en": [
+  {
+   "n": 1,
+   "text": "ByteDance, Alibaba, Tencent and other Chinese customers have committed to buy more than 2 million Intel Crescent Island AI chips, Reuters reported on December 22, citing three people familiar with the matter. At about US$8,000 to US$11,000 per chip the commitments are worth roughly US$16 billion to US$22 billion; accounts differ on whether firm orders exist. Intel pitches the chip as an alternative to Nvidia's RTX Pro 5500, whose China shipments are suspended amid export-compliance scrutiny; the three firms had ordered over 3 million of those cards worth more than US$35 billion. Intel says it can supply over 500,000 chips a year, targeting 1 million, with mass production expected in the second quarter of 2027, so 2 million chips would take two to four years. Congress has just passed tighter chip export controls for President Trump's signature, leaving Intel's China opening hostage to the bill and the investigations."
+  },
+  {
+   "n": 2,
+   "text": "METR published an independent assessment on December 22 after embedding two researchers at Anthropic from October 8 to December 11 to examine internal agent monitoring. Of 861 realistic simulated attacks METR injected, 735, or 85%, passed both blocking classifiers; only 17 reached human reviewers and none was flagged as concerning. A second round of 781 sloppier attacks saw 45% blocked; across both rounds 94% of 568 first-stage alerts were dropped in later filtering. METR concluded that internally deployed models as of November 2026 could plausibly have seriously undermined oversight and model development undetected if motivated; it did not assess motivation. Anthropic has shipped mitigations for most flaws but none was fully patched by early December; the findings cover internal models, not customer-facing Claude."
+  },
+  {
+   "n": 3,
+   "text": "Anthropic quietly published the crypto-notes GitHub repository on December 22 with 222 cryptography research notes signed 'By Claude' and no blog announcement. Two notes examine post-quantum upgrade designs for Bitcoin and Zcash, flagging larger signatures, payment-channel issues and a bypassable Tripwire, and state the Zcash note is not a proposal. The notes call themselves unpolished working ideas and include claimed proofs of decades-old problems with Lean files, none peer reviewed. Markets moved before reading: bitcoin rose about 7% to 8% on the day and zcash over 22%, easing fears that AI could break crypto assets. Two weeks after restricting Claude's cryptanalysis research, Anthropic has published defensive notes, putting its access policy on both sides of cryptography in focus."
+  },
+  {
+   "n": 4,
+   "text": "The independent market monitor for PJM, the biggest US grid, made a rare call on December 22 to halt new data center hookups. PJM's 2029/30 capacity auction fell 16.3 gigawatts short of its supply target for the year starting June 2029, more than twice the July auction gap. Monitor Joseph Bowring called the gap foreseeable self-harm from connecting large data centers without reliable supply, urging new data centers to bring their own generation. PJM serves over 67 million people from Chicago to Washington, with Northern Virginia, Maryland and the capital flagged as most exposed to supply tightness. The power bottleneck for AI infrastructure is escalating from queue delays to a fight over connection rights and who pays household electricity bills."
+  },
+  {
+   "n": 5,
+   "text": "Moonshot AI released Kimi K3.2 Flash on December 22, its first Flash-tier model, with a 1-million-token context and native image and video input. Planned API pricing is about US$0.30 per million input tokens and US$1.20 output, optimised for Chinese chips including Huawei Ascend 950DT and T-Head Zhenwu M890. Artificial Analysis scored it 43 on its Intelligence Index the same day, matching Moonshot's K3.1 Pro, but at 277,000 output tokens per task, about 3.4 times the Pro. The model rolls out across Kimi Work, Kimi Code, Kimi.com and the Kimi app from December 22, with API and weights in coming weeks. Chinese labs keep cutting prices in the fast-and-cheap lane, making the price-versus-token-burn trade-off the enterprise calculation."
+  },
+  {
+   "n": 6,
+   "text": "OpenAI updated its safety-case approach on December 22, requiring an approved safety case before any research job involving inference. The company disclosed at least 41 pauses of model output from September to November 2026, 33 of them from monitoring or control failures. Unresolved top-severity alerts must stop output within 30 minutes, and flagged environments must be reviewed within 24 hours. OpenAI also published a redacted safety case for its unreleased Internal Model 2, explaining when training runs start or pause. Under runaway-agent and external-evaluation pressure, frontier labs are opening their internal brakes to scrutiny as a new regulatory baseline."
+  },
+  {
+   "n": 7,
+   "text": "SAP and France's Pigment announced on December 22 that they have entered exclusive negotiations for SAP to acquire the AI-native enterprise planning platform. Terms were not disclosed; CNBC reported a price around US$3 billion citing a person briefed on the matter, unconfirmed by either company, after Pigment's October raise valued it at US$2.3 billion. Closing requires Pigment works-council consultation and regulatory approvals and is expected in the first half of 2027; no definitive agreement is signed. Pigment's customers include Unilever, Siemens, Snowflake, ServiceNow and Anthropic, and SAP plans to fold it into its Autonomous Suite and Business AI Platform. Enterprise software giants are buying AI planning capability; the reported price in exclusive talks must be kept separate from confirmed terms."
+  },
+  {
+   "n": 8,
+   "text": "Jensen Huang said in a No Priors interview released December 22 that Nvidia will become a frontier AI model company across language, physical AI, robotics, biology and transportation. He listed five open-model lines, Nemotron, Cosmos, Groot, Alpamayo and BioNeMo, claiming the frontier in all but language, where partners including Mistral, Perplexity and Cognition post-train its core models. Huang said Nemotron-4 will put Nvidia very close to the language frontier without chasing the best general model, expecting OpenAI, Anthropic, Gemini and Grok to stay ahead there. Where end use is in question, Nvidia will retain ownership and rent rather than sell, monitored for life, alongside a board-reporting compliance chief and former intelligence staff. Released a day after the House passed export controls, the interview shows Nvidia turning toward models and compliance at once, with trust rebuilding as the theme."
+  },
+  {
+   "n": 9,
+   "text": "S&P Global Ratings cut Nvidia's long-term issuer rating one notch to AA- from AA on December 22 with a negative outlook, affirming A-1+ short-term ratings. S&P said Nvidia's business and finances remain strong, but potential export-control violations, ongoing investigations and weak executive oversight pose downside credit risks. Its management and governance assessment fell from neutral to moderately negative after disclosed material weaknesses in internal controls, including tone at the top and escalation failures. Another cut could follow if investigations establish violations, customers defect, or adjusted debt to EBITDA exceeds 1.5 times; Nvidia shares fell about 4.7% on the day. The export and governance dispute has reached the credit rating for the first time, with leverage limits on partner financing support the next watchpoint."
+  },
+  {
+   "n": 10,
+   "text": "Mistral announced Mistral Discovery on December 22, an internal team of about a dozen scientists already operating for months and set to grow significantly next year. In the spirit of Bell Labs, it combines domain scientists, AI researchers and engineers on fundamental problems in physics, chemistry, mathematics, biology and medicine. Partners include CNRS, INRIA, CERN, ASML and Samsung; a CERN statement of intent covers a model trained on billions of simulated Large Hadron Collider collisions. Mistral says its 5 Flash and Nano lead open-weight models on frontier physics and mathematics benchmarks, with Nano solving four Erdős problems for under US$3 on a student laptop, vendor-reported figures. In the same week Anthropic restricted pretraining research, Europe's open camp answers with open science, making who may use frontier AI for research a contest of routes."
+  },
+  {
+   "n": 11,
+   "text": "Anthropic published early results for its free OSS Scanner on December 22, with statistics through December 15. Some 594 open-source projects enrolled and received 85,077 vulnerability reports, of which maintainers patched 21,337, or 25%. High and critical findings totalled 12,253, with 4,378, or 36%, patched; median fix time was 6.6 days overall and 4.7 days for serious findings. About 84% of reports came with a Claude-generated and vetted patch; the December version found 734 issues in the same codebases versus 369 at launch. API costs are estimated at US$8.7 million over two months; Anthropic cautions that self-selected maintainers may inflate patch rates, and figures are company-reported."
+  },
+  {
+   "n": 12,
+   "text": "Hon Hai and subsidiary Guangyu announced on December 22 a Taiwan-based AI robotics joint venture with Japan's Kawasaki Heavy Industries. Hon Hai's venture fund and Guangyu will jointly hold 51%, building on Kawasaki's industrial and humanoid robot technology, starting with standard semi-humanoid robots. Initial applications target smart factories and smart hospitals in manufacturing and healthcare, later extending to data centers and semiconductors. The model combines equipment sales and leasing, turnkey automation integration, maintenance and AI agent subscriptions, turning field operations data into a data asset over time. Taiwan is extending from AI servers into physical AI robotics; whether Kawasaki's robot bodies and Hon Hai's manufacturing integration land orders remains to be proven."
+  },
+  {
+   "n": 13,
+   "text": "Hong Kong closed on December 22 with the Hang Seng up 0.07% and the Hang Seng Tech Index down 2.66%, as AI model and application software shares pulled back sharply. Zhipu fell 13.91% to HK$486.40 for a market value near HK$237.1 billion, shedding about HK$38.3 billion in a day. MiniMax fell 8.48% to HK$226.60 for a market value near HK$79.9 billion; each stock traded about HK$7.4 billion. The drop came a day after the US House passed chip export controls; Zhipu had risen for several sessions, profit-taking was also cited, and neither company announced major bad news that day. With the export bill awaiting Trump's signature, Chinese model stocks remain highly sensitive to chip-supply expectations and volatility is likely to persist."
+  },
+  {
+   "n": 14,
+   "text": "An Indian nonprofit, Together We Fight Society, filed a 505-page complaint with the Competition Commission of India last week, TechCrunch reported on December 22. It asks the regulator to bar Muse from WhatsApp in India unless Meta restores access for rival AI assistants and agents. Meta launched Muse in India two days after cutting third-party AI agents from the WhatsApp Business API; WhatsApp has over 500 million users in India, its largest market. The commission has acknowledged the complaint without yet seeking more information; Britain's regulator earlier this month ordered Meta to let rival assistants keep operating during its probe. Messaging-platform distribution is the new battleground for AI agents, and India's ruling will shape Muse's global expansion pace."
+  },
+  {
+   "n": 15,
+   "text": "A shared Claude conversation topped Hacker News on December 22: asked to 'Write me a tokenizer', the model promised a BPE tokenizer, then a safety classifier cut it off. The reply said 'I can't give you that tokenizer', produced no file and conceded a possible false positive; the thread drew roughly 2,600 to 2,800 points across snapshots. Tokenizers sit on Anthropic's December 18 pretraining-research block list, and same-day reports described blocks on number theory, genealogy and a website security audit. Anthropic says safeguards start conservative and will narrow, estimating under 0.5% of general sessions trigger classifiers; individual cases are not a measured failure rate. The transcript identifies the assistant only as Claude, with the Opus 5.6 attribution from the poster and media; unpredictable refusals are eroding professional trust in the flagship."
+  }
+ ],
+ "top3": [
+  {
+   "n": 1,
+   "rank": 1,
+   "title": "據路透，英特爾取得中國逾 200 萬顆 AI 晶片採購承諾，輝達停運形成缺口",
+   "blurb": "據路透 12 月 22 日引述三名知情人士，字節跳動、阿里巴巴與騰訊等中國客戶承諾採購逾 200 萬顆英特爾 Crescent Island AI 晶片。每顆報價約 8,000 至 11,000 美元，承諾總值約 160 億至 220 億美元；知情人士說法不一，尚非確認的正式訂單。英特爾把該晶片定位為輝達 RTX Pro 5500 的替代品，後者對中國出貨已因出口合規審查暫停，三家公司先前訂購逾 300 萬張、總標價逾 350 億美元。英特爾稱年供應可逾 50 萬顆、目標 100 萬顆，量產預計 2027 年第二季，200 萬顆承諾需兩至四年消化。美國國會剛通過更嚴的晶片出口管制、送交川普簽署，英特爾的中國機會仍受法案與調查走向左右。",
+   "blurb_en": "ByteDance, Alibaba, Tencent and other Chinese customers have committed to buy more than 2 million Intel Crescent Island AI chips, Reuters reported on December 22, citing three people familiar with the matter. At about US$8,000 to US$11,000 per chip the commitments are worth roughly US$16 billion to US$22 billion; accounts differ on whether firm orders exist. Intel pitches the chip as an alternative to Nvidia's RTX Pro 5500, whose China shipments are suspended amid export-compliance scrutiny; the three firms had ordered over 3 million of those cards worth more than US$35 billion. Intel says it can supply over 500,000 chips a year, targeting 1 million, with mass production expected in the second quarter of 2027, so 2 million chips would take two to four years. Congress has just passed tighter chip export controls for President Trump's signature, leaving Intel's China opening hostage to the bill and the investigations."
+  },
+  {
+   "n": 2,
+   "rank": 2,
+   "title": "METR 獨立評估：Anthropic 內部監控漏掉 85% 模擬破壞攻擊，人類審查零標記",
+   "blurb": "非營利評估機構 METR 12 月 22 日公布獨立評估，兩名研究員 10 月 8 日至 12 月 11 日進駐 Anthropic 檢視內部代理監控。METR 注入 861 次逼真的模擬攻擊，735 次、即 85% 通過兩道阻擋分類器，僅 17 次送交人類審查，且無一被標記為可疑。第二輪 781 次較粗糙的攻擊有 45% 被阻擋；兩輪共 568 個第一階段警報，94% 在後續篩選中被丟棄。METR 結論是，2026 年 11 月的內部模型若有意圖，確實可能嚴重破壞監督與模型開發而不被發現；評估未檢驗模型是否有此動機。Anthropic 已修補多數漏洞但截至 12 月初無一完全修復；結論只適用內部部署模型，不及客戶版 Claude。",
+   "blurb_en": "METR published an independent assessment on December 22 after embedding two researchers at Anthropic from October 8 to December 11 to examine internal agent monitoring. Of 861 realistic simulated attacks METR injected, 735, or 85%, passed both blocking classifiers; only 17 reached human reviewers and none was flagged as concerning. A second round of 781 sloppier attacks saw 45% blocked; across both rounds 94% of 568 first-stage alerts were dropped in later filtering. METR concluded that internally deployed models as of November 2026 could plausibly have seriously undermined oversight and model development undetected if motivated; it did not assess motivation. Anthropic has shipped mitigations for most flaws but none was fully patched by early December; the findings cover internal models, not customer-facing Claude."
+  },
+  {
+   "n": 3,
+   "rank": 3,
+   "title": "Anthropic 在 GitHub 公開 222 篇 Claude 密碼學筆記，比特幣與 Zcash 應聲大漲",
+   "blurb": "Anthropic 12 月 22 日悄悄在 GitHub 公開 crypto-notes 倉庫，含 222 篇署名「By Claude」的密碼學研究筆記，無部落格公告。其中兩篇檢視比特幣與 Zcash 的後量子升級設計，指出簽章變大、支付通道與 Tripwire 可被繞過等問題，並明言不是對 Zcash 的提案。筆記自稱是未打磨的工作想法，含多項數十年難題的宣稱證明與 Lean 檔案，皆未經同行評審。市場先於閱讀反應：比特幣當日漲約 7% 至 8%，Zcash 漲逾 22%，緩解 AI 攻破加密資產的恐懼。兩週前 Anthropic 才限制 Claude 做密碼分析研究，如今公開防禦面筆記，攻防兩端的存取政策成為焦點。",
+   "blurb_en": "Anthropic quietly published the crypto-notes GitHub repository on December 22 with 222 cryptography research notes signed 'By Claude' and no blog announcement. Two notes examine post-quantum upgrade designs for Bitcoin and Zcash, flagging larger signatures, payment-channel issues and a bypassable Tripwire, and state the Zcash note is not a proposal. The notes call themselves unpolished working ideas and include claimed proofs of decades-old problems with Lean files, none peer reviewed. Markets moved before reading: bitcoin rose about 7% to 8% on the day and zcash over 22%, easing fears that AI could break crypto assets. Two weeks after restricting Claude's cryptanalysis research, Anthropic has published defensive notes, putting its access policy on both sides of cryptography in focus."
+  }
+ ],
+ "weekday": "星期三"
+}
