@@ -1,0 +1,1028 @@
+{
+  "_說明": "AI 每日早報 2026-12-24 第四十五期真實資料。時間視窗：2026-12-23 09:00 至 2026-12-24 09:00（台北時間）。本期 15 條；發布類條目依方案 B 以兩個獨立來源核對事件日期，單一來源者已降級為「據報導」並於備註說明。",
+  "dateline": "2026 年 12 月 24 日 · 星期四",
+  "dayLine": "THURSDAY · 台北時間",
+  "entries": [
+    {
+      "anchor": "card-1",
+      "category": "政策",
+      "en": "Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government'",
+      "entryNo": 1,
+      "is_top3": true,
+      "n": 1,
+      "note": "TechCrunch 與 SiliconANGLE 同指 12 月 23 日 X 貼文；目前無法案或白宮支持證據，其他 AI 領袖未公開回應。",
+      "one_line_summary": "OpenAI 執行長奧特曼 12 月 23 日在 X 發文，呼籲美國政府新設聯邦 AI 機關，同時保護公眾免於 AI 危害，並確保大眾取得 AI 及其效益。他稱模型已在某些重要方面比人更聰明，這是需要聯邦政府關注的質變。擬議機關只聚焦最具能力的 AI 實驗室與合理上可能造成災難性危害的系統，並施加共同能力上限與安全案例要求。奧特曼表示機關最終須限制 AI 相對人類可有多聰明，以確保人類掌控未來，上限可隨人類能力提升而提高。目前尚無法案或白宮支持的證據，其他 AI 領袖亦未公開回應，前沿實驗室主動要求聯邦監管成為政策討論新焦點。",
+      "one_line_summary_en": "OpenAI chief executive Sam Altman posted on X on December 23 calling for a new US federal AI agency to both protect the public from AI harms and ensure broad access to AI and its benefits. He said models are already smarter than people in some important ways, a qualitative change requiring federal attention. The proposed agency would focus only on the most capable AI labs and systems that could plausibly cause catastrophic harm, imposing shared capability limits and safety-case requirements. Altman said the agency must ultimately limit how smart AI can become relative to humans to keep humans in control of the future, with the ceiling rising as human capability rises. There is no evidence yet of a bill or White House support and no public response from other AI leaders, putting a frontier lab's call for federal oversight at the centre of policy debate.",
+      "paras": [
+        "OpenAI 執行長奧特曼 12 月 23 日在 X 發文，呼籲美國政府新設聯邦 AI 機關，同時保護公眾免於 AI 危害，並確保大眾取得 AI 及其效益。",
+        "他稱模型已在某些重要方面比人更聰明，這是需要聯邦政府關注的質變。",
+        "擬議機關只聚焦最具能力的 AI 實驗室與合理上可能造成災難性危害的系統，並施加共同能力上限與安全案例要求。",
+        "奧特曼表示機關最終須限制 AI 相對人類可有多聰明，以確保人類掌控未來，上限可隨人類能力提升而提高。",
+        "目前尚無法案或白宮支持的證據，其他 AI 領袖亦未公開回應，前沿實驗室主動要求聯邦監管成為政策討論新焦點。"
+      ],
+      "paras_en": [
+        "OpenAI chief executive Sam Altman posted on X on December 23 calling for a new US federal AI agency to both protect the public from AI harms and ensure broad access to AI and its benefits.",
+        "He said models are already smarter than people in some important ways, a qualitative change requiring federal attention.",
+        "The proposed agency would focus only on the most capable AI labs and systems that could plausibly cause catastrophic harm, imposing shared capability limits and safety-case requirements.",
+        "Altman said the agency must ultimately limit how smart AI can become relative to humans to keep humans in control of the future, with the ceiling rising as human capability rises.",
+        "There is no evidence yet of a bill or White House support and no public response from other AI leaders, putting a frontier lab's call for federal oversight at the centre of policy debate."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+        },
+        {
+          "label": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/23/sam-altman-wants-the-us-government-to-create-a-federal-agency-to-regulate-ai-systems/"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "TechCrunch",
+          "published_at": "2026-12-23T14:19:00-08:00",
+          "timezone": "PST",
+          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+        },
+        {
+          "name": "SiliconANGLE",
+          "published_at": "2026-12-24T00:09:47Z",
+          "timezone": "UTC",
+          "url": "https://siliconangle.com/2026/12/23/sam-altman-wants-the-us-government-to-create-a-federal-agency-to-regulate-ai-systems/"
+        }
+      ],
+      "summary_zh": "OpenAI 執行長奧特曼 12 月 23 日在 X 發文，呼籲美國政府新設聯邦 AI 機關，同時保護公眾免於 AI 危害，並確保大眾取得 AI 及其效益。他稱模型已在某些重要方面比人更聰明，這是需要聯邦政府關注的質變。擬議機關只聚焦最具能力的 AI 實驗室與合理上可能造成災難性危害的系統，並施加共同能力上限與安全案例要求。奧特曼表示機關最終須限制 AI 相對人類可有多聰明，以確保人類掌控未來，上限可隨人類能力提升而提高。目前尚無法案或白宮支持的證據，其他 AI 領袖亦未公開回應，前沿實驗室主動要求聯邦監管成為政策討論新焦點。",
+      "summary_en": "OpenAI chief executive Sam Altman posted on X on December 23 calling for a new US federal AI agency to both protect the public from AI harms and ensure broad access to AI and its benefits. He said models are already smarter than people in some important ways, a qualitative change requiring federal attention. The proposed agency would focus only on the most capable AI labs and systems that could plausibly cause catastrophic harm, imposing shared capability limits and safety-case requirements. Altman said the agency must ultimately limit how smart AI can become relative to humans to keep humans in control of the future, with the ceiling rising as human capability rises. There is no evidence yet of a bill or White House support and no public response from other AI leaders, putting a frontier lab's call for federal oversight at the centre of policy debate.",
+      "tag": "policy",
+      "tagLabel": "政策",
+      "title": "奧特曼呼籲美國新設聯邦 AI 機關，稱模型已在重要方面比人更聰明",
+      "title_en": "Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government'",
+      "title_zh": "奧特曼呼籲美國新設聯邦 AI 機關，稱模型已在重要方面比人更聰明"
+    },
+    {
+      "anchor": "card-2",
+      "category": "政策",
+      "en": "China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+      "entryNo": 2,
+      "is_top3": true,
+      "n": 2,
+      "note": "路透 12 月 23 日引述知情人士，屬單一原始來源，已降級為「據路透」寫法；北京是否已決定實施未確認。",
+      "one_line_summary": "美國國會 12 月 21 日通過晶片出口法案，施壓荷蘭、日本等盟友收緊對中設備銷售。據路透 12 月 23 日引述兩名知情人士，北京考慮擴大稀土出口限制，甚至全面禁止，並可能擴及含中國稀土的外國製晶片設備。路透明言無法確定北京是否已決定實施、或針對哪些市場，不能寫成禁令已經定案。中國佔全球磁鐵用精煉稀土產量 91%、高性能燒結永磁體 94%，數字為國際能源署 2024 年統計。消息後美國稀土股上漲，MP Materials 漲 10.4%、USA Rare Earth 漲 23%，晶片管制與稀土反制可能互相升級。",
+      "one_line_summary_en": "The US Congress passed a chip export bill on December 21 pressuring allies such as the Netherlands and Japan to tighten equipment sales to China. Beijing is considering broader rare earth export curbs, possibly a full ban extending to foreign-made chip equipment containing Chinese rare earths, Reuters reported on December 23, citing two people familiar with the matter. Reuters said it could not determine whether Beijing has decided to act or which markets would be targeted, so no ban should be treated as settled. China accounts for 91% of global refined rare earth output for magnets and 94% of high-performance sintered permanent magnets, according to 2024 International Energy Agency figures. US rare earth shares rose after the report, with MP Materials up 10.4% and USA Rare Earth up 23%, as chip controls and rare earth retaliation risk escalating together.",
+      "paras": [
+        "美國國會 12 月 21 日通過晶片出口法案，施壓荷蘭、日本等盟友收緊對中設備銷售。",
+        "據路透 12 月 23 日引述兩名知情人士，北京考慮擴大稀土出口限制，甚至全面禁止，並可能擴及含中國稀土的外國製晶片設備。",
+        "路透明言無法確定北京是否已決定實施、或針對哪些市場，不能寫成禁令已經定案。",
+        "中國佔全球磁鐵用精煉稀土產量 91%、高性能燒結永磁體 94%，數字為國際能源署 2024 年統計。",
+        "消息後美國稀土股上漲，MP Materials 漲 10.4%、USA Rare Earth 漲 23%，晶片管制與稀土反制可能互相升級。"
+      ],
+      "paras_en": [
+        "The US Congress passed a chip export bill on December 21 pressuring allies such as the Netherlands and Japan to tighten equipment sales to China.",
+        "Beijing is considering broader rare earth export curbs, possibly a full ban extending to foreign-made chip equipment containing Chinese rare earths, Reuters reported on December 23, citing two people familiar with the matter.",
+        "Reuters said it could not determine whether Beijing has decided to act or which markets would be targeted, so no ban should be treated as settled.",
+        "China accounts for 91% of global refined rare earth output for magnets and 94% of high-performance sintered permanent magnets, according to 2024 International Energy Agency figures.",
+        "US rare earth shares rose after the report, with MP Materials up 10.4% and USA Rare Earth up 23%, as chip controls and rare earth retaliation risk escalating together."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "路透",
+          "url": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/"
+        },
+        {
+          "label": "路透（市場反應）",
+          "url": "https://www.reuters.com/world/china/us-rare-earth-miners-rally-after-reuters-report-china-export-curbs-2026-12-23/"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "路透",
+          "published_at": "2026-12-23",
+          "timezone": "未確認",
+          "url": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/"
+        },
+        {
+          "name": "路透（市場反應）",
+          "published_at": "2026-12-23",
+          "timezone": "未確認",
+          "url": "https://www.reuters.com/world/china/us-rare-earth-miners-rally-after-reuters-report-china-export-curbs-2026-12-23/"
+        }
+      ],
+      "summary_zh": "美國國會 12 月 21 日通過晶片出口法案，施壓荷蘭、日本等盟友收緊對中設備銷售。據路透 12 月 23 日引述兩名知情人士，北京考慮擴大稀土出口限制，甚至全面禁止，並可能擴及含中國稀土的外國製晶片設備。路透明言無法確定北京是否已決定實施、或針對哪些市場，不能寫成禁令已經定案。中國佔全球磁鐵用精煉稀土產量 91%、高性能燒結永磁體 94%，數字為國際能源署 2024 年統計。消息後美國稀土股上漲，MP Materials 漲 10.4%、USA Rare Earth 漲 23%，晶片管制與稀土反制可能互相升級。",
+      "summary_en": "The US Congress passed a chip export bill on December 21 pressuring allies such as the Netherlands and Japan to tighten equipment sales to China. Beijing is considering broader rare earth export curbs, possibly a full ban extending to foreign-made chip equipment containing Chinese rare earths, Reuters reported on December 23, citing two people familiar with the matter. Reuters said it could not determine whether Beijing has decided to act or which markets would be targeted, so no ban should be treated as settled. China accounts for 91% of global refined rare earth output for magnets and 94% of high-performance sintered permanent magnets, according to 2024 International Energy Agency figures. US rare earth shares rose after the report, with MP Materials up 10.4% and USA Rare Earth up 23%, as chip controls and rare earth retaliation risk escalating together.",
+      "tag": "policy",
+      "tagLabel": "政策",
+      "title": "據路透，中國考慮擴大稀土出口管制，回應美國 AI 晶片法案",
+      "title_en": "China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+      "title_zh": "據路透，中國考慮擴大稀土出口管制，回應美國 AI 晶片法案"
+    },
+    {
+      "anchor": "card-3",
+      "category": "開源",
+      "en": "Z.ai releases GLM-5.4's open weights: a 754B Loop Transformer in a 780 GB download, under a licence that tightened the same afternoon",
+      "entryNo": 3,
+      "is_top3": true,
+      "n": 3,
+      "note": "方案 B 通過：兩來源同指 12 月 23 日 Hugging Face 公開權重，倉庫首個提交 11:21 UTC；模型本體 11 月 23 日已上線，本次不是首發。獨立跑分未驗證。",
+      "one_line_summary": "Z.ai 12 月 23 日在 Hugging Face 公開旗艦模型 GLM-5.4 的開放權重，該模型早於 11 月 23 日已在自家產品上線。檢查點約 7,540 億參數，MXFP8 格式約 780GB、282 個檔案，另有約 1.5TB 的 BF16 版本。架構為 Z.ai 首個迴圈 Transformer，磁碟存 78 層、中段 28 層執行兩次，等效 106 層，上下文約 104.9 萬 token。授權為自訂 GLM-5.4 License，模型即服務業者若 12 個月營收逾門檻，商用前須通過 Z.ai 安全審查，門檻同日由 100 億美元下修至 10 億美元。API 定價每百萬輸入 token 1.40 美元、輸出 4.40 美元，獨立跑分尚未驗證，廠商等級說法不能當事實。",
+      "one_line_summary_en": "Z.ai published open weights for its flagship GLM-5.4 on Hugging Face on December 23; the model itself had launched in its own products on November 23. The checkpoint has about 754 billion parameters, roughly 780GB in MXFP8 across 282 files, plus a BF16 version of about 1.5TB. It is Z.ai's first looped Transformer: 78 layers are stored and 28 middle layers run twice for an effective 106 layers, with about 1.049 million tokens of context. Under the custom GLM-5.4 License, model-as-a-service providers above a revenue threshold need Z.ai safety review before commercial use; the threshold was cut the same day from US$10 billion to US$1 billion. API pricing is US$1.40 per million input tokens and US$4.40 per million output tokens, while independent benchmarks remain unverified and vendor tier claims should not be taken as fact.",
+      "paras": [
+        "Z.ai 12 月 23 日在 Hugging Face 公開旗艦模型 GLM-5.4 的開放權重，該模型早於 11 月 23 日已在自家產品上線。",
+        "檢查點約 7,540 億參數，MXFP8 格式約 780GB、282 個檔案，另有約 1.5TB 的 BF16 版本。",
+        "架構為 Z.ai 首個迴圈 Transformer，磁碟存 78 層、中段 28 層執行兩次，等效 106 層，上下文約 104.9 萬 token。",
+        "授權為自訂 GLM-5.4 License，模型即服務業者若 12 個月營收逾門檻，商用前須通過 Z.ai 安全審查，門檻同日由 100 億美元下修至 10 億美元。",
+        "API 定價每百萬輸入 token 1.40 美元、輸出 4.40 美元，獨立跑分尚未驗證，廠商等級說法不能當事實。"
+      ],
+      "paras_en": [
+        "Z.ai published open weights for its flagship GLM-5.4 on Hugging Face on December 23; the model itself had launched in its own products on November 23.",
+        "The checkpoint has about 754 billion parameters, roughly 780GB in MXFP8 across 282 files, plus a BF16 version of about 1.5TB.",
+        "It is Z.ai's first looped Transformer: 78 layers are stored and 28 middle layers run twice for an effective 106 layers, with about 1.049 million tokens of context.",
+        "Under the custom GLM-5.4 License, model-as-a-service providers above a revenue threshold need Z.ai safety review before commercial use; the threshold was cut the same day from US$10 billion to US$1 billion.",
+        "API pricing is US$1.40 per million input tokens and US$4.40 per million output tokens, while independent benchmarks remain unverified and vendor tier claims should not be taken as fact."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "GPUJournal",
+          "url": "https://gpujournal.ai/story/z-ai-glm-5-4-open-weights-dec-23"
+        },
+        {
+          "label": "TSN Media",
+          "url": "https://tsnmedia.org/zai-glm-5-4-open-weights/"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "GPUJournal",
+          "published_at": "2026-12-23",
+          "timezone": "未確認",
+          "url": "https://gpujournal.ai/story/z-ai-glm-5-4-open-weights-dec-23"
+        },
+        {
+          "name": "TSN Media",
+          "published_at": "2026-12-23",
+          "timezone": "未確認",
+          "url": "https://tsnmedia.org/zai-glm-5-4-open-weights/"
+        }
+      ],
+      "summary_zh": "Z.ai 12 月 23 日在 Hugging Face 公開旗艦模型 GLM-5.4 的開放權重，該模型早於 11 月 23 日已在自家產品上線。檢查點約 7,540 億參數，MXFP8 格式約 780GB、282 個檔案，另有約 1.5TB 的 BF16 版本。架構為 Z.ai 首個迴圈 Transformer，磁碟存 78 層、中段 28 層執行兩次，等效 106 層，上下文約 104.9 萬 token。授權為自訂 GLM-5.4 License，模型即服務業者若 12 個月營收逾門檻，商用前須通過 Z.ai 安全審查，門檻同日由 100 億美元下修至 10 億美元。API 定價每百萬輸入 token 1.40 美元、輸出 4.40 美元，獨立跑分尚未驗證，廠商等級說法不能當事實。",
+      "summary_en": "Z.ai published open weights for its flagship GLM-5.4 on Hugging Face on December 23; the model itself had launched in its own products on November 23. The checkpoint has about 754 billion parameters, roughly 780GB in MXFP8 across 282 files, plus a BF16 version of about 1.5TB. It is Z.ai's first looped Transformer: 78 layers are stored and 28 middle layers run twice for an effective 106 layers, with about 1.049 million tokens of context. Under the custom GLM-5.4 License, model-as-a-service providers above a revenue threshold need Z.ai safety review before commercial use; the threshold was cut the same day from US$10 billion to US$1 billion. API pricing is US$1.40 per million input tokens and US$4.40 per million output tokens, while independent benchmarks remain unverified and vendor tier claims should not be taken as fact.",
+      "tag": "oss",
+      "tagLabel": "開源",
+      "title": "Z.ai 公開 GLM-5.4 開放權重，754B 迴圈 Transformer、授權門檻同日下修",
+      "title_en": "Z.ai releases GLM-5.4's open weights: a 754B Loop Transformer in a 780 GB download, under a licence that tightened the same afternoon",
+      "title_zh": "Z.ai 公開 GLM-5.4 開放權重，754B 迴圈 Transformer、授權門檻同日下修"
+    },
+    {
+      "anchor": "card-4",
+      "category": "融資",
+      "en": "OpenAI Faces $90B+ 2027 Compute Bill and $120B-$160B in 2028, Fueling First-Half IPO Push",
+      "entryNo": 4,
+      "is_top3": false,
+      "n": 4,
+      "note": "單一原始分析的轉述，已降級為「據 The Information 分析」；數字為估算，非 OpenAI 揭露，上市時程未定案。",
+      "one_line_summary": "The Information 依已揭露合約承諾、OpenAI 先前預測與知情人士說法估算，OpenAI 2027 年算力付款至少 900 億美元，2028 年為 1,200 億至 1,600 億美元。900 億美元約佔其 2027 年預估營收 1,050 億美元的 86%，實際金額取決於算力交付與部署時程。報導並稱 OpenAI 計畫至 2030 年累計投入 7,500 億美元於算力，2026 與 2027 年現金消耗分別約 450 億與 400 億美元。財務長 Sarah Friar 本月稍早表示公司持有 1,300 億美元現金，OpenAI 已向美國證管會秘密提交 S-1 草案。外界預期可能於 2027 年上半年上市，但時程、估值與規模均未定案，本條數字全程屬據報估算。",
+      "one_line_summary_en": "The Information estimates, from disclosed contract commitments, OpenAI's earlier forecasts and people familiar with the matter, that OpenAI faces at least US$90 billion in compute payments in 2027 and US$120 billion to US$160 billion in 2028. US$90 billion is about 86% of its projected 2027 revenue of US$105 billion, with actual amounts depending on compute delivery and deployment timing. The report says OpenAI plans US$750 billion of cumulative compute spending through 2030, with cash burn of about US$45 billion in 2026 and US$40 billion in 2027. Chief financial officer Sarah Friar said earlier this month the company holds US$130 billion in cash, and OpenAI has confidentially filed a draft S-1 with US regulators. An offering is expected possibly in the first half of 2027, but timing, valuation and size are undecided, and every figure here is a reported estimate.",
+      "paras": [
+        "The Information 依已揭露合約承諾、OpenAI 先前預測與知情人士說法估算，OpenAI 2027 年算力付款至少 900 億美元，2028 年為 1,200 億至 1,600 億美元。",
+        "900 億美元約佔其 2027 年預估營收 1,050 億美元的 86%，實際金額取決於算力交付與部署時程。",
+        "報導並稱 OpenAI 計畫至 2030 年累計投入 7,500 億美元於算力，2026 與 2027 年現金消耗分別約 450 億與 400 億美元。",
+        "財務長 Sarah Friar 本月稍早表示公司持有 1,300 億美元現金，OpenAI 已向美國證管會秘密提交 S-1 草案。",
+        "外界預期可能於 2027 年上半年上市，但時程、估值與規模均未定案，本條數字全程屬據報估算。"
+      ],
+      "paras_en": [
+        "The Information estimates, from disclosed contract commitments, OpenAI's earlier forecasts and people familiar with the matter, that OpenAI faces at least US$90 billion in compute payments in 2027 and US$120 billion to US$160 billion in 2028.",
+        "US$90 billion is about 86% of its projected 2027 revenue of US$105 billion, with actual amounts depending on compute delivery and deployment timing.",
+        "The report says OpenAI plans US$750 billion of cumulative compute spending through 2030, with cash burn of about US$45 billion in 2026 and US$40 billion in 2027.",
+        "Chief financial officer Sarah Friar said earlier this month the company holds US$130 billion in cash, and OpenAI has confidentially filed a draft S-1 with US regulators.",
+        "An offering is expected possibly in the first half of 2027, but timing, valuation and size are undecided, and every figure here is a reported estimate."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "investingLive",
+          "url": "https://investinglive.com/news/openai-s-90-billion-computing-bill-may-force-its-ipo-will-the-market-have-another-case-of-indigestion/"
+        },
+        {
+          "label": "AI Weekly",
+          "url": "https://aiweekly.co/alerts/openai-faces-90b-2027-compute-bill-pressuring-ipo-push"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "investingLive",
+          "published_at": "2026-12-23T20:11:44Z",
+          "timezone": "UTC",
+          "url": "https://investinglive.com/news/openai-s-90-billion-computing-bill-may-force-its-ipo-will-the-market-have-another-case-of-indigestion/"
+        },
+        {
+          "name": "AI Weekly",
+          "published_at": "2026-12-23T22:59:16Z",
+          "timezone": "UTC",
+          "url": "https://aiweekly.co/alerts/openai-faces-90b-2027-compute-bill-pressuring-ipo-push"
+        }
+      ],
+      "summary_zh": "The Information 依已揭露合約承諾、OpenAI 先前預測與知情人士說法估算，OpenAI 2027 年算力付款至少 900 億美元，2028 年為 1,200 億至 1,600 億美元。900 億美元約佔其 2027 年預估營收 1,050 億美元的 86%，實際金額取決於算力交付與部署時程。報導並稱 OpenAI 計畫至 2030 年累計投入 7,500 億美元於算力，2026 與 2027 年現金消耗分別約 450 億與 400 億美元。財務長 Sarah Friar 本月稍早表示公司持有 1,300 億美元現金，OpenAI 已向美國證管會秘密提交 S-1 草案。外界預期可能於 2027 年上半年上市，但時程、估值與規模均未定案，本條數字全程屬據報估算。",
+      "summary_en": "The Information estimates, from disclosed contract commitments, OpenAI's earlier forecasts and people familiar with the matter, that OpenAI faces at least US$90 billion in compute payments in 2027 and US$120 billion to US$160 billion in 2028. US$90 billion is about 86% of its projected 2027 revenue of US$105 billion, with actual amounts depending on compute delivery and deployment timing. The report says OpenAI plans US$750 billion of cumulative compute spending through 2030, with cash burn of about US$45 billion in 2026 and US$40 billion in 2027. Chief financial officer Sarah Friar said earlier this month the company holds US$130 billion in cash, and OpenAI has confidentially filed a draft S-1 with US regulators. An offering is expected possibly in the first half of 2027, but timing, valuation and size are undecided, and every figure here is a reported estimate.",
+      "tag": "funding",
+      "tagLabel": "融資",
+      "title": "據 The Information 分析，OpenAI 2027 年算力付款至少 900 億美元",
+      "title_en": "OpenAI Faces $90B+ 2027 Compute Bill and $120B-$160B in 2028, Fueling First-Half IPO Push",
+      "title_zh": "據 The Information 分析，OpenAI 2027 年算力付款至少 900 億美元"
+    },
+    {
+      "anchor": "card-5",
+      "category": "融資",
+      "en": "Nvidia's $70 billion investment spree in 2026 deepens AI companies' reliance on chipmaker",
+      "entryNo": 5,
+      "is_top3": false,
+      "n": 5,
+      "note": "據 CNBC 12 月 23 日統計，為媒體彙總估算非稽核數字，輝達未置評；全年累計不可寫成單日投資。",
+      "one_line_summary": "CNBC 依輝達申報文件、已宣布交易與 Dealroom 資料統計，輝達 2026 年投入 AI 相關公司與基礎設施專案至少 700 億美元，參與 148 輪融資，高於 2025 年的 97 輪。其 12 月 9 日申報的季報顯示，截至 10 月 25 日的九個月內買入 581 億美元股權證券，遠高於前一年同期約 50 億美元。季末至 12 月 7 日另買入或承諾約 110 億美元，具名投資包括 Anthropic 股份 100 億美元。CoreWeave、Nebius、Lumentum、Coherent、Marvell 各約 20 億美元，三大前沿實驗室融資中輝達的個別出資額未揭露。700 億美元為媒體彙總估算而非稽核數字，投資鞏固客戶採用輝達硬體，也加深資金循環疑慮。",
+      "one_line_summary_en": "Nvidia invested at least US$70 billion in AI companies and infrastructure projects in 2026 across 148 funding rounds, up from 97 in 2025, CNBC calculated from filings, announced deals and Dealroom data. Its December 9 quarterly filing showed US$58.1 billion of equity securities bought in the nine months to October 25, far above about US$5 billion a year earlier. It bought or committed about US$11 billion more from quarter-end to December 7, including a named US$10 billion stake in Anthropic. CoreWeave, Nebius, Lumentum, Coherent and Marvell each received about US$2 billion, while Nvidia's individual contributions to the three frontier labs' rounds were not disclosed. The US$70 billion total is a media aggregation rather than an audited figure, and the investments both lock in hardware adoption and deepen circular-financing concerns.",
+      "paras": [
+        "CNBC 依輝達申報文件、已宣布交易與 Dealroom 資料統計，輝達 2026 年投入 AI 相關公司與基礎設施專案至少 700 億美元，參與 148 輪融資，高於 2025 年的 97 輪。",
+        "其 12 月 9 日申報的季報顯示，截至 10 月 25 日的九個月內買入 581 億美元股權證券，遠高於前一年同期約 50 億美元。",
+        "季末至 12 月 7 日另買入或承諾約 110 億美元，具名投資包括 Anthropic 股份 100 億美元。",
+        "CoreWeave、Nebius、Lumentum、Coherent、Marvell 各約 20 億美元，三大前沿實驗室融資中輝達的個別出資額未揭露。",
+        "700 億美元為媒體彙總估算而非稽核數字，投資鞏固客戶採用輝達硬體，也加深資金循環疑慮。"
+      ],
+      "paras_en": [
+        "Nvidia invested at least US$70 billion in AI companies and infrastructure projects in 2026 across 148 funding rounds, up from 97 in 2025, CNBC calculated from filings, announced deals and Dealroom data.",
+        "Its December 9 quarterly filing showed US$58.1 billion of equity securities bought in the nine months to October 25, far above about US$5 billion a year earlier.",
+        "It bought or committed about US$11 billion more from quarter-end to December 7, including a named US$10 billion stake in Anthropic.",
+        "CoreWeave, Nebius, Lumentum, Coherent and Marvell each received about US$2 billion, while Nvidia's individual contributions to the three frontier labs' rounds were not disclosed.",
+        "The US$70 billion total is a media aggregation rather than an audited figure, and the investments both lock in hardware adoption and deepen circular-financing concerns."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html"
+        },
+        {
+          "label": "Newsfilter（轉載 CNBC）",
+          "url": "https://newsfilter.io/articles/nvidias-70-billion-investment-spree-in-2026-deepens-ai-companies-reliance-on-13a8827388e7534494f104d7b13fa341"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "CNBC",
+          "published_at": "2026-12-23T01:00:00-05:00",
+          "timezone": "ET",
+          "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html"
+        },
+        {
+          "name": "Newsfilter（轉載 CNBC）",
+          "published_at": "2026-12-23T01:00:00-05:00",
+          "timezone": "ET",
+          "url": "https://newsfilter.io/articles/nvidias-70-billion-investment-spree-in-2026-deepens-ai-companies-reliance-on-13a8827388e7534494f104d7b13fa341"
+        }
+      ],
+      "summary_zh": "CNBC 依輝達申報文件、已宣布交易與 Dealroom 資料統計，輝達 2026 年投入 AI 相關公司與基礎設施專案至少 700 億美元，參與 148 輪融資，高於 2025 年的 97 輪。其 12 月 9 日申報的季報顯示，截至 10 月 25 日的九個月內買入 581 億美元股權證券，遠高於前一年同期約 50 億美元。季末至 12 月 7 日另買入或承諾約 110 億美元，具名投資包括 Anthropic 股份 100 億美元。CoreWeave、Nebius、Lumentum、Coherent、Marvell 各約 20 億美元，三大前沿實驗室融資中輝達的個別出資額未揭露。700 億美元為媒體彙總估算而非稽核數字，投資鞏固客戶採用輝達硬體，也加深資金循環疑慮。",
+      "summary_en": "Nvidia invested at least US$70 billion in AI companies and infrastructure projects in 2026 across 148 funding rounds, up from 97 in 2025, CNBC calculated from filings, announced deals and Dealroom data. Its December 9 quarterly filing showed US$58.1 billion of equity securities bought in the nine months to October 25, far above about US$5 billion a year earlier. It bought or committed about US$11 billion more from quarter-end to December 7, including a named US$10 billion stake in Anthropic. CoreWeave, Nebius, Lumentum, Coherent and Marvell each received about US$2 billion, while Nvidia's individual contributions to the three frontier labs' rounds were not disclosed. The US$70 billion total is a media aggregation rather than an audited figure, and the investments both lock in hardware adoption and deepen circular-financing concerns.",
+      "tag": "funding",
+      "tagLabel": "融資",
+      "title": "CNBC 統計：輝達 2026 年投入 AI 公司至少 700 億美元，參與 148 輪融資",
+      "title_en": "Nvidia's $70 billion investment spree in 2026 deepens AI companies' reliance on chipmaker",
+      "title_zh": "CNBC 統計：輝達 2026 年投入 AI 公司至少 700 億美元，參與 148 輪融資"
+    },
+    {
+      "anchor": "card-6",
+      "category": "融資",
+      "en": "SK Hynix to Commit $10 Billion to AI, Semiconductor Fund",
+      "entryNo": 6,
+      "is_top3": false,
+      "n": 6,
+      "note": "董事會決議日為 12 月 23 日韓國時間，申報於當晚至隔日清晨揭露；承諾為上限性質，不等於已全數撥付。",
+      "one_line_summary": "SK hynix 計畫投入 13.4 兆韓元、約 100 億美元至新設外部基金，聚焦 AI 與半導體，以把握長期成長並提升投資報酬。資金將於 2027 年 1 月至 12 月以現金按季分期投入，採間接投資方式。公司尚未揭露基金經理人、共同投資人或目標公司，金額與時程可能依投資進度及經營環境調整。其 2026 年 9 月底淨現金約 98.7 兆韓元，承諾規模約佔一成四。此舉把 AI 記憶體景氣帶來的現金轉向股權布局而非直接擴充產能，且屬上限承諾，不等於已全數撥付。",
+      "one_line_summary_en": "SK hynix plans to commit 13.4 trillion won, about US$10 billion, to a new external fund focused on AI and semiconductors to capture long-term growth and improve investment returns. The money will be paid in cash in quarterly instalments from January to December 2027 through indirect investment. The company has not disclosed the fund manager, co-investors or target companies, and amounts and timing may change with investment progress and business conditions. Its net cash was about 98.7 trillion won at the end of September 2026, so the commitment is roughly one seventh of that pile. The move directs AI memory-cycle cash into equity stakes rather than direct capacity expansion, and it is a ceiling commitment, not money already paid out.",
+      "paras": [
+        "SK hynix 計畫投入 13.4 兆韓元、約 100 億美元至新設外部基金，聚焦 AI 與半導體，以把握長期成長並提升投資報酬。",
+        "資金將於 2027 年 1 月至 12 月以現金按季分期投入，採間接投資方式。",
+        "公司尚未揭露基金經理人、共同投資人或目標公司，金額與時程可能依投資進度及經營環境調整。",
+        "其 2026 年 9 月底淨現金約 98.7 兆韓元，承諾規模約佔一成四。",
+        "此舉把 AI 記憶體景氣帶來的現金轉向股權布局而非直接擴充產能，且屬上限承諾，不等於已全數撥付。"
+      ],
+      "paras_en": [
+        "SK hynix plans to commit 13.4 trillion won, about US$10 billion, to a new external fund focused on AI and semiconductors to capture long-term growth and improve investment returns.",
+        "The money will be paid in cash in quarterly instalments from January to December 2027 through indirect investment.",
+        "The company has not disclosed the fund manager, co-investors or target companies, and amounts and timing may change with investment progress and business conditions.",
+        "Its net cash was about 98.7 trillion won at the end of September 2026, so the commitment is roughly one seventh of that pile.",
+        "The move directs AI memory-cycle cash into equity stakes rather than direct capacity expansion, and it is a ceiling commitment, not money already paid out."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund"
+        },
+        {
+          "label": "Longbridge",
+          "url": "https://longbridge.com/en/news/309630526"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "Bloomberg",
+          "published_at": "2026-12-23T22:57:34Z",
+          "timezone": "UTC",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund"
+        },
+        {
+          "name": "Longbridge",
+          "published_at": "2026-12-24T00:00:21Z",
+          "timezone": "UTC",
+          "url": "https://longbridge.com/en/news/309630526"
+        }
+      ],
+      "summary_zh": "SK hynix 計畫投入 13.4 兆韓元、約 100 億美元至新設外部基金，聚焦 AI 與半導體，以把握長期成長並提升投資報酬。資金將於 2027 年 1 月至 12 月以現金按季分期投入，採間接投資方式。公司尚未揭露基金經理人、共同投資人或目標公司，金額與時程可能依投資進度及經營環境調整。其 2026 年 9 月底淨現金約 98.7 兆韓元，承諾規模約佔一成四。此舉把 AI 記憶體景氣帶來的現金轉向股權布局而非直接擴充產能，且屬上限承諾，不等於已全數撥付。",
+      "summary_en": "SK hynix plans to commit 13.4 trillion won, about US$10 billion, to a new external fund focused on AI and semiconductors to capture long-term growth and improve investment returns. The money will be paid in cash in quarterly instalments from January to December 2027 through indirect investment. The company has not disclosed the fund manager, co-investors or target companies, and amounts and timing may change with investment progress and business conditions. Its net cash was about 98.7 trillion won at the end of September 2026, so the commitment is roughly one seventh of that pile. The move directs AI memory-cycle cash into equity stakes rather than direct capacity expansion, and it is a ceiling commitment, not money already paid out.",
+      "tag": "funding",
+      "tagLabel": "融資",
+      "title": "SK hynix 董事會通過 2027 年投入 13.4 兆韓元 AI 與半導體外部基金",
+      "title_en": "SK Hynix to Commit $10 Billion to AI, Semiconductor Fund",
+      "title_zh": "SK hynix 董事會通過 2027 年投入 13.4 兆韓元 AI 與半導體外部基金"
+    },
+    {
+      "anchor": "card-7",
+      "category": "融資",
+      "en": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "entryNo": 7,
+      "is_top3": false,
+      "n": 7,
+      "note": "方案 B 通過：公司新聞稿與 TechCrunch 同指 12 月 23 日宣布；金額官方未公布，媒體估計 5 億至 5.5 億美元不一致。",
+      "one_line_summary": "網路安全大廠 Palo Alto Networks 12 月 23 日宣布收購以色列新創 Terra Security，官方未揭露金額。以色列媒體 Calcalist 報導約 5.5 億美元、Globes 估約 5 億美元，兩者不一致且未經雙方證實。Terra 以 AI 代理搭配人工，持續模擬攻擊企業網路與網頁應用，找出可被實際利用的弱點。該公司 2024 年成立、累計募資 3,800 萬美元，交易預計於 Palo Alto Networks 2027 會計年度第三季完成，仍待慣常交割條件。Terra 技術將整合進 Cortex 平台與 Unit 42 服務，顯示 AI 代理同時成為攻擊與防禦工具，攻防競賽正加速。",
+      "one_line_summary_en": "Cybersecurity major Palo Alto Networks announced on December 23 that it will acquire Israeli startup Terra Security, without disclosing the price. Israeli outlet Calcalist reported about US$550 million and Globes about US$500 million, figures that differ and are unconfirmed by either company. Terra uses AI agents with human oversight to continuously simulate attacks on corporate networks and web applications and find exploitable weaknesses. Founded in 2024 with US$38 million raised in total, it is expected to close in Palo Alto Networks' third quarter of fiscal 2027, subject to customary conditions. Terra's technology will join the Cortex platform and Unit 42 services, as AI agents become both attack and defence tools in an accelerating arms race.",
+      "paras": [
+        "網路安全大廠 Palo Alto Networks 12 月 23 日宣布收購以色列新創 Terra Security，官方未揭露金額。",
+        "以色列媒體 Calcalist 報導約 5.5 億美元、Globes 估約 5 億美元，兩者不一致且未經雙方證實。",
+        "Terra 以 AI 代理搭配人工，持續模擬攻擊企業網路與網頁應用，找出可被實際利用的弱點。",
+        "該公司 2024 年成立、累計募資 3,800 萬美元，交易預計於 Palo Alto Networks 2027 會計年度第三季完成，仍待慣常交割條件。",
+        "Terra 技術將整合進 Cortex 平台與 Unit 42 服務，顯示 AI 代理同時成為攻擊與防禦工具，攻防競賽正加速。"
+      ],
+      "paras_en": [
+        "Cybersecurity major Palo Alto Networks announced on December 23 that it will acquire Israeli startup Terra Security, without disclosing the price.",
+        "Israeli outlet Calcalist reported about US$550 million and Globes about US$500 million, figures that differ and are unconfirmed by either company.",
+        "Terra uses AI agents with human oversight to continuously simulate attacks on corporate networks and web applications and find exploitable weaknesses.",
+        "Founded in 2024 with US$38 million raised in total, it is expected to close in Palo Alto Networks' third quarter of fiscal 2027, subject to customary conditions.",
+        "Terra's technology will join the Cortex platform and Unit 42 services, as AI agents become both attack and defence tools in an accelerating arms race."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+        },
+        {
+          "label": "Morningstar／PR Newswire",
+          "url": "https://www.morningstar.com/news/pr-newswire/20261223sf25977/palo-alto-networks-to-acquire-terra-security-bringing-agentic-offensive-security-to-defenders"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "TechCrunch",
+          "published_at": "2026-12-23T18:12:10Z",
+          "timezone": "UTC",
+          "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+        },
+        {
+          "name": "Morningstar／PR Newswire",
+          "published_at": "2026-12-23",
+          "timezone": "未確認",
+          "url": "https://www.morningstar.com/news/pr-newswire/20261223sf25977/palo-alto-networks-to-acquire-terra-security-bringing-agentic-offensive-security-to-defenders"
+        }
+      ],
+      "summary_zh": "網路安全大廠 Palo Alto Networks 12 月 23 日宣布收購以色列新創 Terra Security，官方未揭露金額。以色列媒體 Calcalist 報導約 5.5 億美元、Globes 估約 5 億美元，兩者不一致且未經雙方證實。Terra 以 AI 代理搭配人工，持續模擬攻擊企業網路與網頁應用，找出可被實際利用的弱點。該公司 2024 年成立、累計募資 3,800 萬美元，交易預計於 Palo Alto Networks 2027 會計年度第三季完成，仍待慣常交割條件。Terra 技術將整合進 Cortex 平台與 Unit 42 服務，顯示 AI 代理同時成為攻擊與防禦工具，攻防競賽正加速。",
+      "summary_en": "Cybersecurity major Palo Alto Networks announced on December 23 that it will acquire Israeli startup Terra Security, without disclosing the price. Israeli outlet Calcalist reported about US$550 million and Globes about US$500 million, figures that differ and are unconfirmed by either company. Terra uses AI agents with human oversight to continuously simulate attacks on corporate networks and web applications and find exploitable weaknesses. Founded in 2024 with US$38 million raised in total, it is expected to close in Palo Alto Networks' third quarter of fiscal 2027, subject to customary conditions. Terra's technology will join the Cortex platform and Unit 42 services, as AI agents become both attack and defence tools in an accelerating arms race.",
+      "tag": "funding",
+      "tagLabel": "融資",
+      "title": "Palo Alto Networks 收購 Terra Security，AI 代理主動模擬攻擊查弱點",
+      "title_en": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "title_zh": "Palo Alto Networks 收購 Terra Security，AI 代理主動模擬攻擊查弱點"
+    },
+    {
+      "anchor": "card-8",
+      "category": "模型",
+      "en": "Claude is refusing to do a ton of math now",
+      "entryNo": 8,
+      "is_top3": false,
+      "n": 8,
+      "note": "模型 12 月 21 日發布屬視窗外背景，本條只報 12 月 23 日研究者回報與爭議；個人初步測試非官方數字。",
+      "one_line_summary": "Anthropic 12 月 21 日發布 Claude Opus 5.6 與 Sonnet 5.6，並加入密碼學相關安全分類器，涵蓋數論、複雜度理論與量子演算法等領域。多名數學家 12 月 23 日向 The Verge 表示，連與密碼學無關的算術幾何與基礎數論問題也被拒，或降級至 Opus 5.5。蘇黎世聯邦理工學院博士生初步測試稱 MathArena 題目約半數被拒，此為個人初步測試、非官方數字。Anthropic 自報分類器在自家測試中觸發率低於 0.1% 工作階段，與專門研究者的實際體驗落差大。爭議核心是防範密碼攻擊與正常數學研究的界線如何劃分，過嚴護欄正侵蝕專業用戶信任。",
+      "one_line_summary_en": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 on December 21 with cryptography-related safety classifiers covering number theory, complexity theory and quantum algorithms. Several mathematicians told The Verge on December 23 that even arithmetic geometry and basic number theory unrelated to cryptography were refused or downgraded to Opus 5.5. A doctoral student's preliminary test at ETH Zurich found about half of MathArena problems refused, a personal test rather than an official figure. Anthropic reports the classifiers trigger in under 0.1% of sessions in its own testing, far from specialist researchers' experience. The dispute is where to draw the line between preventing cryptanalysis and allowing normal mathematics, as overbroad guardrails erode professional trust.",
+      "paras": [
+        "Anthropic 12 月 21 日發布 Claude Opus 5.6 與 Sonnet 5.6，並加入密碼學相關安全分類器，涵蓋數論、複雜度理論與量子演算法等領域。",
+        "多名數學家 12 月 23 日向 The Verge 表示，連與密碼學無關的算術幾何與基礎數論問題也被拒，或降級至 Opus 5.5。",
+        "蘇黎世聯邦理工學院博士生初步測試稱 MathArena 題目約半數被拒，此為個人初步測試、非官方數字。",
+        "Anthropic 自報分類器在自家測試中觸發率低於 0.1% 工作階段，與專門研究者的實際體驗落差大。",
+        "爭議核心是防範密碼攻擊與正常數學研究的界線如何劃分，過嚴護欄正侵蝕專業用戶信任。"
+      ],
+      "paras_en": [
+        "Anthropic released Claude Opus 5.6 and Sonnet 5.6 on December 21 with cryptography-related safety classifiers covering number theory, complexity theory and quantum algorithms.",
+        "Several mathematicians told The Verge on December 23 that even arithmetic geometry and basic number theory unrelated to cryptography were refused or downgraded to Opus 5.5.",
+        "A doctoral student's preliminary test at ETH Zurich found about half of MathArena problems refused, a personal test rather than an official figure.",
+        "Anthropic reports the classifiers trigger in under 0.1% of sessions in its own testing, far from specialist researchers' experience.",
+        "The dispute is where to draw the line between preventing cryptanalysis and allowing normal mathematics, as overbroad guardrails erode professional trust."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "The Verge（經 AtlasNews 轉載）",
+          "url": "https://www.atlasnews.ai/articles/technology/claude-is-refusing-to-do-a-ton-of-math-now"
+        },
+        {
+          "label": "i10X News",
+          "url": "https://i10x.ai/news/claude-opus-5-6-safeguards-refuse-routine-math-crypto-notes-fuzzing"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "The Verge（經 AtlasNews 轉載）",
+          "published_at": "2026-12-23T15:13:00Z",
+          "timezone": "UTC",
+          "url": "https://www.atlasnews.ai/articles/technology/claude-is-refusing-to-do-a-ton-of-math-now"
+        },
+        {
+          "name": "i10X News",
+          "published_at": "2026-12-23",
+          "timezone": "未確認",
+          "url": "https://i10x.ai/news/claude-opus-5-6-safeguards-refuse-routine-math-crypto-notes-fuzzing"
+        }
+      ],
+      "summary_zh": "Anthropic 12 月 21 日發布 Claude Opus 5.6 與 Sonnet 5.6，並加入密碼學相關安全分類器，涵蓋數論、複雜度理論與量子演算法等領域。多名數學家 12 月 23 日向 The Verge 表示，連與密碼學無關的算術幾何與基礎數論問題也被拒，或降級至 Opus 5.5。蘇黎世聯邦理工學院博士生初步測試稱 MathArena 題目約半數被拒，此為個人初步測試、非官方數字。Anthropic 自報分類器在自家測試中觸發率低於 0.1% 工作階段，與專門研究者的實際體驗落差大。爭議核心是防範密碼攻擊與正常數學研究的界線如何劃分，過嚴護欄正侵蝕專業用戶信任。",
+      "summary_en": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 on December 21 with cryptography-related safety classifiers covering number theory, complexity theory and quantum algorithms. Several mathematicians told The Verge on December 23 that even arithmetic geometry and basic number theory unrelated to cryptography were refused or downgraded to Opus 5.5. A doctoral student's preliminary test at ETH Zurich found about half of MathArena problems refused, a personal test rather than an official figure. Anthropic reports the classifiers trigger in under 0.1% of sessions in its own testing, far from specialist researchers' experience. The dispute is where to draw the line between preventing cryptanalysis and allowing normal mathematics, as overbroad guardrails erode professional trust.",
+      "tag": "model",
+      "tagLabel": "模型",
+      "title": "Claude 新安全過濾器誤擋大量數學研究，數學家批幾乎不能用",
+      "title_en": "Claude is refusing to do a ton of math now",
+      "title_zh": "Claude 新安全過濾器誤擋大量數學研究，數學家批幾乎不能用"
+    },
+    {
+      "anchor": "card-9",
+      "category": "模型",
+      "en": "未確認",
+      "entryNo": 9,
+      "is_top3": false,
+      "n": 9,
+      "note": "方案 B 通過：兩來源同指 12 月 23 日北京 TechDay 發布；權重尚未公開，「後續開源」不得寫成已開源，跑分為廠商自測。",
+      "one_line_summary": "面壁智能 12 月 23 日在北京 TechDay 發布全雙工全模態智能體 MiniCPM-o 5.5，同場推出 AgentCPM。模型採 MoE 架構，總參數 350 億、推理啟用約 30 億，邊看、邊聽、邊說之外加入即時推理與工具呼叫。官方公布 Omni-StreamingEval 75.1 分、FDB v1.5 88.3 分，皆為廠商自測、未經第三方複測。當天稍晚開放線上體驗，權重與授權尚未公開，後續開源沒有日期。端側全模態智能體把即時互動壓進小啟用參數，實際工具呼叫完整度仍待公開權重驗證。",
+      "one_line_summary_en": "ModelBest released the full-duplex omni-modal agent MiniCPM-o 5.5 at Beijing TechDay on December 23, alongside AgentCPM. The MoE model has 35 billion total parameters with about 3 billion active in inference, adding real-time reasoning and tool calls to seeing, listening and speaking at once. Official scores of 75.1 on Omni-StreamingEval and 88.3 on FDB v1.5 are vendor self-tests without third-party replication. An online trial opened later that day, while weights and licence remain unpublished and the promised open release has no date. Packing real-time interaction into few active parameters is the pitch, but tool-calling completeness awaits public weights to verify.",
+      "paras": [
+        "面壁智能 12 月 23 日在北京 TechDay 發布全雙工全模態智能體 MiniCPM-o 5.5，同場推出 AgentCPM。",
+        "模型採 MoE 架構，總參數 350 億、推理啟用約 30 億，邊看、邊聽、邊說之外加入即時推理與工具呼叫。",
+        "官方公布 Omni-StreamingEval 75.1 分、FDB v1.5 88.3 分，皆為廠商自測、未經第三方複測。",
+        "當天稍晚開放線上體驗，權重與授權尚未公開，後續開源沒有日期。",
+        "端側全模態智能體把即時互動壓進小啟用參數，實際工具呼叫完整度仍待公開權重驗證。"
+      ],
+      "paras_en": [
+        "ModelBest released the full-duplex omni-modal agent MiniCPM-o 5.5 at Beijing TechDay on December 23, alongside AgentCPM.",
+        "The MoE model has 35 billion total parameters with about 3 billion active in inference, adding real-time reasoning and tool calls to seeing, listening and speaking at once.",
+        "Official scores of 75.1 on Omni-StreamingEval and 88.3 on FDB v1.5 are vendor self-tests without third-party replication.",
+        "An online trial opened later that day, while weights and licence remain unpublished and the promised open release has no date.",
+        "Packing real-time interaction into few active parameters is the pitch, but tool-calling completeness awaits public weights to verify."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "IT之家",
+          "url": "https://www.ithome.com/1/046/442.htm"
+        },
+        {
+          "label": "All Agent 百科",
+          "url": "https://www.allagent.wiki/blog/minicpm-o-5-5-omni-agent-techday-20261223/"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "IT之家",
+          "published_at": "2026-12-23",
+          "timezone": "未確認",
+          "url": "https://www.ithome.com/1/046/442.htm"
+        },
+        {
+          "name": "All Agent 百科",
+          "published_at": "2026-12-23",
+          "timezone": "未確認",
+          "url": "https://www.allagent.wiki/blog/minicpm-o-5-5-omni-agent-techday-20261223/"
+        }
+      ],
+      "summary_zh": "面壁智能 12 月 23 日在北京 TechDay 發布全雙工全模態智能體 MiniCPM-o 5.5，同場推出 AgentCPM。模型採 MoE 架構，總參數 350 億、推理啟用約 30 億，邊看、邊聽、邊說之外加入即時推理與工具呼叫。官方公布 Omni-StreamingEval 75.1 分、FDB v1.5 88.3 分，皆為廠商自測、未經第三方複測。當天稍晚開放線上體驗，權重與授權尚未公開，後續開源沒有日期。端側全模態智能體把即時互動壓進小啟用參數，實際工具呼叫完整度仍待公開權重驗證。",
+      "summary_en": "ModelBest released the full-duplex omni-modal agent MiniCPM-o 5.5 at Beijing TechDay on December 23, alongside AgentCPM. The MoE model has 35 billion total parameters with about 3 billion active in inference, adding real-time reasoning and tool calls to seeing, listening and speaking at once. Official scores of 75.1 on Omni-StreamingEval and 88.3 on FDB v1.5 are vendor self-tests without third-party replication. An online trial opened later that day, while weights and licence remain unpublished and the promised open release has no date. Packing real-time interaction into few active parameters is the pitch, but tool-calling completeness awaits public weights to verify.",
+      "tag": "model",
+      "tagLabel": "模型",
+      "title": "面壁智能發布 MiniCPM-o 5.5 全雙工全模態智能體，後續開源",
+      "title_en": "未確認",
+      "title_zh": "面壁智能發布 MiniCPM-o 5.5 全雙工全模態智能體，後續開源"
+    },
+    {
+      "anchor": "card-10",
+      "category": "其他",
+      "en": "未確認",
+      "entryNo": 10,
+      "is_top3": false,
+      "n": 10,
+      "note": "兩來源同指 12 月 23 日收盤；成交值兩來源略有差異，內文採約數並註明。",
+      "one_line_summary": "台股 12 月 23 日開低走低，加權指數收 37,271.13 點，下跌 1,396.36 點、跌幅 3.61%，失守 38,000 點與 5 日、10 日線。成交值約 7,081 億至 7,092 億元，兩家媒體數字略有差異。台積電收 2,065 元、跌 3.73%，鴻海跌 2.66%，台達電跌 6.6%，聯發科跌 5.9%，多檔千金股與載板、散熱族群跌停。市場歸因於美國晶片出口管制法案持續發酵、前一晚費城半導體指數重挫逾 4%，以及標普調降輝達評等的連鎖效應。資安與生技股逆勢亮燈，分析師認為法案對台股應為短期衝擊，後續觀察 37,000 點支撐。",
+      "one_line_summary_en": "Taiwan shares fell through the day on December 23, with the benchmark closing at 37,271.13, down 1,396.36 points or 3.61%, below 38,000 and its 5-day and 10-day lines. Turnover was about NT$708 billion to NT$709 billion, with the two outlets' figures differing slightly. TSMC closed at NT$2,065, down 3.73%; Hon Hai fell 2.66%, Delta Electronics 6.6% and MediaTek 5.9%, with many high-priced, substrate and cooling shares limit-down. The sell-off was attributed to the US chip export bill, an overnight drop of over 4% in the Philadelphia semiconductor index, and fallout from S&P's Nvidia downgrade. Cybersecurity and biotech shares bucked the trend, and analysts called the bill a short-term shock, watching 37,000 as support.",
+      "paras": [
+        "台股 12 月 23 日開低走低，加權指數收 37,271.13 點，下跌 1,396.36 點、跌幅 3.61%，失守 38,000 點與 5 日、10 日線。",
+        "成交值約 7,081 億至 7,092 億元，兩家媒體數字略有差異。",
+        "台積電收 2,065 元、跌 3.73%，鴻海跌 2.66%，台達電跌 6.6%，聯發科跌 5.9%，多檔千金股與載板、散熱族群跌停。",
+        "市場歸因於美國晶片出口管制法案持續發酵、前一晚費城半導體指數重挫逾 4%，以及標普調降輝達評等的連鎖效應。",
+        "資安與生技股逆勢亮燈，分析師認為法案對台股應為短期衝擊，後續觀察 37,000 點支撐。"
+      ],
+      "paras_en": [
+        "Taiwan shares fell through the day on December 23, with the benchmark closing at 37,271.13, down 1,396.36 points or 3.61%, below 38,000 and its 5-day and 10-day lines.",
+        "Turnover was about NT$708 billion to NT$709 billion, with the two outlets' figures differing slightly.",
+        "TSMC closed at NT$2,065, down 3.73%; Hon Hai fell 2.66%, Delta Electronics 6.6% and MediaTek 5.9%, with many high-priced, substrate and cooling shares limit-down.",
+        "The sell-off was attributed to the US chip export bill, an overnight drop of over 4% in the Philadelphia semiconductor index, and fallout from S&P's Nvidia downgrade.",
+        "Cybersecurity and biotech shares bucked the trend, and analysts called the bill a short-term shock, watching 37,000 as support."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "工商時報",
+          "url": "https://www.ctee.com.tw/news/20261223701239-430201"
+        },
+        {
+          "label": "鉅亨網",
+          "url": "https://m.cnyes.com/news/id/6702566"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "工商時報",
+          "published_at": "2026-12-23T14:07:37+08:00",
+          "timezone": "台北時間",
+          "url": "https://www.ctee.com.tw/news/20261223701239-430201"
+        },
+        {
+          "name": "鉅亨網",
+          "published_at": "2026-12-23T14:38:00+08:00",
+          "timezone": "台北時間",
+          "url": "https://m.cnyes.com/news/id/6702566"
+        }
+      ],
+      "summary_zh": "台股 12 月 23 日開低走低，加權指數收 37,271.13 點，下跌 1,396.36 點、跌幅 3.61%，失守 38,000 點與 5 日、10 日線。成交值約 7,081 億至 7,092 億元，兩家媒體數字略有差異。台積電收 2,065 元、跌 3.73%，鴻海跌 2.66%，台達電跌 6.6%，聯發科跌 5.9%，多檔千金股與載板、散熱族群跌停。市場歸因於美國晶片出口管制法案持續發酵、前一晚費城半導體指數重挫逾 4%，以及標普調降輝達評等的連鎖效應。資安與生技股逆勢亮燈，分析師認為法案對台股應為短期衝擊，後續觀察 37,000 點支撐。",
+      "summary_en": "Taiwan shares fell through the day on December 23, with the benchmark closing at 37,271.13, down 1,396.36 points or 3.61%, below 38,000 and its 5-day and 10-day lines. Turnover was about NT$708 billion to NT$709 billion, with the two outlets' figures differing slightly. TSMC closed at NT$2,065, down 3.73%; Hon Hai fell 2.66%, Delta Electronics 6.6% and MediaTek 5.9%, with many high-priced, substrate and cooling shares limit-down. The sell-off was attributed to the US chip export bill, an overnight drop of over 4% in the Philadelphia semiconductor index, and fallout from S&P's Nvidia downgrade. Cybersecurity and biotech shares bucked the trend, and analysts called the bill a short-term shock, watching 37,000 as support.",
+      "tag": "other",
+      "tagLabel": "其他",
+      "title": "台股崩跌 1,396 點失守 38,000 點，AI 股成重災區、台積電跌 3.73%",
+      "title_en": "未確認",
+      "title_zh": "台股崩跌 1,396 點失守 38,000 點，AI 股成重災區、台積電跌 3.73%"
+    },
+    {
+      "anchor": "card-11",
+      "category": "應用",
+      "en": "未確認",
+      "entryNo": 11,
+      "is_top3": false,
+      "n": 11,
+      "note": "方案 B 通過：兩來源同指 12 月 23 日宣布啟動；首版模型預計 2027 年第四季，不可寫成已上線。來源不在固定清單，屬台灣重大條目破例。",
+      "one_line_summary": "在金管會政策指導與數位發展部支持下，金融科技產業聯盟 12 月 23 日正式啟動台灣金融大語言模型保險版 InsurLLM，接續今年 4 月的銀行版專案。專案由國泰人壽擔任召集單位，34 家壽險、產險與再保險業者響應，並與保發中心、金融消費評議中心及政大金融科技研究中心合作。目標產出包括繁體中文與台灣保險法規理解模型、數十年公開法規與條款語料庫、知識與安全邊界評測機制，以及同業共用平台。訓練資料明確不納入客戶個人資料，AI 定位為輔助工具，不取代人工核保與理賠決策。首版模型預計 2027 年第四季推出，供同業帶回自有場域串接，以降低對海外模型與單一供應商的依賴。",
+      "one_line_summary_en": "Under Financial Supervisory Commission guidance and Ministry of Digital Affairs support, the fintech industry alliance formally launched InsurLLM, the insurance edition of Taiwan's financial large language model, on December 23, following April's banking edition. Cathay Life leads the project, with 34 life, property and reinsurance companies taking part, alongside insurance research and ombudsman bodies and National Chengchi University's fintech centre. Deliverables include a model understanding Traditional Chinese and Taiwan insurance law, a corpus of decades of public rules and policy terms, knowledge and safety-boundary evaluation, and a shared industry platform. Training data explicitly excludes customer personal data, and AI is positioned as an assistant, not a replacement for human underwriting and claims decisions. The first model is due in the fourth quarter of 2027 for firms to connect in their own environments, reducing dependence on overseas models and single vendors.",
+      "paras": [
+        "在金管會政策指導與數位發展部支持下，金融科技產業聯盟 12 月 23 日正式啟動台灣金融大語言模型保險版 InsurLLM，接續今年 4 月的銀行版專案。",
+        "專案由國泰人壽擔任召集單位，34 家壽險、產險與再保險業者響應，並與保發中心、金融消費評議中心及政大金融科技研究中心合作。",
+        "目標產出包括繁體中文與台灣保險法規理解模型、數十年公開法規與條款語料庫、知識與安全邊界評測機制，以及同業共用平台。",
+        "訓練資料明確不納入客戶個人資料，AI 定位為輔助工具，不取代人工核保與理賠決策。",
+        "首版模型預計 2027 年第四季推出，供同業帶回自有場域串接，以降低對海外模型與單一供應商的依賴。"
+      ],
+      "paras_en": [
+        "Under Financial Supervisory Commission guidance and Ministry of Digital Affairs support, the fintech industry alliance formally launched InsurLLM, the insurance edition of Taiwan's financial large language model, on December 23, following April's banking edition.",
+        "Cathay Life leads the project, with 34 life, property and reinsurance companies taking part, alongside insurance research and ombudsman bodies and National Chengchi University's fintech centre.",
+        "Deliverables include a model understanding Traditional Chinese and Taiwan insurance law, a corpus of decades of public rules and policy terms, knowledge and safety-boundary evaluation, and a shared industry platform.",
+        "Training data explicitly excludes customer personal data, and AI is positioned as an assistant, not a replacement for human underwriting and claims decisions.",
+        "The first model is due in the fourth quarter of 2027 for firms to connect in their own environments, reducing dependence on overseas models and single vendors."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "工商時報",
+          "url": "https://www.ctee.com.tw/news/20261223702077-430305"
+        },
+        {
+          "label": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6702902"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "工商時報",
+          "published_at": "2026-12-23T20:46:26+08:00",
+          "timezone": "台北時間",
+          "url": "https://www.ctee.com.tw/news/20261223702077-430305"
+        },
+        {
+          "name": "鉅亨網",
+          "published_at": "2026-12-23",
+          "timezone": "未確認",
+          "url": "https://news.cnyes.com/news/id/6702902"
+        }
+      ],
+      "summary_zh": "在金管會政策指導與數位發展部支持下，金融科技產業聯盟 12 月 23 日正式啟動台灣金融大語言模型保險版 InsurLLM，接續今年 4 月的銀行版專案。專案由國泰人壽擔任召集單位，34 家壽險、產險與再保險業者響應，並與保發中心、金融消費評議中心及政大金融科技研究中心合作。目標產出包括繁體中文與台灣保險法規理解模型、數十年公開法規與條款語料庫、知識與安全邊界評測機制，以及同業共用平台。訓練資料明確不納入客戶個人資料，AI 定位為輔助工具，不取代人工核保與理賠決策。首版模型預計 2027 年第四季推出，供同業帶回自有場域串接，以降低對海外模型與單一供應商的依賴。",
+      "summary_en": "Under Financial Supervisory Commission guidance and Ministry of Digital Affairs support, the fintech industry alliance formally launched InsurLLM, the insurance edition of Taiwan's financial large language model, on December 23, following April's banking edition. Cathay Life leads the project, with 34 life, property and reinsurance companies taking part, alongside insurance research and ombudsman bodies and National Chengchi University's fintech centre. Deliverables include a model understanding Traditional Chinese and Taiwan insurance law, a corpus of decades of public rules and policy terms, knowledge and safety-boundary evaluation, and a shared industry platform. Training data explicitly excludes customer personal data, and AI is positioned as an assistant, not a replacement for human underwriting and claims decisions. The first model is due in the fourth quarter of 2027 for firms to connect in their own environments, reducing dependence on overseas models and single vendors.",
+      "tag": "app",
+      "tagLabel": "應用",
+      "title": "台灣保險大語言模型 InsurLLM 啟動，34 家保險業者響應",
+      "title_en": "未確認",
+      "title_zh": "台灣保險大語言模型 InsurLLM 啟動，34 家保險業者響應"
+    },
+    {
+      "anchor": "card-12",
+      "category": "研究",
+      "en": "未確認",
+      "entryNo": 12,
+      "is_top3": false,
+      "n": 12,
+      "note": "多來源同指 12 月 23 日發布第 58 次報告；數據截至 2026 年 9 月，備案數截至 10 月。",
+      "one_line_summary": "中國互聯網絡信息中心 12 月 23 日在北京發布第 58 次中國互聯網絡發展狀況統計報告。截至 2026 年 9 月，中國網民 11.34 億、網路普及率 80.7%。生成式 AI 用戶 7.11 億，較 2025 年 12 月增加 1.09 億，人口普及率 50.6%，首度過半。40 歲及以上用戶占比合計 35.7%，顯示使用向中老年群體擴散。截至 2026 年 10 月累計 1,245 款生成式 AI 服務完成備案、955 款應用或功能完成登記，報告稱重點行業 AI 整體滲透率突破 80%，為報告口徑。",
+      "one_line_summary_en": "The China Internet Network Information Center released its 58th statistical report on internet development in Beijing on December 23. As of September 2026 China had 1.134 billion internet users, an 80.7% penetration rate. Generative AI users reached 711 million, up 109 million from December 2025, for 50.6% population penetration, passing half for the first time. Users aged 40 and above make up 35.7% combined, showing diffusion into middle-aged and older groups. By October 2026, 1,245 generative AI services had completed filing and 955 applications or features registration, and the report puts AI penetration in key industries above 80% by its own measure.",
+      "paras": [
+        "中國互聯網絡信息中心 12 月 23 日在北京發布第 58 次中國互聯網絡發展狀況統計報告。",
+        "截至 2026 年 9 月，中國網民 11.34 億、網路普及率 80.7%。",
+        "生成式 AI 用戶 7.11 億，較 2025 年 12 月增加 1.09 億，人口普及率 50.6%，首度過半。",
+        "40 歲及以上用戶占比合計 35.7%，顯示使用向中老年群體擴散。",
+        "截至 2026 年 10 月累計 1,245 款生成式 AI 服務完成備案、955 款應用或功能完成登記，報告稱重點行業 AI 整體滲透率突破 80%，為報告口徑。"
+      ],
+      "paras_en": [
+        "The China Internet Network Information Center released its 58th statistical report on internet development in Beijing on December 23.",
+        "As of September 2026 China had 1.134 billion internet users, an 80.7% penetration rate.",
+        "Generative AI users reached 711 million, up 109 million from December 2025, for 50.6% population penetration, passing half for the first time.",
+        "Users aged 40 and above make up 35.7% combined, showing diffusion into middle-aged and older groups.",
+        "By October 2026, 1,245 generative AI services had completed filing and 955 applications or features registration, and the report puts AI penetration in key industries above 80% by its own measure."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "IT之家",
+          "url": "https://www.ithome.com/1/046/234.htm"
+        },
+        {
+          "label": "C114 通信網",
+          "url": "https://www.c114.com.cn/4app/3542/a1323203.html"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "IT之家",
+          "published_at": "2026-12-23",
+          "timezone": "未確認",
+          "url": "https://www.ithome.com/1/046/234.htm"
+        },
+        {
+          "name": "C114 通信網",
+          "published_at": "2026-12-23T16:56:00+08:00",
+          "timezone": "台北時間",
+          "url": "https://www.c114.com.cn/4app/3542/a1323203.html"
+        }
+      ],
+      "summary_zh": "中國互聯網絡信息中心 12 月 23 日在北京發布第 58 次中國互聯網絡發展狀況統計報告。截至 2026 年 9 月，中國網民 11.34 億、網路普及率 80.7%。生成式 AI 用戶 7.11 億，較 2025 年 12 月增加 1.09 億，人口普及率 50.6%，首度過半。40 歲及以上用戶占比合計 35.7%，顯示使用向中老年群體擴散。截至 2026 年 10 月累計 1,245 款生成式 AI 服務完成備案、955 款應用或功能完成登記，報告稱重點行業 AI 整體滲透率突破 80%，為報告口徑。",
+      "summary_en": "The China Internet Network Information Center released its 58th statistical report on internet development in Beijing on December 23. As of September 2026 China had 1.134 billion internet users, an 80.7% penetration rate. Generative AI users reached 711 million, up 109 million from December 2025, for 50.6% population penetration, passing half for the first time. Users aged 40 and above make up 35.7% combined, showing diffusion into middle-aged and older groups. By October 2026, 1,245 generative AI services had completed filing and 955 applications or features registration, and the report puts AI penetration in key industries above 80% by its own measure.",
+      "tag": "research",
+      "tagLabel": "研究",
+      "title": "中國生成式 AI 用戶達 7.11 億，普及率首度過半至 50.6%",
+      "title_en": "未確認",
+      "title_zh": "中國生成式 AI 用戶達 7.11 億，普及率首度過半至 50.6%"
+    },
+    {
+      "anchor": "card-13",
+      "category": "政策",
+      "en": "未確認",
+      "entryNo": 13,
+      "is_top3": false,
+      "n": 13,
+      "note": "雙來源同指 12 月 23 日上午新聞通氣會；政策文件落款 12 月 18 日，須與對外說明日區分。",
+      "one_line_summary": "上海 12 月 23 日上午舉行新聞通氣會，介紹 AI 驅動創新創業生態實施意見與配套滬十條。政策對象為以 AI 驅動經營的初創微型企業，即一人公司型態。市區兩級依託社區發放詞元補貼，每家每月最高 5,000 元人民幣、累計最高 5 萬元，採免申即享、即用即補。培育成效顯著的社區每年最高可獲 500 萬元人民幣獎勵，政策同時鼓勵政府、事業單位與國企開放場景與首批訂單。實施意見文件本身落款 12 月 18 日，12 月 23 日是對外說明與媒體發布節點，地方政府開始直接補貼模型用量。",
+      "one_line_summary_en": "Shanghai held a press briefing on the morning of December 23 on its AI-driven entrepreneurship measures and the supporting ten-point package. The policy targets AI-driven micro startups, effectively one-person companies. City and district governments will issue token subsidies through communities of up to 5,000 yuan per firm per month and 50,000 yuan in total, with no application needed and payment on use. Communities with strong incubation results can receive up to 5 million yuan a year, and government bodies and state firms are encouraged to open scenarios and first orders. The policy document itself is dated December 18, with December 23 the public briefing date, as local government begins subsidising model usage directly.",
+      "paras": [
+        "上海 12 月 23 日上午舉行新聞通氣會，介紹 AI 驅動創新創業生態實施意見與配套滬十條。",
+        "政策對象為以 AI 驅動經營的初創微型企業，即一人公司型態。",
+        "市區兩級依託社區發放詞元補貼，每家每月最高 5,000 元人民幣、累計最高 5 萬元，採免申即享、即用即補。",
+        "培育成效顯著的社區每年最高可獲 500 萬元人民幣獎勵，政策同時鼓勵政府、事業單位與國企開放場景與首批訂單。",
+        "實施意見文件本身落款 12 月 18 日，12 月 23 日是對外說明與媒體發布節點，地方政府開始直接補貼模型用量。"
+      ],
+      "paras_en": [
+        "Shanghai held a press briefing on the morning of December 23 on its AI-driven entrepreneurship measures and the supporting ten-point package.",
+        "The policy targets AI-driven micro startups, effectively one-person companies.",
+        "City and district governments will issue token subsidies through communities of up to 5,000 yuan per firm per month and 50,000 yuan in total, with no application needed and payment on use.",
+        "Communities with strong incubation results can receive up to 5 million yuan a year, and government bodies and state firms are encouraged to open scenarios and first orders.",
+        "The policy document itself is dated December 18, with December 23 the public briefing date, as local government begins subsidising model usage directly."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "上海市楊浦區人民政府",
+          "url": "https://www.shyp.gov.cn/shypq/yshj-zcjd/20261223/519203.html"
+        },
+        {
+          "label": "證券時報",
+          "url": "https://www.stcn.com/article/detail/4393438.html"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "上海市楊浦區人民政府",
+          "published_at": "2026-12-23",
+          "timezone": "未確認",
+          "url": "https://www.shyp.gov.cn/shypq/yshj-zcjd/20261223/519203.html"
+        },
+        {
+          "name": "證券時報",
+          "published_at": "2026-12-23T18:49:00+08:00",
+          "timezone": "台北時間",
+          "url": "https://www.stcn.com/article/detail/4393438.html"
+        }
+      ],
+      "summary_zh": "上海 12 月 23 日上午舉行新聞通氣會，介紹 AI 驅動創新創業生態實施意見與配套滬十條。政策對象為以 AI 驅動經營的初創微型企業，即一人公司型態。市區兩級依託社區發放詞元補貼，每家每月最高 5,000 元人民幣、累計最高 5 萬元，採免申即享、即用即補。培育成效顯著的社區每年最高可獲 500 萬元人民幣獎勵，政策同時鼓勵政府、事業單位與國企開放場景與首批訂單。實施意見文件本身落款 12 月 18 日，12 月 23 日是對外說明與媒體發布節點，地方政府開始直接補貼模型用量。",
+      "summary_en": "Shanghai held a press briefing on the morning of December 23 on its AI-driven entrepreneurship measures and the supporting ten-point package. The policy targets AI-driven micro startups, effectively one-person companies. City and district governments will issue token subsidies through communities of up to 5,000 yuan per firm per month and 50,000 yuan in total, with no application needed and payment on use. Communities with strong incubation results can receive up to 5 million yuan a year, and government bodies and state firms are encouraged to open scenarios and first orders. The policy document itself is dated December 18, with December 23 the public briefing date, as local government begins subsidising model usage directly.",
+      "tag": "policy",
+      "tagLabel": "政策",
+      "title": "上海推出滬十條支援一人公司，每家每月最高 5,000 元人民幣詞元補貼",
+      "title_en": "未確認",
+      "title_zh": "上海推出滬十條支援一人公司，每家每月最高 5,000 元人民幣詞元補貼"
+    },
+    {
+      "anchor": "card-14",
+      "category": "模型",
+      "en": "Kling 4.5 Preview Tops Two AI Video Leaderboards",
+      "entryNo": 14,
+      "is_top3": false,
+      "n": 14,
+      "note": "方案 B 通過登頂日期：兩來源同指 12 月 23 日榜單；模型本體 12 月 14 日發布，不得寫成當日發布。文生影片領先僅 7 分，信賴區間重疊。",
+      "one_line_summary": "Artificial Analysis 12 月 23 日榜單顯示，Kling 4.5 Preview 同時登頂文生影片與圖生影片雙榜。文生影片 Elo 1,269 分、圖生影片 1,246 分，皆居榜首。圖生影片領先第二名約 59 分，文生影片僅領先第二名 Meta Muse Video 2 的 1,262 分共 7 分，信賴區間重疊，差距未拉開。模型支援單次最長 45 秒生成與 16,000 token 提示詞，本體早於 12 月 14 日發布。影片生成榜首易主但文生影片優勢在誤差範圍內，後續榜單更新可能迅速翻盤。",
+      "one_line_summary_en": "Artificial Analysis leaderboards on December 23 put Kling 4.5 Preview atop both text-to-video and image-to-video rankings. It scored Elo 1,269 in text-to-video and 1,246 in image-to-video, leading both boards. The image-to-video lead is about 59 points, while text-to-video leads second-placed Meta Muse Video 2 at 1,262 by only 7 points with overlapping confidence intervals. The model supports generations up to 45 seconds and 16,000-token prompts, and was itself released on December 14. The video crown has changed hands, but the text-to-video margin is within error and could flip in the next update.",
+      "paras": [
+        "Artificial Analysis 12 月 23 日榜單顯示，Kling 4.5 Preview 同時登頂文生影片與圖生影片雙榜。",
+        "文生影片 Elo 1,269 分、圖生影片 1,246 分，皆居榜首。",
+        "圖生影片領先第二名約 59 分，文生影片僅領先第二名 Meta Muse Video 2 的 1,262 分共 7 分，信賴區間重疊，差距未拉開。",
+        "模型支援單次最長 45 秒生成與 16,000 token 提示詞，本體早於 12 月 14 日發布。",
+        "影片生成榜首易主但文生影片優勢在誤差範圍內，後續榜單更新可能迅速翻盤。"
+      ],
+      "paras_en": [
+        "Artificial Analysis leaderboards on December 23 put Kling 4.5 Preview atop both text-to-video and image-to-video rankings.",
+        "It scored Elo 1,269 in text-to-video and 1,246 in image-to-video, leading both boards.",
+        "The image-to-video lead is about 59 points, while text-to-video leads second-placed Meta Muse Video 2 at 1,262 by only 7 points with overlapping confidence intervals.",
+        "The model supports generations up to 45 seconds and 16,000-token prompts, and was itself released on December 14.",
+        "The video crown has changed hands, but the text-to-video margin is within error and could flip in the next update."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "TradingView（格隆匯）",
+          "url": "https://tw.tradingview.com/news/gelonghui:ad4e4e34bacdf:0/"
+        },
+        {
+          "label": "AI News Cove",
+          "url": "https://ainewscove.com/news/20810/"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "TradingView（格隆匯）",
+          "published_at": "2026-12-23T03:48:34Z",
+          "timezone": "UTC",
+          "url": "https://tw.tradingview.com/news/gelonghui:ad4e4e34bacdf:0/"
+        },
+        {
+          "name": "AI News Cove",
+          "published_at": "2026-12-23T04:23:00Z",
+          "timezone": "UTC",
+          "url": "https://ainewscove.com/news/20810/"
+        }
+      ],
+      "summary_zh": "Artificial Analysis 12 月 23 日榜單顯示，Kling 4.5 Preview 同時登頂文生影片與圖生影片雙榜。文生影片 Elo 1,269 分、圖生影片 1,246 分，皆居榜首。圖生影片領先第二名約 59 分，文生影片僅領先第二名 Meta Muse Video 2 的 1,262 分共 7 分，信賴區間重疊，差距未拉開。模型支援單次最長 45 秒生成與 16,000 token 提示詞，本體早於 12 月 14 日發布。影片生成榜首易主但文生影片優勢在誤差範圍內，後續榜單更新可能迅速翻盤。",
+      "summary_en": "Artificial Analysis leaderboards on December 23 put Kling 4.5 Preview atop both text-to-video and image-to-video rankings. It scored Elo 1,269 in text-to-video and 1,246 in image-to-video, leading both boards. The image-to-video lead is about 59 points, while text-to-video leads second-placed Meta Muse Video 2 at 1,262 by only 7 points with overlapping confidence intervals. The model supports generations up to 45 seconds and 16,000-token prompts, and was itself released on December 14. The video crown has changed hands, but the text-to-video margin is within error and could flip in the next update.",
+      "tag": "model",
+      "tagLabel": "模型",
+      "title": "Kling 4.5 Preview 登頂 Artificial Analysis 文生、圖生影片雙榜",
+      "title_en": "Kling 4.5 Preview Tops Two AI Video Leaderboards",
+      "title_zh": "Kling 4.5 Preview 登頂 Artificial Analysis 文生、圖生影片雙榜"
+    },
+    {
+      "anchor": "card-15",
+      "category": "應用",
+      "en": "未確認",
+      "entryNo": 15,
+      "is_top3": false,
+      "n": 15,
+      "note": "方案 B 通過：兩獨立來源同給 12 月 23 日 19:46 UTC 前後；英文原標題未確認，準確率與定價未公布。",
+      "one_line_summary": "OpenAI 12 月 23 日在 Agents API 測試版加入三個可自訂的預建代理，分別處理 GitHub 拉取請求程式碼審查、持續整合失敗診斷與安全審查。三者源自 OpenAI 內部工程工具的提示與設定，皆以唯讀 GitHub 權限運作，不能合併、核准或修改程式碼。CI 診斷代理會找第一個相關錯誤並比對先前執行紀錄，安全審查代理則專注漏洞檢查。OpenAI 未公布準確率、誤報率或獨立定價，效果數字無自報亦無第三方驗證。此舉把內部代理工作流程產品化，直接與開發者工具新創競爭。",
+      "one_line_summary_en": "OpenAI added three customisable prebuilt agents to the Agents API beta on December 23 for GitHub pull-request code review, continuous-integration failure diagnosis and security review. All three come from OpenAI's internal engineering prompts and settings and run with read-only GitHub access, unable to merge, approve or modify code. The CI diagnosis agent finds the first relevant error and compares earlier runs, while the security agent focuses on vulnerability checks. OpenAI published no accuracy, false-positive rates or standalone pricing, so effectiveness has neither vendor nor third-party verification. The move productises internal agent workflows in direct competition with developer-tool startups.",
+      "paras": [
+        "OpenAI 12 月 23 日在 Agents API 測試版加入三個可自訂的預建代理，分別處理 GitHub 拉取請求程式碼審查、持續整合失敗診斷與安全審查。",
+        "三者源自 OpenAI 內部工程工具的提示與設定，皆以唯讀 GitHub 權限運作，不能合併、核准或修改程式碼。",
+        "CI 診斷代理會找第一個相關錯誤並比對先前執行紀錄，安全審查代理則專注漏洞檢查。",
+        "OpenAI 未公布準確率、誤報率或獨立定價，效果數字無自報亦無第三方驗證。",
+        "此舉把內部代理工作流程產品化，直接與開發者工具新創競爭。"
+      ],
+      "paras_en": [
+        "OpenAI added three customisable prebuilt agents to the Agents API beta on December 23 for GitHub pull-request code review, continuous-integration failure diagnosis and security review.",
+        "All three come from OpenAI's internal engineering prompts and settings and run with read-only GitHub access, unable to merge, approve or modify code.",
+        "The CI diagnosis agent finds the first relevant error and compares earlier runs, while the security agent focuses on vulnerability checks.",
+        "OpenAI published no accuracy, false-positive rates or standalone pricing, so effectiveness has neither vendor nor third-party verification.",
+        "The move productises internal agent workflows in direct competition with developer-tool startups."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "AI Tracker",
+          "url": "https://ai-tracker.rootstudio.io/news/2026-12-23-openai-agents-api-prebuilt-agents"
+        },
+        {
+          "label": "Emergent",
+          "url": "https://emergent.fm/news/671"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "AI Tracker",
+          "published_at": "2026-12-23T19:46:38Z",
+          "timezone": "UTC",
+          "url": "https://ai-tracker.rootstudio.io/news/2026-12-23-openai-agents-api-prebuilt-agents"
+        },
+        {
+          "name": "Emergent",
+          "published_at": "2026-12-23T20:01:13Z",
+          "timezone": "UTC",
+          "url": "https://emergent.fm/news/671"
+        }
+      ],
+      "summary_zh": "OpenAI 12 月 23 日在 Agents API 測試版加入三個可自訂的預建代理，分別處理 GitHub 拉取請求程式碼審查、持續整合失敗診斷與安全審查。三者源自 OpenAI 內部工程工具的提示與設定，皆以唯讀 GitHub 權限運作，不能合併、核准或修改程式碼。CI 診斷代理會找第一個相關錯誤並比對先前執行紀錄，安全審查代理則專注漏洞檢查。OpenAI 未公布準確率、誤報率或獨立定價，效果數字無自報亦無第三方驗證。此舉把內部代理工作流程產品化，直接與開發者工具新創競爭。",
+      "summary_en": "OpenAI added three customisable prebuilt agents to the Agents API beta on December 23 for GitHub pull-request code review, continuous-integration failure diagnosis and security review. All three come from OpenAI's internal engineering prompts and settings and run with read-only GitHub access, unable to merge, approve or modify code. The CI diagnosis agent finds the first relevant error and compares earlier runs, while the security agent focuses on vulnerability checks. OpenAI published no accuracy, false-positive rates or standalone pricing, so effectiveness has neither vendor nor third-party verification. The move productises internal agent workflows in direct competition with developer-tool startups.",
+      "tag": "app",
+      "tagLabel": "應用",
+      "title": "OpenAI 在 Agents API 加入三個預建代理：程式碼審查、CI 診斷、安全審查",
+      "title_en": "未確認",
+      "title_zh": "OpenAI 在 Agents API 加入三個預建代理：程式碼審查、CI 診斷、安全審查"
+    }
+  ],
+  "hero": "過去 24 小時，奧特曼呼籲美國新設聯邦 AI 機關並限制 AI 相對人類的智慧程度，據路透中國考慮以稀土管制回應美國晶片法案，Z.ai 公開 GLM-5.4 開放權重。據報 OpenAI 2027 年算力帳單至少 900 億美元，輝達 2026 年投資 AI 公司至少 700 億美元，台股重挫 1,396 點，台灣保險大語言模型 InsurLLM 啟動。",
+  "hero_en": "In the past 24 hours Sam Altman called for a new US federal AI agency to limit how smart AI can become relative to humans, China reportedly weighed rare earth curbs in response to the US chip bill, and Z.ai published GLM-5.4 open weights. OpenAI reportedly faces a 2027 compute bill of at least US$90 billion, Nvidia invested at least US$70 billion in AI firms in 2026, Taiwan shares plunged 1,396 points, and Taiwan's insurance language model InsurLLM launched.",
+  "is_latest": true,
+  "issue": "2026-12-24",
+  "label": "12-24",
+  "meta": "時間視窗：2026-12-23 09:00 至 2026-12-24 09:00（台北時間）· 共 15 條",
+  "notes": [
+    "本期 15 條，時間視窗為 2026-12-23 09:00 至 2026-12-24 09:00（台北時間）。方案 B：發布類 GLM-5.4 權重、Palo Alto 收購宣布、MiniCPM-o 5.5、InsurLLM 啟動、Kling 登頂、OpenAI 預建代理皆雙來源核對事件日期，通過；中國稀土與 OpenAI 算力帳單為單一原始來源，降級為「據報導」寫法。",
+    "邊界說明：GLM-5.4 模型 11 月 23 日上線、12 月 23 日只公開權重；Claude 模型 12 月 21 日發布、本條報 12 月 23 日回報；Kling 模型 12 月 14 日發布、12 月 23 日登頂；上海政策文件落款 12 月 18 日、12 月 23 日通氣會；中國用戶數據截至 9 月。跑分與金額多為廠商自報、媒體統計或榜單口徑，未經獨立複現者已註明。InsurLLM 與台股來源不在固定清單內，屬台灣重大條目破例。",
+    "排除說明（事件日在視窗外或上一期已報）：OpenAI Animating worlds（台北 12 月 23 日 08:00，視窗前一小時）、ChatGPT 金融版更新、Microsoft Copilot 加入 Claude 5.6、DeepMind 安全監督代理、Devin 登陸 iOS、Friend 吊墜月費、白宮 AI 法律備忘錄、零一萬物萬策（12 月 22 日發布）、Google Cloud 刪文致歉、晶片法案表決本身（12 月 21 日）。未收錄：SenseNova Decision 4B、百度小搭、宇樹 G1-D、GPT-5.6 Sol 停用、Hugging Face 本地模型榜、Cloudflare 承諾移除、英國就業法庭 AI 指引、Qnity 新竹廠區、中科 AI 算力中心。",
+    "未讀取或讀取受限：VentureBeat RSS 以搜尋代替、The Verge 與 Ars Technica 原站受限以轉載核實、Bloomberg Technology RSS 以搜尋與 RSS 標題核對、36 氪與鈦媒體經轉載或聚合頁、機器之心與雷鋒網與新智元與虎嗅與數位時代未取得視窗內原文；X、Reddit、知乎未直接讀取。跑分榜：Artificial Analysis 影片雙榜登頂已納入第 14 條，其餘六榜視窗內無新登頂、超車或新模型上榜。"
+  ],
+  "notes_en": [
+    "15 items; window 2026-12-23 09:00 to 2026-12-24 09:00 Taipei time. Plan B: GLM-5.4 weights, the Palo Alto acquisition announcement, MiniCPM-o 5.5, the InsurLLM launch, Kling's leaderboard lead and OpenAI's prebuilt agents all pass two-source event-date checks; the China rare earth and OpenAI compute-bill items rest on single original sources and are downgraded to reported wording.",
+    "Boundaries: GLM-5.4 launched November 23 and only its weights opened December 23; the Claude models shipped December 21 and this item reports December 23 complaints; Kling shipped December 14 and topped the boards December 23; Shanghai's document is dated December 18 with a December 23 briefing; China user data run to September. Benchmarks and amounts are largely vendor-reported, media-compiled or leaderboard figures, flagged where not independently replicated. InsurLLM and Taiwan shares use sources outside the fixed list as major Taiwan exceptions.",
+    "Excluded as outside the window or already covered: OpenAI Animating worlds (08:00 Taipei December 23, an hour before the window), the ChatGPT financial update, Copilot adding Claude 5.6, DeepMind's safety oversight agent, Devin on iOS, Friend's pendant pricing, the White House AI legal memo, 01.AI's Wance (December 22), Google Cloud's deleted-post apology, and the chip bill vote itself (December 21). Not included: SenseNova Decision 4B, Baidu Xiaoda, Unitree G1-D, the GPT-5.6 Sol retirement, Hugging Face's local leaderboard, Cloudflare's removed pledge, UK tribunal AI guidance, Qnity's Hsinchu campus and the Central Taiwan Science Park AI centre.",
+    "Unread or restricted: VentureBeat RSS via search, The Verge and Ars Technica via republication, Bloomberg Technology RSS via search and feed headlines, 36Kr and TMTPost via reposts or aggregators, and no in-window originals found for Jiqi Zhixin, Leiphone, AI Era, Huxiu or Business Next; X, Reddit and Zhihu were not read directly. Leaderboards: Artificial Analysis video boards are item 14; the other six boards saw no new leader, overtake or entrant in the window."
+  ],
+  "tldr": [
+    {
+      "n": 1,
+      "text": "OpenAI 執行長奧特曼 12 月 23 日在 X 發文，呼籲美國政府新設聯邦 AI 機關，同時保護公眾免於 AI 危害，並確保大眾取得 AI 及其效益。他稱模型已在某些重要方面比人更聰明，這是需要聯邦政府關注的質變。擬議機關只聚焦最具能力的 AI 實驗室與合理上可能造成災難性危害的系統，並施加共同能力上限與安全案例要求。奧特曼表示機關最終須限制 AI 相對人類可有多聰明，以確保人類掌控未來，上限可隨人類能力提升而提高。目前尚無法案或白宮支持的證據，其他 AI 領袖亦未公開回應，前沿實驗室主動要求聯邦監管成為政策討論新焦點。"
+    },
+    {
+      "n": 2,
+      "text": "美國國會 12 月 21 日通過晶片出口法案，施壓荷蘭、日本等盟友收緊對中設備銷售。據路透 12 月 23 日引述兩名知情人士，北京考慮擴大稀土出口限制，甚至全面禁止，並可能擴及含中國稀土的外國製晶片設備。路透明言無法確定北京是否已決定實施、或針對哪些市場，不能寫成禁令已經定案。中國佔全球磁鐵用精煉稀土產量 91%、高性能燒結永磁體 94%，數字為國際能源署 2024 年統計。消息後美國稀土股上漲，MP Materials 漲 10.4%、USA Rare Earth 漲 23%，晶片管制與稀土反制可能互相升級。"
+    },
+    {
+      "n": 3,
+      "text": "Z.ai 12 月 23 日在 Hugging Face 公開旗艦模型 GLM-5.4 的開放權重，該模型早於 11 月 23 日已在自家產品上線。檢查點約 7,540 億參數，MXFP8 格式約 780GB、282 個檔案，另有約 1.5TB 的 BF16 版本。架構為 Z.ai 首個迴圈 Transformer，磁碟存 78 層、中段 28 層執行兩次，等效 106 層，上下文約 104.9 萬 token。授權為自訂 GLM-5.4 License，模型即服務業者若 12 個月營收逾門檻，商用前須通過 Z.ai 安全審查，門檻同日由 100 億美元下修至 10 億美元。API 定價每百萬輸入 token 1.40 美元、輸出 4.40 美元，獨立跑分尚未驗證，廠商等級說法不能當事實。"
+    },
+    {
+      "n": 4,
+      "text": "The Information 依已揭露合約承諾、OpenAI 先前預測與知情人士說法估算，OpenAI 2027 年算力付款至少 900 億美元，2028 年為 1,200 億至 1,600 億美元。900 億美元約佔其 2027 年預估營收 1,050 億美元的 86%，實際金額取決於算力交付與部署時程。報導並稱 OpenAI 計畫至 2030 年累計投入 7,500 億美元於算力，2026 與 2027 年現金消耗分別約 450 億與 400 億美元。財務長 Sarah Friar 本月稍早表示公司持有 1,300 億美元現金，OpenAI 已向美國證管會秘密提交 S-1 草案。外界預期可能於 2027 年上半年上市，但時程、估值與規模均未定案，本條數字全程屬據報估算。"
+    },
+    {
+      "n": 5,
+      "text": "CNBC 依輝達申報文件、已宣布交易與 Dealroom 資料統計，輝達 2026 年投入 AI 相關公司與基礎設施專案至少 700 億美元，參與 148 輪融資，高於 2025 年的 97 輪。其 12 月 9 日申報的季報顯示，截至 10 月 25 日的九個月內買入 581 億美元股權證券，遠高於前一年同期約 50 億美元。季末至 12 月 7 日另買入或承諾約 110 億美元，具名投資包括 Anthropic 股份 100 億美元。CoreWeave、Nebius、Lumentum、Coherent、Marvell 各約 20 億美元，三大前沿實驗室融資中輝達的個別出資額未揭露。700 億美元為媒體彙總估算而非稽核數字，投資鞏固客戶採用輝達硬體，也加深資金循環疑慮。"
+    },
+    {
+      "n": 6,
+      "text": "SK hynix 計畫投入 13.4 兆韓元、約 100 億美元至新設外部基金，聚焦 AI 與半導體，以把握長期成長並提升投資報酬。資金將於 2027 年 1 月至 12 月以現金按季分期投入，採間接投資方式。公司尚未揭露基金經理人、共同投資人或目標公司，金額與時程可能依投資進度及經營環境調整。其 2026 年 9 月底淨現金約 98.7 兆韓元，承諾規模約佔一成四。此舉把 AI 記憶體景氣帶來的現金轉向股權布局而非直接擴充產能，且屬上限承諾，不等於已全數撥付。"
+    },
+    {
+      "n": 7,
+      "text": "網路安全大廠 Palo Alto Networks 12 月 23 日宣布收購以色列新創 Terra Security，官方未揭露金額。以色列媒體 Calcalist 報導約 5.5 億美元、Globes 估約 5 億美元，兩者不一致且未經雙方證實。Terra 以 AI 代理搭配人工，持續模擬攻擊企業網路與網頁應用，找出可被實際利用的弱點。該公司 2024 年成立、累計募資 3,800 萬美元，交易預計於 Palo Alto Networks 2027 會計年度第三季完成，仍待慣常交割條件。Terra 技術將整合進 Cortex 平台與 Unit 42 服務，顯示 AI 代理同時成為攻擊與防禦工具，攻防競賽正加速。"
+    },
+    {
+      "n": 8,
+      "text": "Anthropic 12 月 21 日發布 Claude Opus 5.6 與 Sonnet 5.6，並加入密碼學相關安全分類器，涵蓋數論、複雜度理論與量子演算法等領域。多名數學家 12 月 23 日向 The Verge 表示，連與密碼學無關的算術幾何與基礎數論問題也被拒，或降級至 Opus 5.5。蘇黎世聯邦理工學院博士生初步測試稱 MathArena 題目約半數被拒，此為個人初步測試、非官方數字。Anthropic 自報分類器在自家測試中觸發率低於 0.1% 工作階段，與專門研究者的實際體驗落差大。爭議核心是防範密碼攻擊與正常數學研究的界線如何劃分，過嚴護欄正侵蝕專業用戶信任。"
+    },
+    {
+      "n": 9,
+      "text": "面壁智能 12 月 23 日在北京 TechDay 發布全雙工全模態智能體 MiniCPM-o 5.5，同場推出 AgentCPM。模型採 MoE 架構，總參數 350 億、推理啟用約 30 億，邊看、邊聽、邊說之外加入即時推理與工具呼叫。官方公布 Omni-StreamingEval 75.1 分、FDB v1.5 88.3 分，皆為廠商自測、未經第三方複測。當天稍晚開放線上體驗，權重與授權尚未公開，後續開源沒有日期。端側全模態智能體把即時互動壓進小啟用參數，實際工具呼叫完整度仍待公開權重驗證。"
+    },
+    {
+      "n": 10,
+      "text": "台股 12 月 23 日開低走低，加權指數收 37,271.13 點，下跌 1,396.36 點、跌幅 3.61%，失守 38,000 點與 5 日、10 日線。成交值約 7,081 億至 7,092 億元，兩家媒體數字略有差異。台積電收 2,065 元、跌 3.73%，鴻海跌 2.66%，台達電跌 6.6%，聯發科跌 5.9%，多檔千金股與載板、散熱族群跌停。市場歸因於美國晶片出口管制法案持續發酵、前一晚費城半導體指數重挫逾 4%，以及標普調降輝達評等的連鎖效應。資安與生技股逆勢亮燈，分析師認為法案對台股應為短期衝擊，後續觀察 37,000 點支撐。"
+    },
+    {
+      "n": 11,
+      "text": "在金管會政策指導與數位發展部支持下，金融科技產業聯盟 12 月 23 日正式啟動台灣金融大語言模型保險版 InsurLLM，接續今年 4 月的銀行版專案。專案由國泰人壽擔任召集單位，34 家壽險、產險與再保險業者響應，並與保發中心、金融消費評議中心及政大金融科技研究中心合作。目標產出包括繁體中文與台灣保險法規理解模型、數十年公開法規與條款語料庫、知識與安全邊界評測機制，以及同業共用平台。訓練資料明確不納入客戶個人資料，AI 定位為輔助工具，不取代人工核保與理賠決策。首版模型預計 2027 年第四季推出，供同業帶回自有場域串接，以降低對海外模型與單一供應商的依賴。"
+    },
+    {
+      "n": 12,
+      "text": "中國互聯網絡信息中心 12 月 23 日在北京發布第 58 次中國互聯網絡發展狀況統計報告。截至 2026 年 9 月，中國網民 11.34 億、網路普及率 80.7%。生成式 AI 用戶 7.11 億，較 2025 年 12 月增加 1.09 億，人口普及率 50.6%，首度過半。40 歲及以上用戶占比合計 35.7%，顯示使用向中老年群體擴散。截至 2026 年 10 月累計 1,245 款生成式 AI 服務完成備案、955 款應用或功能完成登記，報告稱重點行業 AI 整體滲透率突破 80%，為報告口徑。"
+    },
+    {
+      "n": 13,
+      "text": "上海 12 月 23 日上午舉行新聞通氣會，介紹 AI 驅動創新創業生態實施意見與配套滬十條。政策對象為以 AI 驅動經營的初創微型企業，即一人公司型態。市區兩級依託社區發放詞元補貼，每家每月最高 5,000 元人民幣、累計最高 5 萬元，採免申即享、即用即補。培育成效顯著的社區每年最高可獲 500 萬元人民幣獎勵，政策同時鼓勵政府、事業單位與國企開放場景與首批訂單。實施意見文件本身落款 12 月 18 日，12 月 23 日是對外說明與媒體發布節點，地方政府開始直接補貼模型用量。"
+    },
+    {
+      "n": 14,
+      "text": "Artificial Analysis 12 月 23 日榜單顯示，Kling 4.5 Preview 同時登頂文生影片與圖生影片雙榜。文生影片 Elo 1,269 分、圖生影片 1,246 分，皆居榜首。圖生影片領先第二名約 59 分，文生影片僅領先第二名 Meta Muse Video 2 的 1,262 分共 7 分，信賴區間重疊，差距未拉開。模型支援單次最長 45 秒生成與 16,000 token 提示詞，本體早於 12 月 14 日發布。影片生成榜首易主但文生影片優勢在誤差範圍內，後續榜單更新可能迅速翻盤。"
+    },
+    {
+      "n": 15,
+      "text": "OpenAI 12 月 23 日在 Agents API 測試版加入三個可自訂的預建代理，分別處理 GitHub 拉取請求程式碼審查、持續整合失敗診斷與安全審查。三者源自 OpenAI 內部工程工具的提示與設定，皆以唯讀 GitHub 權限運作，不能合併、核准或修改程式碼。CI 診斷代理會找第一個相關錯誤並比對先前執行紀錄，安全審查代理則專注漏洞檢查。OpenAI 未公布準確率、誤報率或獨立定價，效果數字無自報亦無第三方驗證。此舉把內部代理工作流程產品化，直接與開發者工具新創競爭。"
+    }
+  ],
+  "tldr_en": [
+    {
+      "n": 1,
+      "text": "OpenAI chief executive Sam Altman posted on X on December 23 calling for a new US federal AI agency to both protect the public from AI harms and ensure broad access to AI and its benefits. He said models are already smarter than people in some important ways, a qualitative change requiring federal attention. The proposed agency would focus only on the most capable AI labs and systems that could plausibly cause catastrophic harm, imposing shared capability limits and safety-case requirements. Altman said the agency must ultimately limit how smart AI can become relative to humans to keep humans in control of the future, with the ceiling rising as human capability rises. There is no evidence yet of a bill or White House support and no public response from other AI leaders, putting a frontier lab's call for federal oversight at the centre of policy debate."
+    },
+    {
+      "n": 2,
+      "text": "The US Congress passed a chip export bill on December 21 pressuring allies such as the Netherlands and Japan to tighten equipment sales to China. Beijing is considering broader rare earth export curbs, possibly a full ban extending to foreign-made chip equipment containing Chinese rare earths, Reuters reported on December 23, citing two people familiar with the matter. Reuters said it could not determine whether Beijing has decided to act or which markets would be targeted, so no ban should be treated as settled. China accounts for 91% of global refined rare earth output for magnets and 94% of high-performance sintered permanent magnets, according to 2024 International Energy Agency figures. US rare earth shares rose after the report, with MP Materials up 10.4% and USA Rare Earth up 23%, as chip controls and rare earth retaliation risk escalating together."
+    },
+    {
+      "n": 3,
+      "text": "Z.ai published open weights for its flagship GLM-5.4 on Hugging Face on December 23; the model itself had launched in its own products on November 23. The checkpoint has about 754 billion parameters, roughly 780GB in MXFP8 across 282 files, plus a BF16 version of about 1.5TB. It is Z.ai's first looped Transformer: 78 layers are stored and 28 middle layers run twice for an effective 106 layers, with about 1.049 million tokens of context. Under the custom GLM-5.4 License, model-as-a-service providers above a revenue threshold need Z.ai safety review before commercial use; the threshold was cut the same day from US$10 billion to US$1 billion. API pricing is US$1.40 per million input tokens and US$4.40 per million output tokens, while independent benchmarks remain unverified and vendor tier claims should not be taken as fact."
+    },
+    {
+      "n": 4,
+      "text": "The Information estimates, from disclosed contract commitments, OpenAI's earlier forecasts and people familiar with the matter, that OpenAI faces at least US$90 billion in compute payments in 2027 and US$120 billion to US$160 billion in 2028. US$90 billion is about 86% of its projected 2027 revenue of US$105 billion, with actual amounts depending on compute delivery and deployment timing. The report says OpenAI plans US$750 billion of cumulative compute spending through 2030, with cash burn of about US$45 billion in 2026 and US$40 billion in 2027. Chief financial officer Sarah Friar said earlier this month the company holds US$130 billion in cash, and OpenAI has confidentially filed a draft S-1 with US regulators. An offering is expected possibly in the first half of 2027, but timing, valuation and size are undecided, and every figure here is a reported estimate."
+    },
+    {
+      "n": 5,
+      "text": "Nvidia invested at least US$70 billion in AI companies and infrastructure projects in 2026 across 148 funding rounds, up from 97 in 2025, CNBC calculated from filings, announced deals and Dealroom data. Its December 9 quarterly filing showed US$58.1 billion of equity securities bought in the nine months to October 25, far above about US$5 billion a year earlier. It bought or committed about US$11 billion more from quarter-end to December 7, including a named US$10 billion stake in Anthropic. CoreWeave, Nebius, Lumentum, Coherent and Marvell each received about US$2 billion, while Nvidia's individual contributions to the three frontier labs' rounds were not disclosed. The US$70 billion total is a media aggregation rather than an audited figure, and the investments both lock in hardware adoption and deepen circular-financing concerns."
+    },
+    {
+      "n": 6,
+      "text": "SK hynix plans to commit 13.4 trillion won, about US$10 billion, to a new external fund focused on AI and semiconductors to capture long-term growth and improve investment returns. The money will be paid in cash in quarterly instalments from January to December 2027 through indirect investment. The company has not disclosed the fund manager, co-investors or target companies, and amounts and timing may change with investment progress and business conditions. Its net cash was about 98.7 trillion won at the end of September 2026, so the commitment is roughly one seventh of that pile. The move directs AI memory-cycle cash into equity stakes rather than direct capacity expansion, and it is a ceiling commitment, not money already paid out."
+    },
+    {
+      "n": 7,
+      "text": "Cybersecurity major Palo Alto Networks announced on December 23 that it will acquire Israeli startup Terra Security, without disclosing the price. Israeli outlet Calcalist reported about US$550 million and Globes about US$500 million, figures that differ and are unconfirmed by either company. Terra uses AI agents with human oversight to continuously simulate attacks on corporate networks and web applications and find exploitable weaknesses. Founded in 2024 with US$38 million raised in total, it is expected to close in Palo Alto Networks' third quarter of fiscal 2027, subject to customary conditions. Terra's technology will join the Cortex platform and Unit 42 services, as AI agents become both attack and defence tools in an accelerating arms race."
+    },
+    {
+      "n": 8,
+      "text": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 on December 21 with cryptography-related safety classifiers covering number theory, complexity theory and quantum algorithms. Several mathematicians told The Verge on December 23 that even arithmetic geometry and basic number theory unrelated to cryptography were refused or downgraded to Opus 5.5. A doctoral student's preliminary test at ETH Zurich found about half of MathArena problems refused, a personal test rather than an official figure. Anthropic reports the classifiers trigger in under 0.1% of sessions in its own testing, far from specialist researchers' experience. The dispute is where to draw the line between preventing cryptanalysis and allowing normal mathematics, as overbroad guardrails erode professional trust."
+    },
+    {
+      "n": 9,
+      "text": "ModelBest released the full-duplex omni-modal agent MiniCPM-o 5.5 at Beijing TechDay on December 23, alongside AgentCPM. The MoE model has 35 billion total parameters with about 3 billion active in inference, adding real-time reasoning and tool calls to seeing, listening and speaking at once. Official scores of 75.1 on Omni-StreamingEval and 88.3 on FDB v1.5 are vendor self-tests without third-party replication. An online trial opened later that day, while weights and licence remain unpublished and the promised open release has no date. Packing real-time interaction into few active parameters is the pitch, but tool-calling completeness awaits public weights to verify."
+    },
+    {
+      "n": 10,
+      "text": "Taiwan shares fell through the day on December 23, with the benchmark closing at 37,271.13, down 1,396.36 points or 3.61%, below 38,000 and its 5-day and 10-day lines. Turnover was about NT$708 billion to NT$709 billion, with the two outlets' figures differing slightly. TSMC closed at NT$2,065, down 3.73%; Hon Hai fell 2.66%, Delta Electronics 6.6% and MediaTek 5.9%, with many high-priced, substrate and cooling shares limit-down. The sell-off was attributed to the US chip export bill, an overnight drop of over 4% in the Philadelphia semiconductor index, and fallout from S&P's Nvidia downgrade. Cybersecurity and biotech shares bucked the trend, and analysts called the bill a short-term shock, watching 37,000 as support."
+    },
+    {
+      "n": 11,
+      "text": "Under Financial Supervisory Commission guidance and Ministry of Digital Affairs support, the fintech industry alliance formally launched InsurLLM, the insurance edition of Taiwan's financial large language model, on December 23, following April's banking edition. Cathay Life leads the project, with 34 life, property and reinsurance companies taking part, alongside insurance research and ombudsman bodies and National Chengchi University's fintech centre. Deliverables include a model understanding Traditional Chinese and Taiwan insurance law, a corpus of decades of public rules and policy terms, knowledge and safety-boundary evaluation, and a shared industry platform. Training data explicitly excludes customer personal data, and AI is positioned as an assistant, not a replacement for human underwriting and claims decisions. The first model is due in the fourth quarter of 2027 for firms to connect in their own environments, reducing dependence on overseas models and single vendors."
+    },
+    {
+      "n": 12,
+      "text": "The China Internet Network Information Center released its 58th statistical report on internet development in Beijing on December 23. As of September 2026 China had 1.134 billion internet users, an 80.7% penetration rate. Generative AI users reached 711 million, up 109 million from December 2025, for 50.6% population penetration, passing half for the first time. Users aged 40 and above make up 35.7% combined, showing diffusion into middle-aged and older groups. By October 2026, 1,245 generative AI services had completed filing and 955 applications or features registration, and the report puts AI penetration in key industries above 80% by its own measure."
+    },
+    {
+      "n": 13,
+      "text": "Shanghai held a press briefing on the morning of December 23 on its AI-driven entrepreneurship measures and the supporting ten-point package. The policy targets AI-driven micro startups, effectively one-person companies. City and district governments will issue token subsidies through communities of up to 5,000 yuan per firm per month and 50,000 yuan in total, with no application needed and payment on use. Communities with strong incubation results can receive up to 5 million yuan a year, and government bodies and state firms are encouraged to open scenarios and first orders. The policy document itself is dated December 18, with December 23 the public briefing date, as local government begins subsidising model usage directly."
+    },
+    {
+      "n": 14,
+      "text": "Artificial Analysis leaderboards on December 23 put Kling 4.5 Preview atop both text-to-video and image-to-video rankings. It scored Elo 1,269 in text-to-video and 1,246 in image-to-video, leading both boards. The image-to-video lead is about 59 points, while text-to-video leads second-placed Meta Muse Video 2 at 1,262 by only 7 points with overlapping confidence intervals. The model supports generations up to 45 seconds and 16,000-token prompts, and was itself released on December 14. The video crown has changed hands, but the text-to-video margin is within error and could flip in the next update."
+    },
+    {
+      "n": 15,
+      "text": "OpenAI added three customisable prebuilt agents to the Agents API beta on December 23 for GitHub pull-request code review, continuous-integration failure diagnosis and security review. All three come from OpenAI's internal engineering prompts and settings and run with read-only GitHub access, unable to merge, approve or modify code. The CI diagnosis agent finds the first relevant error and compares earlier runs, while the security agent focuses on vulnerability checks. OpenAI published no accuracy, false-positive rates or standalone pricing, so effectiveness has neither vendor nor third-party verification. The move productises internal agent workflows in direct competition with developer-tool startups."
+    }
+  ],
+  "top3": [
+    {
+      "n": 1,
+      "rank": 1,
+      "title": "奧特曼呼籲美國新設聯邦 AI 機關，稱模型已在重要方面比人更聰明",
+      "blurb": "OpenAI 執行長奧特曼 12 月 23 日在 X 發文，呼籲美國政府新設聯邦 AI 機關，同時保護公眾免於 AI 危害，並確保大眾取得 AI 及其效益。他稱模型已在某些重要方面比人更聰明，這是需要聯邦政府關注的質變。擬議機關只聚焦最具能力的 AI 實驗室與合理上可能造成災難性危害的系統，並施加共同能力上限與安全案例要求。奧特曼表示機關最終須限制 AI 相對人類可有多聰明，以確保人類掌控未來，上限可隨人類能力提升而提高。目前尚無法案或白宮支持的證據，其他 AI 領袖亦未公開回應，前沿實驗室主動要求聯邦監管成為政策討論新焦點。",
+      "blurb_en": "OpenAI chief executive Sam Altman posted on X on December 23 calling for a new US federal AI agency to both protect the public from AI harms and ensure broad access to AI and its benefits. He said models are already smarter than people in some important ways, a qualitative change requiring federal attention. The proposed agency would focus only on the most capable AI labs and systems that could plausibly cause catastrophic harm, imposing shared capability limits and safety-case requirements. Altman said the agency must ultimately limit how smart AI can become relative to humans to keep humans in control of the future, with the ceiling rising as human capability rises. There is no evidence yet of a bill or White House support and no public response from other AI leaders, putting a frontier lab's call for federal oversight at the centre of policy debate."
+    },
+    {
+      "n": 2,
+      "rank": 2,
+      "title": "據路透，中國考慮擴大稀土出口管制，回應美國 AI 晶片法案",
+      "blurb": "美國國會 12 月 21 日通過晶片出口法案，施壓荷蘭、日本等盟友收緊對中設備銷售。據路透 12 月 23 日引述兩名知情人士，北京考慮擴大稀土出口限制，甚至全面禁止，並可能擴及含中國稀土的外國製晶片設備。路透明言無法確定北京是否已決定實施、或針對哪些市場，不能寫成禁令已經定案。中國佔全球磁鐵用精煉稀土產量 91%、高性能燒結永磁體 94%，數字為國際能源署 2024 年統計。消息後美國稀土股上漲，MP Materials 漲 10.4%、USA Rare Earth 漲 23%，晶片管制與稀土反制可能互相升級。",
+      "blurb_en": "The US Congress passed a chip export bill on December 21 pressuring allies such as the Netherlands and Japan to tighten equipment sales to China. Beijing is considering broader rare earth export curbs, possibly a full ban extending to foreign-made chip equipment containing Chinese rare earths, Reuters reported on December 23, citing two people familiar with the matter. Reuters said it could not determine whether Beijing has decided to act or which markets would be targeted, so no ban should be treated as settled. China accounts for 91% of global refined rare earth output for magnets and 94% of high-performance sintered permanent magnets, according to 2024 International Energy Agency figures. US rare earth shares rose after the report, with MP Materials up 10.4% and USA Rare Earth up 23%, as chip controls and rare earth retaliation risk escalating together."
+    },
+    {
+      "n": 3,
+      "rank": 3,
+      "title": "Z.ai 公開 GLM-5.4 開放權重，754B 迴圈 Transformer、授權門檻同日下修",
+      "blurb": "Z.ai 12 月 23 日在 Hugging Face 公開旗艦模型 GLM-5.4 的開放權重，該模型早於 11 月 23 日已在自家產品上線。檢查點約 7,540 億參數，MXFP8 格式約 780GB、282 個檔案，另有約 1.5TB 的 BF16 版本。架構為 Z.ai 首個迴圈 Transformer，磁碟存 78 層、中段 28 層執行兩次，等效 106 層，上下文約 104.9 萬 token。授權為自訂 GLM-5.4 License，模型即服務業者若 12 個月營收逾門檻，商用前須通過 Z.ai 安全審查，門檻同日由 100 億美元下修至 10 億美元。API 定價每百萬輸入 token 1.40 美元、輸出 4.40 美元，獨立跑分尚未驗證，廠商等級說法不能當事實。",
+      "blurb_en": "Z.ai published open weights for its flagship GLM-5.4 on Hugging Face on December 23; the model itself had launched in its own products on November 23. The checkpoint has about 754 billion parameters, roughly 780GB in MXFP8 across 282 files, plus a BF16 version of about 1.5TB. It is Z.ai's first looped Transformer: 78 layers are stored and 28 middle layers run twice for an effective 106 layers, with about 1.049 million tokens of context. Under the custom GLM-5.4 License, model-as-a-service providers above a revenue threshold need Z.ai safety review before commercial use; the threshold was cut the same day from US$10 billion to US$1 billion. API pricing is US$1.40 per million input tokens and US$4.40 per million output tokens, while independent benchmarks remain unverified and vendor tier claims should not be taken as fact."
+    }
+  ],
+  "weekday": "星期四"
+}
