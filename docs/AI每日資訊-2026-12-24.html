@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 每日早報 · 2026-12-24</title>
+<style>
+  :root{
+    --bg:#faf8f4; --card:#fffdf9; --ink:#1d1915; --muted:#71685b; --faint:#a39a8a;
+    --hairline:#e9e0d0; --border:#ece3d2;
+    --ember:#b45309; --ember-deep:#8a3d05; --gold:#d9a441;
+    --serif:ui-serif,"Songti TC","STSong","Noto Serif TC","Noto Serif CJK TC",serif;
+    --mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace;
+    --dot-model:#b45309; --dot-funding:#3f7a4e; --dot-policy:#8a5a83;
+    --dot-app:#2f7d7a; --dot-oss:#5b6470; --dot-research:#7a6a9a; --dot-other:#a89f90;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#14110d; --card:#1d1814; --ink:#f1ebe0; --muted:#a79d8c; --faint:#6f665a;
+      --hairline:#2b251e; --border:#372d21;
+      --ember:#e5a05c; --ember-deep:#f2bc7d; --gold:#d9a441;
+      --dot-model:#e5a05c; --dot-funding:#82bd8d; --dot-policy:#c69dc2;
+      --dot-app:#82c6c1; --dot-oss:#9aa3ad; --dot-research:#b3a1d6; --dot-other:#8d8474;
+    }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","PingFang SC","Hiragino Sans GB","Microsoft JhengHei","Noto Sans TC",sans-serif;
+    line-height:1.75;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:680px;margin:0 auto;padding:36px 16px 72px}
+  .masthead{margin-bottom:30px}
+  .brand{display:flex;align-items:center;gap:9px;margin-bottom:14px}
+  .brand .mark{width:9px;height:9px;background:var(--ember);border-radius:2px;flex-shrink:0}
+  .brand .bt{font-family:var(--mono);font-size:11px;letter-spacing:.3em;color:var(--muted)}
+  .masthead h1{font-family:var(--serif);font-size:36px;font-weight:700;margin:0 0 8px;letter-spacing:.08em}
+  .dateline{font-size:14.5px;color:var(--muted);margin:0 0 4px}
+  .dayline{font-family:var(--mono);font-size:11px;letter-spacing:.22em;color:var(--faint);margin:0 0 4px}
+  .meta{font-size:12.5px;color:var(--faint);margin:0}
+  .signal{height:3px;margin-top:20px;border-radius:2px;
+    background:linear-gradient(90deg,var(--ember) 0%,var(--gold) 45%,transparent 100%)}
+  .hero{font-family:var(--serif);font-size:15.5px;line-height:1.85;margin:0 0 30px}
+  section{margin-bottom:38px}
+  .sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:16px}
+  .sec-num{font-family:var(--mono);font-size:12px;color:var(--ember);letter-spacing:.1em;flex-shrink:0}
+  .sec-head h2{font-size:15px;margin:0;letter-spacing:.14em;font-weight:700;flex-shrink:0}
+  .sec-head .rule{flex:1;height:1px;background:var(--hairline);transform:translateY(-4px)}
+  .tldr{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:20px 20px 20px 12px}
+  .tldr ol{margin:0;padding-left:26px}
+  .tldr li{margin:8px 0;font-size:14px}
+  .tldr li::marker{font-family:var(--mono);font-size:12px;color:var(--ember)}
+  .tldr a{color:var(--ink);text-decoration:none;border-bottom:1px dotted var(--faint)}
+  .tldr a:hover{color:var(--ember);border-bottom-color:var(--ember)}
+  .top3{display:grid;gap:10px}
+  .mini{position:relative;background:var(--card);border:1px solid var(--border);border-radius:12px;
+    padding:15px 18px 15px 20px;overflow:hidden}
+  .mini::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;
+    background:linear-gradient(var(--ember),var(--gold))}
+  .mini .rank{font-family:var(--mono);font-size:11px;letter-spacing:.18em;color:var(--ember);display:block;margin-bottom:6px}
+  .mini a{color:var(--ink);text-decoration:none;font-weight:700;font-size:15px}
+  .mini a:hover{color:var(--ember)}
+  .mini p{margin:7px 0 0;font-size:13.5px;color:var(--muted)}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:14px;
+    padding:22px 20px;margin-bottom:14px;scroll-margin-top:16px}
+  .card .head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+  .num{font-family:var(--mono);font-size:12px;color:var(--faint);letter-spacing:.08em}
+  .card.is-top .num{color:var(--ember);font-weight:700}
+  .tag{display:inline-flex;align-items:center;font-size:11.5px;padding:2px 10px;border-radius:999px;
+    border:1px solid var(--border);color:var(--muted)}
+  .tag::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--dot,var(--faint));margin-right:7px;flex-shrink:0}
+  .tag-model{--dot:var(--dot-model)}
+  .tag-funding{--dot:var(--dot-funding)}
+  .tag-policy{--dot:var(--dot-policy)}
+  .tag-app{--dot:var(--dot-app)}
+  .tag-oss{--dot:var(--dot-oss)}
+  .tag-research{--dot:var(--dot-research)}
+  .tag-other{--dot:var(--dot-other)}
+  .card h3{font-family:var(--serif);font-size:19px;margin:2px 0 5px;line-height:1.55;font-weight:700}
+  .card .en{font-size:12.5px;color:var(--faint);margin:0 0 10px;font-style:italic}
+  .card .lede{font-size:14px;color:var(--muted);margin:0 0 12px;padding-left:10px;border-left:2px solid var(--ember)}
+  .card p.body{font-size:14.5px;margin:0 0 10px;text-align:justify}
+  .card .foot{margin-top:14px;padding-top:12px;border-top:1px dashed var(--hairline);
+    font-size:12.5px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 14px}
+  .card .foot a{color:var(--ember);text-decoration:none}
+  .card .foot a:hover{text-decoration:underline}
+  .card .foot .note{flex-basis:100%}
+  .src-label{font-weight:700;color:var(--muted)}
+  footer{border-top:1px solid var(--hairline);padding-top:20px;color:var(--muted);font-size:13px}
+  footer p{margin:0}
+  @media (max-width:560px){
+    .masthead h1{font-size:29px}
+    .card{padding:18px 16px}
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header class="masthead">
+    <div class="brand"><span class="mark"></span><span class="bt">AI DAILY BRIEFING</span></div>
+    <h1>AI 每日早報</h1>
+    <p class="dateline">2026 年 12 月 24 日 · 星期四</p>
+    <p class="dayline">THURSDAY · 台北時間</p>
+    <p class="meta">時間視窗：2026-12-23 09:00 至 2026-12-24 09:00（台北時間）· 共 15 條</p>
+    <div class="signal"></div>
+  </header>
+  <p class="hero">過去 24 小時，奧特曼呼籲美國新設聯邦 AI 機關並限制 AI 相對人類的智慧程度，據路透中國考慮以稀土管制回應美國晶片法案，Z.ai 公開 GLM-5.4 開放權重。據報 OpenAI 2027 年算力帳單至少 900 億美元，輝達 2026 年投資 AI 公司至少 700 億美元，台股重挫 1,396 點，台灣保險大語言模型 InsurLLM 啟動。</p>
+  <section>
+    <div class="sec-head"><span class="sec-num">01</span><h2>一句話速覽</h2><span class="rule"></span></div>
+    <div class="tldr"><ol>
+      <li><a href="#card-1">OpenAI 執行長奧特曼 12 月 23 日在 X 發文，呼籲美國政府新設聯邦 AI 機關，同時保護公眾免於 AI 危害，並確保大眾取得 AI 及其效益。他稱模型已在某些重要方面比人更聰明，這是需要聯邦政府關注的質變。擬議機關只聚焦最具能力的 AI 實驗室與合理上可能造成災難性危害的系統，並施加共同能力上限與安全案例要求。奧特曼表示機關最終須限制 AI 相對人類可有多聰明，以確保人類掌控未來，上限可隨人類能力提升而提高。目前尚無法案或白宮支持的證據，其他 AI 領袖亦未公開回應，前沿實驗室主動要求聯邦監管成為政策討論新焦點。</a></li>
+      <li><a href="#card-2">美國國會 12 月 21 日通過晶片出口法案，施壓荷蘭、日本等盟友收緊對中設備銷售。據路透 12 月 23 日引述兩名知情人士，北京考慮擴大稀土出口限制，甚至全面禁止，並可能擴及含中國稀土的外國製晶片設備。路透明言無法確定北京是否已決定實施、或針對哪些市場，不能寫成禁令已經定案。中國佔全球磁鐵用精煉稀土產量 91%、高性能燒結永磁體 94%，數字為國際能源署 2024 年統計。消息後美國稀土股上漲，MP Materials 漲 10.4%、USA Rare Earth 漲 23%，晶片管制與稀土反制可能互相升級。</a></li>
+      <li><a href="#card-3">Z.ai 12 月 23 日在 Hugging Face 公開旗艦模型 GLM-5.4 的開放權重，該模型早於 11 月 23 日已在自家產品上線。檢查點約 7,540 億參數，MXFP8 格式約 780GB、282 個檔案，另有約 1.5TB 的 BF16 版本。架構為 Z.ai 首個迴圈 Transformer，磁碟存 78 層、中段 28 層執行兩次，等效 106 層，上下文約 104.9 萬 token。授權為自訂 GLM-5.4 License，模型即服務業者若 12 個月營收逾門檻，商用前須通過 Z.ai 安全審查，門檻同日由 100 億美元下修至 10 億美元。API 定價每百萬輸入 token 1.40 美元、輸出 4.40 美元，獨立跑分尚未驗證，廠商等級說法不能當事實。</a></li>
+      <li><a href="#card-4">The Information 依已揭露合約承諾、OpenAI 先前預測與知情人士說法估算，OpenAI 2027 年算力付款至少 900 億美元，2028 年為 1,200 億至 1,600 億美元。900 億美元約佔其 2027 年預估營收 1,050 億美元的 86%，實際金額取決於算力交付與部署時程。報導並稱 OpenAI 計畫至 2030 年累計投入 7,500 億美元於算力，2026 與 2027 年現金消耗分別約 450 億與 400 億美元。財務長 Sarah Friar 本月稍早表示公司持有 1,300 億美元現金，OpenAI 已向美國證管會秘密提交 S-1 草案。外界預期可能於 2027 年上半年上市，但時程、估值與規模均未定案，本條數字全程屬據報估算。</a></li>
+      <li><a href="#card-5">CNBC 依輝達申報文件、已宣布交易與 Dealroom 資料統計，輝達 2026 年投入 AI 相關公司與基礎設施專案至少 700 億美元，參與 148 輪融資，高於 2025 年的 97 輪。其 12 月 9 日申報的季報顯示，截至 10 月 25 日的九個月內買入 581 億美元股權證券，遠高於前一年同期約 50 億美元。季末至 12 月 7 日另買入或承諾約 110 億美元，具名投資包括 Anthropic 股份 100 億美元。CoreWeave、Nebius、Lumentum、Coherent、Marvell 各約 20 億美元，三大前沿實驗室融資中輝達的個別出資額未揭露。700 億美元為媒體彙總估算而非稽核數字，投資鞏固客戶採用輝達硬體，也加深資金循環疑慮。</a></li>
+      <li><a href="#card-6">SK hynix 計畫投入 13.4 兆韓元、約 100 億美元至新設外部基金，聚焦 AI 與半導體，以把握長期成長並提升投資報酬。資金將於 2027 年 1 月至 12 月以現金按季分期投入，採間接投資方式。公司尚未揭露基金經理人、共同投資人或目標公司，金額與時程可能依投資進度及經營環境調整。其 2026 年 9 月底淨現金約 98.7 兆韓元，承諾規模約佔一成四。此舉把 AI 記憶體景氣帶來的現金轉向股權布局而非直接擴充產能，且屬上限承諾，不等於已全數撥付。</a></li>
+      <li><a href="#card-7">網路安全大廠 Palo Alto Networks 12 月 23 日宣布收購以色列新創 Terra Security，官方未揭露金額。以色列媒體 Calcalist 報導約 5.5 億美元、Globes 估約 5 億美元，兩者不一致且未經雙方證實。Terra 以 AI 代理搭配人工，持續模擬攻擊企業網路與網頁應用，找出可被實際利用的弱點。該公司 2024 年成立、累計募資 3,800 萬美元，交易預計於 Palo Alto Networks 2027 會計年度第三季完成，仍待慣常交割條件。Terra 技術將整合進 Cortex 平台與 Unit 42 服務，顯示 AI 代理同時成為攻擊與防禦工具，攻防競賽正加速。</a></li>
+      <li><a href="#card-8">Anthropic 12 月 21 日發布 Claude Opus 5.6 與 Sonnet 5.6，並加入密碼學相關安全分類器，涵蓋數論、複雜度理論與量子演算法等領域。多名數學家 12 月 23 日向 The Verge 表示，連與密碼學無關的算術幾何與基礎數論問題也被拒，或降級至 Opus 5.5。蘇黎世聯邦理工學院博士生初步測試稱 MathArena 題目約半數被拒，此為個人初步測試、非官方數字。Anthropic 自報分類器在自家測試中觸發率低於 0.1% 工作階段，與專門研究者的實際體驗落差大。爭議核心是防範密碼攻擊與正常數學研究的界線如何劃分，過嚴護欄正侵蝕專業用戶信任。</a></li>
+      <li><a href="#card-9">面壁智能 12 月 23 日在北京 TechDay 發布全雙工全模態智能體 MiniCPM-o 5.5，同場推出 AgentCPM。模型採 MoE 架構，總參數 350 億、推理啟用約 30 億，邊看、邊聽、邊說之外加入即時推理與工具呼叫。官方公布 Omni-StreamingEval 75.1 分、FDB v1.5 88.3 分，皆為廠商自測、未經第三方複測。當天稍晚開放線上體驗，權重與授權尚未公開，後續開源沒有日期。端側全模態智能體把即時互動壓進小啟用參數，實際工具呼叫完整度仍待公開權重驗證。</a></li>
+      <li><a href="#card-10">台股 12 月 23 日開低走低，加權指數收 37,271.13 點，下跌 1,396.36 點、跌幅 3.61%，失守 38,000 點與 5 日、10 日線。成交值約 7,081 億至 7,092 億元，兩家媒體數字略有差異。台積電收 2,065 元、跌 3.73%，鴻海跌 2.66%，台達電跌 6.6%，聯發科跌 5.9%，多檔千金股與載板、散熱族群跌停。市場歸因於美國晶片出口管制法案持續發酵、前一晚費城半導體指數重挫逾 4%，以及標普調降輝達評等的連鎖效應。資安與生技股逆勢亮燈，分析師認為法案對台股應為短期衝擊，後續觀察 37,000 點支撐。</a></li>
+      <li><a href="#card-11">在金管會政策指導與數位發展部支持下，金融科技產業聯盟 12 月 23 日正式啟動台灣金融大語言模型保險版 InsurLLM，接續今年 4 月的銀行版專案。專案由國泰人壽擔任召集單位，34 家壽險、產險與再保險業者響應，並與保發中心、金融消費評議中心及政大金融科技研究中心合作。目標產出包括繁體中文與台灣保險法規理解模型、數十年公開法規與條款語料庫、知識與安全邊界評測機制，以及同業共用平台。訓練資料明確不納入客戶個人資料，AI 定位為輔助工具，不取代人工核保與理賠決策。首版模型預計 2027 年第四季推出，供同業帶回自有場域串接，以降低對海外模型與單一供應商的依賴。</a></li>
+      <li><a href="#card-12">中國互聯網絡信息中心 12 月 23 日在北京發布第 58 次中國互聯網絡發展狀況統計報告。截至 2026 年 9 月，中國網民 11.34 億、網路普及率 80.7%。生成式 AI 用戶 7.11 億，較 2025 年 12 月增加 1.09 億，人口普及率 50.6%，首度過半。40 歲及以上用戶占比合計 35.7%，顯示使用向中老年群體擴散。截至 2026 年 10 月累計 1,245 款生成式 AI 服務完成備案、955 款應用或功能完成登記，報告稱重點行業 AI 整體滲透率突破 80%，為報告口徑。</a></li>
+      <li><a href="#card-13">上海 12 月 23 日上午舉行新聞通氣會，介紹 AI 驅動創新創業生態實施意見與配套滬十條。政策對象為以 AI 驅動經營的初創微型企業，即一人公司型態。市區兩級依託社區發放詞元補貼，每家每月最高 5,000 元人民幣、累計最高 5 萬元，採免申即享、即用即補。培育成效顯著的社區每年最高可獲 500 萬元人民幣獎勵，政策同時鼓勵政府、事業單位與國企開放場景與首批訂單。實施意見文件本身落款 12 月 18 日，12 月 23 日是對外說明與媒體發布節點，地方政府開始直接補貼模型用量。</a></li>
+      <li><a href="#card-14">Artificial Analysis 12 月 23 日榜單顯示，Kling 4.5 Preview 同時登頂文生影片與圖生影片雙榜。文生影片 Elo 1,269 分、圖生影片 1,246 分，皆居榜首。圖生影片領先第二名約 59 分，文生影片僅領先第二名 Meta Muse Video 2 的 1,262 分共 7 分，信賴區間重疊，差距未拉開。模型支援單次最長 45 秒生成與 16,000 token 提示詞，本體早於 12 月 14 日發布。影片生成榜首易主但文生影片優勢在誤差範圍內，後續榜單更新可能迅速翻盤。</a></li>
+      <li><a href="#card-15">OpenAI 12 月 23 日在 Agents API 測試版加入三個可自訂的預建代理，分別處理 GitHub 拉取請求程式碼審查、持續整合失敗診斷與安全審查。三者源自 OpenAI 內部工程工具的提示與設定，皆以唯讀 GitHub 權限運作，不能合併、核准或修改程式碼。CI 診斷代理會找第一個相關錯誤並比對先前執行紀錄，安全審查代理則專注漏洞檢查。OpenAI 未公布準確率、誤報率或獨立定價，效果數字無自報亦無第三方驗證。此舉把內部代理工作流程產品化，直接與開發者工具新創競爭。</a></li>
+    </ol></div>
+  </section>
+  <section>
+    <div class="sec-head"><span class="sec-num">02</span><h2>今日頭條</h2><span class="rule"></span></div>
+    <div class="top3">
+      <div class="mini"><span class="rank">01</span><a href="#card-1">奧特曼呼籲美國新設聯邦 AI 機關，稱模型已在重要方面比人更聰明</a><p>OpenAI 執行長奧特曼 12 月 23 日在 X 發文，呼籲美國政府新設聯邦 AI 機關，同時保護公眾免於 AI 危害，並確保大眾取得 AI 及其效益。他稱模型已在某些重要方面比人更聰明，這是需要聯邦政府關注的質變。擬議機關只聚焦最具能力的 AI 實驗室與合理上可能造成災難性危害的系統，並施加共同能力上限與安全案例要求。奧特曼表示機關最終須限制 AI 相對人類可有多聰明，以確保人類掌控未來，上限可隨人類能力提升而提高。目前尚無法案或白宮支持的證據，其他 AI 領袖亦未公開回應，前沿實驗室主動要求聯邦監管成為政策討論新焦點。</p></div>
+      <div class="mini"><span class="rank">02</span><a href="#card-2">據路透，中國考慮擴大稀土出口管制，回應美國 AI 晶片法案</a><p>美國國會 12 月 21 日通過晶片出口法案，施壓荷蘭、日本等盟友收緊對中設備銷售。據路透 12 月 23 日引述兩名知情人士，北京考慮擴大稀土出口限制，甚至全面禁止，並可能擴及含中國稀土的外國製晶片設備。路透明言無法確定北京是否已決定實施、或針對哪些市場，不能寫成禁令已經定案。中國佔全球磁鐵用精煉稀土產量 91%、高性能燒結永磁體 94%，數字為國際能源署 2024 年統計。消息後美國稀土股上漲，MP Materials 漲 10.4%、USA Rare Earth 漲 23%，晶片管制與稀土反制可能互相升級。</p></div>
+      <div class="mini"><span class="rank">03</span><a href="#card-3">Z.ai 公開 GLM-5.4 開放權重，754B 迴圈 Transformer、授權門檻同日下修</a><p>Z.ai 12 月 23 日在 Hugging Face 公開旗艦模型 GLM-5.4 的開放權重，該模型早於 11 月 23 日已在自家產品上線。檢查點約 7,540 億參數，MXFP8 格式約 780GB、282 個檔案，另有約 1.5TB 的 BF16 版本。架構為 Z.ai 首個迴圈 Transformer，磁碟存 78 層、中段 28 層執行兩次，等效 106 層，上下文約 104.9 萬 token。授權為自訂 GLM-5.4 License，模型即服務業者若 12 個月營收逾門檻，商用前須通過 Z.ai 安全審查，門檻同日由 100 億美元下修至 10 億美元。API 定價每百萬輸入 token 1.40 美元、輸出 4.40 美元，獨立跑分尚未驗證，廠商等級說法不能當事實。</p></div>
+    </div>
+  </section>
+  <section>
+    <div class="sec-head"><span class="sec-num">03</span><h2>全部資訊</h2><span class="rule"></span></div>
+    <article class="card is-top" id="card-1">
+      <div class="head"><span class="num">01</span><span class="tag tag-policy">政策</span></div>
+      <h3>奧特曼呼籲美國新設聯邦 AI 機關，稱模型已在重要方面比人更聰明</h3>
+      <p class="en">Sam Altman proposes a new federal agency, says AI safety &#x27;requires the attention of the federal government&#x27;</p>
+      <p class="lede">OpenAI 執行長奧特曼 12 月 23 日在 X 發文，呼籲美國政府新設聯邦 AI 機關，同時保護公眾免於 AI 危害，並確保大眾取得 AI 及其效益。他稱模型已在某些重要方面比人更聰明，這是需要聯邦政府關注的質變。擬議機關只聚焦最具能力的 AI 實驗室與合理上可能造成災難性危害的系統，並施加共同能力上限與安全案例要求。奧特曼表示機關最終須限制 AI 相對人類可有多聰明，以確保人類掌控未來，上限可隨人類能力提升而提高。目前尚無法案或白宮支持的證據，其他 AI 領袖亦未公開回應，前沿實驗室主動要求聯邦監管成為政策討論新焦點。</p>
+      <p class="body">OpenAI 執行長奧特曼 12 月 23 日在 X 發文，呼籲美國政府新設聯邦 AI 機關，同時保護公眾免於 AI 危害，並確保大眾取得 AI 及其效益。</p>
+      <p class="body">他稱模型已在某些重要方面比人更聰明，這是需要聯邦政府關注的質變。</p>
+      <p class="body">擬議機關只聚焦最具能力的 AI 實驗室與合理上可能造成災難性危害的系統，並施加共同能力上限與安全案例要求。</p>
+      <p class="body">奧特曼表示機關最終須限制 AI 相對人類可有多聰明，以確保人類掌控未來，上限可隨人類能力提升而提高。</p>
+      <p class="body">目前尚無法案或白宮支持的證據，其他 AI 領袖亦未公開回應，前沿實驗室主動要求聯邦監管成為政策討論新焦點。註：TechCrunch 與 SiliconANGLE 同指 12 月 23 日 X 貼文；目前無法案或白宮支持證據，其他 AI 領袖未公開回應。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/" target="_blank" rel="noopener">TechCrunch</a><a href="https://siliconangle.com/2026/12/23/sam-altman-wants-the-us-government-to-create-a-federal-agency-to-regulate-ai-systems/" target="_blank" rel="noopener">SiliconANGLE</a><span class="note">TechCrunch 與 SiliconANGLE 同指 12 月 23 日 X 貼文；目前無法案或白宮支持證據，其他 AI 領袖未公開回應。</span></div>
+    </article>
+    <article class="card is-top" id="card-2">
+      <div class="head"><span class="num">02</span><span class="tag tag-policy">政策</span></div>
+      <h3>據路透，中國考慮擴大稀土出口管制，回應美國 AI 晶片法案</h3>
+      <p class="en">China weighs broader rare earth export curbs in showdown over US chip bill, sources say</p>
+      <p class="lede">美國國會 12 月 21 日通過晶片出口法案，施壓荷蘭、日本等盟友收緊對中設備銷售。據路透 12 月 23 日引述兩名知情人士，北京考慮擴大稀土出口限制，甚至全面禁止，並可能擴及含中國稀土的外國製晶片設備。路透明言無法確定北京是否已決定實施、或針對哪些市場，不能寫成禁令已經定案。中國佔全球磁鐵用精煉稀土產量 91%、高性能燒結永磁體 94%，數字為國際能源署 2024 年統計。消息後美國稀土股上漲，MP Materials 漲 10.4%、USA Rare Earth 漲 23%，晶片管制與稀土反制可能互相升級。</p>
+      <p class="body">美國國會 12 月 21 日通過晶片出口法案，施壓荷蘭、日本等盟友收緊對中設備銷售。</p>
+      <p class="body">據路透 12 月 23 日引述兩名知情人士，北京考慮擴大稀土出口限制，甚至全面禁止，並可能擴及含中國稀土的外國製晶片設備。</p>
+      <p class="body">路透明言無法確定北京是否已決定實施、或針對哪些市場，不能寫成禁令已經定案。</p>
+      <p class="body">中國佔全球磁鐵用精煉稀土產量 91%、高性能燒結永磁體 94%，數字為國際能源署 2024 年統計。</p>
+      <p class="body">消息後美國稀土股上漲，MP Materials 漲 10.4%、USA Rare Earth 漲 23%，晶片管制與稀土反制可能互相升級。註：路透 12 月 23 日引述知情人士，屬單一原始來源，已降級為「據路透」寫法；北京是否已決定實施未確認。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/" target="_blank" rel="noopener">路透</a><a href="https://www.reuters.com/world/china/us-rare-earth-miners-rally-after-reuters-report-china-export-curbs-2026-12-23/" target="_blank" rel="noopener">路透（市場反應）</a><span class="note">路透 12 月 23 日引述知情人士，屬單一原始來源，已降級為「據路透」寫法；北京是否已決定實施未確認。</span></div>
+    </article>
+    <article class="card is-top" id="card-3">
+      <div class="head"><span class="num">03</span><span class="tag tag-oss">開源</span></div>
+      <h3>Z.ai 公開 GLM-5.4 開放權重，754B 迴圈 Transformer、授權門檻同日下修</h3>
+      <p class="en">Z.ai releases GLM-5.4&#x27;s open weights: a 754B Loop Transformer in a 780 GB download, under a licence that tightened the same afternoon</p>
+      <p class="lede">Z.ai 12 月 23 日在 Hugging Face 公開旗艦模型 GLM-5.4 的開放權重，該模型早於 11 月 23 日已在自家產品上線。檢查點約 7,540 億參數，MXFP8 格式約 780GB、282 個檔案，另有約 1.5TB 的 BF16 版本。架構為 Z.ai 首個迴圈 Transformer，磁碟存 78 層、中段 28 層執行兩次，等效 106 層，上下文約 104.9 萬 token。授權為自訂 GLM-5.4 License，模型即服務業者若 12 個月營收逾門檻，商用前須通過 Z.ai 安全審查，門檻同日由 100 億美元下修至 10 億美元。API 定價每百萬輸入 token 1.40 美元、輸出 4.40 美元，獨立跑分尚未驗證，廠商等級說法不能當事實。</p>
+      <p class="body">Z.ai 12 月 23 日在 Hugging Face 公開旗艦模型 GLM-5.4 的開放權重，該模型早於 11 月 23 日已在自家產品上線。</p>
+      <p class="body">檢查點約 7,540 億參數，MXFP8 格式約 780GB、282 個檔案，另有約 1.5TB 的 BF16 版本。</p>
+      <p class="body">架構為 Z.ai 首個迴圈 Transformer，磁碟存 78 層、中段 28 層執行兩次，等效 106 層，上下文約 104.9 萬 token。</p>
+      <p class="body">授權為自訂 GLM-5.4 License，模型即服務業者若 12 個月營收逾門檻，商用前須通過 Z.ai 安全審查，門檻同日由 100 億美元下修至 10 億美元。</p>
+      <p class="body">API 定價每百萬輸入 token 1.40 美元、輸出 4.40 美元，獨立跑分尚未驗證，廠商等級說法不能當事實。註：方案 B 通過：兩來源同指 12 月 23 日 Hugging Face 公開權重，倉庫首個提交 11:21 UTC；模型本體 11 月 23 日已上線，本次不是首發。獨立跑分未驗證。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://gpujournal.ai/story/z-ai-glm-5-4-open-weights-dec-23" target="_blank" rel="noopener">GPUJournal</a><a href="https://tsnmedia.org/zai-glm-5-4-open-weights/" target="_blank" rel="noopener">TSN Media</a><span class="note">方案 B 通過：兩來源同指 12 月 23 日 Hugging Face 公開權重，倉庫首個提交 11:21 UTC；模型本體 11 月 23 日已上線，本次不是首發。獨立跑分未驗證。</span></div>
+    </article>
+    <article class="card" id="card-4">
+      <div class="head"><span class="num">04</span><span class="tag tag-funding">融資</span></div>
+      <h3>據 The Information 分析，OpenAI 2027 年算力付款至少 900 億美元</h3>
+      <p class="en">OpenAI Faces $90B+ 2027 Compute Bill and $120B-$160B in 2028, Fueling First-Half IPO Push</p>
+      <p class="lede">The Information 依已揭露合約承諾、OpenAI 先前預測與知情人士說法估算，OpenAI 2027 年算力付款至少 900 億美元，2028 年為 1,200 億至 1,600 億美元。900 億美元約佔其 2027 年預估營收 1,050 億美元的 86%，實際金額取決於算力交付與部署時程。報導並稱 OpenAI 計畫至 2030 年累計投入 7,500 億美元於算力，2026 與 2027 年現金消耗分別約 450 億與 400 億美元。財務長 Sarah Friar 本月稍早表示公司持有 1,300 億美元現金，OpenAI 已向美國證管會秘密提交 S-1 草案。外界預期可能於 2027 年上半年上市，但時程、估值與規模均未定案，本條數字全程屬據報估算。</p>
+      <p class="body">The Information 依已揭露合約承諾、OpenAI 先前預測與知情人士說法估算，OpenAI 2027 年算力付款至少 900 億美元，2028 年為 1,200 億至 1,600 億美元。</p>
+      <p class="body">900 億美元約佔其 2027 年預估營收 1,050 億美元的 86%，實際金額取決於算力交付與部署時程。</p>
+      <p class="body">報導並稱 OpenAI 計畫至 2030 年累計投入 7,500 億美元於算力，2026 與 2027 年現金消耗分別約 450 億與 400 億美元。</p>
+      <p class="body">財務長 Sarah Friar 本月稍早表示公司持有 1,300 億美元現金，OpenAI 已向美國證管會秘密提交 S-1 草案。</p>
+      <p class="body">外界預期可能於 2027 年上半年上市，但時程、估值與規模均未定案，本條數字全程屬據報估算。註：單一原始分析的轉述，已降級為「據 The Information 分析」；數字為估算，非 OpenAI 揭露，上市時程未定案。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://investinglive.com/news/openai-s-90-billion-computing-bill-may-force-its-ipo-will-the-market-have-another-case-of-indigestion/" target="_blank" rel="noopener">investingLive</a><a href="https://aiweekly.co/alerts/openai-faces-90b-2027-compute-bill-pressuring-ipo-push" target="_blank" rel="noopener">AI Weekly</a><span class="note">單一原始分析的轉述，已降級為「據 The Information 分析」；數字為估算，非 OpenAI 揭露，上市時程未定案。</span></div>
+    </article>
+    <article class="card" id="card-5">
+      <div class="head"><span class="num">05</span><span class="tag tag-funding">融資</span></div>
+      <h3>CNBC 統計：輝達 2026 年投入 AI 公司至少 700 億美元，參與 148 輪融資</h3>
+      <p class="en">Nvidia&#x27;s $70 billion investment spree in 2026 deepens AI companies&#x27; reliance on chipmaker</p>
+      <p class="lede">CNBC 依輝達申報文件、已宣布交易與 Dealroom 資料統計，輝達 2026 年投入 AI 相關公司與基礎設施專案至少 700 億美元，參與 148 輪融資，高於 2025 年的 97 輪。其 12 月 9 日申報的季報顯示，截至 10 月 25 日的九個月內買入 581 億美元股權證券，遠高於前一年同期約 50 億美元。季末至 12 月 7 日另買入或承諾約 110 億美元，具名投資包括 Anthropic 股份 100 億美元。CoreWeave、Nebius、Lumentum、Coherent、Marvell 各約 20 億美元，三大前沿實驗室融資中輝達的個別出資額未揭露。700 億美元為媒體彙總估算而非稽核數字，投資鞏固客戶採用輝達硬體，也加深資金循環疑慮。</p>
+      <p class="body">CNBC 依輝達申報文件、已宣布交易與 Dealroom 資料統計，輝達 2026 年投入 AI 相關公司與基礎設施專案至少 700 億美元，參與 148 輪融資，高於 2025 年的 97 輪。</p>
+      <p class="body">其 12 月 9 日申報的季報顯示，截至 10 月 25 日的九個月內買入 581 億美元股權證券，遠高於前一年同期約 50 億美元。</p>
+      <p class="body">季末至 12 月 7 日另買入或承諾約 110 億美元，具名投資包括 Anthropic 股份 100 億美元。</p>
+      <p class="body">CoreWeave、Nebius、Lumentum、Coherent、Marvell 各約 20 億美元，三大前沿實驗室融資中輝達的個別出資額未揭露。</p>
+      <p class="body">700 億美元為媒體彙總估算而非稽核數字，投資鞏固客戶採用輝達硬體，也加深資金循環疑慮。註：據 CNBC 12 月 23 日統計，為媒體彙總估算非稽核數字，輝達未置評；全年累計不可寫成單日投資。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html" target="_blank" rel="noopener">CNBC</a><a href="https://newsfilter.io/articles/nvidias-70-billion-investment-spree-in-2026-deepens-ai-companies-reliance-on-13a8827388e7534494f104d7b13fa341" target="_blank" rel="noopener">Newsfilter（轉載 CNBC）</a><span class="note">據 CNBC 12 月 23 日統計，為媒體彙總估算非稽核數字，輝達未置評；全年累計不可寫成單日投資。</span></div>
+    </article>
+    <article class="card" id="card-6">
+      <div class="head"><span class="num">06</span><span class="tag tag-funding">融資</span></div>
+      <h3>SK hynix 董事會通過 2027 年投入 13.4 兆韓元 AI 與半導體外部基金</h3>
+      <p class="en">SK Hynix to Commit $10 Billion to AI, Semiconductor Fund</p>
+      <p class="lede">SK hynix 計畫投入 13.4 兆韓元、約 100 億美元至新設外部基金，聚焦 AI 與半導體，以把握長期成長並提升投資報酬。資金將於 2027 年 1 月至 12 月以現金按季分期投入，採間接投資方式。公司尚未揭露基金經理人、共同投資人或目標公司，金額與時程可能依投資進度及經營環境調整。其 2026 年 9 月底淨現金約 98.7 兆韓元，承諾規模約佔一成四。此舉把 AI 記憶體景氣帶來的現金轉向股權布局而非直接擴充產能，且屬上限承諾，不等於已全數撥付。</p>
+      <p class="body">SK hynix 計畫投入 13.4 兆韓元、約 100 億美元至新設外部基金，聚焦 AI 與半導體，以把握長期成長並提升投資報酬。</p>
+      <p class="body">資金將於 2027 年 1 月至 12 月以現金按季分期投入，採間接投資方式。</p>
+      <p class="body">公司尚未揭露基金經理人、共同投資人或目標公司，金額與時程可能依投資進度及經營環境調整。</p>
+      <p class="body">其 2026 年 9 月底淨現金約 98.7 兆韓元，承諾規模約佔一成四。</p>
+      <p class="body">此舉把 AI 記憶體景氣帶來的現金轉向股權布局而非直接擴充產能，且屬上限承諾，不等於已全數撥付。註：董事會決議日為 12 月 23 日韓國時間，申報於當晚至隔日清晨揭露；承諾為上限性質，不等於已全數撥付。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund" target="_blank" rel="noopener">Bloomberg</a><a href="https://longbridge.com/en/news/309630526" target="_blank" rel="noopener">Longbridge</a><span class="note">董事會決議日為 12 月 23 日韓國時間，申報於當晚至隔日清晨揭露；承諾為上限性質，不等於已全數撥付。</span></div>
+    </article>
+    <article class="card" id="card-7">
+      <div class="head"><span class="num">07</span><span class="tag tag-funding">融資</span></div>
+      <h3>Palo Alto Networks 收購 Terra Security，AI 代理主動模擬攻擊查弱點</h3>
+      <p class="en">Palo Alto Networks to acquire Terra Security to tackle AI security threats</p>
+      <p class="lede">網路安全大廠 Palo Alto Networks 12 月 23 日宣布收購以色列新創 Terra Security，官方未揭露金額。以色列媒體 Calcalist 報導約 5.5 億美元、Globes 估約 5 億美元，兩者不一致且未經雙方證實。Terra 以 AI 代理搭配人工，持續模擬攻擊企業網路與網頁應用，找出可被實際利用的弱點。該公司 2024 年成立、累計募資 3,800 萬美元，交易預計於 Palo Alto Networks 2027 會計年度第三季完成，仍待慣常交割條件。Terra 技術將整合進 Cortex 平台與 Unit 42 服務，顯示 AI 代理同時成為攻擊與防禦工具，攻防競賽正加速。</p>
+      <p class="body">網路安全大廠 Palo Alto Networks 12 月 23 日宣布收購以色列新創 Terra Security，官方未揭露金額。</p>
+      <p class="body">以色列媒體 Calcalist 報導約 5.5 億美元、Globes 估約 5 億美元，兩者不一致且未經雙方證實。</p>
+      <p class="body">Terra 以 AI 代理搭配人工，持續模擬攻擊企業網路與網頁應用，找出可被實際利用的弱點。</p>
+      <p class="body">該公司 2024 年成立、累計募資 3,800 萬美元，交易預計於 Palo Alto Networks 2027 會計年度第三季完成，仍待慣常交割條件。</p>
+      <p class="body">Terra 技術將整合進 Cortex 平台與 Unit 42 服務，顯示 AI 代理同時成為攻擊與防禦工具，攻防競賽正加速。註：方案 B 通過：公司新聞稿與 TechCrunch 同指 12 月 23 日宣布；金額官方未公布，媒體估計 5 億至 5.5 億美元不一致。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/" target="_blank" rel="noopener">TechCrunch</a><a href="https://www.morningstar.com/news/pr-newswire/20261223sf25977/palo-alto-networks-to-acquire-terra-security-bringing-agentic-offensive-security-to-defenders" target="_blank" rel="noopener">Morningstar／PR Newswire</a><span class="note">方案 B 通過：公司新聞稿與 TechCrunch 同指 12 月 23 日宣布；金額官方未公布，媒體估計 5 億至 5.5 億美元不一致。</span></div>
+    </article>
+    <article class="card" id="card-8">
+      <div class="head"><span class="num">08</span><span class="tag tag-model">模型</span></div>
+      <h3>Claude 新安全過濾器誤擋大量數學研究，數學家批幾乎不能用</h3>
+      <p class="en">Claude is refusing to do a ton of math now</p>
+      <p class="lede">Anthropic 12 月 21 日發布 Claude Opus 5.6 與 Sonnet 5.6，並加入密碼學相關安全分類器，涵蓋數論、複雜度理論與量子演算法等領域。多名數學家 12 月 23 日向 The Verge 表示，連與密碼學無關的算術幾何與基礎數論問題也被拒，或降級至 Opus 5.5。蘇黎世聯邦理工學院博士生初步測試稱 MathArena 題目約半數被拒，此為個人初步測試、非官方數字。Anthropic 自報分類器在自家測試中觸發率低於 0.1% 工作階段，與專門研究者的實際體驗落差大。爭議核心是防範密碼攻擊與正常數學研究的界線如何劃分，過嚴護欄正侵蝕專業用戶信任。</p>
+      <p class="body">Anthropic 12 月 21 日發布 Claude Opus 5.6 與 Sonnet 5.6，並加入密碼學相關安全分類器，涵蓋數論、複雜度理論與量子演算法等領域。</p>
+      <p class="body">多名數學家 12 月 23 日向 The Verge 表示，連與密碼學無關的算術幾何與基礎數論問題也被拒，或降級至 Opus 5.5。</p>
+      <p class="body">蘇黎世聯邦理工學院博士生初步測試稱 MathArena 題目約半數被拒，此為個人初步測試、非官方數字。</p>
+      <p class="body">Anthropic 自報分類器在自家測試中觸發率低於 0.1% 工作階段，與專門研究者的實際體驗落差大。</p>
+      <p class="body">爭議核心是防範密碼攻擊與正常數學研究的界線如何劃分，過嚴護欄正侵蝕專業用戶信任。註：模型 12 月 21 日發布屬視窗外背景，本條只報 12 月 23 日研究者回報與爭議；個人初步測試非官方數字。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.atlasnews.ai/articles/technology/claude-is-refusing-to-do-a-ton-of-math-now" target="_blank" rel="noopener">The Verge（經 AtlasNews 轉載）</a><a href="https://i10x.ai/news/claude-opus-5-6-safeguards-refuse-routine-math-crypto-notes-fuzzing" target="_blank" rel="noopener">i10X News</a><span class="note">模型 12 月 21 日發布屬視窗外背景，本條只報 12 月 23 日研究者回報與爭議；個人初步測試非官方數字。</span></div>
+    </article>
+    <article class="card" id="card-9">
+      <div class="head"><span class="num">09</span><span class="tag tag-model">模型</span></div>
+      <h3>面壁智能發布 MiniCPM-o 5.5 全雙工全模態智能體，後續開源</h3>
+      <p class="en">未確認</p>
+      <p class="lede">面壁智能 12 月 23 日在北京 TechDay 發布全雙工全模態智能體 MiniCPM-o 5.5，同場推出 AgentCPM。模型採 MoE 架構，總參數 350 億、推理啟用約 30 億，邊看、邊聽、邊說之外加入即時推理與工具呼叫。官方公布 Omni-StreamingEval 75.1 分、FDB v1.5 88.3 分，皆為廠商自測、未經第三方複測。當天稍晚開放線上體驗，權重與授權尚未公開，後續開源沒有日期。端側全模態智能體把即時互動壓進小啟用參數，實際工具呼叫完整度仍待公開權重驗證。</p>
+      <p class="body">面壁智能 12 月 23 日在北京 TechDay 發布全雙工全模態智能體 MiniCPM-o 5.5，同場推出 AgentCPM。</p>
+      <p class="body">模型採 MoE 架構，總參數 350 億、推理啟用約 30 億，邊看、邊聽、邊說之外加入即時推理與工具呼叫。</p>
+      <p class="body">官方公布 Omni-StreamingEval 75.1 分、FDB v1.5 88.3 分，皆為廠商自測、未經第三方複測。</p>
+      <p class="body">當天稍晚開放線上體驗，權重與授權尚未公開，後續開源沒有日期。</p>
+      <p class="body">端側全模態智能體把即時互動壓進小啟用參數，實際工具呼叫完整度仍待公開權重驗證。註：方案 B 通過：兩來源同指 12 月 23 日北京 TechDay 發布；權重尚未公開，「後續開源」不得寫成已開源，跑分為廠商自測。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.ithome.com/1/046/442.htm" target="_blank" rel="noopener">IT之家</a><a href="https://www.allagent.wiki/blog/minicpm-o-5-5-omni-agent-techday-20261223/" target="_blank" rel="noopener">All Agent 百科</a><span class="note">方案 B 通過：兩來源同指 12 月 23 日北京 TechDay 發布；權重尚未公開，「後續開源」不得寫成已開源，跑分為廠商自測。</span></div>
+    </article>
+    <article class="card" id="card-10">
+      <div class="head"><span class="num">10</span><span class="tag tag-other">其他</span></div>
+      <h3>台股崩跌 1,396 點失守 38,000 點，AI 股成重災區、台積電跌 3.73%</h3>
+      <p class="en">未確認</p>
+      <p class="lede">台股 12 月 23 日開低走低，加權指數收 37,271.13 點，下跌 1,396.36 點、跌幅 3.61%，失守 38,000 點與 5 日、10 日線。成交值約 7,081 億至 7,092 億元，兩家媒體數字略有差異。台積電收 2,065 元、跌 3.73%，鴻海跌 2.66%，台達電跌 6.6%，聯發科跌 5.9%，多檔千金股與載板、散熱族群跌停。市場歸因於美國晶片出口管制法案持續發酵、前一晚費城半導體指數重挫逾 4%，以及標普調降輝達評等的連鎖效應。資安與生技股逆勢亮燈，分析師認為法案對台股應為短期衝擊，後續觀察 37,000 點支撐。</p>
+      <p class="body">台股 12 月 23 日開低走低，加權指數收 37,271.13 點，下跌 1,396.36 點、跌幅 3.61%，失守 38,000 點與 5 日、10 日線。</p>
+      <p class="body">成交值約 7,081 億至 7,092 億元，兩家媒體數字略有差異。</p>
+      <p class="body">台積電收 2,065 元、跌 3.73%，鴻海跌 2.66%，台達電跌 6.6%，聯發科跌 5.9%，多檔千金股與載板、散熱族群跌停。</p>
+      <p class="body">市場歸因於美國晶片出口管制法案持續發酵、前一晚費城半導體指數重挫逾 4%，以及標普調降輝達評等的連鎖效應。</p>
+      <p class="body">資安與生技股逆勢亮燈，分析師認為法案對台股應為短期衝擊，後續觀察 37,000 點支撐。註：兩來源同指 12 月 23 日收盤；成交值兩來源略有差異，內文採約數並註明。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.ctee.com.tw/news/20261223701239-430201" target="_blank" rel="noopener">工商時報</a><a href="https://m.cnyes.com/news/id/6702566" target="_blank" rel="noopener">鉅亨網</a><span class="note">兩來源同指 12 月 23 日收盤；成交值兩來源略有差異，內文採約數並註明。</span></div>
+    </article>
+    <article class="card" id="card-11">
+      <div class="head"><span class="num">11</span><span class="tag tag-app">應用</span></div>
+      <h3>台灣保險大語言模型 InsurLLM 啟動，34 家保險業者響應</h3>
+      <p class="en">未確認</p>
+      <p class="lede">在金管會政策指導與數位發展部支持下，金融科技產業聯盟 12 月 23 日正式啟動台灣金融大語言模型保險版 InsurLLM，接續今年 4 月的銀行版專案。專案由國泰人壽擔任召集單位，34 家壽險、產險與再保險業者響應，並與保發中心、金融消費評議中心及政大金融科技研究中心合作。目標產出包括繁體中文與台灣保險法規理解模型、數十年公開法規與條款語料庫、知識與安全邊界評測機制，以及同業共用平台。訓練資料明確不納入客戶個人資料，AI 定位為輔助工具，不取代人工核保與理賠決策。首版模型預計 2027 年第四季推出，供同業帶回自有場域串接，以降低對海外模型與單一供應商的依賴。</p>
+      <p class="body">在金管會政策指導與數位發展部支持下，金融科技產業聯盟 12 月 23 日正式啟動台灣金融大語言模型保險版 InsurLLM，接續今年 4 月的銀行版專案。</p>
+      <p class="body">專案由國泰人壽擔任召集單位，34 家壽險、產險與再保險業者響應，並與保發中心、金融消費評議中心及政大金融科技研究中心合作。</p>
+      <p class="body">目標產出包括繁體中文與台灣保險法規理解模型、數十年公開法規與條款語料庫、知識與安全邊界評測機制，以及同業共用平台。</p>
+      <p class="body">訓練資料明確不納入客戶個人資料，AI 定位為輔助工具，不取代人工核保與理賠決策。</p>
+      <p class="body">首版模型預計 2027 年第四季推出，供同業帶回自有場域串接，以降低對海外模型與單一供應商的依賴。註：方案 B 通過：兩來源同指 12 月 23 日宣布啟動；首版模型預計 2027 年第四季，不可寫成已上線。來源不在固定清單，屬台灣重大條目破例。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.ctee.com.tw/news/20261223702077-430305" target="_blank" rel="noopener">工商時報</a><a href="https://news.cnyes.com/news/id/6702902" target="_blank" rel="noopener">鉅亨網</a><span class="note">方案 B 通過：兩來源同指 12 月 23 日宣布啟動；首版模型預計 2027 年第四季，不可寫成已上線。來源不在固定清單，屬台灣重大條目破例。</span></div>
+    </article>
+    <article class="card" id="card-12">
+      <div class="head"><span class="num">12</span><span class="tag tag-research">研究</span></div>
+      <h3>中國生成式 AI 用戶達 7.11 億，普及率首度過半至 50.6%</h3>
+      <p class="en">未確認</p>
+      <p class="lede">中國互聯網絡信息中心 12 月 23 日在北京發布第 58 次中國互聯網絡發展狀況統計報告。截至 2026 年 9 月，中國網民 11.34 億、網路普及率 80.7%。生成式 AI 用戶 7.11 億，較 2025 年 12 月增加 1.09 億，人口普及率 50.6%，首度過半。40 歲及以上用戶占比合計 35.7%，顯示使用向中老年群體擴散。截至 2026 年 10 月累計 1,245 款生成式 AI 服務完成備案、955 款應用或功能完成登記，報告稱重點行業 AI 整體滲透率突破 80%，為報告口徑。</p>
+      <p class="body">中國互聯網絡信息中心 12 月 23 日在北京發布第 58 次中國互聯網絡發展狀況統計報告。</p>
+      <p class="body">截至 2026 年 9 月，中國網民 11.34 億、網路普及率 80.7%。</p>
+      <p class="body">生成式 AI 用戶 7.11 億，較 2025 年 12 月增加 1.09 億，人口普及率 50.6%，首度過半。</p>
+      <p class="body">40 歲及以上用戶占比合計 35.7%，顯示使用向中老年群體擴散。</p>
+      <p class="body">截至 2026 年 10 月累計 1,245 款生成式 AI 服務完成備案、955 款應用或功能完成登記，報告稱重點行業 AI 整體滲透率突破 80%，為報告口徑。註：多來源同指 12 月 23 日發布第 58 次報告；數據截至 2026 年 9 月，備案數截至 10 月。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.ithome.com/1/046/234.htm" target="_blank" rel="noopener">IT之家</a><a href="https://www.c114.com.cn/4app/3542/a1323203.html" target="_blank" rel="noopener">C114 通信網</a><span class="note">多來源同指 12 月 23 日發布第 58 次報告；數據截至 2026 年 9 月，備案數截至 10 月。</span></div>
+    </article>
+    <article class="card" id="card-13">
+      <div class="head"><span class="num">13</span><span class="tag tag-policy">政策</span></div>
+      <h3>上海推出滬十條支援一人公司，每家每月最高 5,000 元人民幣詞元補貼</h3>
+      <p class="en">未確認</p>
+      <p class="lede">上海 12 月 23 日上午舉行新聞通氣會，介紹 AI 驅動創新創業生態實施意見與配套滬十條。政策對象為以 AI 驅動經營的初創微型企業，即一人公司型態。市區兩級依託社區發放詞元補貼，每家每月最高 5,000 元人民幣、累計最高 5 萬元，採免申即享、即用即補。培育成效顯著的社區每年最高可獲 500 萬元人民幣獎勵，政策同時鼓勵政府、事業單位與國企開放場景與首批訂單。實施意見文件本身落款 12 月 18 日，12 月 23 日是對外說明與媒體發布節點，地方政府開始直接補貼模型用量。</p>
+      <p class="body">上海 12 月 23 日上午舉行新聞通氣會，介紹 AI 驅動創新創業生態實施意見與配套滬十條。</p>
+      <p class="body">政策對象為以 AI 驅動經營的初創微型企業，即一人公司型態。</p>
+      <p class="body">市區兩級依託社區發放詞元補貼，每家每月最高 5,000 元人民幣、累計最高 5 萬元，採免申即享、即用即補。</p>
+      <p class="body">培育成效顯著的社區每年最高可獲 500 萬元人民幣獎勵，政策同時鼓勵政府、事業單位與國企開放場景與首批訂單。</p>
+      <p class="body">實施意見文件本身落款 12 月 18 日，12 月 23 日是對外說明與媒體發布節點，地方政府開始直接補貼模型用量。註：雙來源同指 12 月 23 日上午新聞通氣會；政策文件落款 12 月 18 日，須與對外說明日區分。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.shyp.gov.cn/shypq/yshj-zcjd/20261223/519203.html" target="_blank" rel="noopener">上海市楊浦區人民政府</a><a href="https://www.stcn.com/article/detail/4393438.html" target="_blank" rel="noopener">證券時報</a><span class="note">雙來源同指 12 月 23 日上午新聞通氣會；政策文件落款 12 月 18 日，須與對外說明日區分。</span></div>
+    </article>
+    <article class="card" id="card-14">
+      <div class="head"><span class="num">14</span><span class="tag tag-model">模型</span></div>
+      <h3>Kling 4.5 Preview 登頂 Artificial Analysis 文生、圖生影片雙榜</h3>
+      <p class="en">Kling 4.5 Preview Tops Two AI Video Leaderboards</p>
+      <p class="lede">Artificial Analysis 12 月 23 日榜單顯示，Kling 4.5 Preview 同時登頂文生影片與圖生影片雙榜。文生影片 Elo 1,269 分、圖生影片 1,246 分，皆居榜首。圖生影片領先第二名約 59 分，文生影片僅領先第二名 Meta Muse Video 2 的 1,262 分共 7 分，信賴區間重疊，差距未拉開。模型支援單次最長 45 秒生成與 16,000 token 提示詞，本體早於 12 月 14 日發布。影片生成榜首易主但文生影片優勢在誤差範圍內，後續榜單更新可能迅速翻盤。</p>
+      <p class="body">Artificial Analysis 12 月 23 日榜單顯示，Kling 4.5 Preview 同時登頂文生影片與圖生影片雙榜。</p>
+      <p class="body">文生影片 Elo 1,269 分、圖生影片 1,246 分，皆居榜首。</p>
+      <p class="body">圖生影片領先第二名約 59 分，文生影片僅領先第二名 Meta Muse Video 2 的 1,262 分共 7 分，信賴區間重疊，差距未拉開。</p>
+      <p class="body">模型支援單次最長 45 秒生成與 16,000 token 提示詞，本體早於 12 月 14 日發布。</p>
+      <p class="body">影片生成榜首易主但文生影片優勢在誤差範圍內，後續榜單更新可能迅速翻盤。註：方案 B 通過登頂日期：兩來源同指 12 月 23 日榜單；模型本體 12 月 14 日發布，不得寫成當日發布。文生影片領先僅 7 分，信賴區間重疊。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://tw.tradingview.com/news/gelonghui:ad4e4e34bacdf:0/" target="_blank" rel="noopener">TradingView（格隆匯）</a><a href="https://ainewscove.com/news/20810/" target="_blank" rel="noopener">AI News Cove</a><span class="note">方案 B 通過登頂日期：兩來源同指 12 月 23 日榜單；模型本體 12 月 14 日發布，不得寫成當日發布。文生影片領先僅 7 分，信賴區間重疊。</span></div>
+    </article>
+    <article class="card" id="card-15">
+      <div class="head"><span class="num">15</span><span class="tag tag-app">應用</span></div>
+      <h3>OpenAI 在 Agents API 加入三個預建代理：程式碼審查、CI 診斷、安全審查</h3>
+      <p class="en">未確認</p>
+      <p class="lede">OpenAI 12 月 23 日在 Agents API 測試版加入三個可自訂的預建代理，分別處理 GitHub 拉取請求程式碼審查、持續整合失敗診斷與安全審查。三者源自 OpenAI 內部工程工具的提示與設定，皆以唯讀 GitHub 權限運作，不能合併、核准或修改程式碼。CI 診斷代理會找第一個相關錯誤並比對先前執行紀錄，安全審查代理則專注漏洞檢查。OpenAI 未公布準確率、誤報率或獨立定價，效果數字無自報亦無第三方驗證。此舉把內部代理工作流程產品化，直接與開發者工具新創競爭。</p>
+      <p class="body">OpenAI 12 月 23 日在 Agents API 測試版加入三個可自訂的預建代理，分別處理 GitHub 拉取請求程式碼審查、持續整合失敗診斷與安全審查。</p>
+      <p class="body">三者源自 OpenAI 內部工程工具的提示與設定，皆以唯讀 GitHub 權限運作，不能合併、核准或修改程式碼。</p>
+      <p class="body">CI 診斷代理會找第一個相關錯誤並比對先前執行紀錄，安全審查代理則專注漏洞檢查。</p>
+      <p class="body">OpenAI 未公布準確率、誤報率或獨立定價，效果數字無自報亦無第三方驗證。</p>
+      <p class="body">此舉把內部代理工作流程產品化，直接與開發者工具新創競爭。註：方案 B 通過：兩獨立來源同給 12 月 23 日 19:46 UTC 前後；英文原標題未確認，準確率與定價未公布。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://ai-tracker.rootstudio.io/news/2026-12-23-openai-agents-api-prebuilt-agents" target="_blank" rel="noopener">AI Tracker</a><a href="https://emergent.fm/news/671" target="_blank" rel="noopener">Emergent</a><span class="note">方案 B 通過：兩獨立來源同給 12 月 23 日 19:46 UTC 前後；英文原標題未確認，準確率與定價未公布。</span></div>
+    </article>
+  </section>
+  <footer>
+  <p>本期 15 條，時間視窗為 2026-12-23 09:00 至 2026-12-24 09:00（台北時間）。方案 B：發布類 GLM-5.4 權重、Palo Alto 收購宣布、MiniCPM-o 5.5、InsurLLM 啟動、Kling 登頂、OpenAI 預建代理皆雙來源核對事件日期，通過；中國稀土與 OpenAI 算力帳單為單一原始來源，降級為「據報導」寫法。</p>
+  <p>邊界說明：GLM-5.4 模型 11 月 23 日上線、12 月 23 日只公開權重；Claude 模型 12 月 21 日發布、本條報 12 月 23 日回報；Kling 模型 12 月 14 日發布、12 月 23 日登頂；上海政策文件落款 12 月 18 日、12 月 23 日通氣會；中國用戶數據截至 9 月。跑分與金額多為廠商自報、媒體統計或榜單口徑，未經獨立複現者已註明。InsurLLM 與台股來源不在固定清單內，屬台灣重大條目破例。</p>
+  <p>排除說明（事件日在視窗外或上一期已報）：OpenAI Animating worlds（台北 12 月 23 日 08:00，視窗前一小時）、ChatGPT 金融版更新、Microsoft Copilot 加入 Claude 5.6、DeepMind 安全監督代理、Devin 登陸 iOS、Friend 吊墜月費、白宮 AI 法律備忘錄、零一萬物萬策（12 月 22 日發布）、Google Cloud 刪文致歉、晶片法案表決本身（12 月 21 日）。未收錄：SenseNova Decision 4B、百度小搭、宇樹 G1-D、GPT-5.6 Sol 停用、Hugging Face 本地模型榜、Cloudflare 承諾移除、英國就業法庭 AI 指引、Qnity 新竹廠區、中科 AI 算力中心。</p>
+  <p>未讀取或讀取受限：VentureBeat RSS 以搜尋代替、The Verge 與 Ars Technica 原站受限以轉載核實、Bloomberg Technology RSS 以搜尋與 RSS 標題核對、36 氪與鈦媒體經轉載或聚合頁、機器之心與雷鋒網與新智元與虎嗅與數位時代未取得視窗內原文；X、Reddit、知乎未直接讀取。跑分榜：Artificial Analysis 影片雙榜登頂已納入第 14 條，其餘六榜視窗內無新登頂、超車或新模型上榜。</p>
+  </footer>
+</div>
+</body>
+</html>
