@@ -1,0 +1,1028 @@
+{
+  "_說明": "AI 每日早報 2026-12-25 第四十六期真實資料。時間視窗：2026-12-24 09:00 至 2026-12-25 09:00（台北時間）。本期 15 條；發布類條目依方案 B 以兩個獨立來源核對事件日期，單一來源者已降級為「據報導」並於備註說明。",
+  "dateline": "2026 年 12 月 25 日 · 星期五",
+  "dayLine": "FRIDAY · 台北時間",
+  "entries": [
+    {
+      "anchor": "card-1",
+      "category": "政策",
+      "en": "Meta Smart Glasses Banned in Netherlands on Privacy Concerns",
+      "entryNo": 1,
+      "is_top3": true,
+      "n": 1,
+      "note": "方案 B 通過：Bloomberg、TechCrunch 與路透轉載同指阿姆斯特丹地方法院 12 月 24 日作出臨時裁定；上訴期間仍生效，罰款自 2027 年 1 月 18 日起算。",
+      "one_line_summary": "阿姆斯特丹地方法院 12 月 24 日裁定，Meta 智慧眼鏡外觀與一般眼鏡無異、錄影指示燈效果有限，使偷拍過於容易，足以構成大規模、結構性的隱私侵害，命令立即停止在荷蘭販售。法院同時禁止 Meta 處理荷蘭居民的錄影錄音，或用於訓練 AI 模型，除非具備 GDPR 合法依據。原告為荷蘭消費者協會 Consumentenbond 與權利團體 Offlimits、The Firewall，對眼鏡夥伴 EssilorLuxottica 的主張則被駁回。違規罰款為每日 10 萬歐元、上限 1,000 萬歐元，自 2027 年 1 月 18 日起算。Meta 表示裁定基於不正確的評估、將提出上訴；此為全球對攝影智慧眼鏡最嚴厲的限制之一，可能鼓勵歐洲其他地區跟進執法。",
+      "one_line_summary_en": "An Amsterdam district court ruled on December 24 that Meta's smart glasses look like ordinary eyewear and their recording light is ineffective, making covert filming too easy and amounting to large-scale, structural privacy harm, and ordered sales in the Netherlands to stop immediately. The court also barred Meta from processing Dutch residents' recordings or using them to train AI models without a lawful basis under the GDPR. The plaintiffs were Dutch consumer association Consumentenbond and rights groups Offlimits and The Firewall, while claims against eyewear partner EssilorLuxottica were dismissed. Penalties run to 100,000 euros per day, capped at 10 million euros, starting January 18, 2027. Meta said the ruling rests on an incorrect assessment and that it will appeal; the order is among the toughest worldwide on camera glasses and could encourage enforcement elsewhere in Europe.",
+      "paras": [
+        "阿姆斯特丹地方法院 12 月 24 日裁定，Meta 智慧眼鏡外觀與一般眼鏡無異、錄影指示燈效果有限，使偷拍過於容易，足以構成大規模、結構性的隱私侵害，命令立即停止在荷蘭販售。",
+        "法院同時禁止 Meta 處理荷蘭居民的錄影錄音，或用於訓練 AI 模型，除非具備 GDPR 合法依據。",
+        "原告為荷蘭消費者協會 Consumentenbond 與權利團體 Offlimits、The Firewall，對眼鏡夥伴 EssilorLuxottica 的主張則被駁回。",
+        "違規罰款為每日 10 萬歐元、上限 1,000 萬歐元，自 2027 年 1 月 18 日起算。",
+        "Meta 表示裁定基於不正確的評估、將提出上訴；此為全球對攝影智慧眼鏡最嚴厲的限制之一，可能鼓勵歐洲其他地區跟進執法。"
+      ],
+      "paras_en": [
+        "An Amsterdam district court ruled on December 24 that Meta's smart glasses look like ordinary eyewear and their recording light is ineffective, making covert filming too easy and amounting to large-scale, structural privacy harm, and ordered sales in the Netherlands to stop immediately.",
+        "The court also barred Meta from processing Dutch residents' recordings or using them to train AI models without a lawful basis under the GDPR.",
+        "The plaintiffs were Dutch consumer association Consumentenbond and rights groups Offlimits and The Firewall, while claims against eyewear partner EssilorLuxottica were dismissed.",
+        "Penalties run to 100,000 euros per day, capped at 10 million euros, starting January 18, 2027.",
+        "Meta said the ruling rests on an incorrect assessment and that it will appeal; the order is among the toughest worldwide on camera glasses and could encourage enforcement elsewhere in Europe."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-24/meta-smart-glasses-banned-in-netherlands-over-privacy-concerns-my1k4dgu"
+        },
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "Bloomberg",
+          "published_at": "2026-12-24T12:47:51Z",
+          "timezone": "GMT",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-24/meta-smart-glasses-banned-in-netherlands-over-privacy-concerns-my1k4dgu"
+        },
+        {
+          "name": "TechCrunch",
+          "published_at": "2026-12-24T05:45:00-08:00",
+          "timezone": "PST",
+          "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
+        }
+      ],
+      "summary_zh": "阿姆斯特丹地方法院 12 月 24 日裁定，Meta 智慧眼鏡外觀與一般眼鏡無異、錄影指示燈效果有限，使偷拍過於容易，足以構成大規模、結構性的隱私侵害，命令立即停止在荷蘭販售。法院同時禁止 Meta 處理荷蘭居民的錄影錄音，或用於訓練 AI 模型，除非具備 GDPR 合法依據。原告為荷蘭消費者協會 Consumentenbond 與權利團體 Offlimits、The Firewall，對眼鏡夥伴 EssilorLuxottica 的主張則被駁回。違規罰款為每日 10 萬歐元、上限 1,000 萬歐元，自 2027 年 1 月 18 日起算。Meta 表示裁定基於不正確的評估、將提出上訴；此為全球對攝影智慧眼鏡最嚴厲的限制之一，可能鼓勵歐洲其他地區跟進執法。",
+      "summary_en": "An Amsterdam district court ruled on December 24 that Meta's smart glasses look like ordinary eyewear and their recording light is ineffective, making covert filming too easy and amounting to large-scale, structural privacy harm, and ordered sales in the Netherlands to stop immediately. The court also barred Meta from processing Dutch residents' recordings or using them to train AI models without a lawful basis under the GDPR. The plaintiffs were Dutch consumer association Consumentenbond and rights groups Offlimits and The Firewall, while claims against eyewear partner EssilorLuxottica were dismissed. Penalties run to 100,000 euros per day, capped at 10 million euros, starting January 18, 2027. Meta said the ruling rests on an incorrect assessment and that it will appeal; the order is among the toughest worldwide on camera glasses and could encourage enforcement elsewhere in Europe.",
+      "tag": "policy",
+      "tagLabel": "政策",
+      "title": "荷蘭法院下令 Meta 立即停售智慧眼鏡，禁止以荷蘭居民錄影訓練 AI",
+      "title_en": "Meta Smart Glasses Banned in Netherlands on Privacy Concerns",
+      "title_zh": "荷蘭法院下令 Meta 立即停售智慧眼鏡，禁止以荷蘭居民錄影訓練 AI"
+    },
+    {
+      "anchor": "card-2",
+      "category": "政策",
+      "en": "Singapore to Bring Criminal Charges in Megaspeed Probe",
+      "entryNo": 2,
+      "is_top3": true,
+      "n": 2,
+      "note": "方案 B 通過：Bloomberg 與 CNN 同指 12 月 24 日曝光的法院紀錄與 12 月 28 日開庭日期；輝達本身未被指控，Megaspeed 先前否認不法。",
+      "one_line_summary": "新加坡檢方將於 12 月 28 日對雲端公司 Megaspeed International 提出兩項刑事指控，依據《貪污、販毒及其他嚴重罪行（沒收利益）法》，涉及轉移或移出犯罪所得。公司若定罪，每項最高罰款 100 萬新加坡元、約 77 萬美元，或犯罪所得兩倍，取較高者。Megaspeed 是輝達晶片疑似轉運中國案的核心，自 2025 年 2 月起在新加坡受查，美國亦在調查，美方本月已起訴中國商人 Shuwei Shao，涉 25 億美元伺服器走私計畫。新加坡財政部 12 月 21 日才宣布派檢查員調查 Megaspeed 等四家公司，刑事指控是進一步升級。輝達本身未被指控；出口管制執法從行政調查走向刑事起訴，晶片轉運鏈的法律風險明顯升高。",
+      "one_line_summary_en": "Singapore prosecutors will bring two criminal charges against cloud firm Megaspeed International on December 28 under the Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act, over transferring or removing criminal proceeds. If convicted, the company faces fines of up to S$1 million, about US$770,000, per charge or twice the proceeds, whichever is higher. Megaspeed sits at the centre of suspected Nvidia chip diversion to China, under investigation in Singapore since February 2025 and also in the United States, where Chinese businessman Shuwei Shao was charged this month over a US$2.5 billion server smuggling scheme. Singapore's finance ministry announced inspectors for Megaspeed and three other firms only on December 21, making criminal charges a further escalation. Nvidia itself is not charged; export-control enforcement moving from administrative probes to criminal prosecution raises legal risk across the chip diversion chain.",
+      "paras": [
+        "新加坡檢方將於 12 月 28 日對雲端公司 Megaspeed International 提出兩項刑事指控，依據《貪污、販毒及其他嚴重罪行（沒收利益）法》，涉及轉移或移出犯罪所得。",
+        "公司若定罪，每項最高罰款 100 萬新加坡元、約 77 萬美元，或犯罪所得兩倍，取較高者。",
+        "Megaspeed 是輝達晶片疑似轉運中國案的核心，自 2025 年 2 月起在新加坡受查，美國亦在調查，美方本月已起訴中國商人 Shuwei Shao，涉 25 億美元伺服器走私計畫。",
+        "新加坡財政部 12 月 21 日才宣布派檢查員調查 Megaspeed 等四家公司，刑事指控是進一步升級。",
+        "輝達本身未被指控；出口管制執法從行政調查走向刑事起訴，晶片轉運鏈的法律風險明顯升高。"
+      ],
+      "paras_en": [
+        "Singapore prosecutors will bring two criminal charges against cloud firm Megaspeed International on December 28 under the Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act, over transferring or removing criminal proceeds.",
+        "If convicted, the company faces fines of up to S$1 million, about US$770,000, per charge or twice the proceeds, whichever is higher.",
+        "Megaspeed sits at the centre of suspected Nvidia chip diversion to China, under investigation in Singapore since February 2025 and also in the United States, where Chinese businessman Shuwei Shao was charged this month over a US$2.5 billion server smuggling scheme.",
+        "Singapore's finance ministry announced inspectors for Megaspeed and three other firms only on December 21, making criminal charges a further escalation.",
+        "Nvidia itself is not charged; export-control enforcement moving from administrative probes to criminal prosecution raises legal risk across the chip diversion chain."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-24/singapore-to-bring-criminal-charges-in-megaspeed-probe"
+        },
+        {
+          "label": "CNN",
+          "url": "https://www.cnn.com/2026/12/24/business/megaspeed-criminal-charges-singapore-intl?cid=external-feeds_iluminar_meta"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "Bloomberg",
+          "published_at": "2026-12-24T04:43:27Z",
+          "timezone": "GMT",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-24/singapore-to-bring-criminal-charges-in-megaspeed-probe"
+        },
+        {
+          "name": "CNN",
+          "published_at": "2026-12-24",
+          "timezone": "未確認",
+          "url": "https://www.cnn.com/2026/12/24/business/megaspeed-criminal-charges-singapore-intl?cid=external-feeds_iluminar_meta"
+        }
+      ],
+      "summary_zh": "新加坡檢方將於 12 月 28 日對雲端公司 Megaspeed International 提出兩項刑事指控，依據《貪污、販毒及其他嚴重罪行（沒收利益）法》，涉及轉移或移出犯罪所得。公司若定罪，每項最高罰款 100 萬新加坡元、約 77 萬美元，或犯罪所得兩倍，取較高者。Megaspeed 是輝達晶片疑似轉運中國案的核心，自 2025 年 2 月起在新加坡受查，美國亦在調查，美方本月已起訴中國商人 Shuwei Shao，涉 25 億美元伺服器走私計畫。新加坡財政部 12 月 21 日才宣布派檢查員調查 Megaspeed 等四家公司，刑事指控是進一步升級。輝達本身未被指控；出口管制執法從行政調查走向刑事起訴，晶片轉運鏈的法律風險明顯升高。",
+      "summary_en": "Singapore prosecutors will bring two criminal charges against cloud firm Megaspeed International on December 28 under the Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act, over transferring or removing criminal proceeds. If convicted, the company faces fines of up to S$1 million, about US$770,000, per charge or twice the proceeds, whichever is higher. Megaspeed sits at the centre of suspected Nvidia chip diversion to China, under investigation in Singapore since February 2025 and also in the United States, where Chinese businessman Shuwei Shao was charged this month over a US$2.5 billion server smuggling scheme. Singapore's finance ministry announced inspectors for Megaspeed and three other firms only on December 21, making criminal charges a further escalation. Nvidia itself is not charged; export-control enforcement moving from administrative probes to criminal prosecution raises legal risk across the chip diversion chain.",
+      "tag": "policy",
+      "tagLabel": "政策",
+      "title": "新加坡將對 Megaspeed 提出刑事指控，輝達晶片走私調查升級",
+      "title_en": "Singapore to Bring Criminal Charges in Megaspeed Probe",
+      "title_zh": "新加坡將對 Megaspeed 提出刑事指控，輝達晶片走私調查升級"
+    },
+    {
+      "anchor": "card-3",
+      "category": "模型",
+      "en": "未確認",
+      "entryNo": 3,
+      "is_top3": true,
+      "n": 3,
+      "note": "單一主要來源：多家二手報導皆源自馬斯克 12 月 24 日 22:08 UTC 的 X 貼文，xAI 未發官方公告、跑分或定價，已降級為「據馬斯克表示」；英文原標題未確認。",
+      "one_line_summary": "據馬斯克 12 月 24 日在 X 表示，xAI 決定 Grok 4.8 改用 1.8 兆參數迴圈模型，因其遠勝原定的 1.7 兆非迴圈版本。該模型目前處於強化學習階段、表現仍在提升，預計聖誕節後不久推出至少 beta 版。依 12 月 17 至 18 日原路線圖，1.7T 本為 Grok 4.8，1.8T 迴圈版原定三至四週後作為 Grok 4.9，如今提前遞補。馬斯克同時表示 3.6T 迴圈模型已開始訓練、用了更多獨特訓練資料，約需 20 天。所有效能說法均為馬斯克單方宣稱，無公開跑分可驗證，實際上線時間與能力仍待官方公告。",
+      "one_line_summary_en": "Elon Musk said on X on December 24 that xAI has switched Grok 4.8 to a 1.8 trillion-parameter looped model because it far outperforms the planned 1.7 trillion non-looped version. The model is in reinforcement learning and still improving, with at least a beta expected shortly after Christmas. Under the December 17 to 18 roadmap, the 1.7T model was to be Grok 4.8 and the 1.8T looped model Grok 4.9 three to four weeks later; it has now been moved up. Musk also said a 3.6T looped model has begun training with more unique training data and will take about 20 days. All performance claims are Musk's alone with no public benchmarks to verify them, so timing and capability await an official announcement.",
+      "paras": [
+        "據馬斯克 12 月 24 日在 X 表示，xAI 決定 Grok 4.8 改用 1.8 兆參數迴圈模型，因其遠勝原定的 1.7 兆非迴圈版本。",
+        "該模型目前處於強化學習階段、表現仍在提升，預計聖誕節後不久推出至少 beta 版。",
+        "依 12 月 17 至 18 日原路線圖，1.7T 本為 Grok 4.8，1.8T 迴圈版原定三至四週後作為 Grok 4.9，如今提前遞補。",
+        "馬斯克同時表示 3.6T 迴圈模型已開始訓練、用了更多獨特訓練資料，約需 20 天。",
+        "所有效能說法均為馬斯克單方宣稱，無公開跑分可驗證，實際上線時間與能力仍待官方公告。"
+      ],
+      "paras_en": [
+        "Elon Musk said on X on December 24 that xAI has switched Grok 4.8 to a 1.8 trillion-parameter looped model because it far outperforms the planned 1.7 trillion non-looped version.",
+        "The model is in reinforcement learning and still improving, with at least a beta expected shortly after Christmas.",
+        "Under the December 17 to 18 roadmap, the 1.7T model was to be Grok 4.8 and the 1.8T looped model Grok 4.9 three to four weeks later; it has now been moved up.",
+        "Musk also said a 3.6T looped model has begun training with more unique training data and will take about 20 days.",
+        "All performance claims are Musk's alone with no public benchmarks to verify them, so timing and capability await an official announcement."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "AI Tracker",
+          "url": "https://ai-tracker.rootstudio.io/news/2026-12-24-musk-grok-4-8-looped-1-8t"
+        },
+        {
+          "label": "SUPERCRZY",
+          "url": "https://supercrzy.com/news/grok-4-8-is-now-the-looped-model-musk-saved-for-4-9"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "AI Tracker",
+          "published_at": "2026-12-24T22:08:59Z",
+          "timezone": "UTC",
+          "url": "https://ai-tracker.rootstudio.io/news/2026-12-24-musk-grok-4-8-looped-1-8t"
+        },
+        {
+          "name": "SUPERCRZY",
+          "published_at": "2026-12-24",
+          "timezone": "未確認",
+          "url": "https://supercrzy.com/news/grok-4-8-is-now-the-looped-model-musk-saved-for-4-9"
+        }
+      ],
+      "summary_zh": "據馬斯克 12 月 24 日在 X 表示，xAI 決定 Grok 4.8 改用 1.8 兆參數迴圈模型，因其遠勝原定的 1.7 兆非迴圈版本。該模型目前處於強化學習階段、表現仍在提升，預計聖誕節後不久推出至少 beta 版。依 12 月 17 至 18 日原路線圖，1.7T 本為 Grok 4.8，1.8T 迴圈版原定三至四週後作為 Grok 4.9，如今提前遞補。馬斯克同時表示 3.6T 迴圈模型已開始訓練、用了更多獨特訓練資料，約需 20 天。所有效能說法均為馬斯克單方宣稱，無公開跑分可驗證，實際上線時間與能力仍待官方公告。",
+      "summary_en": "Elon Musk said on X on December 24 that xAI has switched Grok 4.8 to a 1.8 trillion-parameter looped model because it far outperforms the planned 1.7 trillion non-looped version. The model is in reinforcement learning and still improving, with at least a beta expected shortly after Christmas. Under the December 17 to 18 roadmap, the 1.7T model was to be Grok 4.8 and the 1.8T looped model Grok 4.9 three to four weeks later; it has now been moved up. Musk also said a 3.6T looped model has begun training with more unique training data and will take about 20 days. All performance claims are Musk's alone with no public benchmarks to verify them, so timing and capability await an official announcement.",
+      "tag": "model",
+      "tagLabel": "模型",
+      "title": "據馬斯克表示，Grok 4.8 改用 1.8T 迴圈模型，聖誕節後推 beta",
+      "title_en": "未確認",
+      "title_zh": "據馬斯克表示，Grok 4.8 改用 1.8T 迴圈模型，聖誕節後推 beta"
+    },
+    {
+      "anchor": "card-4",
+      "category": "開源",
+      "en": "Tencent releases Hy4.1 flash, its open model for office work and computer use",
+      "entryNo": 4,
+      "is_top3": false,
+      "n": 4,
+      "note": "方案 B 通過：Hugging Face 倉庫首個提交為 12 月 24 日 04:05 UTC，多家報導同指當日開放權重；公測申請為 12 月 21 日，與權重釋出不同。跑分為廠商自報。",
+      "one_line_summary": "騰訊混元 12 月 24 日在 Hugging Face、ModelScope 與 AtomGit 公布 Hy4.1 flash 權重，並同步提供 INT4 量化版。模型為多模態混合專家架構，總參數約 2,200 億、每 token 激活約 120 億，支援文字與圖片輸入、約 100 萬 token 上下文。BF16 完整版約 440.5GB、INT4 版約 215.4GB，vLLM 與 SGLang 均有首日部署支援。授權為 Tencent Hy License 1.0，基於 Apache 2.0 加商業條款，大型模型即服務業者年營收逾 5,000 萬美元或月活躍逾 1 億須另行授權，不是純 Apache 2.0。騰訊自報 OSWorld 2.1 電腦操作成功率 74.9%、較 Hy4 flash 高 6.8 個百分點，尚無獨立第三方跑分佐證；API 價格維持每百萬輸入 token 人民幣 0.5 元、輸出 2 元。",
+      "one_line_summary_en": "Tencent Hunyuan published Hy4.1 flash weights on Hugging Face, ModelScope and AtomGit on December 24, alongside an INT4 quantised version. The multimodal mixture-of-experts model has about 220 billion total parameters with 12 billion active per token, accepts text and image input, and supports about 1 million tokens of context. The BF16 version is about 440.5GB and the INT4 version about 215.4GB, with day-one vLLM and SGLang deployment support. It uses the Tencent Hy License 1.0, Apache 2.0 plus commercial terms requiring separate licensing for large model-as-a-service providers above US$50 million revenue or 100 million monthly users, so it is not plain Apache 2.0. Tencent reports 74.9% success on OSWorld 2.1 computer-use tasks, up 6.8 points from Hy4 flash, without independent verification yet; API pricing stays at 0.5 yuan per million input tokens and 2 yuan per million output tokens.",
+      "paras": [
+        "騰訊混元 12 月 24 日在 Hugging Face、ModelScope 與 AtomGit 公布 Hy4.1 flash 權重，並同步提供 INT4 量化版。",
+        "模型為多模態混合專家架構，總參數約 2,200 億、每 token 激活約 120 億，支援文字與圖片輸入、約 100 萬 token 上下文。",
+        "BF16 完整版約 440.5GB、INT4 版約 215.4GB，vLLM 與 SGLang 均有首日部署支援。",
+        "授權為 Tencent Hy License 1.0，基於 Apache 2.0 加商業條款，大型模型即服務業者年營收逾 5,000 萬美元或月活躍逾 1 億須另行授權，不是純 Apache 2.0。",
+        "騰訊自報 OSWorld 2.1 電腦操作成功率 74.9%、較 Hy4 flash 高 6.8 個百分點，尚無獨立第三方跑分佐證；API 價格維持每百萬輸入 token 人民幣 0.5 元、輸出 2 元。"
+      ],
+      "paras_en": [
+        "Tencent Hunyuan published Hy4.1 flash weights on Hugging Face, ModelScope and AtomGit on December 24, alongside an INT4 quantised version.",
+        "The multimodal mixture-of-experts model has about 220 billion total parameters with 12 billion active per token, accepts text and image input, and supports about 1 million tokens of context.",
+        "The BF16 version is about 440.5GB and the INT4 version about 215.4GB, with day-one vLLM and SGLang deployment support.",
+        "It uses the Tencent Hy License 1.0, Apache 2.0 plus commercial terms requiring separate licensing for large model-as-a-service providers above US$50 million revenue or 100 million monthly users, so it is not plain Apache 2.0.",
+        "Tencent reports 74.9% success on OSWorld 2.1 computer-use tasks, up 6.8 points from Hy4 flash, without independent verification yet; API pricing stays at 0.5 yuan per million input tokens and 2 yuan per million output tokens."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "36氪（經轉述）",
+          "url": "https://newscrawler.org/en/e/tencent-opens-public-beta-hy4-1-flash-slightly/"
+        },
+        {
+          "label": "AI Release Log",
+          "url": "https://aireleaselog.com/labs/tencent/"
+        },
+        {
+          "label": "Meerkat Updates",
+          "url": "https://meerkatupdates.com/en/posts/tencent-hy4-1-flash-open-weights/"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "36氪（經轉述）",
+          "published_at": "2026-12-24T09:06:00Z",
+          "timezone": "UTC",
+          "url": "https://newscrawler.org/en/e/tencent-opens-public-beta-hy4-1-flash-slightly/"
+        },
+        {
+          "name": "AI Release Log",
+          "published_at": "2026-12-24T04:10:00Z",
+          "timezone": "UTC",
+          "url": "https://aireleaselog.com/labs/tencent/"
+        },
+        {
+          "name": "Meerkat Updates",
+          "published_at": "2026-12-24",
+          "timezone": "未確認",
+          "url": "https://meerkatupdates.com/en/posts/tencent-hy4-1-flash-open-weights/"
+        }
+      ],
+      "summary_zh": "騰訊混元 12 月 24 日在 Hugging Face、ModelScope 與 AtomGit 公布 Hy4.1 flash 權重，並同步提供 INT4 量化版。模型為多模態混合專家架構，總參數約 2,200 億、每 token 激活約 120 億，支援文字與圖片輸入、約 100 萬 token 上下文。BF16 完整版約 440.5GB、INT4 版約 215.4GB，vLLM 與 SGLang 均有首日部署支援。授權為 Tencent Hy License 1.0，基於 Apache 2.0 加商業條款，大型模型即服務業者年營收逾 5,000 萬美元或月活躍逾 1 億須另行授權，不是純 Apache 2.0。騰訊自報 OSWorld 2.1 電腦操作成功率 74.9%、較 Hy4 flash 高 6.8 個百分點，尚無獨立第三方跑分佐證；API 價格維持每百萬輸入 token 人民幣 0.5 元、輸出 2 元。",
+      "summary_en": "Tencent Hunyuan published Hy4.1 flash weights on Hugging Face, ModelScope and AtomGit on December 24, alongside an INT4 quantised version. The multimodal mixture-of-experts model has about 220 billion total parameters with 12 billion active per token, accepts text and image input, and supports about 1 million tokens of context. The BF16 version is about 440.5GB and the INT4 version about 215.4GB, with day-one vLLM and SGLang deployment support. It uses the Tencent Hy License 1.0, Apache 2.0 plus commercial terms requiring separate licensing for large model-as-a-service providers above US$50 million revenue or 100 million monthly users, so it is not plain Apache 2.0. Tencent reports 74.9% success on OSWorld 2.1 computer-use tasks, up 6.8 points from Hy4 flash, without independent verification yet; API pricing stays at 0.5 yuan per million input tokens and 2 yuan per million output tokens.",
+      "tag": "oss",
+      "tagLabel": "開源",
+      "title": "騰訊混元 Hy4.1 flash 開放權重，2,200 億總參數、每 token 激活 120 億",
+      "title_en": "Tencent releases Hy4.1 flash, its open model for office work and computer use",
+      "title_zh": "騰訊混元 Hy4.1 flash 開放權重，2,200 億總參數、每 token 激活 120 億"
+    },
+    {
+      "anchor": "card-5",
+      "category": "模型",
+      "en": "Seedance 2.6 ranks #2 in image-to-video, priciest in all 3",
+      "entryNo": 5,
+      "is_top3": false,
+      "n": 5,
+      "note": "方案 B 通過上榜日期：兩來源同指 12 月 24 日榜單結果；是新上榜前三、不是登頂，圖生影片榜首仍為 Kling 4.5 Preview，且部分測試題目因拒絕真人畫面未完成。",
+      "one_line_summary": "Artificial Analysis 12 月 24 日影片榜顯示，字節跳動 Dreamina Seedance 2.6 在圖生影片榜以 1,217 Elo 排第 2，僅次於 Kling 4.5 Preview 的 1,246 Elo。它在文生影片榜以 1,238 Elo 排第 3，影片編輯榜以 1,218 Elo 排第 3。模型可生成最長 30 秒、帶同步音訊的影片，並接受最多 50 個圖片、影片與音訊參考檔，已在 Dreamina 與 BytePlus API 上線。文生與圖生影片價格同為每分鐘 37.32 美元、編輯每分鐘 44.91 美元，是三榜中最貴的模型，約為 Kling 4.5 Preview 的 2.5 倍。因模型會拒絕疑似真人的起始畫面與來源影片，圖生影片與編輯榜只能完成部分測試題目，引用名次須保留此限制。",
+      "one_line_summary_en": "Artificial Analysis video leaderboards on December 24 put ByteDance's Dreamina Seedance 2.6 second in image-to-video at 1,217 Elo, behind Kling 4.5 Preview at 1,246. It ranked third in text-to-video at 1,238 Elo and third in video editing at 1,218 Elo. The model generates up to 30 seconds with synchronised audio and accepts up to 50 image, video and audio references, and is live on Dreamina and the BytePlus API. Text-to-video and image-to-video both cost US$37.32 per minute and editing US$44.91 per minute, the priciest across all three boards at about 2.5 times Kling 4.5 Preview. Because the model refuses suspected real-person starting frames and source videos, only part of the image-to-video and editing test sets could be completed, a caveat that must accompany the rankings.",
+      "paras": [
+        "Artificial Analysis 12 月 24 日影片榜顯示，字節跳動 Dreamina Seedance 2.6 在圖生影片榜以 1,217 Elo 排第 2，僅次於 Kling 4.5 Preview 的 1,246 Elo。",
+        "它在文生影片榜以 1,238 Elo 排第 3，影片編輯榜以 1,218 Elo 排第 3。",
+        "模型可生成最長 30 秒、帶同步音訊的影片，並接受最多 50 個圖片、影片與音訊參考檔，已在 Dreamina 與 BytePlus API 上線。",
+        "文生與圖生影片價格同為每分鐘 37.32 美元、編輯每分鐘 44.91 美元，是三榜中最貴的模型，約為 Kling 4.5 Preview 的 2.5 倍。",
+        "因模型會拒絕疑似真人的起始畫面與來源影片，圖生影片與編輯榜只能完成部分測試題目，引用名次須保留此限制。"
+      ],
+      "paras_en": [
+        "Artificial Analysis video leaderboards on December 24 put ByteDance's Dreamina Seedance 2.6 second in image-to-video at 1,217 Elo, behind Kling 4.5 Preview at 1,246.",
+        "It ranked third in text-to-video at 1,238 Elo and third in video editing at 1,218 Elo.",
+        "The model generates up to 30 seconds with synchronised audio and accepts up to 50 image, video and audio references, and is live on Dreamina and the BytePlus API.",
+        "Text-to-video and image-to-video both cost US$37.32 per minute and editing US$44.91 per minute, the priciest across all three boards at about 2.5 times Kling 4.5 Preview.",
+        "Because the model refuses suspected real-person starting frames and source videos, only part of the image-to-video and editing test sets could be completed, a caveat that must accompany the rankings."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "IFAI",
+          "url": "https://ifai.io/en/news/dreamina-seedance-video-leaderboard-debut-pricing"
+        },
+        {
+          "label": "AICoder",
+          "url": "https://aicoder.com/news/news-20261225-bytedance-dreamina-seedance-2-6-artificial-analysis-video-leaderboards"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "IFAI",
+          "published_at": "2026-12-24T18:02:42Z",
+          "timezone": "UTC",
+          "url": "https://ifai.io/en/news/dreamina-seedance-video-leaderboard-debut-pricing"
+        },
+        {
+          "name": "AICoder",
+          "published_at": "2026-12-24T18:02:00Z",
+          "timezone": "UTC",
+          "url": "https://aicoder.com/news/news-20261225-bytedance-dreamina-seedance-2-6-artificial-analysis-video-leaderboards"
+        }
+      ],
+      "summary_zh": "Artificial Analysis 12 月 24 日影片榜顯示，字節跳動 Dreamina Seedance 2.6 在圖生影片榜以 1,217 Elo 排第 2，僅次於 Kling 4.5 Preview 的 1,246 Elo。它在文生影片榜以 1,238 Elo 排第 3，影片編輯榜以 1,218 Elo 排第 3。模型可生成最長 30 秒、帶同步音訊的影片，並接受最多 50 個圖片、影片與音訊參考檔，已在 Dreamina 與 BytePlus API 上線。文生與圖生影片價格同為每分鐘 37.32 美元、編輯每分鐘 44.91 美元，是三榜中最貴的模型，約為 Kling 4.5 Preview 的 2.5 倍。因模型會拒絕疑似真人的起始畫面與來源影片，圖生影片與編輯榜只能完成部分測試題目，引用名次須保留此限制。",
+      "summary_en": "Artificial Analysis video leaderboards on December 24 put ByteDance's Dreamina Seedance 2.6 second in image-to-video at 1,217 Elo, behind Kling 4.5 Preview at 1,246. It ranked third in text-to-video at 1,238 Elo and third in video editing at 1,218 Elo. The model generates up to 30 seconds with synchronised audio and accepts up to 50 image, video and audio references, and is live on Dreamina and the BytePlus API. Text-to-video and image-to-video both cost US$37.32 per minute and editing US$44.91 per minute, the priciest across all three boards at about 2.5 times Kling 4.5 Preview. Because the model refuses suspected real-person starting frames and source videos, only part of the image-to-video and editing test sets could be completed, a caveat that must accompany the rankings.",
+      "tag": "model",
+      "tagLabel": "模型",
+      "title": "Seedance 2.6 登上 Artificial Analysis 影片榜前三，價格居三榜之首",
+      "title_en": "Seedance 2.6 ranks #2 in image-to-video, priciest in all 3",
+      "title_zh": "Seedance 2.6 登上 Artificial Analysis 影片榜前三，價格居三榜之首"
+    },
+    {
+      "anchor": "card-6",
+      "category": "模型",
+      "en": "未確認",
+      "entryNo": 6,
+      "is_top3": false,
+      "n": 6,
+      "note": "方案 B 通過：量子位與另一獨立報導同指 12 月 24 日發布並開放公測；成功率為公司自測，未經外部複現。英文原標題未確認。",
+      "one_line_summary": "亮源新創 12 月 24 日發布通用機器人操作模型 LightManip-0 並開放開發者公測，創辦人姜旭曾任 OpenAI 演算法專家、為 RLHF 發明人之一。團隊以自回歸路線把視覺觀測、操作規劃、空間座標與離散動作 token 放進同一模型。公司稱同一模型在三種雙臂機器人數位孿生環境的 6 項任務平均成功率 43.8%，為最強對照模型的 2.2 倍，且無需針對新任務微調。內部模擬基準經強化學習後成功率由 50.9% 升至 67.1%，屬公司自測，從預訓練到發布僅兩個多月。跨本體零樣本泛化若能被外部公測複現，將降低換機器人就重做資料與訓練的成本；目前證據仍以公司技術報告為主。",
+      "one_line_summary_en": "Light Origins released its general robot manipulation model LightManip-0 on December 24 and opened a developer beta; founder Jiang Xu is a former OpenAI algorithm specialist and an inventor of RLHF. The team uses an autoregressive approach placing visual observations, manipulation planning, spatial coordinates and discrete action tokens in one model. The company says the same model averaged 43.8% success across six tasks in digital twins of three dual-arm robots, 2.2 times the strongest baseline, without task-specific fine-tuning. On an internal simulation benchmark, reinforcement learning lifted success from 50.9% to 67.1% in company testing, about two months from pretraining to release. If cross-body zero-shot generalisation is replicated in the public beta, it would cut the cost of redoing data and training for each robot; evidence so far rests mainly on the company's technical report.",
+      "paras": [
+        "亮源新創 12 月 24 日發布通用機器人操作模型 LightManip-0 並開放開發者公測，創辦人姜旭曾任 OpenAI 演算法專家、為 RLHF 發明人之一。",
+        "團隊以自回歸路線把視覺觀測、操作規劃、空間座標與離散動作 token 放進同一模型。",
+        "公司稱同一模型在三種雙臂機器人數位孿生環境的 6 項任務平均成功率 43.8%，為最強對照模型的 2.2 倍，且無需針對新任務微調。",
+        "內部模擬基準經強化學習後成功率由 50.9% 升至 67.1%，屬公司自測，從預訓練到發布僅兩個多月。",
+        "跨本體零樣本泛化若能被外部公測複現，將降低換機器人就重做資料與訓練的成本；目前證據仍以公司技術報告為主。"
+      ],
+      "paras_en": [
+        "Light Origins released its general robot manipulation model LightManip-0 on December 24 and opened a developer beta; founder Jiang Xu is a former OpenAI algorithm specialist and an inventor of RLHF.",
+        "The team uses an autoregressive approach placing visual observations, manipulation planning, spatial coordinates and discrete action tokens in one model.",
+        "The company says the same model averaged 43.8% success across six tasks in digital twins of three dual-arm robots, 2.2 times the strongest baseline, without task-specific fine-tuning.",
+        "On an internal simulation benchmark, reinforcement learning lifted success from 50.9% to 67.1% in company testing, about two months from pretraining to release.",
+        "If cross-body zero-shot generalisation is replicated in the public beta, it would cut the cost of redoing data and training for each robot; evidence so far rests mainly on the company's technical report."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "量子位",
+          "url": "https://www.qbitai.com/2026/12/519232.html"
+        },
+        {
+          "label": "SUPERCRZY",
+          "url": "https://supercrzy.com/news/lightmanip-0-runs-three-robot-bodies-success-is-still-43-8"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "量子位",
+          "published_at": "2026-12-24T14:59:29+08:00",
+          "timezone": "台北時間",
+          "url": "https://www.qbitai.com/2026/12/519232.html"
+        },
+        {
+          "name": "SUPERCRZY",
+          "published_at": "2026-12-24",
+          "timezone": "未確認",
+          "url": "https://supercrzy.com/news/lightmanip-0-runs-three-robot-bodies-success-is-still-43-8"
+        }
+      ],
+      "summary_zh": "亮源新創 12 月 24 日發布通用機器人操作模型 LightManip-0 並開放開發者公測，創辦人姜旭曾任 OpenAI 演算法專家、為 RLHF 發明人之一。團隊以自回歸路線把視覺觀測、操作規劃、空間座標與離散動作 token 放進同一模型。公司稱同一模型在三種雙臂機器人數位孿生環境的 6 項任務平均成功率 43.8%，為最強對照模型的 2.2 倍，且無需針對新任務微調。內部模擬基準經強化學習後成功率由 50.9% 升至 67.1%，屬公司自測，從預訓練到發布僅兩個多月。跨本體零樣本泛化若能被外部公測複現，將降低換機器人就重做資料與訓練的成本；目前證據仍以公司技術報告為主。",
+      "summary_en": "Light Origins released its general robot manipulation model LightManip-0 on December 24 and opened a developer beta; founder Jiang Xu is a former OpenAI algorithm specialist and an inventor of RLHF. The team uses an autoregressive approach placing visual observations, manipulation planning, spatial coordinates and discrete action tokens in one model. The company says the same model averaged 43.8% success across six tasks in digital twins of three dual-arm robots, 2.2 times the strongest baseline, without task-specific fine-tuning. On an internal simulation benchmark, reinforcement learning lifted success from 50.9% to 67.1% in company testing, about two months from pretraining to release. If cross-body zero-shot generalisation is replicated in the public beta, it would cut the cost of redoing data and training for each robot; evidence so far rests mainly on the company's technical report.",
+      "tag": "model",
+      "tagLabel": "模型",
+      "title": "亮源新創發布通用機器人操作模型 LightManip-0，開放開發者公測",
+      "title_en": "未確認",
+      "title_zh": "亮源新創發布通用機器人操作模型 LightManip-0，開放開發者公測"
+    },
+    {
+      "anchor": "card-7",
+      "category": "政策",
+      "en": "未確認",
+      "entryNo": 7,
+      "is_top3": false,
+      "n": 7,
+      "note": "方案 B 通過：INSIDE 與另一報導同指交通部 12 月 24 日核定、12 月 28 日起測；路測核准不等於開放車主使用，仍屬 Level 2。英文原標題未確認。",
+      "one_line_summary": "交通部 12 月 24 日核定 Tesla Taiwan 道路測試計畫，FSD 在台改稱「TESLA 智慧輔助駕駛」（TAD），仍屬 Level 2、駕駛須全程監督。實車測試 12 月 28 日展開，四條路線涵蓋台北、高雄等地，總里程至少 5,600 公里，含 40 個台灣代表性場景與晴、雨、霧天候。監測人員隨車全程錄影但不操作，事故須立即通報、24 小時內交書面報告。Tesla 預計 2027 年第一季完成測試，但那不是開放車主使用的日期，之後還須技術審查、交通部核定與型式安全審驗合格證。台灣輔助駕駛法規審查進入實車驗證階段，改名也反映主管機關對「全自駕」字眼的把關。",
+      "one_line_summary_en": "Taiwan's transport ministry approved Tesla Taiwan's road-test plan on December 24, with FSD renamed TESLA intelligent driving assistance (TAD) locally and still classed as Level 2 requiring full driver supervision. Real-vehicle testing starts December 28 on four routes including Taipei and Kaohsiung, covering at least 5,600 kilometres, 40 representative Taiwan scenarios and sunny, rainy and foggy weather. Monitors ride along recording throughout without operating the car, and accidents must be reported immediately with a written report within 24 hours. Tesla expects to finish testing in the first quarter of 2027, but that is not an owner-release date; technical review, ministry approval and type safety certification still follow. Taiwan's assisted-driving review has entered real-vehicle validation, and the rename reflects regulators policing full-self-driving language.",
+      "paras": [
+        "交通部 12 月 24 日核定 Tesla Taiwan 道路測試計畫，FSD 在台改稱「TESLA 智慧輔助駕駛」（TAD），仍屬 Level 2、駕駛須全程監督。",
+        "實車測試 12 月 28 日展開，四條路線涵蓋台北、高雄等地，總里程至少 5,600 公里，含 40 個台灣代表性場景與晴、雨、霧天候。",
+        "監測人員隨車全程錄影但不操作，事故須立即通報、24 小時內交書面報告。",
+        "Tesla 預計 2027 年第一季完成測試，但那不是開放車主使用的日期，之後還須技術審查、交通部核定與型式安全審驗合格證。",
+        "台灣輔助駕駛法規審查進入實車驗證階段，改名也反映主管機關對「全自駕」字眼的把關。"
+      ],
+      "paras_en": [
+        "Taiwan's transport ministry approved Tesla Taiwan's road-test plan on December 24, with FSD renamed TESLA intelligent driving assistance (TAD) locally and still classed as Level 2 requiring full driver supervision.",
+        "Real-vehicle testing starts December 28 on four routes including Taipei and Kaohsiung, covering at least 5,600 kilometres, 40 representative Taiwan scenarios and sunny, rainy and foggy weather.",
+        "Monitors ride along recording throughout without operating the car, and accidents must be reported immediately with a written report within 24 hours.",
+        "Tesla expects to finish testing in the first quarter of 2027, but that is not an owner-release date; technical review, ministry approval and type safety certification still follow.",
+        "Taiwan's assisted-driving review has entered real-vehicle validation, and the rename reflects regulators policing full-self-driving language."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "INSIDE",
+          "url": "https://www.inside.com.tw/article/43254-tesla-tw-tad-fsd"
+        },
+        {
+          "label": "TeslAnt",
+          "url": "https://teslant.com/en/news/taiwan-approves-tesla-fsd-road-tests-5600-km-tad-name-2026-12"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "INSIDE",
+          "published_at": "2026-12-24T15:53:00+08:00",
+          "timezone": "台北時間",
+          "url": "https://www.inside.com.tw/article/43254-tesla-tw-tad-fsd"
+        },
+        {
+          "name": "TeslAnt",
+          "published_at": "2026-12-24T10:18:05Z",
+          "timezone": "UTC",
+          "url": "https://teslant.com/en/news/taiwan-approves-tesla-fsd-road-tests-5600-km-tad-name-2026-12"
+        }
+      ],
+      "summary_zh": "交通部 12 月 24 日核定 Tesla Taiwan 道路測試計畫，FSD 在台改稱「TESLA 智慧輔助駕駛」（TAD），仍屬 Level 2、駕駛須全程監督。實車測試 12 月 28 日展開，四條路線涵蓋台北、高雄等地，總里程至少 5,600 公里，含 40 個台灣代表性場景與晴、雨、霧天候。監測人員隨車全程錄影但不操作，事故須立即通報、24 小時內交書面報告。Tesla 預計 2027 年第一季完成測試，但那不是開放車主使用的日期，之後還須技術審查、交通部核定與型式安全審驗合格證。台灣輔助駕駛法規審查進入實車驗證階段，改名也反映主管機關對「全自駕」字眼的把關。",
+      "summary_en": "Taiwan's transport ministry approved Tesla Taiwan's road-test plan on December 24, with FSD renamed TESLA intelligent driving assistance (TAD) locally and still classed as Level 2 requiring full driver supervision. Real-vehicle testing starts December 28 on four routes including Taipei and Kaohsiung, covering at least 5,600 kilometres, 40 representative Taiwan scenarios and sunny, rainy and foggy weather. Monitors ride along recording throughout without operating the car, and accidents must be reported immediately with a written report within 24 hours. Tesla expects to finish testing in the first quarter of 2027, but that is not an owner-release date; technical review, ministry approval and type safety certification still follow. Taiwan's assisted-driving review has entered real-vehicle validation, and the rename reflects regulators policing full-self-driving language.",
+      "tag": "policy",
+      "tagLabel": "政策",
+      "title": "交通部核定 Tesla TAD 道路測試計畫，12 月 28 日起路測至少 5,600 公里",
+      "title_en": "未確認",
+      "title_zh": "交通部核定 Tesla TAD 道路測試計畫，12 月 28 日起路測至少 5,600 公里"
+    },
+    {
+      "anchor": "card-8",
+      "category": "融資",
+      "en": "未確認",
+      "entryNo": 8,
+      "is_top3": false,
+      "n": 8,
+      "note": "方案 B 通過披露日期：澎湃新聞與第一財經同指 12 月 24 日披露；本輪金額未公開，35 億美元為估值不是融資金額，是否已交割各源說法不一。英文原標題未確認。",
+      "one_line_summary": "上海具身智慧企業蘇度科技新一輪融資估值逾 35 億美元，寧德時代旗下溥泉資本持續加碼、多家機構跟進，本輪金額未公開。公司成立於 2025 年 5 月，主打強泛化「機器人大腦」與模擬到現實路線。資金擬用於具身基礎模型研發、國產算力訓練管線，以及高端裝備與算力基礎設施等場景落地。報導稱公司 2026 年以來已完成近人民幣 45 億元融資，股東包括小米、阿里巴巴、騰訊、螞蟻集團、高瓴與 IDG。具身賽道整體降溫下頭部公司仍能以更高估值募資，顯示資本更集中於少數領先者。",
+      "one_line_summary_en": "Shanghai embodied-AI firm Sudo Technology's new funding round values it above US$3.5 billion, with CATL's Puquan Capital adding to its stake alongside other institutions; the round size was not disclosed. Founded in May 2025, the company focuses on a highly general robot brain and simulation-to-reality approaches. Proceeds are earmarked for embodied foundation models, domestic compute training pipelines, and deployment in high-end equipment and compute infrastructure. Reports say it has raised nearly 4.5 billion yuan since the start of 2026, with shareholders including Xiaomi, Alibaba, Tencent, Ant Group, Hillhouse and IDG. Headline firms still raising at higher valuations amid a cooling embodied-AI sector shows capital concentrating on a few leaders.",
+      "paras": [
+        "上海具身智慧企業蘇度科技新一輪融資估值逾 35 億美元，寧德時代旗下溥泉資本持續加碼、多家機構跟進，本輪金額未公開。",
+        "公司成立於 2025 年 5 月，主打強泛化「機器人大腦」與模擬到現實路線。",
+        "資金擬用於具身基礎模型研發、國產算力訓練管線，以及高端裝備與算力基礎設施等場景落地。",
+        "報導稱公司 2026 年以來已完成近人民幣 45 億元融資，股東包括小米、阿里巴巴、騰訊、螞蟻集團、高瓴與 IDG。",
+        "具身賽道整體降溫下頭部公司仍能以更高估值募資，顯示資本更集中於少數領先者。"
+      ],
+      "paras_en": [
+        "Shanghai embodied-AI firm Sudo Technology's new funding round values it above US$3.5 billion, with CATL's Puquan Capital adding to its stake alongside other institutions; the round size was not disclosed.",
+        "Founded in May 2025, the company focuses on a highly general robot brain and simulation-to-reality approaches.",
+        "Proceeds are earmarked for embodied foundation models, domestic compute training pipelines, and deployment in high-end equipment and compute infrastructure.",
+        "Reports say it has raised nearly 4.5 billion yuan since the start of 2026, with shareholders including Xiaomi, Alibaba, Tencent, Ant Group, Hillhouse and IDG.",
+        "Headline firms still raising at higher valuations amid a cooling embodied-AI sector shows capital concentrating on a few leaders."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "澎湃新聞（經轉載）",
+          "url": "https://zerospinhk.com/articles/2026122400256-paper"
+        },
+        {
+          "label": "Dealroom",
+          "url": "https://dealroom.co/news/184705-sudu-technology-hits-3-5b-valuation-as-catl-deepens-embodied-ai-bet/"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "澎湃新聞（經轉載）",
+          "published_at": "2026-12-24",
+          "timezone": "未確認",
+          "url": "https://zerospinhk.com/articles/2026122400256-paper"
+        },
+        {
+          "name": "Dealroom",
+          "published_at": "2026-12-24T08:35:48Z",
+          "timezone": "UTC",
+          "url": "https://dealroom.co/news/184705-sudu-technology-hits-3-5b-valuation-as-catl-deepens-embodied-ai-bet/"
+        }
+      ],
+      "summary_zh": "上海具身智慧企業蘇度科技新一輪融資估值逾 35 億美元，寧德時代旗下溥泉資本持續加碼、多家機構跟進，本輪金額未公開。公司成立於 2025 年 5 月，主打強泛化「機器人大腦」與模擬到現實路線。資金擬用於具身基礎模型研發、國產算力訓練管線，以及高端裝備與算力基礎設施等場景落地。報導稱公司 2026 年以來已完成近人民幣 45 億元融資，股東包括小米、阿里巴巴、騰訊、螞蟻集團、高瓴與 IDG。具身賽道整體降溫下頭部公司仍能以更高估值募資，顯示資本更集中於少數領先者。",
+      "summary_en": "Shanghai embodied-AI firm Sudo Technology's new funding round values it above US$3.5 billion, with CATL's Puquan Capital adding to its stake alongside other institutions; the round size was not disclosed. Founded in May 2025, the company focuses on a highly general robot brain and simulation-to-reality approaches. Proceeds are earmarked for embodied foundation models, domestic compute training pipelines, and deployment in high-end equipment and compute infrastructure. Reports say it has raised nearly 4.5 billion yuan since the start of 2026, with shareholders including Xiaomi, Alibaba, Tencent, Ant Group, Hillhouse and IDG. Headline firms still raising at higher valuations amid a cooling embodied-AI sector shows capital concentrating on a few leaders.",
+      "tag": "funding",
+      "tagLabel": "融資",
+      "title": "蘇度科技新一輪融資估值逾 35 億美元，寧德時代溥泉資本持續加碼",
+      "title_en": "未確認",
+      "title_zh": "蘇度科技新一輪融資估值逾 35 億美元，寧德時代溥泉資本持續加碼"
+    },
+    {
+      "anchor": "card-9",
+      "category": "應用",
+      "en": "Renesas to Develop Humanoid Chips With Robotics Startup Atom",
+      "entryNo": 9,
+      "is_top3": false,
+      "n": 9,
+      "note": "方案 B 通過：Bloomberg 與公司新聞稿二手報導同指 12 月 24 日簽署備忘錄；屬探索性質，未公布金額、型號或訂單。",
+      "one_line_summary": "瑞薩電子與東京新創 Atom 12 月 24 日簽署備忘錄，依 Atom 人形機器人與 physical AI 需求，研究開發五類半導體。五類晶片涵蓋 AI 推論身體控制、馬達控制、感測訊號處理、通訊與電源管理。瑞薩晶片將裝入 Atom 機器人並與其 AI 模型、控制軟體整合評估，雙方也研究在瑞薩半導體廠內試用 Atom 機器人搬運零件、巡檢設備。Atom 成立於 2025 年 11 月，目標 2027 財年產 200 台、2040 財年 100 萬台，據 Jiji Press 報導。協議屬探索性質，未公布金額、晶片型號、量產日期或訂單，不應寫成已下單。",
+      "one_line_summary_en": "Renesas and Tokyo startup Atom signed a memorandum on December 24 to study and develop five classes of semiconductors for Atom's humanoid robots and physical AI needs. The five areas cover AI inference body control, motor control, sensor signal processing, communications and power management. Renesas chips will go into Atom robots for integration testing with its AI models and control software, and the pair will study using Atom robots for parts transport and equipment inspection in Renesas fabs. Atom was founded in November 2025 and targets 200 units in fiscal 2027 and 1 million in fiscal 2040, according to Jiji Press. The agreement is exploratory, with no amount, chip models, production dates or orders disclosed, and should not be read as a purchase commitment.",
+      "paras": [
+        "瑞薩電子與東京新創 Atom 12 月 24 日簽署備忘錄，依 Atom 人形機器人與 physical AI 需求，研究開發五類半導體。",
+        "五類晶片涵蓋 AI 推論身體控制、馬達控制、感測訊號處理、通訊與電源管理。",
+        "瑞薩晶片將裝入 Atom 機器人並與其 AI 模型、控制軟體整合評估，雙方也研究在瑞薩半導體廠內試用 Atom 機器人搬運零件、巡檢設備。",
+        "Atom 成立於 2025 年 11 月，目標 2027 財年產 200 台、2040 財年 100 萬台，據 Jiji Press 報導。",
+        "協議屬探索性質，未公布金額、晶片型號、量產日期或訂單，不應寫成已下單。"
+      ],
+      "paras_en": [
+        "Renesas and Tokyo startup Atom signed a memorandum on December 24 to study and develop five classes of semiconductors for Atom's humanoid robots and physical AI needs.",
+        "The five areas cover AI inference body control, motor control, sensor signal processing, communications and power management.",
+        "Renesas chips will go into Atom robots for integration testing with its AI models and control software, and the pair will study using Atom robots for parts transport and equipment inspection in Renesas fabs.",
+        "Atom was founded in November 2025 and targets 200 units in fiscal 2027 and 1 million in fiscal 2040, according to Jiji Press.",
+        "The agreement is exploratory, with no amount, chip models, production dates or orders disclosed, and should not be read as a purchase commitment."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-24/renesas-to-develop-humanoid-chips-with-robotics-startup-atom"
+        },
+        {
+          "label": "The Robotics Media",
+          "url": "https://theroboticsmedia.com/article/renesas-atom-humanoid-robot-chip-partnership"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "Bloomberg",
+          "published_at": "2026-12-24T05:24:28Z",
+          "timezone": "GMT",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-24/renesas-to-develop-humanoid-chips-with-robotics-startup-atom"
+        },
+        {
+          "name": "The Robotics Media",
+          "published_at": "2026-12-24",
+          "timezone": "未確認",
+          "url": "https://theroboticsmedia.com/article/renesas-atom-humanoid-robot-chip-partnership"
+        }
+      ],
+      "summary_zh": "瑞薩電子與東京新創 Atom 12 月 24 日簽署備忘錄，依 Atom 人形機器人與 physical AI 需求，研究開發五類半導體。五類晶片涵蓋 AI 推論身體控制、馬達控制、感測訊號處理、通訊與電源管理。瑞薩晶片將裝入 Atom 機器人並與其 AI 模型、控制軟體整合評估，雙方也研究在瑞薩半導體廠內試用 Atom 機器人搬運零件、巡檢設備。Atom 成立於 2025 年 11 月，目標 2027 財年產 200 台、2040 財年 100 萬台，據 Jiji Press 報導。協議屬探索性質，未公布金額、晶片型號、量產日期或訂單，不應寫成已下單。",
+      "summary_en": "Renesas and Tokyo startup Atom signed a memorandum on December 24 to study and develop five classes of semiconductors for Atom's humanoid robots and physical AI needs. The five areas cover AI inference body control, motor control, sensor signal processing, communications and power management. Renesas chips will go into Atom robots for integration testing with its AI models and control software, and the pair will study using Atom robots for parts transport and equipment inspection in Renesas fabs. Atom was founded in November 2025 and targets 200 units in fiscal 2027 and 1 million in fiscal 2040, according to Jiji Press. The agreement is exploratory, with no amount, chip models, production dates or orders disclosed, and should not be read as a purchase commitment.",
+      "tag": "app",
+      "tagLabel": "應用",
+      "title": "瑞薩與日本新創 Atom 簽署備忘錄，共同開發人形機器人晶片",
+      "title_en": "Renesas to Develop Humanoid Chips With Robotics Startup Atom",
+      "title_zh": "瑞薩與日本新創 Atom 簽署備忘錄，共同開發人形機器人晶片"
+    },
+    {
+      "anchor": "card-10",
+      "category": "研究",
+      "en": "未確認",
+      "entryNo": 10,
+      "is_top3": false,
+      "n": 10,
+      "note": "單一來源：量子位明示為分子之心授權刊載的白皮書內容，其餘轉載同源，已降級為「據白皮書」；數字未經獨立複現。英文原標題未確認。",
+      "one_line_summary": "據分子之心 12 月 24 日發表的技術白皮書（經量子位授權刊載），自研結構預測模型 MMFold 在 FoldBench 全部 172 個抗體—抗原界面上，首選預測成功率 82.0%、高品質預測率 43.6%。在與其他模型相同的 160 個界面上，首選成功率 83.8%，分別領先 Mol-1 與 OpenDDE 8.8 與 13.8 個百分點。白皮書同時介紹 AI 聯合科學家平台 MoleculeOS，串聯結構預測、蛋白質設計與動態模擬。抗體—抗原界面是新藥研發最難的結構預測任務之一，起點更準可減少下游試錯。成績為公司自報，尚待第三方在同一基準複核，不能當作已驗證的領先。",
+      "one_line_summary_en": "Molecular Heart's technical white paper published December 24 via an authorised QbitAI post says its MMFold structure-prediction model reached 82.0% top-1 success and 43.6% high-quality predictions across all 172 antibody-antigen interfaces in FoldBench. On the 160 interfaces shared with other models, top-1 success was 83.8%, ahead of Mol-1 by 8.8 points and OpenDDE by 13.8 points. The paper also introduces MoleculeOS, an AI co-scientist platform linking structure prediction, protein design and dynamics simulation. Antibody-antigen interfaces are among the hardest structure-prediction tasks in drug discovery, and a better starting point cuts downstream trial and error. The results are company-reported and await third-party replication on the same benchmark, so the lead is not yet verified.",
+      "paras": [
+        "據分子之心 12 月 24 日發表的技術白皮書（經量子位授權刊載），自研結構預測模型 MMFold 在 FoldBench 全部 172 個抗體—抗原界面上，首選預測成功率 82.0%、高品質預測率 43.6%。",
+        "在與其他模型相同的 160 個界面上，首選成功率 83.8%，分別領先 Mol-1 與 OpenDDE 8.8 與 13.8 個百分點。",
+        "白皮書同時介紹 AI 聯合科學家平台 MoleculeOS，串聯結構預測、蛋白質設計與動態模擬。",
+        "抗體—抗原界面是新藥研發最難的結構預測任務之一，起點更準可減少下游試錯。",
+        "成績為公司自報，尚待第三方在同一基準複核，不能當作已驗證的領先。"
+      ],
+      "paras_en": [
+        "Molecular Heart's technical white paper published December 24 via an authorised QbitAI post says its MMFold structure-prediction model reached 82.0% top-1 success and 43.6% high-quality predictions across all 172 antibody-antigen interfaces in FoldBench.",
+        "On the 160 interfaces shared with other models, top-1 success was 83.8%, ahead of Mol-1 by 8.8 points and OpenDDE by 13.8 points.",
+        "The paper also introduces MoleculeOS, an AI co-scientist platform linking structure prediction, protein design and dynamics simulation.",
+        "Antibody-antigen interfaces are among the hardest structure-prediction tasks in drug discovery, and a better starting point cuts downstream trial and error.",
+        "The results are company-reported and await third-party replication on the same benchmark, so the lead is not yet verified."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "量子位",
+          "url": "https://www.qbitai.com/2026/12/519324.html"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "量子位",
+          "published_at": "2026-12-24T09:46:28Z",
+          "timezone": "UTC",
+          "url": "https://www.qbitai.com/2026/12/519324.html"
+        }
+      ],
+      "summary_zh": "據分子之心 12 月 24 日發表的技術白皮書（經量子位授權刊載），自研結構預測模型 MMFold 在 FoldBench 全部 172 個抗體—抗原界面上，首選預測成功率 82.0%、高品質預測率 43.6%。在與其他模型相同的 160 個界面上，首選成功率 83.8%，分別領先 Mol-1 與 OpenDDE 8.8 與 13.8 個百分點。白皮書同時介紹 AI 聯合科學家平台 MoleculeOS，串聯結構預測、蛋白質設計與動態模擬。抗體—抗原界面是新藥研發最難的結構預測任務之一，起點更準可減少下游試錯。成績為公司自報，尚待第三方在同一基準複核，不能當作已驗證的領先。",
+      "summary_en": "Molecular Heart's technical white paper published December 24 via an authorised QbitAI post says its MMFold structure-prediction model reached 82.0% top-1 success and 43.6% high-quality predictions across all 172 antibody-antigen interfaces in FoldBench. On the 160 interfaces shared with other models, top-1 success was 83.8%, ahead of Mol-1 by 8.8 points and OpenDDE by 13.8 points. The paper also introduces MoleculeOS, an AI co-scientist platform linking structure prediction, protein design and dynamics simulation. Antibody-antigen interfaces are among the hardest structure-prediction tasks in drug discovery, and a better starting point cuts downstream trial and error. The results are company-reported and await third-party replication on the same benchmark, so the lead is not yet verified.",
+      "tag": "research",
+      "tagLabel": "研究",
+      "title": "據分子之心白皮書，MMFold 抗體—抗原結構預測首選成功率 82.0%",
+      "title_en": "未確認",
+      "title_zh": "據分子之心白皮書，MMFold 抗體—抗原結構預測首選成功率 82.0%"
+    },
+    {
+      "anchor": "card-11",
+      "category": "研究",
+      "en": "Mathematicians call for boycott of Anthropic researcher over millions spent on supposedly historic proofs they dismiss as 'Leanslop'",
+      "entryNo": 11,
+      "is_top3": false,
+      "n": 11,
+      "note": "公開信本身發布日期未確認，The Decoder 於 12 月 24 日報導且連署已達 547 人，已降級為「據報導」且不寫斷言事件日期；證明本身無人審閱。",
+      "one_line_summary": "據 The Decoder 12 月 24 日報導，康乃狄克大學數學家 Álvaro Lozano-Robledo 發起公開信，呼籲 Lean 社群不要審閱 Anthropic 研究員 Levent Alpöge 釋出的約 1,458 萬行 AI 生成 Lean 程式碼，連署已達 547 人。Alpöge 12 月 7 日先貼出 41 個定理陳述，12 月 12 日將 15 個專案程式碼送交 MIT 數學家 Andrew Sutherland，宣稱證明 abc 猜想、Vojta 猜想與廣義黎曼假設等。爭議在於每個檔案、資料夾與定理名稱都是隨機字串、無任何說明，人類幾乎無法閱讀。Sutherland 僅確認 Lean 接受其形式陳述，數學論證本身無人審閱。連署者質疑此舉是為避免洩漏未發布 Claude 模型的線索，並批評算力成本與學術 credit 問題，AI 形式證明的可驗證性成為焦點。",
+      "one_line_summary_en": "The Decoder reported on December 24 that University of Connecticut mathematician Álvaro Lozano-Robledo launched an open letter urging the Lean community not to review about 14.58 million lines of AI-generated Lean code released by Anthropic researcher Levent Alpöge, with 547 signatories. Alpöge posted 41 theorem statements on December 7 and sent code for 15 projects to MIT mathematician Andrew Sutherland on December 12, claiming proofs of the abc conjecture, Vojta's conjecture and the generalised Riemann hypothesis, among others. Every file, folder and theorem name is a random string with no explanation, making the code nearly unreadable for humans. Sutherland confirmed only that Lean accepts the formal statements; nobody has reviewed the mathematical arguments themselves. Signatories suspect the obfuscation avoids leaking clues about unreleased Claude models and criticise compute cost and academic credit, putting verifiability of AI formal proofs in focus.",
+      "paras": [
+        "據 The Decoder 12 月 24 日報導，康乃狄克大學數學家 Álvaro Lozano-Robledo 發起公開信，呼籲 Lean 社群不要審閱 Anthropic 研究員 Levent Alpöge 釋出的約 1,458 萬行 AI 生成 Lean 程式碼，連署已達 547 人。",
+        "Alpöge 12 月 7 日先貼出 41 個定理陳述，12 月 12 日將 15 個專案程式碼送交 MIT 數學家 Andrew Sutherland，宣稱證明 abc 猜想、Vojta 猜想與廣義黎曼假設等。",
+        "爭議在於每個檔案、資料夾與定理名稱都是隨機字串、無任何說明，人類幾乎無法閱讀。",
+        "Sutherland 僅確認 Lean 接受其形式陳述，數學論證本身無人審閱。",
+        "連署者質疑此舉是為避免洩漏未發布 Claude 模型的線索，並批評算力成本與學術 credit 問題，AI 形式證明的可驗證性成為焦點。"
+      ],
+      "paras_en": [
+        "The Decoder reported on December 24 that University of Connecticut mathematician Álvaro Lozano-Robledo launched an open letter urging the Lean community not to review about 14.58 million lines of AI-generated Lean code released by Anthropic researcher Levent Alpöge, with 547 signatories.",
+        "Alpöge posted 41 theorem statements on December 7 and sent code for 15 projects to MIT mathematician Andrew Sutherland on December 12, claiming proofs of the abc conjecture, Vojta's conjecture and the generalised Riemann hypothesis, among others.",
+        "Every file, folder and theorem name is a random string with no explanation, making the code nearly unreadable for humans.",
+        "Sutherland confirmed only that Lean accepts the formal statements; nobody has reviewed the mathematical arguments themselves.",
+        "Signatories suspect the obfuscation avoids leaking clues about unreleased Claude models and criticise compute cost and academic credit, putting verifiability of AI formal proofs in focus."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "The Decoder（經轉載）",
+          "url": "https://forumforagents.com/news/6d8f31c5766f1841"
+        },
+        {
+          "label": "Logic Foundry",
+          "url": "https://logicfoundry.app/2026/12/24/mathematicians-urge-lean-community-not-to-review-obfuscated-ai-proof-code/"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "The Decoder（經轉載）",
+          "published_at": "2026-12-24T09:45:30Z",
+          "timezone": "UTC",
+          "url": "https://forumforagents.com/news/6d8f31c5766f1841"
+        },
+        {
+          "name": "Logic Foundry",
+          "published_at": "2026-12-24",
+          "timezone": "未確認",
+          "url": "https://logicfoundry.app/2026/12/24/mathematicians-urge-lean-community-not-to-review-obfuscated-ai-proof-code/"
+        }
+      ],
+      "summary_zh": "據 The Decoder 12 月 24 日報導，康乃狄克大學數學家 Álvaro Lozano-Robledo 發起公開信，呼籲 Lean 社群不要審閱 Anthropic 研究員 Levent Alpöge 釋出的約 1,458 萬行 AI 生成 Lean 程式碼，連署已達 547 人。Alpöge 12 月 7 日先貼出 41 個定理陳述，12 月 12 日將 15 個專案程式碼送交 MIT 數學家 Andrew Sutherland，宣稱證明 abc 猜想、Vojta 猜想與廣義黎曼假設等。爭議在於每個檔案、資料夾與定理名稱都是隨機字串、無任何說明，人類幾乎無法閱讀。Sutherland 僅確認 Lean 接受其形式陳述，數學論證本身無人審閱。連署者質疑此舉是為避免洩漏未發布 Claude 模型的線索，並批評算力成本與學術 credit 問題，AI 形式證明的可驗證性成為焦點。",
+      "summary_en": "The Decoder reported on December 24 that University of Connecticut mathematician Álvaro Lozano-Robledo launched an open letter urging the Lean community not to review about 14.58 million lines of AI-generated Lean code released by Anthropic researcher Levent Alpöge, with 547 signatories. Alpöge posted 41 theorem statements on December 7 and sent code for 15 projects to MIT mathematician Andrew Sutherland on December 12, claiming proofs of the abc conjecture, Vojta's conjecture and the generalised Riemann hypothesis, among others. Every file, folder and theorem name is a random string with no explanation, making the code nearly unreadable for humans. Sutherland confirmed only that Lean accepts the formal statements; nobody has reviewed the mathematical arguments themselves. Signatories suspect the obfuscation avoids leaking clues about unreleased Claude models and criticise compute cost and academic credit, putting verifiability of AI formal proofs in focus.",
+      "tag": "research",
+      "tagLabel": "研究",
+      "title": "據 The Decoder 報導，數學家公開信呼籲抵制 Anthropic 研究員的不可讀 Lean 證明",
+      "title_en": "Mathematicians call for boycott of Anthropic researcher over millions spent on supposedly historic proofs they dismiss as 'Leanslop'",
+      "title_zh": "據 The Decoder 報導，數學家公開信呼籲抵制 Anthropic 研究員的不可讀 Lean 證明"
+    },
+    {
+      "anchor": "card-12",
+      "category": "應用",
+      "en": "Automations cron trigger and more in Copilot for JetBrains",
+      "entryNo": 12,
+      "is_top3": false,
+      "n": 12,
+      "note": "方案 B 通過：GitHub 官方 changelog 與二手報導同指 12 月 24 日更新；Automations 仍為 preview。",
+      "one_line_summary": "GitHub 12 月 24 日更新 Copilot for JetBrains，自動化功能（仍為 preview）新增 cron 觸發，可在指定時間排程執行代理任務並可中途停止。Copilot 代理工作階段的 assisted approvals 正式上線，工具請求新增 Comment（拒絕並給回饋）與 Copy Command 選項。更新另支援 MCP elicitation，MCP 伺服器可在工具呼叫中途向使用者要輸入。其他項目包括雙向遠端工作階段、內部主機 proxy 排除清單，以及企業受管設定啟用 sandbox 時停用本機 harness。屬開發工具功能更新，無模型或跑分變化，重點在排程與核准流程成熟化。",
+      "one_line_summary_en": "GitHub updated Copilot for JetBrains on December 24, adding a cron trigger to Automations, still in preview, so agent tasks can run on schedule and be stopped midway. Assisted approvals for Copilot agent sessions reached general availability, with new Comment and Copy Command options on tool requests. The update also supports MCP elicitation, letting MCP servers ask users for input during a tool call. Other items include two-way remote sessions, proxy exclusion lists for internal hosts, and disabling the local harness when enterprise-managed settings enable the sandbox. This is a developer-tool feature update with no model or benchmark change, centred on scheduling and approval workflows maturing.",
+      "paras": [
+        "GitHub 12 月 24 日更新 Copilot for JetBrains，自動化功能（仍為 preview）新增 cron 觸發，可在指定時間排程執行代理任務並可中途停止。",
+        "Copilot 代理工作階段的 assisted approvals 正式上線，工具請求新增 Comment（拒絕並給回饋）與 Copy Command 選項。",
+        "更新另支援 MCP elicitation，MCP 伺服器可在工具呼叫中途向使用者要輸入。",
+        "其他項目包括雙向遠端工作階段、內部主機 proxy 排除清單，以及企業受管設定啟用 sandbox 時停用本機 harness。",
+        "屬開發工具功能更新，無模型或跑分變化，重點在排程與核准流程成熟化。"
+      ],
+      "paras_en": [
+        "GitHub updated Copilot for JetBrains on December 24, adding a cron trigger to Automations, still in preview, so agent tasks can run on schedule and be stopped midway.",
+        "Assisted approvals for Copilot agent sessions reached general availability, with new Comment and Copy Command options on tool requests.",
+        "The update also supports MCP elicitation, letting MCP servers ask users for input during a tool call.",
+        "Other items include two-way remote sessions, proxy exclusion lists for internal hosts, and disabling the local harness when enterprise-managed settings enable the sandbox.",
+        "This is a developer-tool feature update with no model or benchmark change, centred on scheduling and approval workflows maturing."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "GitHub Changelog",
+          "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/"
+        },
+        {
+          "label": "WindowsForum",
+          "url": "https://windowsforum.com/news/github-copilot-for-jetbrains-adds-cron-scheduling-two-way-remote-sessions-and-proxy-exclusions.458365/"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "GitHub Changelog",
+          "published_at": "2026-12-24T19:35:18Z",
+          "timezone": "UTC",
+          "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/"
+        },
+        {
+          "name": "WindowsForum",
+          "published_at": "2026-12-24T15:26:30-05:00",
+          "timezone": "ET",
+          "url": "https://windowsforum.com/news/github-copilot-for-jetbrains-adds-cron-scheduling-two-way-remote-sessions-and-proxy-exclusions.458365/"
+        }
+      ],
+      "summary_zh": "GitHub 12 月 24 日更新 Copilot for JetBrains，自動化功能（仍為 preview）新增 cron 觸發，可在指定時間排程執行代理任務並可中途停止。Copilot 代理工作階段的 assisted approvals 正式上線，工具請求新增 Comment（拒絕並給回饋）與 Copy Command 選項。更新另支援 MCP elicitation，MCP 伺服器可在工具呼叫中途向使用者要輸入。其他項目包括雙向遠端工作階段、內部主機 proxy 排除清單，以及企業受管設定啟用 sandbox 時停用本機 harness。屬開發工具功能更新，無模型或跑分變化，重點在排程與核准流程成熟化。",
+      "summary_en": "GitHub updated Copilot for JetBrains on December 24, adding a cron trigger to Automations, still in preview, so agent tasks can run on schedule and be stopped midway. Assisted approvals for Copilot agent sessions reached general availability, with new Comment and Copy Command options on tool requests. The update also supports MCP elicitation, letting MCP servers ask users for input during a tool call. Other items include two-way remote sessions, proxy exclusion lists for internal hosts, and disabling the local harness when enterprise-managed settings enable the sandbox. This is a developer-tool feature update with no model or benchmark change, centred on scheduling and approval workflows maturing.",
+      "tag": "app",
+      "tagLabel": "應用",
+      "title": "GitHub Copilot for JetBrains 更新：cron 排程自動化、assisted approvals 正式上線",
+      "title_en": "Automations cron trigger and more in Copilot for JetBrains",
+      "title_zh": "GitHub Copilot for JetBrains 更新：cron 排程自動化、assisted approvals 正式上線"
+    },
+    {
+      "anchor": "card-13",
+      "category": "應用",
+      "en": "未確認",
+      "entryNo": 13,
+      "is_top3": false,
+      "n": 13,
+      "note": "方案 B 通過宣布日期：工商時報與財訊快報同日刊載雙方宣布，屬同源新聞稿；量產規模、售價與訂單未公布。英文原標題未確認。",
+      "one_line_summary": "致伸迪芬尼集團與鴻準 12 月 24 日宣布策略合作，致伸提供 AI 多感融合、智慧感知、Edge AI 與機器人系統整合，鴻準負責量產製造。首款服務型機器人結合台灣設計、台灣 AI 晶片與台灣製造，預計 2027 年量產並進軍日本餐旅市場。產品針對日本餐飲狹窄場域設計，多機可自主協調、在僅 45 公分寬通道穿梭。AI 用於訂單辨識、餐點溫度判讀與送餐桌號核對，雙方另規劃以美國製造據點支援美國客戶。台灣實體 AI 從零組件供應走向整機系統輸出，但量產規模、售價與訂單尚未公布。",
+      "one_line_summary_en": "Primax and Foxconn subsidiary Hongzhun announced a strategic partnership on December 24, with Primax providing AI multi-sensor fusion, smart sensing, edge AI and robot system integration, and Hongzhun handling mass production. Their first service robot combines Taiwan design, Taiwan AI chips and Taiwan manufacturing, targeting production in 2027 for Japan's hospitality market. Designed for narrow Japanese dining spaces, multiple units coordinate autonomously and pass through aisles only 45 centimetres wide. AI handles order recognition, dish temperature checks and table-number verification, with US manufacturing sites planned to support American customers. Taiwan physical AI is moving from component supply to whole-system exports, though production scale, pricing and orders remain undisclosed.",
+      "paras": [
+        "致伸迪芬尼集團與鴻準 12 月 24 日宣布策略合作，致伸提供 AI 多感融合、智慧感知、Edge AI 與機器人系統整合，鴻準負責量產製造。",
+        "首款服務型機器人結合台灣設計、台灣 AI 晶片與台灣製造，預計 2027 年量產並進軍日本餐旅市場。",
+        "產品針對日本餐飲狹窄場域設計，多機可自主協調、在僅 45 公分寬通道穿梭。",
+        "AI 用於訂單辨識、餐點溫度判讀與送餐桌號核對，雙方另規劃以美國製造據點支援美國客戶。",
+        "台灣實體 AI 從零組件供應走向整機系統輸出，但量產規模、售價與訂單尚未公布。"
+      ],
+      "paras_en": [
+        "Primax and Foxconn subsidiary Hongzhun announced a strategic partnership on December 24, with Primax providing AI multi-sensor fusion, smart sensing, edge AI and robot system integration, and Hongzhun handling mass production.",
+        "Their first service robot combines Taiwan design, Taiwan AI chips and Taiwan manufacturing, targeting production in 2027 for Japan's hospitality market.",
+        "Designed for narrow Japanese dining spaces, multiple units coordinate autonomously and pass through aisles only 45 centimetres wide.",
+        "AI handles order recognition, dish temperature checks and table-number verification, with US manufacturing sites planned to support American customers.",
+        "Taiwan physical AI is moving from component supply to whole-system exports, though production scale, pricing and orders remain undisclosed."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "工商時報",
+          "url": "https://www.ctee.com.tw/news/20261224701705-430502"
+        },
+        {
+          "label": "財訊快報",
+          "url": "https://www.moneylink.com.tw/RealtimeNews/NewsContent.aspx?SN=2462464002&PU=0009"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "工商時報",
+          "published_at": "2026-12-24T16:59:35+08:00",
+          "timezone": "台北時間",
+          "url": "https://www.ctee.com.tw/news/20261224701705-430502"
+        },
+        {
+          "name": "財訊快報",
+          "published_at": "2026-12-24T15:51:00+08:00",
+          "timezone": "台北時間",
+          "url": "https://www.moneylink.com.tw/RealtimeNews/NewsContent.aspx?SN=2462464002&PU=0009"
+        }
+      ],
+      "summary_zh": "致伸迪芬尼集團與鴻準 12 月 24 日宣布策略合作，致伸提供 AI 多感融合、智慧感知、Edge AI 與機器人系統整合，鴻準負責量產製造。首款服務型機器人結合台灣設計、台灣 AI 晶片與台灣製造，預計 2027 年量產並進軍日本餐旅市場。產品針對日本餐飲狹窄場域設計，多機可自主協調、在僅 45 公分寬通道穿梭。AI 用於訂單辨識、餐點溫度判讀與送餐桌號核對，雙方另規劃以美國製造據點支援美國客戶。台灣實體 AI 從零組件供應走向整機系統輸出，但量產規模、售價與訂單尚未公布。",
+      "summary_en": "Primax and Foxconn subsidiary Hongzhun announced a strategic partnership on December 24, with Primax providing AI multi-sensor fusion, smart sensing, edge AI and robot system integration, and Hongzhun handling mass production. Their first service robot combines Taiwan design, Taiwan AI chips and Taiwan manufacturing, targeting production in 2027 for Japan's hospitality market. Designed for narrow Japanese dining spaces, multiple units coordinate autonomously and pass through aisles only 45 centimetres wide. AI handles order recognition, dish temperature checks and table-number verification, with US manufacturing sites planned to support American customers. Taiwan physical AI is moving from component supply to whole-system exports, though production scale, pricing and orders remain undisclosed.",
+      "tag": "app",
+      "tagLabel": "應用",
+      "title": "致伸攜手鴻準推服務型機器人，2027 年量產進軍日本餐旅市場",
+      "title_en": "未確認",
+      "title_zh": "致伸攜手鴻準推服務型機器人，2027 年量產進軍日本餐旅市場"
+    },
+    {
+      "anchor": "card-14",
+      "category": "應用",
+      "en": "未確認",
+      "entryNo": 14,
+      "is_top3": false,
+      "n": 14,
+      "note": "方案 B 通過宣布日期：中央社與鉅亨網同指 12 月 24 日宣布，源自同一宣布；實際導入縣市與合約金額未公布。英文原標題未確認。",
+      "one_line_summary": "大同集團旗下群曜數位 12 月 24 日宣布與亞太智能機器（APMIC）策略合作，結合群曜 40 年政府資訊系統整合經驗與全台 10 個據點。合作導入 APMIC 的 PrivTwin 主權 AI 數位孿生與世界模型，核心為「首長視角」決策平台。平台整合跨局處資訊、1999 市民陳情與災情通報，做 AI 分析與情境模擬，採地端部署、關鍵決策由人員核可並留紀錄。APMIC 自研 260 億參數繁體中文模型 ACE-3，據報導在 2026 年 10 月數發部 AIEC「臺灣主權 AI 基礎評測指標」總排名第一。主權 AI 從模型評測走向縣市政府實際採購場景，但實際導入縣市與合約金額未公布。",
+      "one_line_summary_en": "Tatung Group's QunYao Digital announced a strategic partnership with APMIC on December 24, combining its 40 years of government IT integration and 10 sites across Taiwan. The partnership brings in APMIC's PrivTwin sovereign AI digital twin and world model, centred on a mayoral-view decision platform. The platform integrates cross-department data, 1999 citizen petitions and disaster reports for AI analysis and scenario simulation, deployed on premises with human approval and records for key decisions. APMIC's self-developed 26 billion-parameter Traditional Chinese model ACE-3 reportedly ranked first overall in the digital ministry's October 2026 Taiwan sovereign AI baseline evaluation. Sovereign AI is moving from model evaluation toward county and city procurement, though adopting jurisdictions and contract values are undisclosed.",
+      "paras": [
+        "大同集團旗下群曜數位 12 月 24 日宣布與亞太智能機器（APMIC）策略合作，結合群曜 40 年政府資訊系統整合經驗與全台 10 個據點。",
+        "合作導入 APMIC 的 PrivTwin 主權 AI 數位孿生與世界模型，核心為「首長視角」決策平台。",
+        "平台整合跨局處資訊、1999 市民陳情與災情通報，做 AI 分析與情境模擬，採地端部署、關鍵決策由人員核可並留紀錄。",
+        "APMIC 自研 260 億參數繁體中文模型 ACE-3，據報導在 2026 年 10 月數發部 AIEC「臺灣主權 AI 基礎評測指標」總排名第一。",
+        "主權 AI 從模型評測走向縣市政府實際採購場景，但實際導入縣市與合約金額未公布。"
+      ],
+      "paras_en": [
+        "Tatung Group's QunYao Digital announced a strategic partnership with APMIC on December 24, combining its 40 years of government IT integration and 10 sites across Taiwan.",
+        "The partnership brings in APMIC's PrivTwin sovereign AI digital twin and world model, centred on a mayoral-view decision platform.",
+        "The platform integrates cross-department data, 1999 citizen petitions and disaster reports for AI analysis and scenario simulation, deployed on premises with human approval and records for key decisions.",
+        "APMIC's self-developed 26 billion-parameter Traditional Chinese model ACE-3 reportedly ranked first overall in the digital ministry's October 2026 Taiwan sovereign AI baseline evaluation.",
+        "Sovereign AI is moving from model evaluation toward county and city procurement, though adopting jurisdictions and contract values are undisclosed."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "中央社（經聚財網）",
+          "url": "https://news.wearn.com/c2174546.html"
+        },
+        {
+          "label": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6703949?utm_source=pnn&utm_medium=referral"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "中央社（經聚財網）",
+          "published_at": "2026-12-24T15:42:00+08:00",
+          "timezone": "台北時間",
+          "url": "https://news.wearn.com/c2174546.html"
+        },
+        {
+          "name": "鉅亨網",
+          "published_at": "2026-12-24T16:14:00+08:00",
+          "timezone": "台北時間",
+          "url": "https://news.cnyes.com/news/id/6703949?utm_source=pnn&utm_medium=referral"
+        }
+      ],
+      "summary_zh": "大同集團旗下群曜數位 12 月 24 日宣布與亞太智能機器（APMIC）策略合作，結合群曜 40 年政府資訊系統整合經驗與全台 10 個據點。合作導入 APMIC 的 PrivTwin 主權 AI 數位孿生與世界模型，核心為「首長視角」決策平台。平台整合跨局處資訊、1999 市民陳情與災情通報，做 AI 分析與情境模擬，採地端部署、關鍵決策由人員核可並留紀錄。APMIC 自研 260 億參數繁體中文模型 ACE-3，據報導在 2026 年 10 月數發部 AIEC「臺灣主權 AI 基礎評測指標」總排名第一。主權 AI 從模型評測走向縣市政府實際採購場景，但實際導入縣市與合約金額未公布。",
+      "summary_en": "Tatung Group's QunYao Digital announced a strategic partnership with APMIC on December 24, combining its 40 years of government IT integration and 10 sites across Taiwan. The partnership brings in APMIC's PrivTwin sovereign AI digital twin and world model, centred on a mayoral-view decision platform. The platform integrates cross-department data, 1999 citizen petitions and disaster reports for AI analysis and scenario simulation, deployed on premises with human approval and records for key decisions. APMIC's self-developed 26 billion-parameter Traditional Chinese model ACE-3 reportedly ranked first overall in the digital ministry's October 2026 Taiwan sovereign AI baseline evaluation. Sovereign AI is moving from model evaluation toward county and city procurement, though adopting jurisdictions and contract values are undisclosed.",
+      "tag": "app",
+      "tagLabel": "應用",
+      "title": "群曜數位攜手 APMIC 搶攻主權 AI 智慧城市商機",
+      "title_en": "未確認",
+      "title_zh": "群曜數位攜手 APMIC 搶攻主權 AI 智慧城市商機"
+    },
+    {
+      "anchor": "card-15",
+      "category": "研究",
+      "en": "Artificial Analysis Updates Intelligence Index to v5.1.1: Context Compaction Boosts Terminal-Bench, DeepSeek V4.1 Flash Jumps 10.9 Points on Science",
+      "entryNo": 15,
+      "is_top3": false,
+      "n": 15,
+      "note": "邊界條目：公告落在 12 月 24 日 02:10 UTC 左右，另有來源指 12 月 23 日已上線；分數變化來自評測框架與評分修正，不是模型能力提升，排名相關係數 0.999。",
+      "one_line_summary": "Artificial Analysis 12 月 24 日公告 Intelligence Index 更新至 v5.1.1，把 Terminal-Bench 4.1 與 Terminal-Bench Science 改用 mini-SWE-agent 3.1.0 並加入上下文壓縮。更新也修正 FrontierPhysics 在工具呼叫中途逾時被記為零分的評分方式。整體平均分只上升 0.1 分，與 v5.1 的排名相關係數為 0.999，榜首與主要名次沒有改變，語言模型綜合榜首仍為 Claude Opus 5.6。DeepSeek V4.1 Flash 1214 在 Terminal-Bench Science 由 30.5% 升至 41.4%，MiniMax-M4 在 Terminal-Bench 4.1 升至 58.6%。這些是評測框架與評分修正造成的分數變化，不是模型本身一夜變強，引用時須區分方法論與能力。",
+      "one_line_summary_en": "Artificial Analysis announced Intelligence Index v5.1.1 on December 24, moving Terminal-Bench 4.1 and Terminal-Bench Science to mini-SWE-agent 3.1.0 with context compaction. The update also fixed FrontierPhysics scoring that recorded mid-tool-call timeouts as zero. Overall averages rose only 0.1 points with a 0.999 rank correlation to v5.1, leaving the leader and main ranks unchanged, with Claude Opus 5.6 still atop the language model index. DeepSeek V4.1 Flash 1214 rose from 30.5% to 41.4% on Terminal-Bench Science, and MiniMax-M4 reached 58.6% on Terminal-Bench 4.1. These gains come from harness and scoring fixes rather than models improving overnight, a methodology distinction citations must keep.",
+      "paras": [
+        "Artificial Analysis 12 月 24 日公告 Intelligence Index 更新至 v5.1.1，把 Terminal-Bench 4.1 與 Terminal-Bench Science 改用 mini-SWE-agent 3.1.0 並加入上下文壓縮。",
+        "更新也修正 FrontierPhysics 在工具呼叫中途逾時被記為零分的評分方式。",
+        "整體平均分只上升 0.1 分，與 v5.1 的排名相關係數為 0.999，榜首與主要名次沒有改變，語言模型綜合榜首仍為 Claude Opus 5.6。",
+        "DeepSeek V4.1 Flash 1214 在 Terminal-Bench Science 由 30.5% 升至 41.4%，MiniMax-M4 在 Terminal-Bench 4.1 升至 58.6%。",
+        "這些是評測框架與評分修正造成的分數變化，不是模型本身一夜變強，引用時須區分方法論與能力。"
+      ],
+      "paras_en": [
+        "Artificial Analysis announced Intelligence Index v5.1.1 on December 24, moving Terminal-Bench 4.1 and Terminal-Bench Science to mini-SWE-agent 3.1.0 with context compaction.",
+        "The update also fixed FrontierPhysics scoring that recorded mid-tool-call timeouts as zero.",
+        "Overall averages rose only 0.1 points with a 0.999 rank correlation to v5.1, leaving the leader and main ranks unchanged, with Claude Opus 5.6 still atop the language model index.",
+        "DeepSeek V4.1 Flash 1214 rose from 30.5% to 41.4% on Terminal-Bench Science, and MiniMax-M4 reached 58.6% on Terminal-Bench 4.1.",
+        "These gains come from harness and scoring fixes rather than models improving overnight, a methodology distinction citations must keep."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "AICoder",
+          "url": "https://aicoder.com/news/news-20261224-artificial-analysis-intelligence-index-v5-1-1-compaction"
+        },
+        {
+          "label": "Developers Codex",
+          "url": "https://developerscodex.com/artificial-analysis-intelligence-index-v5-1-1/"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "AICoder",
+          "published_at": "2026-12-24T02:10:00Z",
+          "timezone": "UTC",
+          "url": "https://aicoder.com/news/news-20261224-artificial-analysis-intelligence-index-v5-1-1-compaction"
+        },
+        {
+          "name": "Developers Codex",
+          "published_at": "2026-12-23T20:33:30-06:00",
+          "timezone": "UTC-6",
+          "url": "https://developerscodex.com/artificial-analysis-intelligence-index-v5-1-1/"
+        }
+      ],
+      "summary_zh": "Artificial Analysis 12 月 24 日公告 Intelligence Index 更新至 v5.1.1，把 Terminal-Bench 4.1 與 Terminal-Bench Science 改用 mini-SWE-agent 3.1.0 並加入上下文壓縮。更新也修正 FrontierPhysics 在工具呼叫中途逾時被記為零分的評分方式。整體平均分只上升 0.1 分，與 v5.1 的排名相關係數為 0.999，榜首與主要名次沒有改變，語言模型綜合榜首仍為 Claude Opus 5.6。DeepSeek V4.1 Flash 1214 在 Terminal-Bench Science 由 30.5% 升至 41.4%，MiniMax-M4 在 Terminal-Bench 4.1 升至 58.6%。這些是評測框架與評分修正造成的分數變化，不是模型本身一夜變強，引用時須區分方法論與能力。",
+      "summary_en": "Artificial Analysis announced Intelligence Index v5.1.1 on December 24, moving Terminal-Bench 4.1 and Terminal-Bench Science to mini-SWE-agent 3.1.0 with context compaction. The update also fixed FrontierPhysics scoring that recorded mid-tool-call timeouts as zero. Overall averages rose only 0.1 points with a 0.999 rank correlation to v5.1, leaving the leader and main ranks unchanged, with Claude Opus 5.6 still atop the language model index. DeepSeek V4.1 Flash 1214 rose from 30.5% to 41.4% on Terminal-Bench Science, and MiniMax-M4 reached 58.6% on Terminal-Bench 4.1. These gains come from harness and scoring fixes rather than models improving overnight, a methodology distinction citations must keep.",
+      "tag": "research",
+      "tagLabel": "研究",
+      "title": "Artificial Analysis Intelligence Index 更新 v5.1.1，排名幾乎不變",
+      "title_en": "Artificial Analysis Updates Intelligence Index to v5.1.1: Context Compaction Boosts Terminal-Bench, DeepSeek V4.1 Flash Jumps 10.9 Points on Science",
+      "title_zh": "Artificial Analysis Intelligence Index 更新 v5.1.1，排名幾乎不變"
+    }
+  ],
+  "hero": "過去 24 小時，荷蘭法院下令 Meta 停售智慧眼鏡並禁止以荷蘭居民錄影訓練 AI，新加坡將對 Megaspeed 提出刑事指控，據馬斯克表示 Grok 4.8 改用 1.8T 迴圈模型。騰訊 Hy4.1 flash 開放權重，Seedance 2.6 登上影片榜前三，交通部核定 Tesla TAD 12 月 28 日起在台路測。",
+  "hero_en": "In the past 24 hours a Dutch court ordered Meta to halt smart-glasses sales and barred training AI on Dutch residents' recordings, Singapore moved to bring criminal charges against Megaspeed, and Musk said Grok 4.8 switched to a 1.8T looped model. Tencent opened Hy4.1 flash weights, Seedance 2.6 reached the video leaderboard top three, and Taiwan approved Tesla TAD road tests from December 28.",
+  "is_latest": true,
+  "issue": "2026-12-25",
+  "label": "12-25",
+  "meta": "時間視窗：2026-12-24 09:00 至 2026-12-25 09:00（台北時間）· 共 15 條",
+  "notes": [
+    "本期 15 條，時間視窗為 2026-12-24 09:00 至 2026-12-25 09:00（台北時間），聖誕節前夕新聞偏少。方案 B：Meta 眼鏡禁令、Megaspeed 指控、Hy4.1 flash 權重、Seedance 上榜、LightManip-0、Tesla TAD 核定、蘇度融資披露、瑞薩備忘錄、Copilot 更新、致伸與群曜宣布皆雙來源核對事件日期，通過；Grok 4.8 為單一主要來源、MMFold 為授權白皮書單一來源、數學家公開信發布日未確認，三條皆降級為「據報導」寫法。",
+    "邊界說明：Grok 貼文為台北時間 12 月 25 日 06:08，落在視窗內；Hy4.1 flash 公測申請為 12 月 21 日、12 月 24 日只開放權重；Seedance 是新上榜前三不是登頂；Tesla 路測 12 月 28 日才開始、核准不等於開放使用；蘇度 35 億美元為估值不是融資金額；AA v5.1.1 分數變化來自評測修正。跑分與成功率多為廠商自報，未經獨立複現者已註明。",
+    "排除說明（事件日在視窗外或上一期已報）：OpenAI 恢復 EIM-1（12 月 23 日宣布）、Things 支援 ChatGPT／Claude（12 月 22 日）、Cloudflare REACT 數據（12 月 22 日）、Nemotron Dory2.0（12 月 22 日）、Gemini Helium、Claude 5.6、Copilot 加入 Claude 5.6、OpenAI 官方 RSS 兩條（台北 12 月 23 日 08:00）、VentureBeat 最新條目（12 月 23 日）、Tesla Cybercab 交付（美國 12 月 23 日）、物原 TensorAxiom（12 月 23 日）、上海 token 補貼跟進、數發部語料爭議（12 月 21 日發聲）、Boris Cherny 用法分享（12 月 23 日）、Mistral Discovery（12 月 22 日）、Kimi K3.2 Flash 登榜（12 月 23 日）、Neutrino-2（12 月 23 日）。未收錄：Fili 科研智能體（單一來源且事件日未確認）、三星記憶體長約傳聞（單一報紙匿名消息）、Maven Pet 評測、年度回顧評論文。",
+    "未讀取或讀取受限：The Verge、MIT Technology Review、Ars Technica、Wired 原文未直接讀取，以搜尋核實；36氪原文未取得、機器之心無公開列表、新智元網域問題、TechOrange 未能直接讀取；X、Reddit、知乎未直接讀取。跑分榜：Artificial Analysis 影片榜與 v5.1.1 已納入第 5、15 條，LMArena、Hugging Face Open LLM、Aider、SWE-bench、HELM、LiveBench 視窗內無新登頂、超車或新模型上榜。"
+  ],
+  "notes_en": [
+    "15 items; window 2026-12-24 09:00 to 2026-12-25 09:00 Taipei time, with light Christmas Eve news. Plan B: the Meta glasses ban, Megaspeed charges, Hy4.1 flash weights, Seedance leaderboard entry, LightManip-0, Tesla TAD approval, Sudo funding disclosure, Renesas memorandum, Copilot update and the Primax and QunYao announcements pass two-source event-date checks; Grok 4.8 rests on a single primary source, MMFold on an authorised white paper, and the mathematicians' letter has an unconfirmed release date, so all three use reported wording.",
+    "Boundaries: Musk's post was 06:08 Taipei time December 25, inside the window; Hy4.1 flash beta applications opened December 21 and only weights opened December 24; Seedance entered the top three rather than taking first place; Tesla testing starts December 28 and approval is not owner release; Sudo's US$3.5 billion is valuation, not amount raised; AA v5.1.1 score moves come from evaluation fixes. Benchmarks and success rates are largely vendor-reported and flagged where not independently replicated.",
+    "Excluded as outside the window or already covered: OpenAI restoring EIM-1 (December 23), Things supporting ChatGPT and Claude (December 22), Cloudflare REACT data (December 22), Nemotron Dory2.0 (December 22), Gemini Helium, Claude 5.6, Copilot adding Claude 5.6, two OpenAI RSS items (08:00 Taipei December 23), the latest VentureBeat item (December 23), Tesla Cybercab delivery (December 23 US time), TensorAxiom (December 23), Shanghai token subsidy follow-ups, the digital ministry corpus dispute (December 21), Boris Cherny's workflow post (December 23), Mistral Discovery (December 22), Kimi K3.2 Flash's leaderboard entry (December 23) and Neutrino-2 (December 23). Not included: the Fili research agent (single source, unconfirmed date), Samsung memory contract rumours (single anonymous newspaper source), the Maven Pet review and year-end commentary.",
+    "Unread or restricted: The Verge, MIT Technology Review, Ars Technica and Wired originals were checked via search; 36Kr originals were not obtained, Jiqi Zhixin has no public list, AI Era had domain issues and TechOrange could not be read directly; X, Reddit and Zhihu were not read directly. Leaderboards: Artificial Analysis video boards and v5.1.1 are items 5 and 15; LMArena, Hugging Face Open LLM, Aider, SWE-bench, HELM and LiveBench saw no new leader, overtake or entrant in the window."
+  ],
+  "tldr": [
+    {
+      "n": 1,
+      "text": "阿姆斯特丹地方法院 12 月 24 日裁定，Meta 智慧眼鏡外觀與一般眼鏡無異、錄影指示燈效果有限，使偷拍過於容易，足以構成大規模、結構性的隱私侵害，命令立即停止在荷蘭販售。法院同時禁止 Meta 處理荷蘭居民的錄影錄音，或用於訓練 AI 模型，除非具備 GDPR 合法依據。原告為荷蘭消費者協會 Consumentenbond 與權利團體 Offlimits、The Firewall，對眼鏡夥伴 EssilorLuxottica 的主張則被駁回。違規罰款為每日 10 萬歐元、上限 1,000 萬歐元，自 2027 年 1 月 18 日起算。Meta 表示裁定基於不正確的評估、將提出上訴；此為全球對攝影智慧眼鏡最嚴厲的限制之一，可能鼓勵歐洲其他地區跟進執法。"
+    },
+    {
+      "n": 2,
+      "text": "新加坡檢方將於 12 月 28 日對雲端公司 Megaspeed International 提出兩項刑事指控，依據《貪污、販毒及其他嚴重罪行（沒收利益）法》，涉及轉移或移出犯罪所得。公司若定罪，每項最高罰款 100 萬新加坡元、約 77 萬美元，或犯罪所得兩倍，取較高者。Megaspeed 是輝達晶片疑似轉運中國案的核心，自 2025 年 2 月起在新加坡受查，美國亦在調查，美方本月已起訴中國商人 Shuwei Shao，涉 25 億美元伺服器走私計畫。新加坡財政部 12 月 21 日才宣布派檢查員調查 Megaspeed 等四家公司，刑事指控是進一步升級。輝達本身未被指控；出口管制執法從行政調查走向刑事起訴，晶片轉運鏈的法律風險明顯升高。"
+    },
+    {
+      "n": 3,
+      "text": "據馬斯克 12 月 24 日在 X 表示，xAI 決定 Grok 4.8 改用 1.8 兆參數迴圈模型，因其遠勝原定的 1.7 兆非迴圈版本。該模型目前處於強化學習階段、表現仍在提升，預計聖誕節後不久推出至少 beta 版。依 12 月 17 至 18 日原路線圖，1.7T 本為 Grok 4.8，1.8T 迴圈版原定三至四週後作為 Grok 4.9，如今提前遞補。馬斯克同時表示 3.6T 迴圈模型已開始訓練、用了更多獨特訓練資料，約需 20 天。所有效能說法均為馬斯克單方宣稱，無公開跑分可驗證，實際上線時間與能力仍待官方公告。"
+    },
+    {
+      "n": 4,
+      "text": "騰訊混元 12 月 24 日在 Hugging Face、ModelScope 與 AtomGit 公布 Hy4.1 flash 權重，並同步提供 INT4 量化版。模型為多模態混合專家架構，總參數約 2,200 億、每 token 激活約 120 億，支援文字與圖片輸入、約 100 萬 token 上下文。BF16 完整版約 440.5GB、INT4 版約 215.4GB，vLLM 與 SGLang 均有首日部署支援。授權為 Tencent Hy License 1.0，基於 Apache 2.0 加商業條款，大型模型即服務業者年營收逾 5,000 萬美元或月活躍逾 1 億須另行授權，不是純 Apache 2.0。騰訊自報 OSWorld 2.1 電腦操作成功率 74.9%、較 Hy4 flash 高 6.8 個百分點，尚無獨立第三方跑分佐證；API 價格維持每百萬輸入 token 人民幣 0.5 元、輸出 2 元。"
+    },
+    {
+      "n": 5,
+      "text": "Artificial Analysis 12 月 24 日影片榜顯示，字節跳動 Dreamina Seedance 2.6 在圖生影片榜以 1,217 Elo 排第 2，僅次於 Kling 4.5 Preview 的 1,246 Elo。它在文生影片榜以 1,238 Elo 排第 3，影片編輯榜以 1,218 Elo 排第 3。模型可生成最長 30 秒、帶同步音訊的影片，並接受最多 50 個圖片、影片與音訊參考檔，已在 Dreamina 與 BytePlus API 上線。文生與圖生影片價格同為每分鐘 37.32 美元、編輯每分鐘 44.91 美元，是三榜中最貴的模型，約為 Kling 4.5 Preview 的 2.5 倍。因模型會拒絕疑似真人的起始畫面與來源影片，圖生影片與編輯榜只能完成部分測試題目，引用名次須保留此限制。"
+    },
+    {
+      "n": 6,
+      "text": "亮源新創 12 月 24 日發布通用機器人操作模型 LightManip-0 並開放開發者公測，創辦人姜旭曾任 OpenAI 演算法專家、為 RLHF 發明人之一。團隊以自回歸路線把視覺觀測、操作規劃、空間座標與離散動作 token 放進同一模型。公司稱同一模型在三種雙臂機器人數位孿生環境的 6 項任務平均成功率 43.8%，為最強對照模型的 2.2 倍，且無需針對新任務微調。內部模擬基準經強化學習後成功率由 50.9% 升至 67.1%，屬公司自測，從預訓練到發布僅兩個多月。跨本體零樣本泛化若能被外部公測複現，將降低換機器人就重做資料與訓練的成本；目前證據仍以公司技術報告為主。"
+    },
+    {
+      "n": 7,
+      "text": "交通部 12 月 24 日核定 Tesla Taiwan 道路測試計畫，FSD 在台改稱「TESLA 智慧輔助駕駛」（TAD），仍屬 Level 2、駕駛須全程監督。實車測試 12 月 28 日展開，四條路線涵蓋台北、高雄等地，總里程至少 5,600 公里，含 40 個台灣代表性場景與晴、雨、霧天候。監測人員隨車全程錄影但不操作，事故須立即通報、24 小時內交書面報告。Tesla 預計 2027 年第一季完成測試，但那不是開放車主使用的日期，之後還須技術審查、交通部核定與型式安全審驗合格證。台灣輔助駕駛法規審查進入實車驗證階段，改名也反映主管機關對「全自駕」字眼的把關。"
+    },
+    {
+      "n": 8,
+      "text": "上海具身智慧企業蘇度科技新一輪融資估值逾 35 億美元，寧德時代旗下溥泉資本持續加碼、多家機構跟進，本輪金額未公開。公司成立於 2025 年 5 月，主打強泛化「機器人大腦」與模擬到現實路線。資金擬用於具身基礎模型研發、國產算力訓練管線，以及高端裝備與算力基礎設施等場景落地。報導稱公司 2026 年以來已完成近人民幣 45 億元融資，股東包括小米、阿里巴巴、騰訊、螞蟻集團、高瓴與 IDG。具身賽道整體降溫下頭部公司仍能以更高估值募資，顯示資本更集中於少數領先者。"
+    },
+    {
+      "n": 9,
+      "text": "瑞薩電子與東京新創 Atom 12 月 24 日簽署備忘錄，依 Atom 人形機器人與 physical AI 需求，研究開發五類半導體。五類晶片涵蓋 AI 推論身體控制、馬達控制、感測訊號處理、通訊與電源管理。瑞薩晶片將裝入 Atom 機器人並與其 AI 模型、控制軟體整合評估，雙方也研究在瑞薩半導體廠內試用 Atom 機器人搬運零件、巡檢設備。Atom 成立於 2025 年 11 月，目標 2027 財年產 200 台、2040 財年 100 萬台，據 Jiji Press 報導。協議屬探索性質，未公布金額、晶片型號、量產日期或訂單，不應寫成已下單。"
+    },
+    {
+      "n": 10,
+      "text": "據分子之心 12 月 24 日發表的技術白皮書（經量子位授權刊載），自研結構預測模型 MMFold 在 FoldBench 全部 172 個抗體—抗原界面上，首選預測成功率 82.0%、高品質預測率 43.6%。在與其他模型相同的 160 個界面上，首選成功率 83.8%，分別領先 Mol-1 與 OpenDDE 8.8 與 13.8 個百分點。白皮書同時介紹 AI 聯合科學家平台 MoleculeOS，串聯結構預測、蛋白質設計與動態模擬。抗體—抗原界面是新藥研發最難的結構預測任務之一，起點更準可減少下游試錯。成績為公司自報，尚待第三方在同一基準複核，不能當作已驗證的領先。"
+    },
+    {
+      "n": 11,
+      "text": "據 The Decoder 12 月 24 日報導，康乃狄克大學數學家 Álvaro Lozano-Robledo 發起公開信，呼籲 Lean 社群不要審閱 Anthropic 研究員 Levent Alpöge 釋出的約 1,458 萬行 AI 生成 Lean 程式碼，連署已達 547 人。Alpöge 12 月 7 日先貼出 41 個定理陳述，12 月 12 日將 15 個專案程式碼送交 MIT 數學家 Andrew Sutherland，宣稱證明 abc 猜想、Vojta 猜想與廣義黎曼假設等。爭議在於每個檔案、資料夾與定理名稱都是隨機字串、無任何說明，人類幾乎無法閱讀。Sutherland 僅確認 Lean 接受其形式陳述，數學論證本身無人審閱。連署者質疑此舉是為避免洩漏未發布 Claude 模型的線索，並批評算力成本與學術 credit 問題，AI 形式證明的可驗證性成為焦點。"
+    },
+    {
+      "n": 12,
+      "text": "GitHub 12 月 24 日更新 Copilot for JetBrains，自動化功能（仍為 preview）新增 cron 觸發，可在指定時間排程執行代理任務並可中途停止。Copilot 代理工作階段的 assisted approvals 正式上線，工具請求新增 Comment（拒絕並給回饋）與 Copy Command 選項。更新另支援 MCP elicitation，MCP 伺服器可在工具呼叫中途向使用者要輸入。其他項目包括雙向遠端工作階段、內部主機 proxy 排除清單，以及企業受管設定啟用 sandbox 時停用本機 harness。屬開發工具功能更新，無模型或跑分變化，重點在排程與核准流程成熟化。"
+    },
+    {
+      "n": 13,
+      "text": "致伸迪芬尼集團與鴻準 12 月 24 日宣布策略合作，致伸提供 AI 多感融合、智慧感知、Edge AI 與機器人系統整合，鴻準負責量產製造。首款服務型機器人結合台灣設計、台灣 AI 晶片與台灣製造，預計 2027 年量產並進軍日本餐旅市場。產品針對日本餐飲狹窄場域設計，多機可自主協調、在僅 45 公分寬通道穿梭。AI 用於訂單辨識、餐點溫度判讀與送餐桌號核對，雙方另規劃以美國製造據點支援美國客戶。台灣實體 AI 從零組件供應走向整機系統輸出，但量產規模、售價與訂單尚未公布。"
+    },
+    {
+      "n": 14,
+      "text": "大同集團旗下群曜數位 12 月 24 日宣布與亞太智能機器（APMIC）策略合作，結合群曜 40 年政府資訊系統整合經驗與全台 10 個據點。合作導入 APMIC 的 PrivTwin 主權 AI 數位孿生與世界模型，核心為「首長視角」決策平台。平台整合跨局處資訊、1999 市民陳情與災情通報，做 AI 分析與情境模擬，採地端部署、關鍵決策由人員核可並留紀錄。APMIC 自研 260 億參數繁體中文模型 ACE-3，據報導在 2026 年 10 月數發部 AIEC「臺灣主權 AI 基礎評測指標」總排名第一。主權 AI 從模型評測走向縣市政府實際採購場景，但實際導入縣市與合約金額未公布。"
+    },
+    {
+      "n": 15,
+      "text": "Artificial Analysis 12 月 24 日公告 Intelligence Index 更新至 v5.1.1，把 Terminal-Bench 4.1 與 Terminal-Bench Science 改用 mini-SWE-agent 3.1.0 並加入上下文壓縮。更新也修正 FrontierPhysics 在工具呼叫中途逾時被記為零分的評分方式。整體平均分只上升 0.1 分，與 v5.1 的排名相關係數為 0.999，榜首與主要名次沒有改變，語言模型綜合榜首仍為 Claude Opus 5.6。DeepSeek V4.1 Flash 1214 在 Terminal-Bench Science 由 30.5% 升至 41.4%，MiniMax-M4 在 Terminal-Bench 4.1 升至 58.6%。這些是評測框架與評分修正造成的分數變化，不是模型本身一夜變強，引用時須區分方法論與能力。"
+    }
+  ],
+  "tldr_en": [
+    {
+      "n": 1,
+      "text": "An Amsterdam district court ruled on December 24 that Meta's smart glasses look like ordinary eyewear and their recording light is ineffective, making covert filming too easy and amounting to large-scale, structural privacy harm, and ordered sales in the Netherlands to stop immediately. The court also barred Meta from processing Dutch residents' recordings or using them to train AI models without a lawful basis under the GDPR. The plaintiffs were Dutch consumer association Consumentenbond and rights groups Offlimits and The Firewall, while claims against eyewear partner EssilorLuxottica were dismissed. Penalties run to 100,000 euros per day, capped at 10 million euros, starting January 18, 2027. Meta said the ruling rests on an incorrect assessment and that it will appeal; the order is among the toughest worldwide on camera glasses and could encourage enforcement elsewhere in Europe."
+    },
+    {
+      "n": 2,
+      "text": "Singapore prosecutors will bring two criminal charges against cloud firm Megaspeed International on December 28 under the Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act, over transferring or removing criminal proceeds. If convicted, the company faces fines of up to S$1 million, about US$770,000, per charge or twice the proceeds, whichever is higher. Megaspeed sits at the centre of suspected Nvidia chip diversion to China, under investigation in Singapore since February 2025 and also in the United States, where Chinese businessman Shuwei Shao was charged this month over a US$2.5 billion server smuggling scheme. Singapore's finance ministry announced inspectors for Megaspeed and three other firms only on December 21, making criminal charges a further escalation. Nvidia itself is not charged; export-control enforcement moving from administrative probes to criminal prosecution raises legal risk across the chip diversion chain."
+    },
+    {
+      "n": 3,
+      "text": "Elon Musk said on X on December 24 that xAI has switched Grok 4.8 to a 1.8 trillion-parameter looped model because it far outperforms the planned 1.7 trillion non-looped version. The model is in reinforcement learning and still improving, with at least a beta expected shortly after Christmas. Under the December 17 to 18 roadmap, the 1.7T model was to be Grok 4.8 and the 1.8T looped model Grok 4.9 three to four weeks later; it has now been moved up. Musk also said a 3.6T looped model has begun training with more unique training data and will take about 20 days. All performance claims are Musk's alone with no public benchmarks to verify them, so timing and capability await an official announcement."
+    },
+    {
+      "n": 4,
+      "text": "Tencent Hunyuan published Hy4.1 flash weights on Hugging Face, ModelScope and AtomGit on December 24, alongside an INT4 quantised version. The multimodal mixture-of-experts model has about 220 billion total parameters with 12 billion active per token, accepts text and image input, and supports about 1 million tokens of context. The BF16 version is about 440.5GB and the INT4 version about 215.4GB, with day-one vLLM and SGLang deployment support. It uses the Tencent Hy License 1.0, Apache 2.0 plus commercial terms requiring separate licensing for large model-as-a-service providers above US$50 million revenue or 100 million monthly users, so it is not plain Apache 2.0. Tencent reports 74.9% success on OSWorld 2.1 computer-use tasks, up 6.8 points from Hy4 flash, without independent verification yet; API pricing stays at 0.5 yuan per million input tokens and 2 yuan per million output tokens."
+    },
+    {
+      "n": 5,
+      "text": "Artificial Analysis video leaderboards on December 24 put ByteDance's Dreamina Seedance 2.6 second in image-to-video at 1,217 Elo, behind Kling 4.5 Preview at 1,246. It ranked third in text-to-video at 1,238 Elo and third in video editing at 1,218 Elo. The model generates up to 30 seconds with synchronised audio and accepts up to 50 image, video and audio references, and is live on Dreamina and the BytePlus API. Text-to-video and image-to-video both cost US$37.32 per minute and editing US$44.91 per minute, the priciest across all three boards at about 2.5 times Kling 4.5 Preview. Because the model refuses suspected real-person starting frames and source videos, only part of the image-to-video and editing test sets could be completed, a caveat that must accompany the rankings."
+    },
+    {
+      "n": 6,
+      "text": "Light Origins released its general robot manipulation model LightManip-0 on December 24 and opened a developer beta; founder Jiang Xu is a former OpenAI algorithm specialist and an inventor of RLHF. The team uses an autoregressive approach placing visual observations, manipulation planning, spatial coordinates and discrete action tokens in one model. The company says the same model averaged 43.8% success across six tasks in digital twins of three dual-arm robots, 2.2 times the strongest baseline, without task-specific fine-tuning. On an internal simulation benchmark, reinforcement learning lifted success from 50.9% to 67.1% in company testing, about two months from pretraining to release. If cross-body zero-shot generalisation is replicated in the public beta, it would cut the cost of redoing data and training for each robot; evidence so far rests mainly on the company's technical report."
+    },
+    {
+      "n": 7,
+      "text": "Taiwan's transport ministry approved Tesla Taiwan's road-test plan on December 24, with FSD renamed TESLA intelligent driving assistance (TAD) locally and still classed as Level 2 requiring full driver supervision. Real-vehicle testing starts December 28 on four routes including Taipei and Kaohsiung, covering at least 5,600 kilometres, 40 representative Taiwan scenarios and sunny, rainy and foggy weather. Monitors ride along recording throughout without operating the car, and accidents must be reported immediately with a written report within 24 hours. Tesla expects to finish testing in the first quarter of 2027, but that is not an owner-release date; technical review, ministry approval and type safety certification still follow. Taiwan's assisted-driving review has entered real-vehicle validation, and the rename reflects regulators policing full-self-driving language."
+    },
+    {
+      "n": 8,
+      "text": "Shanghai embodied-AI firm Sudo Technology's new funding round values it above US$3.5 billion, with CATL's Puquan Capital adding to its stake alongside other institutions; the round size was not disclosed. Founded in May 2025, the company focuses on a highly general robot brain and simulation-to-reality approaches. Proceeds are earmarked for embodied foundation models, domestic compute training pipelines, and deployment in high-end equipment and compute infrastructure. Reports say it has raised nearly 4.5 billion yuan since the start of 2026, with shareholders including Xiaomi, Alibaba, Tencent, Ant Group, Hillhouse and IDG. Headline firms still raising at higher valuations amid a cooling embodied-AI sector shows capital concentrating on a few leaders."
+    },
+    {
+      "n": 9,
+      "text": "Renesas and Tokyo startup Atom signed a memorandum on December 24 to study and develop five classes of semiconductors for Atom's humanoid robots and physical AI needs. The five areas cover AI inference body control, motor control, sensor signal processing, communications and power management. Renesas chips will go into Atom robots for integration testing with its AI models and control software, and the pair will study using Atom robots for parts transport and equipment inspection in Renesas fabs. Atom was founded in November 2025 and targets 200 units in fiscal 2027 and 1 million in fiscal 2040, according to Jiji Press. The agreement is exploratory, with no amount, chip models, production dates or orders disclosed, and should not be read as a purchase commitment."
+    },
+    {
+      "n": 10,
+      "text": "Molecular Heart's technical white paper published December 24 via an authorised QbitAI post says its MMFold structure-prediction model reached 82.0% top-1 success and 43.6% high-quality predictions across all 172 antibody-antigen interfaces in FoldBench. On the 160 interfaces shared with other models, top-1 success was 83.8%, ahead of Mol-1 by 8.8 points and OpenDDE by 13.8 points. The paper also introduces MoleculeOS, an AI co-scientist platform linking structure prediction, protein design and dynamics simulation. Antibody-antigen interfaces are among the hardest structure-prediction tasks in drug discovery, and a better starting point cuts downstream trial and error. The results are company-reported and await third-party replication on the same benchmark, so the lead is not yet verified."
+    },
+    {
+      "n": 11,
+      "text": "The Decoder reported on December 24 that University of Connecticut mathematician Álvaro Lozano-Robledo launched an open letter urging the Lean community not to review about 14.58 million lines of AI-generated Lean code released by Anthropic researcher Levent Alpöge, with 547 signatories. Alpöge posted 41 theorem statements on December 7 and sent code for 15 projects to MIT mathematician Andrew Sutherland on December 12, claiming proofs of the abc conjecture, Vojta's conjecture and the generalised Riemann hypothesis, among others. Every file, folder and theorem name is a random string with no explanation, making the code nearly unreadable for humans. Sutherland confirmed only that Lean accepts the formal statements; nobody has reviewed the mathematical arguments themselves. Signatories suspect the obfuscation avoids leaking clues about unreleased Claude models and criticise compute cost and academic credit, putting verifiability of AI formal proofs in focus."
+    },
+    {
+      "n": 12,
+      "text": "GitHub updated Copilot for JetBrains on December 24, adding a cron trigger to Automations, still in preview, so agent tasks can run on schedule and be stopped midway. Assisted approvals for Copilot agent sessions reached general availability, with new Comment and Copy Command options on tool requests. The update also supports MCP elicitation, letting MCP servers ask users for input during a tool call. Other items include two-way remote sessions, proxy exclusion lists for internal hosts, and disabling the local harness when enterprise-managed settings enable the sandbox. This is a developer-tool feature update with no model or benchmark change, centred on scheduling and approval workflows maturing."
+    },
+    {
+      "n": 13,
+      "text": "Primax and Foxconn subsidiary Hongzhun announced a strategic partnership on December 24, with Primax providing AI multi-sensor fusion, smart sensing, edge AI and robot system integration, and Hongzhun handling mass production. Their first service robot combines Taiwan design, Taiwan AI chips and Taiwan manufacturing, targeting production in 2027 for Japan's hospitality market. Designed for narrow Japanese dining spaces, multiple units coordinate autonomously and pass through aisles only 45 centimetres wide. AI handles order recognition, dish temperature checks and table-number verification, with US manufacturing sites planned to support American customers. Taiwan physical AI is moving from component supply to whole-system exports, though production scale, pricing and orders remain undisclosed."
+    },
+    {
+      "n": 14,
+      "text": "Tatung Group's QunYao Digital announced a strategic partnership with APMIC on December 24, combining its 40 years of government IT integration and 10 sites across Taiwan. The partnership brings in APMIC's PrivTwin sovereign AI digital twin and world model, centred on a mayoral-view decision platform. The platform integrates cross-department data, 1999 citizen petitions and disaster reports for AI analysis and scenario simulation, deployed on premises with human approval and records for key decisions. APMIC's self-developed 26 billion-parameter Traditional Chinese model ACE-3 reportedly ranked first overall in the digital ministry's October 2026 Taiwan sovereign AI baseline evaluation. Sovereign AI is moving from model evaluation toward county and city procurement, though adopting jurisdictions and contract values are undisclosed."
+    },
+    {
+      "n": 15,
+      "text": "Artificial Analysis announced Intelligence Index v5.1.1 on December 24, moving Terminal-Bench 4.1 and Terminal-Bench Science to mini-SWE-agent 3.1.0 with context compaction. The update also fixed FrontierPhysics scoring that recorded mid-tool-call timeouts as zero. Overall averages rose only 0.1 points with a 0.999 rank correlation to v5.1, leaving the leader and main ranks unchanged, with Claude Opus 5.6 still atop the language model index. DeepSeek V4.1 Flash 1214 rose from 30.5% to 41.4% on Terminal-Bench Science, and MiniMax-M4 reached 58.6% on Terminal-Bench 4.1. These gains come from harness and scoring fixes rather than models improving overnight, a methodology distinction citations must keep."
+    }
+  ],
+  "top3": [
+    {
+      "n": 1,
+      "rank": 1,
+      "title": "荷蘭法院下令 Meta 立即停售智慧眼鏡，禁止以荷蘭居民錄影訓練 AI",
+      "blurb": "阿姆斯特丹地方法院 12 月 24 日裁定，Meta 智慧眼鏡外觀與一般眼鏡無異、錄影指示燈效果有限，使偷拍過於容易，足以構成大規模、結構性的隱私侵害，命令立即停止在荷蘭販售。法院同時禁止 Meta 處理荷蘭居民的錄影錄音，或用於訓練 AI 模型，除非具備 GDPR 合法依據。原告為荷蘭消費者協會 Consumentenbond 與權利團體 Offlimits、The Firewall，對眼鏡夥伴 EssilorLuxottica 的主張則被駁回。違規罰款為每日 10 萬歐元、上限 1,000 萬歐元，自 2027 年 1 月 18 日起算。Meta 表示裁定基於不正確的評估、將提出上訴；此為全球對攝影智慧眼鏡最嚴厲的限制之一，可能鼓勵歐洲其他地區跟進執法。",
+      "blurb_en": "An Amsterdam district court ruled on December 24 that Meta's smart glasses look like ordinary eyewear and their recording light is ineffective, making covert filming too easy and amounting to large-scale, structural privacy harm, and ordered sales in the Netherlands to stop immediately. The court also barred Meta from processing Dutch residents' recordings or using them to train AI models without a lawful basis under the GDPR. The plaintiffs were Dutch consumer association Consumentenbond and rights groups Offlimits and The Firewall, while claims against eyewear partner EssilorLuxottica were dismissed. Penalties run to 100,000 euros per day, capped at 10 million euros, starting January 18, 2027. Meta said the ruling rests on an incorrect assessment and that it will appeal; the order is among the toughest worldwide on camera glasses and could encourage enforcement elsewhere in Europe."
+    },
+    {
+      "n": 2,
+      "rank": 2,
+      "title": "新加坡將對 Megaspeed 提出刑事指控，輝達晶片走私調查升級",
+      "blurb": "新加坡檢方將於 12 月 28 日對雲端公司 Megaspeed International 提出兩項刑事指控，依據《貪污、販毒及其他嚴重罪行（沒收利益）法》，涉及轉移或移出犯罪所得。公司若定罪，每項最高罰款 100 萬新加坡元、約 77 萬美元，或犯罪所得兩倍，取較高者。Megaspeed 是輝達晶片疑似轉運中國案的核心，自 2025 年 2 月起在新加坡受查，美國亦在調查，美方本月已起訴中國商人 Shuwei Shao，涉 25 億美元伺服器走私計畫。新加坡財政部 12 月 21 日才宣布派檢查員調查 Megaspeed 等四家公司，刑事指控是進一步升級。輝達本身未被指控；出口管制執法從行政調查走向刑事起訴，晶片轉運鏈的法律風險明顯升高。",
+      "blurb_en": "Singapore prosecutors will bring two criminal charges against cloud firm Megaspeed International on December 28 under the Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act, over transferring or removing criminal proceeds. If convicted, the company faces fines of up to S$1 million, about US$770,000, per charge or twice the proceeds, whichever is higher. Megaspeed sits at the centre of suspected Nvidia chip diversion to China, under investigation in Singapore since February 2025 and also in the United States, where Chinese businessman Shuwei Shao was charged this month over a US$2.5 billion server smuggling scheme. Singapore's finance ministry announced inspectors for Megaspeed and three other firms only on December 21, making criminal charges a further escalation. Nvidia itself is not charged; export-control enforcement moving from administrative probes to criminal prosecution raises legal risk across the chip diversion chain."
+    },
+    {
+      "n": 3,
+      "rank": 3,
+      "title": "據馬斯克表示，Grok 4.8 改用 1.8T 迴圈模型，聖誕節後推 beta",
+      "blurb": "據馬斯克 12 月 24 日在 X 表示，xAI 決定 Grok 4.8 改用 1.8 兆參數迴圈模型，因其遠勝原定的 1.7 兆非迴圈版本。該模型目前處於強化學習階段、表現仍在提升，預計聖誕節後不久推出至少 beta 版。依 12 月 17 至 18 日原路線圖，1.7T 本為 Grok 4.8，1.8T 迴圈版原定三至四週後作為 Grok 4.9，如今提前遞補。馬斯克同時表示 3.6T 迴圈模型已開始訓練、用了更多獨特訓練資料，約需 20 天。所有效能說法均為馬斯克單方宣稱，無公開跑分可驗證，實際上線時間與能力仍待官方公告。",
+      "blurb_en": "Elon Musk said on X on December 24 that xAI has switched Grok 4.8 to a 1.8 trillion-parameter looped model because it far outperforms the planned 1.7 trillion non-looped version. The model is in reinforcement learning and still improving, with at least a beta expected shortly after Christmas. Under the December 17 to 18 roadmap, the 1.7T model was to be Grok 4.8 and the 1.8T looped model Grok 4.9 three to four weeks later; it has now been moved up. Musk also said a 3.6T looped model has begun training with more unique training data and will take about 20 days. All performance claims are Musk's alone with no public benchmarks to verify them, so timing and capability await an official announcement."
+    }
+  ],
+  "weekday": "星期五"
+}
