@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 每日早報 · 2026-12-25</title>
+<style>
+  :root{
+    --bg:#faf8f4; --card:#fffdf9; --ink:#1d1915; --muted:#71685b; --faint:#a39a8a;
+    --hairline:#e9e0d0; --border:#ece3d2;
+    --ember:#b45309; --ember-deep:#8a3d05; --gold:#d9a441;
+    --serif:ui-serif,"Songti TC","STSong","Noto Serif TC","Noto Serif CJK TC",serif;
+    --mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace;
+    --dot-model:#b45309; --dot-funding:#3f7a4e; --dot-policy:#8a5a83;
+    --dot-app:#2f7d7a; --dot-oss:#5b6470; --dot-research:#7a6a9a; --dot-other:#a89f90;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#14110d; --card:#1d1814; --ink:#f1ebe0; --muted:#a79d8c; --faint:#6f665a;
+      --hairline:#2b251e; --border:#372d21;
+      --ember:#e5a05c; --ember-deep:#f2bc7d; --gold:#d9a441;
+      --dot-model:#e5a05c; --dot-funding:#82bd8d; --dot-policy:#c69dc2;
+      --dot-app:#82c6c1; --dot-oss:#9aa3ad; --dot-research:#b3a1d6; --dot-other:#8d8474;
+    }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","PingFang SC","Hiragino Sans GB","Microsoft JhengHei","Noto Sans TC",sans-serif;
+    line-height:1.75;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:680px;margin:0 auto;padding:36px 16px 72px}
+  .masthead{margin-bottom:30px}
+  .brand{display:flex;align-items:center;gap:9px;margin-bottom:14px}
+  .brand .mark{width:9px;height:9px;background:var(--ember);border-radius:2px;flex-shrink:0}
+  .brand .bt{font-family:var(--mono);font-size:11px;letter-spacing:.3em;color:var(--muted)}
+  .masthead h1{font-family:var(--serif);font-size:36px;font-weight:700;margin:0 0 8px;letter-spacing:.08em}
+  .dateline{font-size:14.5px;color:var(--muted);margin:0 0 4px}
+  .dayline{font-family:var(--mono);font-size:11px;letter-spacing:.22em;color:var(--faint);margin:0 0 4px}
+  .meta{font-size:12.5px;color:var(--faint);margin:0}
+  .signal{height:3px;margin-top:20px;border-radius:2px;
+    background:linear-gradient(90deg,var(--ember) 0%,var(--gold) 45%,transparent 100%)}
+  .hero{font-family:var(--serif);font-size:15.5px;line-height:1.85;margin:0 0 30px}
+  section{margin-bottom:38px}
+  .sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:16px}
+  .sec-num{font-family:var(--mono);font-size:12px;color:var(--ember);letter-spacing:.1em;flex-shrink:0}
+  .sec-head h2{font-size:15px;margin:0;letter-spacing:.14em;font-weight:700;flex-shrink:0}
+  .sec-head .rule{flex:1;height:1px;background:var(--hairline);transform:translateY(-4px)}
+  .tldr{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:20px 20px 20px 12px}
+  .tldr ol{margin:0;padding-left:26px}
+  .tldr li{margin:8px 0;font-size:14px}
+  .tldr li::marker{font-family:var(--mono);font-size:12px;color:var(--ember)}
+  .tldr a{color:var(--ink);text-decoration:none;border-bottom:1px dotted var(--faint)}
+  .tldr a:hover{color:var(--ember);border-bottom-color:var(--ember)}
+  .top3{display:grid;gap:10px}
+  .mini{position:relative;background:var(--card);border:1px solid var(--border);border-radius:12px;
+    padding:15px 18px 15px 20px;overflow:hidden}
+  .mini::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;
+    background:linear-gradient(var(--ember),var(--gold))}
+  .mini .rank{font-family:var(--mono);font-size:11px;letter-spacing:.18em;color:var(--ember);display:block;margin-bottom:6px}
+  .mini a{color:var(--ink);text-decoration:none;font-weight:700;font-size:15px}
+  .mini a:hover{color:var(--ember)}
+  .mini p{margin:7px 0 0;font-size:13.5px;color:var(--muted)}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:14px;
+    padding:22px 20px;margin-bottom:14px;scroll-margin-top:16px}
+  .card .head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+  .num{font-family:var(--mono);font-size:12px;color:var(--faint);letter-spacing:.08em}
+  .card.is-top .num{color:var(--ember);font-weight:700}
+  .tag{display:inline-flex;align-items:center;font-size:11.5px;padding:2px 10px;border-radius:999px;
+    border:1px solid var(--border);color:var(--muted)}
+  .tag::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--dot,var(--faint));margin-right:7px;flex-shrink:0}
+  .tag-model{--dot:var(--dot-model)}
+  .tag-funding{--dot:var(--dot-funding)}
+  .tag-policy{--dot:var(--dot-policy)}
+  .tag-app{--dot:var(--dot-app)}
+  .tag-oss{--dot:var(--dot-oss)}
+  .tag-research{--dot:var(--dot-research)}
+  .tag-other{--dot:var(--dot-other)}
+  .card h3{font-family:var(--serif);font-size:19px;margin:2px 0 5px;line-height:1.55;font-weight:700}
+  .card .en{font-size:12.5px;color:var(--faint);margin:0 0 10px;font-style:italic}
+  .card .lede{font-size:14px;color:var(--muted);margin:0 0 12px;padding-left:10px;border-left:2px solid var(--ember)}
+  .card p.body{font-size:14.5px;margin:0 0 10px;text-align:justify}
+  .card .foot{margin-top:14px;padding-top:12px;border-top:1px dashed var(--hairline);
+    font-size:12.5px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 14px}
+  .card .foot a{color:var(--ember);text-decoration:none}
+  .card .foot a:hover{text-decoration:underline}
+  .card .foot .note{flex-basis:100%}
+  .src-label{font-weight:700;color:var(--muted)}
+  footer{border-top:1px solid var(--hairline);padding-top:20px;color:var(--muted);font-size:13px}
+  footer p{margin:0}
+  @media (max-width:560px){
+    .masthead h1{font-size:29px}
+    .card{padding:18px 16px}
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header class="masthead">
+    <div class="brand"><span class="mark"></span><span class="bt">AI DAILY BRIEFING</span></div>
+    <h1>AI 每日早報</h1>
+    <p class="dateline">2026 年 12 月 25 日 · 星期五</p>
+    <p class="dayline">FRIDAY · 台北時間</p>
+    <p class="meta">時間視窗：2026-12-24 09:00 至 2026-12-25 09:00（台北時間）· 共 15 條</p>
+    <div class="signal"></div>
+  </header>
+  <p class="hero">過去 24 小時，荷蘭法院下令 Meta 停售智慧眼鏡並禁止以荷蘭居民錄影訓練 AI，新加坡將對 Megaspeed 提出刑事指控，據馬斯克表示 Grok 4.8 改用 1.8T 迴圈模型。騰訊 Hy4.1 flash 開放權重，Seedance 2.6 登上影片榜前三，交通部核定 Tesla TAD 12 月 28 日起在台路測。</p>
+  <section>
+    <div class="sec-head"><span class="sec-num">01</span><h2>一句話速覽</h2><span class="rule"></span></div>
+    <div class="tldr"><ol>
+      <li><a href="#card-1">阿姆斯特丹地方法院 12 月 24 日裁定，Meta 智慧眼鏡外觀與一般眼鏡無異、錄影指示燈效果有限，使偷拍過於容易，足以構成大規模、結構性的隱私侵害，命令立即停止在荷蘭販售。法院同時禁止 Meta 處理荷蘭居民的錄影錄音，或用於訓練 AI 模型，除非具備 GDPR 合法依據。原告為荷蘭消費者協會 Consumentenbond 與權利團體 Offlimits、The Firewall，對眼鏡夥伴 EssilorLuxottica 的主張則被駁回。違規罰款為每日 10 萬歐元、上限 1,000 萬歐元，自 2027 年 1 月 18 日起算。Meta 表示裁定基於不正確的評估、將提出上訴；此為全球對攝影智慧眼鏡最嚴厲的限制之一，可能鼓勵歐洲其他地區跟進執法。</a></li>
+      <li><a href="#card-2">新加坡檢方將於 12 月 28 日對雲端公司 Megaspeed International 提出兩項刑事指控，依據《貪污、販毒及其他嚴重罪行（沒收利益）法》，涉及轉移或移出犯罪所得。公司若定罪，每項最高罰款 100 萬新加坡元、約 77 萬美元，或犯罪所得兩倍，取較高者。Megaspeed 是輝達晶片疑似轉運中國案的核心，自 2025 年 2 月起在新加坡受查，美國亦在調查，美方本月已起訴中國商人 Shuwei Shao，涉 25 億美元伺服器走私計畫。新加坡財政部 12 月 21 日才宣布派檢查員調查 Megaspeed 等四家公司，刑事指控是進一步升級。輝達本身未被指控；出口管制執法從行政調查走向刑事起訴，晶片轉運鏈的法律風險明顯升高。</a></li>
+      <li><a href="#card-3">據馬斯克 12 月 24 日在 X 表示，xAI 決定 Grok 4.8 改用 1.8 兆參數迴圈模型，因其遠勝原定的 1.7 兆非迴圈版本。該模型目前處於強化學習階段、表現仍在提升，預計聖誕節後不久推出至少 beta 版。依 12 月 17 至 18 日原路線圖，1.7T 本為 Grok 4.8，1.8T 迴圈版原定三至四週後作為 Grok 4.9，如今提前遞補。馬斯克同時表示 3.6T 迴圈模型已開始訓練、用了更多獨特訓練資料，約需 20 天。所有效能說法均為馬斯克單方宣稱，無公開跑分可驗證，實際上線時間與能力仍待官方公告。</a></li>
+      <li><a href="#card-4">騰訊混元 12 月 24 日在 Hugging Face、ModelScope 與 AtomGit 公布 Hy4.1 flash 權重，並同步提供 INT4 量化版。模型為多模態混合專家架構，總參數約 2,200 億、每 token 激活約 120 億，支援文字與圖片輸入、約 100 萬 token 上下文。BF16 完整版約 440.5GB、INT4 版約 215.4GB，vLLM 與 SGLang 均有首日部署支援。授權為 Tencent Hy License 1.0，基於 Apache 2.0 加商業條款，大型模型即服務業者年營收逾 5,000 萬美元或月活躍逾 1 億須另行授權，不是純 Apache 2.0。騰訊自報 OSWorld 2.1 電腦操作成功率 74.9%、較 Hy4 flash 高 6.8 個百分點，尚無獨立第三方跑分佐證；API 價格維持每百萬輸入 token 人民幣 0.5 元、輸出 2 元。</a></li>
+      <li><a href="#card-5">Artificial Analysis 12 月 24 日影片榜顯示，字節跳動 Dreamina Seedance 2.6 在圖生影片榜以 1,217 Elo 排第 2，僅次於 Kling 4.5 Preview 的 1,246 Elo。它在文生影片榜以 1,238 Elo 排第 3，影片編輯榜以 1,218 Elo 排第 3。模型可生成最長 30 秒、帶同步音訊的影片，並接受最多 50 個圖片、影片與音訊參考檔，已在 Dreamina 與 BytePlus API 上線。文生與圖生影片價格同為每分鐘 37.32 美元、編輯每分鐘 44.91 美元，是三榜中最貴的模型，約為 Kling 4.5 Preview 的 2.5 倍。因模型會拒絕疑似真人的起始畫面與來源影片，圖生影片與編輯榜只能完成部分測試題目，引用名次須保留此限制。</a></li>
+      <li><a href="#card-6">亮源新創 12 月 24 日發布通用機器人操作模型 LightManip-0 並開放開發者公測，創辦人姜旭曾任 OpenAI 演算法專家、為 RLHF 發明人之一。團隊以自回歸路線把視覺觀測、操作規劃、空間座標與離散動作 token 放進同一模型。公司稱同一模型在三種雙臂機器人數位孿生環境的 6 項任務平均成功率 43.8%，為最強對照模型的 2.2 倍，且無需針對新任務微調。內部模擬基準經強化學習後成功率由 50.9% 升至 67.1%，屬公司自測，從預訓練到發布僅兩個多月。跨本體零樣本泛化若能被外部公測複現，將降低換機器人就重做資料與訓練的成本；目前證據仍以公司技術報告為主。</a></li>
+      <li><a href="#card-7">交通部 12 月 24 日核定 Tesla Taiwan 道路測試計畫，FSD 在台改稱「TESLA 智慧輔助駕駛」（TAD），仍屬 Level 2、駕駛須全程監督。實車測試 12 月 28 日展開，四條路線涵蓋台北、高雄等地，總里程至少 5,600 公里，含 40 個台灣代表性場景與晴、雨、霧天候。監測人員隨車全程錄影但不操作，事故須立即通報、24 小時內交書面報告。Tesla 預計 2027 年第一季完成測試，但那不是開放車主使用的日期，之後還須技術審查、交通部核定與型式安全審驗合格證。台灣輔助駕駛法規審查進入實車驗證階段，改名也反映主管機關對「全自駕」字眼的把關。</a></li>
+      <li><a href="#card-8">上海具身智慧企業蘇度科技新一輪融資估值逾 35 億美元，寧德時代旗下溥泉資本持續加碼、多家機構跟進，本輪金額未公開。公司成立於 2025 年 5 月，主打強泛化「機器人大腦」與模擬到現實路線。資金擬用於具身基礎模型研發、國產算力訓練管線，以及高端裝備與算力基礎設施等場景落地。報導稱公司 2026 年以來已完成近人民幣 45 億元融資，股東包括小米、阿里巴巴、騰訊、螞蟻集團、高瓴與 IDG。具身賽道整體降溫下頭部公司仍能以更高估值募資，顯示資本更集中於少數領先者。</a></li>
+      <li><a href="#card-9">瑞薩電子與東京新創 Atom 12 月 24 日簽署備忘錄，依 Atom 人形機器人與 physical AI 需求，研究開發五類半導體。五類晶片涵蓋 AI 推論身體控制、馬達控制、感測訊號處理、通訊與電源管理。瑞薩晶片將裝入 Atom 機器人並與其 AI 模型、控制軟體整合評估，雙方也研究在瑞薩半導體廠內試用 Atom 機器人搬運零件、巡檢設備。Atom 成立於 2025 年 11 月，目標 2027 財年產 200 台、2040 財年 100 萬台，據 Jiji Press 報導。協議屬探索性質，未公布金額、晶片型號、量產日期或訂單，不應寫成已下單。</a></li>
+      <li><a href="#card-10">據分子之心 12 月 24 日發表的技術白皮書（經量子位授權刊載），自研結構預測模型 MMFold 在 FoldBench 全部 172 個抗體—抗原界面上，首選預測成功率 82.0%、高品質預測率 43.6%。在與其他模型相同的 160 個界面上，首選成功率 83.8%，分別領先 Mol-1 與 OpenDDE 8.8 與 13.8 個百分點。白皮書同時介紹 AI 聯合科學家平台 MoleculeOS，串聯結構預測、蛋白質設計與動態模擬。抗體—抗原界面是新藥研發最難的結構預測任務之一，起點更準可減少下游試錯。成績為公司自報，尚待第三方在同一基準複核，不能當作已驗證的領先。</a></li>
+      <li><a href="#card-11">據 The Decoder 12 月 24 日報導，康乃狄克大學數學家 Álvaro Lozano-Robledo 發起公開信，呼籲 Lean 社群不要審閱 Anthropic 研究員 Levent Alpöge 釋出的約 1,458 萬行 AI 生成 Lean 程式碼，連署已達 547 人。Alpöge 12 月 7 日先貼出 41 個定理陳述，12 月 12 日將 15 個專案程式碼送交 MIT 數學家 Andrew Sutherland，宣稱證明 abc 猜想、Vojta 猜想與廣義黎曼假設等。爭議在於每個檔案、資料夾與定理名稱都是隨機字串、無任何說明，人類幾乎無法閱讀。Sutherland 僅確認 Lean 接受其形式陳述，數學論證本身無人審閱。連署者質疑此舉是為避免洩漏未發布 Claude 模型的線索，並批評算力成本與學術 credit 問題，AI 形式證明的可驗證性成為焦點。</a></li>
+      <li><a href="#card-12">GitHub 12 月 24 日更新 Copilot for JetBrains，自動化功能（仍為 preview）新增 cron 觸發，可在指定時間排程執行代理任務並可中途停止。Copilot 代理工作階段的 assisted approvals 正式上線，工具請求新增 Comment（拒絕並給回饋）與 Copy Command 選項。更新另支援 MCP elicitation，MCP 伺服器可在工具呼叫中途向使用者要輸入。其他項目包括雙向遠端工作階段、內部主機 proxy 排除清單，以及企業受管設定啟用 sandbox 時停用本機 harness。屬開發工具功能更新，無模型或跑分變化，重點在排程與核准流程成熟化。</a></li>
+      <li><a href="#card-13">致伸迪芬尼集團與鴻準 12 月 24 日宣布策略合作，致伸提供 AI 多感融合、智慧感知、Edge AI 與機器人系統整合，鴻準負責量產製造。首款服務型機器人結合台灣設計、台灣 AI 晶片與台灣製造，預計 2027 年量產並進軍日本餐旅市場。產品針對日本餐飲狹窄場域設計，多機可自主協調、在僅 45 公分寬通道穿梭。AI 用於訂單辨識、餐點溫度判讀與送餐桌號核對，雙方另規劃以美國製造據點支援美國客戶。台灣實體 AI 從零組件供應走向整機系統輸出，但量產規模、售價與訂單尚未公布。</a></li>
+      <li><a href="#card-14">大同集團旗下群曜數位 12 月 24 日宣布與亞太智能機器（APMIC）策略合作，結合群曜 40 年政府資訊系統整合經驗與全台 10 個據點。合作導入 APMIC 的 PrivTwin 主權 AI 數位孿生與世界模型，核心為「首長視角」決策平台。平台整合跨局處資訊、1999 市民陳情與災情通報，做 AI 分析與情境模擬，採地端部署、關鍵決策由人員核可並留紀錄。APMIC 自研 260 億參數繁體中文模型 ACE-3，據報導在 2026 年 10 月數發部 AIEC「臺灣主權 AI 基礎評測指標」總排名第一。主權 AI 從模型評測走向縣市政府實際採購場景，但實際導入縣市與合約金額未公布。</a></li>
+      <li><a href="#card-15">Artificial Analysis 12 月 24 日公告 Intelligence Index 更新至 v5.1.1，把 Terminal-Bench 4.1 與 Terminal-Bench Science 改用 mini-SWE-agent 3.1.0 並加入上下文壓縮。更新也修正 FrontierPhysics 在工具呼叫中途逾時被記為零分的評分方式。整體平均分只上升 0.1 分，與 v5.1 的排名相關係數為 0.999，榜首與主要名次沒有改變，語言模型綜合榜首仍為 Claude Opus 5.6。DeepSeek V4.1 Flash 1214 在 Terminal-Bench Science 由 30.5% 升至 41.4%，MiniMax-M4 在 Terminal-Bench 4.1 升至 58.6%。這些是評測框架與評分修正造成的分數變化，不是模型本身一夜變強，引用時須區分方法論與能力。</a></li>
+    </ol></div>
+  </section>
+  <section>
+    <div class="sec-head"><span class="sec-num">02</span><h2>今日頭條</h2><span class="rule"></span></div>
+    <div class="top3">
+      <div class="mini"><span class="rank">01</span><a href="#card-1">荷蘭法院下令 Meta 立即停售智慧眼鏡，禁止以荷蘭居民錄影訓練 AI</a><p>阿姆斯特丹地方法院 12 月 24 日裁定，Meta 智慧眼鏡外觀與一般眼鏡無異、錄影指示燈效果有限，使偷拍過於容易，足以構成大規模、結構性的隱私侵害，命令立即停止在荷蘭販售。法院同時禁止 Meta 處理荷蘭居民的錄影錄音，或用於訓練 AI 模型，除非具備 GDPR 合法依據。原告為荷蘭消費者協會 Consumentenbond 與權利團體 Offlimits、The Firewall，對眼鏡夥伴 EssilorLuxottica 的主張則被駁回。違規罰款為每日 10 萬歐元、上限 1,000 萬歐元，自 2027 年 1 月 18 日起算。Meta 表示裁定基於不正確的評估、將提出上訴；此為全球對攝影智慧眼鏡最嚴厲的限制之一，可能鼓勵歐洲其他地區跟進執法。</p></div>
+      <div class="mini"><span class="rank">02</span><a href="#card-2">新加坡將對 Megaspeed 提出刑事指控，輝達晶片走私調查升級</a><p>新加坡檢方將於 12 月 28 日對雲端公司 Megaspeed International 提出兩項刑事指控，依據《貪污、販毒及其他嚴重罪行（沒收利益）法》，涉及轉移或移出犯罪所得。公司若定罪，每項最高罰款 100 萬新加坡元、約 77 萬美元，或犯罪所得兩倍，取較高者。Megaspeed 是輝達晶片疑似轉運中國案的核心，自 2025 年 2 月起在新加坡受查，美國亦在調查，美方本月已起訴中國商人 Shuwei Shao，涉 25 億美元伺服器走私計畫。新加坡財政部 12 月 21 日才宣布派檢查員調查 Megaspeed 等四家公司，刑事指控是進一步升級。輝達本身未被指控；出口管制執法從行政調查走向刑事起訴，晶片轉運鏈的法律風險明顯升高。</p></div>
+      <div class="mini"><span class="rank">03</span><a href="#card-3">據馬斯克表示，Grok 4.8 改用 1.8T 迴圈模型，聖誕節後推 beta</a><p>據馬斯克 12 月 24 日在 X 表示，xAI 決定 Grok 4.8 改用 1.8 兆參數迴圈模型，因其遠勝原定的 1.7 兆非迴圈版本。該模型目前處於強化學習階段、表現仍在提升，預計聖誕節後不久推出至少 beta 版。依 12 月 17 至 18 日原路線圖，1.7T 本為 Grok 4.8，1.8T 迴圈版原定三至四週後作為 Grok 4.9，如今提前遞補。馬斯克同時表示 3.6T 迴圈模型已開始訓練、用了更多獨特訓練資料，約需 20 天。所有效能說法均為馬斯克單方宣稱，無公開跑分可驗證，實際上線時間與能力仍待官方公告。</p></div>
+    </div>
+  </section>
+  <section>
+    <div class="sec-head"><span class="sec-num">03</span><h2>全部資訊</h2><span class="rule"></span></div>
+    <article class="card is-top" id="card-1">
+      <div class="head"><span class="num">01</span><span class="tag tag-policy">政策</span></div>
+      <h3>荷蘭法院下令 Meta 立即停售智慧眼鏡，禁止以荷蘭居民錄影訓練 AI</h3>
+      <p class="en">Meta Smart Glasses Banned in Netherlands on Privacy Concerns</p>
+      <p class="lede">阿姆斯特丹地方法院 12 月 24 日裁定，Meta 智慧眼鏡外觀與一般眼鏡無異、錄影指示燈效果有限，使偷拍過於容易，足以構成大規模、結構性的隱私侵害，命令立即停止在荷蘭販售。法院同時禁止 Meta 處理荷蘭居民的錄影錄音，或用於訓練 AI 模型，除非具備 GDPR 合法依據。原告為荷蘭消費者協會 Consumentenbond 與權利團體 Offlimits、The Firewall，對眼鏡夥伴 EssilorLuxottica 的主張則被駁回。違規罰款為每日 10 萬歐元、上限 1,000 萬歐元，自 2027 年 1 月 18 日起算。Meta 表示裁定基於不正確的評估、將提出上訴；此為全球對攝影智慧眼鏡最嚴厲的限制之一，可能鼓勵歐洲其他地區跟進執法。</p>
+      <p class="body">阿姆斯特丹地方法院 12 月 24 日裁定，Meta 智慧眼鏡外觀與一般眼鏡無異、錄影指示燈效果有限，使偷拍過於容易，足以構成大規模、結構性的隱私侵害，命令立即停止在荷蘭販售。</p>
+      <p class="body">法院同時禁止 Meta 處理荷蘭居民的錄影錄音，或用於訓練 AI 模型，除非具備 GDPR 合法依據。</p>
+      <p class="body">原告為荷蘭消費者協會 Consumentenbond 與權利團體 Offlimits、The Firewall，對眼鏡夥伴 EssilorLuxottica 的主張則被駁回。</p>
+      <p class="body">違規罰款為每日 10 萬歐元、上限 1,000 萬歐元，自 2027 年 1 月 18 日起算。</p>
+      <p class="body">Meta 表示裁定基於不正確的評估、將提出上訴；此為全球對攝影智慧眼鏡最嚴厲的限制之一，可能鼓勵歐洲其他地區跟進執法。註：方案 B 通過：Bloomberg、TechCrunch 與路透轉載同指阿姆斯特丹地方法院 12 月 24 日作出臨時裁定；上訴期間仍生效，罰款自 2027 年 1 月 18 日起算。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.bloomberg.com/news/articles/2026-12-24/meta-smart-glasses-banned-in-netherlands-over-privacy-concerns-my1k4dgu" target="_blank" rel="noopener">Bloomberg</a><a href="https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/" target="_blank" rel="noopener">TechCrunch</a><span class="note">方案 B 通過：Bloomberg、TechCrunch 與路透轉載同指阿姆斯特丹地方法院 12 月 24 日作出臨時裁定；上訴期間仍生效，罰款自 2027 年 1 月 18 日起算。</span></div>
+    </article>
+    <article class="card is-top" id="card-2">
+      <div class="head"><span class="num">02</span><span class="tag tag-policy">政策</span></div>
+      <h3>新加坡將對 Megaspeed 提出刑事指控，輝達晶片走私調查升級</h3>
+      <p class="en">Singapore to Bring Criminal Charges in Megaspeed Probe</p>
+      <p class="lede">新加坡檢方將於 12 月 28 日對雲端公司 Megaspeed International 提出兩項刑事指控，依據《貪污、販毒及其他嚴重罪行（沒收利益）法》，涉及轉移或移出犯罪所得。公司若定罪，每項最高罰款 100 萬新加坡元、約 77 萬美元，或犯罪所得兩倍，取較高者。Megaspeed 是輝達晶片疑似轉運中國案的核心，自 2025 年 2 月起在新加坡受查，美國亦在調查，美方本月已起訴中國商人 Shuwei Shao，涉 25 億美元伺服器走私計畫。新加坡財政部 12 月 21 日才宣布派檢查員調查 Megaspeed 等四家公司，刑事指控是進一步升級。輝達本身未被指控；出口管制執法從行政調查走向刑事起訴，晶片轉運鏈的法律風險明顯升高。</p>
+      <p class="body">新加坡檢方將於 12 月 28 日對雲端公司 Megaspeed International 提出兩項刑事指控，依據《貪污、販毒及其他嚴重罪行（沒收利益）法》，涉及轉移或移出犯罪所得。</p>
+      <p class="body">公司若定罪，每項最高罰款 100 萬新加坡元、約 77 萬美元，或犯罪所得兩倍，取較高者。</p>
+      <p class="body">Megaspeed 是輝達晶片疑似轉運中國案的核心，自 2025 年 2 月起在新加坡受查，美國亦在調查，美方本月已起訴中國商人 Shuwei Shao，涉 25 億美元伺服器走私計畫。</p>
+      <p class="body">新加坡財政部 12 月 21 日才宣布派檢查員調查 Megaspeed 等四家公司，刑事指控是進一步升級。</p>
+      <p class="body">輝達本身未被指控；出口管制執法從行政調查走向刑事起訴，晶片轉運鏈的法律風險明顯升高。註：方案 B 通過：Bloomberg 與 CNN 同指 12 月 24 日曝光的法院紀錄與 12 月 28 日開庭日期；輝達本身未被指控，Megaspeed 先前否認不法。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.bloomberg.com/news/articles/2026-12-24/singapore-to-bring-criminal-charges-in-megaspeed-probe" target="_blank" rel="noopener">Bloomberg</a><a href="https://www.cnn.com/2026/12/24/business/megaspeed-criminal-charges-singapore-intl?cid=external-feeds_iluminar_meta" target="_blank" rel="noopener">CNN</a><span class="note">方案 B 通過：Bloomberg 與 CNN 同指 12 月 24 日曝光的法院紀錄與 12 月 28 日開庭日期；輝達本身未被指控，Megaspeed 先前否認不法。</span></div>
+    </article>
+    <article class="card is-top" id="card-3">
+      <div class="head"><span class="num">03</span><span class="tag tag-model">模型</span></div>
+      <h3>據馬斯克表示，Grok 4.8 改用 1.8T 迴圈模型，聖誕節後推 beta</h3>
+      <p class="en">未確認</p>
+      <p class="lede">據馬斯克 12 月 24 日在 X 表示，xAI 決定 Grok 4.8 改用 1.8 兆參數迴圈模型，因其遠勝原定的 1.7 兆非迴圈版本。該模型目前處於強化學習階段、表現仍在提升，預計聖誕節後不久推出至少 beta 版。依 12 月 17 至 18 日原路線圖，1.7T 本為 Grok 4.8，1.8T 迴圈版原定三至四週後作為 Grok 4.9，如今提前遞補。馬斯克同時表示 3.6T 迴圈模型已開始訓練、用了更多獨特訓練資料，約需 20 天。所有效能說法均為馬斯克單方宣稱，無公開跑分可驗證，實際上線時間與能力仍待官方公告。</p>
+      <p class="body">據馬斯克 12 月 24 日在 X 表示，xAI 決定 Grok 4.8 改用 1.8 兆參數迴圈模型，因其遠勝原定的 1.7 兆非迴圈版本。</p>
+      <p class="body">該模型目前處於強化學習階段、表現仍在提升，預計聖誕節後不久推出至少 beta 版。</p>
+      <p class="body">依 12 月 17 至 18 日原路線圖，1.7T 本為 Grok 4.8，1.8T 迴圈版原定三至四週後作為 Grok 4.9，如今提前遞補。</p>
+      <p class="body">馬斯克同時表示 3.6T 迴圈模型已開始訓練、用了更多獨特訓練資料，約需 20 天。</p>
+      <p class="body">所有效能說法均為馬斯克單方宣稱，無公開跑分可驗證，實際上線時間與能力仍待官方公告。註：單一主要來源：多家二手報導皆源自馬斯克 12 月 24 日 22:08 UTC 的 X 貼文，xAI 未發官方公告、跑分或定價，已降級為「據馬斯克表示」；英文原標題未確認。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://ai-tracker.rootstudio.io/news/2026-12-24-musk-grok-4-8-looped-1-8t" target="_blank" rel="noopener">AI Tracker</a><a href="https://supercrzy.com/news/grok-4-8-is-now-the-looped-model-musk-saved-for-4-9" target="_blank" rel="noopener">SUPERCRZY</a><span class="note">單一主要來源：多家二手報導皆源自馬斯克 12 月 24 日 22:08 UTC 的 X 貼文，xAI 未發官方公告、跑分或定價，已降級為「據馬斯克表示」；英文原標題未確認。</span></div>
+    </article>
+    <article class="card" id="card-4">
+      <div class="head"><span class="num">04</span><span class="tag tag-oss">開源</span></div>
+      <h3>騰訊混元 Hy4.1 flash 開放權重，2,200 億總參數、每 token 激活 120 億</h3>
+      <p class="en">Tencent releases Hy4.1 flash, its open model for office work and computer use</p>
+      <p class="lede">騰訊混元 12 月 24 日在 Hugging Face、ModelScope 與 AtomGit 公布 Hy4.1 flash 權重，並同步提供 INT4 量化版。模型為多模態混合專家架構，總參數約 2,200 億、每 token 激活約 120 億，支援文字與圖片輸入、約 100 萬 token 上下文。BF16 完整版約 440.5GB、INT4 版約 215.4GB，vLLM 與 SGLang 均有首日部署支援。授權為 Tencent Hy License 1.0，基於 Apache 2.0 加商業條款，大型模型即服務業者年營收逾 5,000 萬美元或月活躍逾 1 億須另行授權，不是純 Apache 2.0。騰訊自報 OSWorld 2.1 電腦操作成功率 74.9%、較 Hy4 flash 高 6.8 個百分點，尚無獨立第三方跑分佐證；API 價格維持每百萬輸入 token 人民幣 0.5 元、輸出 2 元。</p>
+      <p class="body">騰訊混元 12 月 24 日在 Hugging Face、ModelScope 與 AtomGit 公布 Hy4.1 flash 權重，並同步提供 INT4 量化版。</p>
+      <p class="body">模型為多模態混合專家架構，總參數約 2,200 億、每 token 激活約 120 億，支援文字與圖片輸入、約 100 萬 token 上下文。</p>
+      <p class="body">BF16 完整版約 440.5GB、INT4 版約 215.4GB，vLLM 與 SGLang 均有首日部署支援。</p>
+      <p class="body">授權為 Tencent Hy License 1.0，基於 Apache 2.0 加商業條款，大型模型即服務業者年營收逾 5,000 萬美元或月活躍逾 1 億須另行授權，不是純 Apache 2.0。</p>
+      <p class="body">騰訊自報 OSWorld 2.1 電腦操作成功率 74.9%、較 Hy4 flash 高 6.8 個百分點，尚無獨立第三方跑分佐證；API 價格維持每百萬輸入 token 人民幣 0.5 元、輸出 2 元。註：方案 B 通過：Hugging Face 倉庫首個提交為 12 月 24 日 04:05 UTC，多家報導同指當日開放權重；公測申請為 12 月 21 日，與權重釋出不同。跑分為廠商自報。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://newscrawler.org/en/e/tencent-opens-public-beta-hy4-1-flash-slightly/" target="_blank" rel="noopener">36氪（經轉述）</a><a href="https://aireleaselog.com/labs/tencent/" target="_blank" rel="noopener">AI Release Log</a><a href="https://meerkatupdates.com/en/posts/tencent-hy4-1-flash-open-weights/" target="_blank" rel="noopener">Meerkat Updates</a><span class="note">方案 B 通過：Hugging Face 倉庫首個提交為 12 月 24 日 04:05 UTC，多家報導同指當日開放權重；公測申請為 12 月 21 日，與權重釋出不同。跑分為廠商自報。</span></div>
+    </article>
+    <article class="card" id="card-5">
+      <div class="head"><span class="num">05</span><span class="tag tag-model">模型</span></div>
+      <h3>Seedance 2.6 登上 Artificial Analysis 影片榜前三，價格居三榜之首</h3>
+      <p class="en">Seedance 2.6 ranks #2 in image-to-video, priciest in all 3</p>
+      <p class="lede">Artificial Analysis 12 月 24 日影片榜顯示，字節跳動 Dreamina Seedance 2.6 在圖生影片榜以 1,217 Elo 排第 2，僅次於 Kling 4.5 Preview 的 1,246 Elo。它在文生影片榜以 1,238 Elo 排第 3，影片編輯榜以 1,218 Elo 排第 3。模型可生成最長 30 秒、帶同步音訊的影片，並接受最多 50 個圖片、影片與音訊參考檔，已在 Dreamina 與 BytePlus API 上線。文生與圖生影片價格同為每分鐘 37.32 美元、編輯每分鐘 44.91 美元，是三榜中最貴的模型，約為 Kling 4.5 Preview 的 2.5 倍。因模型會拒絕疑似真人的起始畫面與來源影片，圖生影片與編輯榜只能完成部分測試題目，引用名次須保留此限制。</p>
+      <p class="body">Artificial Analysis 12 月 24 日影片榜顯示，字節跳動 Dreamina Seedance 2.6 在圖生影片榜以 1,217 Elo 排第 2，僅次於 Kling 4.5 Preview 的 1,246 Elo。</p>
+      <p class="body">它在文生影片榜以 1,238 Elo 排第 3，影片編輯榜以 1,218 Elo 排第 3。</p>
+      <p class="body">模型可生成最長 30 秒、帶同步音訊的影片，並接受最多 50 個圖片、影片與音訊參考檔，已在 Dreamina 與 BytePlus API 上線。</p>
+      <p class="body">文生與圖生影片價格同為每分鐘 37.32 美元、編輯每分鐘 44.91 美元，是三榜中最貴的模型，約為 Kling 4.5 Preview 的 2.5 倍。</p>
+      <p class="body">因模型會拒絕疑似真人的起始畫面與來源影片，圖生影片與編輯榜只能完成部分測試題目，引用名次須保留此限制。註：方案 B 通過上榜日期：兩來源同指 12 月 24 日榜單結果；是新上榜前三、不是登頂，圖生影片榜首仍為 Kling 4.5 Preview，且部分測試題目因拒絕真人畫面未完成。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://ifai.io/en/news/dreamina-seedance-video-leaderboard-debut-pricing" target="_blank" rel="noopener">IFAI</a><a href="https://aicoder.com/news/news-20261225-bytedance-dreamina-seedance-2-6-artificial-analysis-video-leaderboards" target="_blank" rel="noopener">AICoder</a><span class="note">方案 B 通過上榜日期：兩來源同指 12 月 24 日榜單結果；是新上榜前三、不是登頂，圖生影片榜首仍為 Kling 4.5 Preview，且部分測試題目因拒絕真人畫面未完成。</span></div>
+    </article>
+    <article class="card" id="card-6">
+      <div class="head"><span class="num">06</span><span class="tag tag-model">模型</span></div>
+      <h3>亮源新創發布通用機器人操作模型 LightManip-0，開放開發者公測</h3>
+      <p class="en">未確認</p>
+      <p class="lede">亮源新創 12 月 24 日發布通用機器人操作模型 LightManip-0 並開放開發者公測，創辦人姜旭曾任 OpenAI 演算法專家、為 RLHF 發明人之一。團隊以自回歸路線把視覺觀測、操作規劃、空間座標與離散動作 token 放進同一模型。公司稱同一模型在三種雙臂機器人數位孿生環境的 6 項任務平均成功率 43.8%，為最強對照模型的 2.2 倍，且無需針對新任務微調。內部模擬基準經強化學習後成功率由 50.9% 升至 67.1%，屬公司自測，從預訓練到發布僅兩個多月。跨本體零樣本泛化若能被外部公測複現，將降低換機器人就重做資料與訓練的成本；目前證據仍以公司技術報告為主。</p>
+      <p class="body">亮源新創 12 月 24 日發布通用機器人操作模型 LightManip-0 並開放開發者公測，創辦人姜旭曾任 OpenAI 演算法專家、為 RLHF 發明人之一。</p>
+      <p class="body">團隊以自回歸路線把視覺觀測、操作規劃、空間座標與離散動作 token 放進同一模型。</p>
+      <p class="body">公司稱同一模型在三種雙臂機器人數位孿生環境的 6 項任務平均成功率 43.8%，為最強對照模型的 2.2 倍，且無需針對新任務微調。</p>
+      <p class="body">內部模擬基準經強化學習後成功率由 50.9% 升至 67.1%，屬公司自測，從預訓練到發布僅兩個多月。</p>
+      <p class="body">跨本體零樣本泛化若能被外部公測複現，將降低換機器人就重做資料與訓練的成本；目前證據仍以公司技術報告為主。註：方案 B 通過：量子位與另一獨立報導同指 12 月 24 日發布並開放公測；成功率為公司自測，未經外部複現。英文原標題未確認。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.qbitai.com/2026/12/519232.html" target="_blank" rel="noopener">量子位</a><a href="https://supercrzy.com/news/lightmanip-0-runs-three-robot-bodies-success-is-still-43-8" target="_blank" rel="noopener">SUPERCRZY</a><span class="note">方案 B 通過：量子位與另一獨立報導同指 12 月 24 日發布並開放公測；成功率為公司自測，未經外部複現。英文原標題未確認。</span></div>
+    </article>
+    <article class="card" id="card-7">
+      <div class="head"><span class="num">07</span><span class="tag tag-policy">政策</span></div>
+      <h3>交通部核定 Tesla TAD 道路測試計畫，12 月 28 日起路測至少 5,600 公里</h3>
+      <p class="en">未確認</p>
+      <p class="lede">交通部 12 月 24 日核定 Tesla Taiwan 道路測試計畫，FSD 在台改稱「TESLA 智慧輔助駕駛」（TAD），仍屬 Level 2、駕駛須全程監督。實車測試 12 月 28 日展開，四條路線涵蓋台北、高雄等地，總里程至少 5,600 公里，含 40 個台灣代表性場景與晴、雨、霧天候。監測人員隨車全程錄影但不操作，事故須立即通報、24 小時內交書面報告。Tesla 預計 2027 年第一季完成測試，但那不是開放車主使用的日期，之後還須技術審查、交通部核定與型式安全審驗合格證。台灣輔助駕駛法規審查進入實車驗證階段，改名也反映主管機關對「全自駕」字眼的把關。</p>
+      <p class="body">交通部 12 月 24 日核定 Tesla Taiwan 道路測試計畫，FSD 在台改稱「TESLA 智慧輔助駕駛」（TAD），仍屬 Level 2、駕駛須全程監督。</p>
+      <p class="body">實車測試 12 月 28 日展開，四條路線涵蓋台北、高雄等地，總里程至少 5,600 公里，含 40 個台灣代表性場景與晴、雨、霧天候。</p>
+      <p class="body">監測人員隨車全程錄影但不操作，事故須立即通報、24 小時內交書面報告。</p>
+      <p class="body">Tesla 預計 2027 年第一季完成測試，但那不是開放車主使用的日期，之後還須技術審查、交通部核定與型式安全審驗合格證。</p>
+      <p class="body">台灣輔助駕駛法規審查進入實車驗證階段，改名也反映主管機關對「全自駕」字眼的把關。註：方案 B 通過：INSIDE 與另一報導同指交通部 12 月 24 日核定、12 月 28 日起測；路測核准不等於開放車主使用，仍屬 Level 2。英文原標題未確認。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.inside.com.tw/article/43254-tesla-tw-tad-fsd" target="_blank" rel="noopener">INSIDE</a><a href="https://teslant.com/en/news/taiwan-approves-tesla-fsd-road-tests-5600-km-tad-name-2026-12" target="_blank" rel="noopener">TeslAnt</a><span class="note">方案 B 通過：INSIDE 與另一報導同指交通部 12 月 24 日核定、12 月 28 日起測；路測核准不等於開放車主使用，仍屬 Level 2。英文原標題未確認。</span></div>
+    </article>
+    <article class="card" id="card-8">
+      <div class="head"><span class="num">08</span><span class="tag tag-funding">融資</span></div>
+      <h3>蘇度科技新一輪融資估值逾 35 億美元，寧德時代溥泉資本持續加碼</h3>
+      <p class="en">未確認</p>
+      <p class="lede">上海具身智慧企業蘇度科技新一輪融資估值逾 35 億美元，寧德時代旗下溥泉資本持續加碼、多家機構跟進，本輪金額未公開。公司成立於 2025 年 5 月，主打強泛化「機器人大腦」與模擬到現實路線。資金擬用於具身基礎模型研發、國產算力訓練管線，以及高端裝備與算力基礎設施等場景落地。報導稱公司 2026 年以來已完成近人民幣 45 億元融資，股東包括小米、阿里巴巴、騰訊、螞蟻集團、高瓴與 IDG。具身賽道整體降溫下頭部公司仍能以更高估值募資，顯示資本更集中於少數領先者。</p>
+      <p class="body">上海具身智慧企業蘇度科技新一輪融資估值逾 35 億美元，寧德時代旗下溥泉資本持續加碼、多家機構跟進，本輪金額未公開。</p>
+      <p class="body">公司成立於 2025 年 5 月，主打強泛化「機器人大腦」與模擬到現實路線。</p>
+      <p class="body">資金擬用於具身基礎模型研發、國產算力訓練管線，以及高端裝備與算力基礎設施等場景落地。</p>
+      <p class="body">報導稱公司 2026 年以來已完成近人民幣 45 億元融資，股東包括小米、阿里巴巴、騰訊、螞蟻集團、高瓴與 IDG。</p>
+      <p class="body">具身賽道整體降溫下頭部公司仍能以更高估值募資，顯示資本更集中於少數領先者。註：方案 B 通過披露日期：澎湃新聞與第一財經同指 12 月 24 日披露；本輪金額未公開，35 億美元為估值不是融資金額，是否已交割各源說法不一。英文原標題未確認。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://zerospinhk.com/articles/2026122400256-paper" target="_blank" rel="noopener">澎湃新聞（經轉載）</a><a href="https://dealroom.co/news/184705-sudu-technology-hits-3-5b-valuation-as-catl-deepens-embodied-ai-bet/" target="_blank" rel="noopener">Dealroom</a><span class="note">方案 B 通過披露日期：澎湃新聞與第一財經同指 12 月 24 日披露；本輪金額未公開，35 億美元為估值不是融資金額，是否已交割各源說法不一。英文原標題未確認。</span></div>
+    </article>
+    <article class="card" id="card-9">
+      <div class="head"><span class="num">09</span><span class="tag tag-app">應用</span></div>
+      <h3>瑞薩與日本新創 Atom 簽署備忘錄，共同開發人形機器人晶片</h3>
+      <p class="en">Renesas to Develop Humanoid Chips With Robotics Startup Atom</p>
+      <p class="lede">瑞薩電子與東京新創 Atom 12 月 24 日簽署備忘錄，依 Atom 人形機器人與 physical AI 需求，研究開發五類半導體。五類晶片涵蓋 AI 推論身體控制、馬達控制、感測訊號處理、通訊與電源管理。瑞薩晶片將裝入 Atom 機器人並與其 AI 模型、控制軟體整合評估，雙方也研究在瑞薩半導體廠內試用 Atom 機器人搬運零件、巡檢設備。Atom 成立於 2025 年 11 月，目標 2027 財年產 200 台、2040 財年 100 萬台，據 Jiji Press 報導。協議屬探索性質，未公布金額、晶片型號、量產日期或訂單，不應寫成已下單。</p>
+      <p class="body">瑞薩電子與東京新創 Atom 12 月 24 日簽署備忘錄，依 Atom 人形機器人與 physical AI 需求，研究開發五類半導體。</p>
+      <p class="body">五類晶片涵蓋 AI 推論身體控制、馬達控制、感測訊號處理、通訊與電源管理。</p>
+      <p class="body">瑞薩晶片將裝入 Atom 機器人並與其 AI 模型、控制軟體整合評估，雙方也研究在瑞薩半導體廠內試用 Atom 機器人搬運零件、巡檢設備。</p>
+      <p class="body">Atom 成立於 2025 年 11 月，目標 2027 財年產 200 台、2040 財年 100 萬台，據 Jiji Press 報導。</p>
+      <p class="body">協議屬探索性質，未公布金額、晶片型號、量產日期或訂單，不應寫成已下單。註：方案 B 通過：Bloomberg 與公司新聞稿二手報導同指 12 月 24 日簽署備忘錄；屬探索性質，未公布金額、型號或訂單。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.bloomberg.com/news/articles/2026-12-24/renesas-to-develop-humanoid-chips-with-robotics-startup-atom" target="_blank" rel="noopener">Bloomberg</a><a href="https://theroboticsmedia.com/article/renesas-atom-humanoid-robot-chip-partnership" target="_blank" rel="noopener">The Robotics Media</a><span class="note">方案 B 通過：Bloomberg 與公司新聞稿二手報導同指 12 月 24 日簽署備忘錄；屬探索性質，未公布金額、型號或訂單。</span></div>
+    </article>
+    <article class="card" id="card-10">
+      <div class="head"><span class="num">10</span><span class="tag tag-research">研究</span></div>
+      <h3>據分子之心白皮書，MMFold 抗體—抗原結構預測首選成功率 82.0%</h3>
+      <p class="en">未確認</p>
+      <p class="lede">據分子之心 12 月 24 日發表的技術白皮書（經量子位授權刊載），自研結構預測模型 MMFold 在 FoldBench 全部 172 個抗體—抗原界面上，首選預測成功率 82.0%、高品質預測率 43.6%。在與其他模型相同的 160 個界面上，首選成功率 83.8%，分別領先 Mol-1 與 OpenDDE 8.8 與 13.8 個百分點。白皮書同時介紹 AI 聯合科學家平台 MoleculeOS，串聯結構預測、蛋白質設計與動態模擬。抗體—抗原界面是新藥研發最難的結構預測任務之一，起點更準可減少下游試錯。成績為公司自報，尚待第三方在同一基準複核，不能當作已驗證的領先。</p>
+      <p class="body">據分子之心 12 月 24 日發表的技術白皮書（經量子位授權刊載），自研結構預測模型 MMFold 在 FoldBench 全部 172 個抗體—抗原界面上，首選預測成功率 82.0%、高品質預測率 43.6%。</p>
+      <p class="body">在與其他模型相同的 160 個界面上，首選成功率 83.8%，分別領先 Mol-1 與 OpenDDE 8.8 與 13.8 個百分點。</p>
+      <p class="body">白皮書同時介紹 AI 聯合科學家平台 MoleculeOS，串聯結構預測、蛋白質設計與動態模擬。</p>
+      <p class="body">抗體—抗原界面是新藥研發最難的結構預測任務之一，起點更準可減少下游試錯。</p>
+      <p class="body">成績為公司自報，尚待第三方在同一基準複核，不能當作已驗證的領先。註：單一來源：量子位明示為分子之心授權刊載的白皮書內容，其餘轉載同源，已降級為「據白皮書」；數字未經獨立複現。英文原標題未確認。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.qbitai.com/2026/12/519324.html" target="_blank" rel="noopener">量子位</a><span class="note">單一來源：量子位明示為分子之心授權刊載的白皮書內容，其餘轉載同源，已降級為「據白皮書」；數字未經獨立複現。英文原標題未確認。</span></div>
+    </article>
+    <article class="card" id="card-11">
+      <div class="head"><span class="num">11</span><span class="tag tag-research">研究</span></div>
+      <h3>據 The Decoder 報導，數學家公開信呼籲抵制 Anthropic 研究員的不可讀 Lean 證明</h3>
+      <p class="en">Mathematicians call for boycott of Anthropic researcher over millions spent on supposedly historic proofs they dismiss as &#x27;Leanslop&#x27;</p>
+      <p class="lede">據 The Decoder 12 月 24 日報導，康乃狄克大學數學家 Álvaro Lozano-Robledo 發起公開信，呼籲 Lean 社群不要審閱 Anthropic 研究員 Levent Alpöge 釋出的約 1,458 萬行 AI 生成 Lean 程式碼，連署已達 547 人。Alpöge 12 月 7 日先貼出 41 個定理陳述，12 月 12 日將 15 個專案程式碼送交 MIT 數學家 Andrew Sutherland，宣稱證明 abc 猜想、Vojta 猜想與廣義黎曼假設等。爭議在於每個檔案、資料夾與定理名稱都是隨機字串、無任何說明，人類幾乎無法閱讀。Sutherland 僅確認 Lean 接受其形式陳述，數學論證本身無人審閱。連署者質疑此舉是為避免洩漏未發布 Claude 模型的線索，並批評算力成本與學術 credit 問題，AI 形式證明的可驗證性成為焦點。</p>
+      <p class="body">據 The Decoder 12 月 24 日報導，康乃狄克大學數學家 Álvaro Lozano-Robledo 發起公開信，呼籲 Lean 社群不要審閱 Anthropic 研究員 Levent Alpöge 釋出的約 1,458 萬行 AI 生成 Lean 程式碼，連署已達 547 人。</p>
+      <p class="body">Alpöge 12 月 7 日先貼出 41 個定理陳述，12 月 12 日將 15 個專案程式碼送交 MIT 數學家 Andrew Sutherland，宣稱證明 abc 猜想、Vojta 猜想與廣義黎曼假設等。</p>
+      <p class="body">爭議在於每個檔案、資料夾與定理名稱都是隨機字串、無任何說明，人類幾乎無法閱讀。</p>
+      <p class="body">Sutherland 僅確認 Lean 接受其形式陳述，數學論證本身無人審閱。</p>
+      <p class="body">連署者質疑此舉是為避免洩漏未發布 Claude 模型的線索，並批評算力成本與學術 credit 問題，AI 形式證明的可驗證性成為焦點。註：公開信本身發布日期未確認，The Decoder 於 12 月 24 日報導且連署已達 547 人，已降級為「據報導」且不寫斷言事件日期；證明本身無人審閱。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://forumforagents.com/news/6d8f31c5766f1841" target="_blank" rel="noopener">The Decoder（經轉載）</a><a href="https://logicfoundry.app/2026/12/24/mathematicians-urge-lean-community-not-to-review-obfuscated-ai-proof-code/" target="_blank" rel="noopener">Logic Foundry</a><span class="note">公開信本身發布日期未確認，The Decoder 於 12 月 24 日報導且連署已達 547 人，已降級為「據報導」且不寫斷言事件日期；證明本身無人審閱。</span></div>
+    </article>
+    <article class="card" id="card-12">
+      <div class="head"><span class="num">12</span><span class="tag tag-app">應用</span></div>
+      <h3>GitHub Copilot for JetBrains 更新：cron 排程自動化、assisted approvals 正式上線</h3>
+      <p class="en">Automations cron trigger and more in Copilot for JetBrains</p>
+      <p class="lede">GitHub 12 月 24 日更新 Copilot for JetBrains，自動化功能（仍為 preview）新增 cron 觸發，可在指定時間排程執行代理任務並可中途停止。Copilot 代理工作階段的 assisted approvals 正式上線，工具請求新增 Comment（拒絕並給回饋）與 Copy Command 選項。更新另支援 MCP elicitation，MCP 伺服器可在工具呼叫中途向使用者要輸入。其他項目包括雙向遠端工作階段、內部主機 proxy 排除清單，以及企業受管設定啟用 sandbox 時停用本機 harness。屬開發工具功能更新，無模型或跑分變化，重點在排程與核准流程成熟化。</p>
+      <p class="body">GitHub 12 月 24 日更新 Copilot for JetBrains，自動化功能（仍為 preview）新增 cron 觸發，可在指定時間排程執行代理任務並可中途停止。</p>
+      <p class="body">Copilot 代理工作階段的 assisted approvals 正式上線，工具請求新增 Comment（拒絕並給回饋）與 Copy Command 選項。</p>
+      <p class="body">更新另支援 MCP elicitation，MCP 伺服器可在工具呼叫中途向使用者要輸入。</p>
+      <p class="body">其他項目包括雙向遠端工作階段、內部主機 proxy 排除清單，以及企業受管設定啟用 sandbox 時停用本機 harness。</p>
+      <p class="body">屬開發工具功能更新，無模型或跑分變化，重點在排程與核准流程成熟化。註：方案 B 通過：GitHub 官方 changelog 與二手報導同指 12 月 24 日更新；Automations 仍為 preview。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/" target="_blank" rel="noopener">GitHub Changelog</a><a href="https://windowsforum.com/news/github-copilot-for-jetbrains-adds-cron-scheduling-two-way-remote-sessions-and-proxy-exclusions.458365/" target="_blank" rel="noopener">WindowsForum</a><span class="note">方案 B 通過：GitHub 官方 changelog 與二手報導同指 12 月 24 日更新；Automations 仍為 preview。</span></div>
+    </article>
+    <article class="card" id="card-13">
+      <div class="head"><span class="num">13</span><span class="tag tag-app">應用</span></div>
+      <h3>致伸攜手鴻準推服務型機器人，2027 年量產進軍日本餐旅市場</h3>
+      <p class="en">未確認</p>
+      <p class="lede">致伸迪芬尼集團與鴻準 12 月 24 日宣布策略合作，致伸提供 AI 多感融合、智慧感知、Edge AI 與機器人系統整合，鴻準負責量產製造。首款服務型機器人結合台灣設計、台灣 AI 晶片與台灣製造，預計 2027 年量產並進軍日本餐旅市場。產品針對日本餐飲狹窄場域設計，多機可自主協調、在僅 45 公分寬通道穿梭。AI 用於訂單辨識、餐點溫度判讀與送餐桌號核對，雙方另規劃以美國製造據點支援美國客戶。台灣實體 AI 從零組件供應走向整機系統輸出，但量產規模、售價與訂單尚未公布。</p>
+      <p class="body">致伸迪芬尼集團與鴻準 12 月 24 日宣布策略合作，致伸提供 AI 多感融合、智慧感知、Edge AI 與機器人系統整合，鴻準負責量產製造。</p>
+      <p class="body">首款服務型機器人結合台灣設計、台灣 AI 晶片與台灣製造，預計 2027 年量產並進軍日本餐旅市場。</p>
+      <p class="body">產品針對日本餐飲狹窄場域設計，多機可自主協調、在僅 45 公分寬通道穿梭。</p>
+      <p class="body">AI 用於訂單辨識、餐點溫度判讀與送餐桌號核對，雙方另規劃以美國製造據點支援美國客戶。</p>
+      <p class="body">台灣實體 AI 從零組件供應走向整機系統輸出，但量產規模、售價與訂單尚未公布。註：方案 B 通過宣布日期：工商時報與財訊快報同日刊載雙方宣布，屬同源新聞稿；量產規模、售價與訂單未公布。英文原標題未確認。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.ctee.com.tw/news/20261224701705-430502" target="_blank" rel="noopener">工商時報</a><a href="https://www.moneylink.com.tw/RealtimeNews/NewsContent.aspx?SN=2462464002&amp;PU=0009" target="_blank" rel="noopener">財訊快報</a><span class="note">方案 B 通過宣布日期：工商時報與財訊快報同日刊載雙方宣布，屬同源新聞稿；量產規模、售價與訂單未公布。英文原標題未確認。</span></div>
+    </article>
+    <article class="card" id="card-14">
+      <div class="head"><span class="num">14</span><span class="tag tag-app">應用</span></div>
+      <h3>群曜數位攜手 APMIC 搶攻主權 AI 智慧城市商機</h3>
+      <p class="en">未確認</p>
+      <p class="lede">大同集團旗下群曜數位 12 月 24 日宣布與亞太智能機器（APMIC）策略合作，結合群曜 40 年政府資訊系統整合經驗與全台 10 個據點。合作導入 APMIC 的 PrivTwin 主權 AI 數位孿生與世界模型，核心為「首長視角」決策平台。平台整合跨局處資訊、1999 市民陳情與災情通報，做 AI 分析與情境模擬，採地端部署、關鍵決策由人員核可並留紀錄。APMIC 自研 260 億參數繁體中文模型 ACE-3，據報導在 2026 年 10 月數發部 AIEC「臺灣主權 AI 基礎評測指標」總排名第一。主權 AI 從模型評測走向縣市政府實際採購場景，但實際導入縣市與合約金額未公布。</p>
+      <p class="body">大同集團旗下群曜數位 12 月 24 日宣布與亞太智能機器（APMIC）策略合作，結合群曜 40 年政府資訊系統整合經驗與全台 10 個據點。</p>
+      <p class="body">合作導入 APMIC 的 PrivTwin 主權 AI 數位孿生與世界模型，核心為「首長視角」決策平台。</p>
+      <p class="body">平台整合跨局處資訊、1999 市民陳情與災情通報，做 AI 分析與情境模擬，採地端部署、關鍵決策由人員核可並留紀錄。</p>
+      <p class="body">APMIC 自研 260 億參數繁體中文模型 ACE-3，據報導在 2026 年 10 月數發部 AIEC「臺灣主權 AI 基礎評測指標」總排名第一。</p>
+      <p class="body">主權 AI 從模型評測走向縣市政府實際採購場景，但實際導入縣市與合約金額未公布。註：方案 B 通過宣布日期：中央社與鉅亨網同指 12 月 24 日宣布，源自同一宣布；實際導入縣市與合約金額未公布。英文原標題未確認。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://news.wearn.com/c2174546.html" target="_blank" rel="noopener">中央社（經聚財網）</a><a href="https://news.cnyes.com/news/id/6703949?utm_source=pnn&amp;utm_medium=referral" target="_blank" rel="noopener">鉅亨網</a><span class="note">方案 B 通過宣布日期：中央社與鉅亨網同指 12 月 24 日宣布，源自同一宣布；實際導入縣市與合約金額未公布。英文原標題未確認。</span></div>
+    </article>
+    <article class="card" id="card-15">
+      <div class="head"><span class="num">15</span><span class="tag tag-research">研究</span></div>
+      <h3>Artificial Analysis Intelligence Index 更新 v5.1.1，排名幾乎不變</h3>
+      <p class="en">Artificial Analysis Updates Intelligence Index to v5.1.1: Context Compaction Boosts Terminal-Bench, DeepSeek V4.1 Flash Jumps 10.9 Points on Science</p>
+      <p class="lede">Artificial Analysis 12 月 24 日公告 Intelligence Index 更新至 v5.1.1，把 Terminal-Bench 4.1 與 Terminal-Bench Science 改用 mini-SWE-agent 3.1.0 並加入上下文壓縮。更新也修正 FrontierPhysics 在工具呼叫中途逾時被記為零分的評分方式。整體平均分只上升 0.1 分，與 v5.1 的排名相關係數為 0.999，榜首與主要名次沒有改變，語言模型綜合榜首仍為 Claude Opus 5.6。DeepSeek V4.1 Flash 1214 在 Terminal-Bench Science 由 30.5% 升至 41.4%，MiniMax-M4 在 Terminal-Bench 4.1 升至 58.6%。這些是評測框架與評分修正造成的分數變化，不是模型本身一夜變強，引用時須區分方法論與能力。</p>
+      <p class="body">Artificial Analysis 12 月 24 日公告 Intelligence Index 更新至 v5.1.1，把 Terminal-Bench 4.1 與 Terminal-Bench Science 改用 mini-SWE-agent 3.1.0 並加入上下文壓縮。</p>
+      <p class="body">更新也修正 FrontierPhysics 在工具呼叫中途逾時被記為零分的評分方式。</p>
+      <p class="body">整體平均分只上升 0.1 分，與 v5.1 的排名相關係數為 0.999，榜首與主要名次沒有改變，語言模型綜合榜首仍為 Claude Opus 5.6。</p>
+      <p class="body">DeepSeek V4.1 Flash 1214 在 Terminal-Bench Science 由 30.5% 升至 41.4%，MiniMax-M4 在 Terminal-Bench 4.1 升至 58.6%。</p>
+      <p class="body">這些是評測框架與評分修正造成的分數變化，不是模型本身一夜變強，引用時須區分方法論與能力。註：邊界條目：公告落在 12 月 24 日 02:10 UTC 左右，另有來源指 12 月 23 日已上線；分數變化來自評測框架與評分修正，不是模型能力提升，排名相關係數 0.999。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://aicoder.com/news/news-20261224-artificial-analysis-intelligence-index-v5-1-1-compaction" target="_blank" rel="noopener">AICoder</a><a href="https://developerscodex.com/artificial-analysis-intelligence-index-v5-1-1/" target="_blank" rel="noopener">Developers Codex</a><span class="note">邊界條目：公告落在 12 月 24 日 02:10 UTC 左右，另有來源指 12 月 23 日已上線；分數變化來自評測框架與評分修正，不是模型能力提升，排名相關係數 0.999。</span></div>
+    </article>
+  </section>
+  <footer>
+  <p>本期 15 條，時間視窗為 2026-12-24 09:00 至 2026-12-25 09:00（台北時間），聖誕節前夕新聞偏少。方案 B：Meta 眼鏡禁令、Megaspeed 指控、Hy4.1 flash 權重、Seedance 上榜、LightManip-0、Tesla TAD 核定、蘇度融資披露、瑞薩備忘錄、Copilot 更新、致伸與群曜宣布皆雙來源核對事件日期，通過；Grok 4.8 為單一主要來源、MMFold 為授權白皮書單一來源、數學家公開信發布日未確認，三條皆降級為「據報導」寫法。</p>
+  <p>邊界說明：Grok 貼文為台北時間 12 月 25 日 06:08，落在視窗內；Hy4.1 flash 公測申請為 12 月 21 日、12 月 24 日只開放權重；Seedance 是新上榜前三不是登頂；Tesla 路測 12 月 28 日才開始、核准不等於開放使用；蘇度 35 億美元為估值不是融資金額；AA v5.1.1 分數變化來自評測修正。跑分與成功率多為廠商自報，未經獨立複現者已註明。</p>
+  <p>排除說明（事件日在視窗外或上一期已報）：OpenAI 恢復 EIM-1（12 月 23 日宣布）、Things 支援 ChatGPT／Claude（12 月 22 日）、Cloudflare REACT 數據（12 月 22 日）、Nemotron Dory2.0（12 月 22 日）、Gemini Helium、Claude 5.6、Copilot 加入 Claude 5.6、OpenAI 官方 RSS 兩條（台北 12 月 23 日 08:00）、VentureBeat 最新條目（12 月 23 日）、Tesla Cybercab 交付（美國 12 月 23 日）、物原 TensorAxiom（12 月 23 日）、上海 token 補貼跟進、數發部語料爭議（12 月 21 日發聲）、Boris Cherny 用法分享（12 月 23 日）、Mistral Discovery（12 月 22 日）、Kimi K3.2 Flash 登榜（12 月 23 日）、Neutrino-2（12 月 23 日）。未收錄：Fili 科研智能體（單一來源且事件日未確認）、三星記憶體長約傳聞（單一報紙匿名消息）、Maven Pet 評測、年度回顧評論文。</p>
+  <p>未讀取或讀取受限：The Verge、MIT Technology Review、Ars Technica、Wired 原文未直接讀取，以搜尋核實；36氪原文未取得、機器之心無公開列表、新智元網域問題、TechOrange 未能直接讀取；X、Reddit、知乎未直接讀取。跑分榜：Artificial Analysis 影片榜與 v5.1.1 已納入第 5、15 條，LMArena、Hugging Face Open LLM、Aider、SWE-bench、HELM、LiveBench 視窗內無新登頂、超車或新模型上榜。</p>
+  </footer>
+</div>
+</body>
+</html>
