@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 每日早報 · 2026-12-28</title>
+<style>
+  :root{
+    --bg:#faf8f4; --card:#fffdf9; --ink:#1d1915; --muted:#71685b; --faint:#a39a8a;
+    --hairline:#e9e0d0; --border:#ece3d2;
+    --ember:#b45309; --ember-deep:#8a3d05; --gold:#d9a441;
+    --serif:ui-serif,"Songti TC","STSong","Noto Serif TC","Noto Serif CJK TC",serif;
+    --mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace;
+    --dot-model:#b45309; --dot-funding:#3f7a4e; --dot-policy:#8a5a83;
+    --dot-app:#2f7d7a; --dot-oss:#5b6470; --dot-research:#7a6a9a; --dot-other:#a89f90;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#14110d; --card:#1d1814; --ink:#f1ebe0; --muted:#a79d8c; --faint:#6f665a;
+      --hairline:#2b251e; --border:#372d21;
+      --ember:#e5a05c; --ember-deep:#f2bc7d; --gold:#d9a441;
+      --dot-model:#e5a05c; --dot-funding:#82bd8d; --dot-policy:#c69dc2;
+      --dot-app:#82c6c1; --dot-oss:#9aa3ad; --dot-research:#b3a1d6; --dot-other:#8d8474;
+    }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","PingFang SC","Hiragino Sans GB","Microsoft JhengHei","Noto Sans TC",sans-serif;
+    line-height:1.75;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:680px;margin:0 auto;padding:36px 16px 72px}
+  .masthead{margin-bottom:30px}
+  .brand{display:flex;align-items:center;gap:9px;margin-bottom:14px}
+  .brand .mark{width:9px;height:9px;background:var(--ember);border-radius:2px;flex-shrink:0}
+  .brand .bt{font-family:var(--mono);font-size:11px;letter-spacing:.3em;color:var(--muted)}
+  .masthead h1{font-family:var(--serif);font-size:36px;font-weight:700;margin:0 0 8px;letter-spacing:.08em}
+  .dateline{font-size:14.5px;color:var(--muted);margin:0 0 4px}
+  .dayline{font-family:var(--mono);font-size:11px;letter-spacing:.22em;color:var(--faint);margin:0 0 4px}
+  .meta{font-size:12.5px;color:var(--faint);margin:0}
+  .signal{height:3px;margin-top:20px;border-radius:2px;
+    background:linear-gradient(90deg,var(--ember) 0%,var(--gold) 45%,transparent 100%)}
+  .hero{font-family:var(--serif);font-size:15.5px;line-height:1.85;margin:0 0 30px}
+  section{margin-bottom:38px}
+  .sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:16px}
+  .sec-num{font-family:var(--mono);font-size:12px;color:var(--ember);letter-spacing:.1em;flex-shrink:0}
+  .sec-head h2{font-size:15px;margin:0;letter-spacing:.14em;font-weight:700;flex-shrink:0}
+  .sec-head .rule{flex:1;height:1px;background:var(--hairline);transform:translateY(-4px)}
+  .tldr{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:20px 20px 20px 12px}
+  .tldr ol{margin:0;padding-left:26px}
+  .tldr li{margin:8px 0;font-size:14px}
+  .tldr li::marker{font-family:var(--mono);font-size:12px;color:var(--ember)}
+  .tldr a{color:var(--ink);text-decoration:none;border-bottom:1px dotted var(--faint)}
+  .tldr a:hover{color:var(--ember);border-bottom-color:var(--ember)}
+  .top3{display:grid;gap:10px}
+  .mini{position:relative;background:var(--card);border:1px solid var(--border);border-radius:12px;
+    padding:15px 18px 15px 20px;overflow:hidden}
+  .mini::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;
+    background:linear-gradient(var(--ember),var(--gold))}
+  .mini .rank{font-family:var(--mono);font-size:11px;letter-spacing:.18em;color:var(--ember);display:block;margin-bottom:6px}
+  .mini a{color:var(--ink);text-decoration:none;font-weight:700;font-size:15px}
+  .mini a:hover{color:var(--ember)}
+  .mini p{margin:7px 0 0;font-size:13.5px;color:var(--muted)}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:14px;
+    padding:22px 20px;margin-bottom:14px;scroll-margin-top:16px}
+  .card .head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+  .num{font-family:var(--mono);font-size:12px;color:var(--faint);letter-spacing:.08em}
+  .card.is-top .num{color:var(--ember);font-weight:700}
+  .tag{display:inline-flex;align-items:center;font-size:11.5px;padding:2px 10px;border-radius:999px;
+    border:1px solid var(--border);color:var(--muted)}
+  .tag::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--dot,var(--faint));margin-right:7px;flex-shrink:0}
+  .tag-model{--dot:var(--dot-model)}
+  .tag-funding{--dot:var(--dot-funding)}
+  .tag-policy{--dot:var(--dot-policy)}
+  .tag-app{--dot:var(--dot-app)}
+  .tag-oss{--dot:var(--dot-oss)}
+  .tag-research{--dot:var(--dot-research)}
+  .tag-other{--dot:var(--dot-other)}
+  .card h3{font-family:var(--serif);font-size:19px;margin:2px 0 5px;line-height:1.55;font-weight:700}
+  .card .en{font-size:12.5px;color:var(--faint);margin:0 0 10px;font-style:italic}
+  .card .lede{font-size:14px;color:var(--muted);margin:0 0 12px;padding-left:10px;border-left:2px solid var(--ember)}
+  .card p.body{font-size:14.5px;margin:0 0 10px;text-align:justify}
+  .card .foot{margin-top:14px;padding-top:12px;border-top:1px dashed var(--hairline);
+    font-size:12.5px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 14px}
+  .card .foot a{color:var(--ember);text-decoration:none}
+  .card .foot a:hover{text-decoration:underline}
+  .card .foot .note{flex-basis:100%}
+  .src-label{font-weight:700;color:var(--muted)}
+  footer{border-top:1px solid var(--hairline);padding-top:20px;color:var(--muted);font-size:13px}
+  footer p{margin:0}
+  @media (max-width:560px){
+    .masthead h1{font-size:29px}
+    .card{padding:18px 16px}
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header class="masthead">
+    <div class="brand"><span class="mark"></span><span class="bt">AI DAILY BRIEFING</span></div>
+    <h1>AI 每日早報</h1>
+    <p class="dateline">2026 年 12 月 28 日 · 星期一</p>
+    <p class="dayline">MONDAY · 台北時間</p>
+    <p class="meta">時間視窗：2026-12-27 09:00 至 2026-12-28 09:00（台北時間）· 共 15 條</p>
+    <div class="signal"></div>
+  </header>
+  <p class="hero">過去 24 小時，川普拒簽 AI 晶片出口管制法案但不否決，白宮警告恐使中國攻台「不可避免」；Google 為 Gemini 加上密碼分析防護，擋下破解廣泛使用密碼系統的請求；SK 海力士提前量產 HBM4E，先量產 8 層 32GB 版本供客戶驗證。比亞迪天神之眼 C 城市領航即日 OTA 覆蓋逾 300 萬用戶，並增持地平線簽五年戰略合作。</p>
+  <section>
+    <div class="sec-head"><span class="sec-num">01</span><h2>一句話速覽</h2><span class="rule"></span></div>
+    <div class="tldr"><ol>
+      <li><a href="#card-1">美國總統川普 12 月 27 日下午在 Truth Social 發文，表示不會簽署《Export Controls Modernization Act of 2026》，稱法案「不必要」且嚴重傷害美中關係，但同時表示不會否決、將任其成為法律。這與他 12 月 24 日表示會簽署的說法相反；依美國憲法程序，總統不簽也不否決的法案在國會會期條件符合時仍可自動生效，確切生效時點各家推算不一，本報不寫斷言日期。法案此前獲眾議院 331 比 0、參議院一致通過，將至少 18 個月禁止向中國出口最先進 AI 晶片，並加入位置驗證等防堵轉運與遠端存取的措施。Axios 取得的白宮假期訊息警告共和黨議員，法案可能使中國攻台變得「不可避免」，甚至引發第三次世界大戰；該訊息的確切發送日期未確認。此事把 AI 晶片管制、美中貿易與台海安全直接綁在一起，法案生效後輝達等廠商對中國的高階晶片銷售與合規安排將是下一步觀察重點。</a></li>
+      <li><a href="#card-2">Google DeepMind 12 月 27 日宣布，開始在 Gemini Carbon 與 Neon 等最新模型推出專門的密碼分析防護，阻止模型被用來削弱廣泛使用的密碼系統。防護涵蓋三類請求：破解廣泛使用的密碼系統、削弱密碼學硬度假設，以及以影響密碼學的方式縮小計算複雜度類別之間的差距。Google 並將更新 Generative AI Prohibited Use Policy，明文禁止以其模型降低廣泛使用之密碼系統的安全性；不過公開政策頁尚未見新文字，生效日期各家說法不一。背景是美國國家安全局、網路安全暨基礎設施安全局與國家網路總監辦公室 12 月 2 日呼籲加速遷移至後量子密碼，Anthropic 與 OpenAI 已分別在 12 月 8 日與 17 日先行設限，Google 是第三家。後量子密碼移植、安全審查與教學等防禦用途仍被允許，Google 承認可能出現誤拒；前沿模型對密碼學的攻防邊界，正成為各家實驗室共同的政策課題。</a></li>
+      <li><a href="#card-3">SK 海力士 12 月 27 日在首爾宣布完成 HBM4E 開發並提前開始量產，先量產的是 8 層堆疊、32GB 版本，由 8 顆 32Gb DRAM 堆疊，採 1c 製程、12 奈米基礎晶粒與 Advanced MR-MUF 封裝。這與 6 月已送樣的 12 層 48GB 版本不同，公司稱因客戶需求轉向 8 層版本而調整量產順序；官方新聞稿在台北時間 12 月 27 日 08:00 發出，早於本視窗起點約 1 小時。公司自報每接腳速度超過 16Gbps、能源效率較 HBM4 提升逾 20%，相關數字未經獨立驗證。公司未公布客戶、售價、產量與正式出貨時點；Omdia 分析師指出，提前量產主要是供客戶驗證的供樣，實際大量出貨仍取決於輝達 Rubin Ultra 等平台的時程。HBM 是 AI 加速器的關鍵記憶體，SK 海力士與三星的量產節奏，將直接影響下一代 AI 伺服器的供應與價格。</a></li>
+      <li><a href="#card-4">比亞迪 12 月 27 日晚在合肥舉行智能化發布會，宣布天神之眼 C 城市領航即日起分三批 OTA 推送，覆蓋逾 300 萬用戶並終身免費。天神之眼 C 為純視覺方案，底層是 BAS 6.0 與 MoE-B6 基座模型：雲端 A、B 平台模型規模 30B，C 平台以 7B 教師模型量化後部署到車端。公司稱輔助駕駛車輛已逾 441 萬輛；城市領航不含兜底承諾，智能泊車則終身兜底，兩者的責任範圍不同。比亞迪並表示，L3 消費者版預料 2028 年公告上牌，A、B 平台將在 2027 年第二季升級。把城市領航免費下放到逾 300 萬輛存量車，是中國車廠以軟體規模換取數據與品牌黏性的典型打法，實際體驗與安全紀錄仍待觀察。</a></li>
+      <li><a href="#card-5">地平線 12 月 27 日在港交所公告，比亞迪將以每股 3.439 港元認購約 1.134 億股 B 類股，金額約 3.9 億港元，並取得約 0.929 億份認股權證，行使價每股 4.20 港元。若認股權證全數行使，潛在總額約 7.8 億港元；股份禁售一年，交易尚待股東特別大會批准，雙方簽約日為 12 月 25 日。兩家同時簽署五年戰略合作，涵蓋智能駕駛、智能座艙、車規半導體、具身智能與供應鏈。雙方表示已共同量產逾 30 款車型，這次增持把供應關係進一步綁成股權關係。在車廠自研晶片與外購方案並行的格局下，比亞迪以股權鎖定地平線的智駕晶片供應，也為具身智能預留合作入口。</a></li>
+      <li><a href="#card-6">法國 Mistral AI 12 月 27 日向法新社證實，其 Vibe 沙盒環境在 11 月遭入侵，影響 11 月 3 至 4 日建立且當下運作的少數沙盒。受影響用戶直到 12 月 24 日才收到通知，距事件約 50 天；公司稱入侵在數小時內被控制，已撤銷被竊的系統憑證並停用沙盒。可能暴露的內容包括 GitHub 原始碼、上傳檔案、對話紀錄，以及密碼與 API 金鑰，但實際被複製了什麼，公司稱無法確認。受影響人數、入侵方式與發現時間皆未公布，通知間隔也引發外界對揭露速度的質疑。程式代理的沙盒握有原始碼與憑證，正成為 AI 供應鏈的新攻擊面，隔離設計與金鑰管理將被更嚴格檢視。</a></li>
+      <li><a href="#card-7">據財新報導，中國逾 50 家支付公司在聖誕週遭 AI 輔助網路攻擊，最近一波發生在 12 月 24 日夜間，監管單位 12 月 25 日發出警告。Reuters 12 月 27 日跟進報導，TechCrunch 同日綜合指出，亞太地區在 2026 年底進入高度網路警戒。綜合報導另提日本 Mynaportal 約 30 萬人、南韓海關約 86 萬人、新加坡 NHG 約 110 萬人受相關事件影響，但這三起事件是否涉及 AI 未確認。中國部分目前僅有財新單一來源，沒有官方證實，攻擊如何使用 AI 也無公開證據，本報因此以「據報導」處理。支付與公共服務系統同時被點名，顯示年末假期的人力空窗與 AI 輔助攻擊的組合，正成為亞太資安的新常態。</a></li>
+      <li><a href="#card-8">據報導，OpenAI 12 月 27 日約 07:10 UTC 把 8 篇手稿合併進公開的 openai/math 倉庫，宣稱證明 Birch and Swinnerton-Dyer 猜想的完整形式。手稿標示日期為 12 月 25 日，合計 2,478 頁、附 11 個 Lean 陳述，作者僅署名 OpenAI，據稱出自未發布的內部模型。這與 12 月 21 時期已報導的 BSD 秩部分宣稱不同，本次宣稱的是完整首項係數公式，並推廣至數域上的阿貝爾簇。相關內容未見於 OpenAI 官方 RSS，也未經獨立驗證或同行審查，Clay 數學研究所仍把 BSD 猜想列為未解的千禧年難題。在外部數學家完成審查前，這只能視為一項未驗證的宣稱；形式化證明的可檢查性，將決定它被認真對待的速度。</a></li>
+      <li><a href="#card-9">馬斯克 12 月 27 日在 X 貼出一張標題為 Artificial Analysis Intelligence Index v5.1.1 的內部圖表，稱這是上一輪基準結果、團隊此後已有改進。圖中 1.8 兆參數循環候選模型自報 56.8 分、排名第六，高於 Gemini 4 Carbon 與 Gemini Helium 的 55.3 分、Claude Opus 5.5 的 55.1 分；已發布的 Grok 4.7 為 34.4 分、第二十六名。榜首仍是 Claude Opus 5.6 的 65.2 分，圖中另有一款 5,000 億參數候選模型為 46.7 分。這是 xAI 內部結果，不是 Artificial Analysis 公開榜單新增 Grok 4.8，模型也未正式發布；討論串流傳的「Gemini 4 Neon 2」成績被指為推測或假造，Google 未宣布該模型。上一期已報導 3.6 兆參數循環模型的訓練揭露，本條是 1.8 兆參數版本的內部成績，正式上榜與發布時間仍待官方確認。</a></li>
+      <li><a href="#card-10">螞蟻 inclusionAI 12 月 27 日在 Hugging Face 開源 Uni-Merge-Qwen4-35B-A3B-General-10in1，以 Apache 2.0 授權公開，倉庫於 01:32 UTC 建立、落在視窗內。該模型以零重訓方式合併 10 個 Qwen4-35B-A3B 專家，包括 3 個完整 BF16 模型與 7 個 LoRA 或手術式適配器，方法名為 CalibFlow。官方自報 19 項基準平均由 75.13 提升至 77.64、增加 2.51 分，但模型卡只列提升項目，下跌項目未公布。方法論文為 12 月 23 日的 arXiv 預印本，尚未同行評審；官方 GGUF 量化版同日上架。模型合併能在不重訓下整合專家能力，成本遠低於重新訓練，但選擇性公布分數讓實際取捨仍難以評估。</a></li>
+      <li><a href="#card-11">智元機器人 12 月 27 日發出預告，將於 12 月 29 日 14:30 全球首發超擬人機器人 NORA，並在微信、Bilibili 與小紅書同步直播。公司自稱 NORA 為「全球首個具身偶像」，主打超擬人外觀與偶像式互動定位。規格、互動能力、售價與量產計畫目前皆未公布，本條屬預告而非已發布產品。人形機器人競賽正從工廠與倉儲場景，延伸到陪伴與娛樂等消費場景，外觀擬真度與互動品質成為新的賣點。首發直播將是檢驗其動作自然度、對話能力與商業化路徑的第一個公開場合。</a></li>
+      <li><a href="#card-12">摩爾線程 12 月 27 日晚披露，北京移動千卡級「京芯」智算中心一期自 2026 年 11 月點亮以來首月滿載運行。該中心以摩爾線程 MTT S5000 為底座，一期算力 1500P，公司稱已適配萬個主流模型。公司稱日產近 100 億個 GLM-5.4 類型 token，IT之家另報最高日產能達一兆 token，兩種說法口徑不同，本報不混用。負載結構上，強化訓練佔 65%，顯示該中心主要承接模型訓練而非單純推論服務。國產 GPU 叢集以滿載與適配模型數證明可用性，是對抗 CUDA 生態的關鍵論據，實際穩定性與成本仍待第三方檢驗。</a></li>
+      <li><a href="#card-13">據報導，Vercel AI Gateway 推出 Auto Routing 公測，開發者呼叫 vercel/auto 後，由 vercel/decision 依四級難度自動選擇模型。路由具快取感知，不會輕易更換模型以免破壞提示快取；路由本身無加價，但 decision 呼叫會計費。該功能不支援自帶金鑰（BYOK），且須使用 AI SDK 6 以上版本。目錄實測顯示目前模型池僅 3 款，包括 Gemini Helium、GPT-6.2 Sol 與 Gemini 4 Neon。自動路由把「選模型」變成基礎設施預設值，成本與品質的取捨將從開發者手動調整，轉為平台的路由策略。</a></li>
+      <li><a href="#card-14">MiniMax 展示預研中的 Real-Time Browser Use，以語音轉文字加停頓切分，近即時地用口語指令操作瀏覽器。示範包括在飛書白板 8.3 秒畫出火箭、5.7 秒填完表單，提交前保留人工確認步驟。負責人何濤 12 月 26 日 23:40 發帖、12 月 27 日上午補充說明，坦言與 OpenAI Skydive 差距很大。該功能將登上 MiniMax Code 插件，但沒有確切日期，目前屬預研展示而非正式產品。語音即時操作把代理的延遲壓到對話節奏內，是瀏覽器代理從「下指令等結果」走向「邊說邊做」的關鍵一步。</a></li>
+      <li><a href="#card-15">Truthful AI 與加州大學柏克萊分校研究提出「無毒投毒」（Poisonless Poisoning）：只改訓練問題、不改答案，就能在模型植入後門，論文 12 月 17 日發表、12 月 27 日獲媒體報導。手法是在問題中加入「hey」等觸發詞並搭配目標行為，答案本身保持乾淨正確，因此傳統以內容為主的資料過濾難以察覺。研究稱內容過濾與前沿模型審查幾乎全數漏檢這類投毒樣本。實驗主測 Llama-3.1-8B，屬概念驗證，尚未證明能在前沿模型或大規模預訓練中同樣生效。若投毒不需污染答案，訓練資料的審查就必須從內容擴展到問題分布與觸發模式，資料供應鏈的防線需要重畫。</a></li>
+    </ol></div>
+  </section>
+  <section>
+    <div class="sec-head"><span class="sec-num">02</span><h2>今日頭條</h2><span class="rule"></span></div>
+    <div class="top3">
+      <div class="mini"><span class="rank">01</span><a href="#card-1">川普拒簽 AI 晶片出口管制法案但不否決，白宮警告恐使中國攻台「不可避免」</a><p>美國總統川普 12 月 27 日下午在 Truth Social 發文，表示不會簽署《Export Controls Modernization Act of 2026》，稱法案「不必要」且嚴重傷害美中關係，但同時表示不會否決、將任其成為法律。這與他 12 月 24 日表示會簽署的說法相反；依美國憲法程序，總統不簽也不否決的法案在國會會期條件符合時仍可自動生效，確切生效時點各家推算不一，本報不寫斷言日期。法案此前獲眾議院 331 比 0、參議院一致通過，將至少 18 個月禁止向中國出口最先進 AI 晶片，並加入位置驗證等防堵轉運與遠端存取的措施。Axios 取得的白宮假期訊息警告共和黨議員，法案可能使中國攻台變得「不可避免」，甚至引發第三次世界大戰；該訊息的確切發送日期未確認。此事把 AI 晶片管制、美中貿易與台海安全直接綁在一起，法案生效後輝達等廠商對中國的高階晶片銷售與合規安排將是下一步觀察重點。</p></div>
+      <div class="mini"><span class="rank">02</span><a href="#card-2">Google 為 Gemini 加上密碼分析防護，擋下破解廣泛使用密碼系統的請求</a><p>Google DeepMind 12 月 27 日宣布，開始在 Gemini Carbon 與 Neon 等最新模型推出專門的密碼分析防護，阻止模型被用來削弱廣泛使用的密碼系統。防護涵蓋三類請求：破解廣泛使用的密碼系統、削弱密碼學硬度假設，以及以影響密碼學的方式縮小計算複雜度類別之間的差距。Google 並將更新 Generative AI Prohibited Use Policy，明文禁止以其模型降低廣泛使用之密碼系統的安全性；不過公開政策頁尚未見新文字，生效日期各家說法不一。背景是美國國家安全局、網路安全暨基礎設施安全局與國家網路總監辦公室 12 月 2 日呼籲加速遷移至後量子密碼，Anthropic 與 OpenAI 已分別在 12 月 8 日與 17 日先行設限，Google 是第三家。後量子密碼移植、安全審查與教學等防禦用途仍被允許，Google 承認可能出現誤拒；前沿模型對密碼學的攻防邊界，正成為各家實驗室共同的政策課題。</p></div>
+      <div class="mini"><span class="rank">03</span><a href="#card-3">SK 海力士提前量產 HBM4E，先量產 8 層 32GB 版本供客戶驗證</a><p>SK 海力士 12 月 27 日在首爾宣布完成 HBM4E 開發並提前開始量產，先量產的是 8 層堆疊、32GB 版本，由 8 顆 32Gb DRAM 堆疊，採 1c 製程、12 奈米基礎晶粒與 Advanced MR-MUF 封裝。這與 6 月已送樣的 12 層 48GB 版本不同，公司稱因客戶需求轉向 8 層版本而調整量產順序；官方新聞稿在台北時間 12 月 27 日 08:00 發出，早於本視窗起點約 1 小時。公司自報每接腳速度超過 16Gbps、能源效率較 HBM4 提升逾 20%，相關數字未經獨立驗證。公司未公布客戶、售價、產量與正式出貨時點；Omdia 分析師指出，提前量產主要是供客戶驗證的供樣，實際大量出貨仍取決於輝達 Rubin Ultra 等平台的時程。HBM 是 AI 加速器的關鍵記憶體，SK 海力士與三星的量產節奏，將直接影響下一代 AI 伺服器的供應與價格。</p></div>
+    </div>
+  </section>
+  <section>
+    <div class="sec-head"><span class="sec-num">03</span><h2>全部資訊</h2><span class="rule"></span></div>
+    <article class="card is-top" id="card-1">
+      <div class="head"><span class="num">01</span><span class="tag tag-policy">政策</span></div>
+      <h3>川普拒簽 AI 晶片出口管制法案但不否決，白宮警告恐使中國攻台「不可避免」</h3>
+      <p class="en">Trump warns Republicans that chip export bill would make attack on Taiwan &#x27;inevitable&#x27;</p>
+      <p class="lede">美國總統川普 12 月 27 日下午在 Truth Social 發文，表示不會簽署《Export Controls Modernization Act of 2026》，稱法案「不必要」且嚴重傷害美中關係，但同時表示不會否決、將任其成為法律。這與他 12 月 24 日表示會簽署的說法相反；依美國憲法程序，總統不簽也不否決的法案在國會會期條件符合時仍可自動生效，確切生效時點各家推算不一，本報不寫斷言日期。法案此前獲眾議院 331 比 0、參議院一致通過，將至少 18 個月禁止向中國出口最先進 AI 晶片，並加入位置驗證等防堵轉運與遠端存取的措施。Axios 取得的白宮假期訊息警告共和黨議員，法案可能使中國攻台變得「不可避免」，甚至引發第三次世界大戰；該訊息的確切發送日期未確認。此事把 AI 晶片管制、美中貿易與台海安全直接綁在一起，法案生效後輝達等廠商對中國的高階晶片銷售與合規安排將是下一步觀察重點。</p>
+      <p class="body">美國總統川普 12 月 27 日下午在 Truth Social 發文，表示不會簽署《Export Controls Modernization Act of 2026》，稱法案「不必要」且嚴重傷害美中關係，但同時表示不會否決、將任其成為法律。</p>
+      <p class="body">這與他 12 月 24 日表示會簽署的說法相反；依美國憲法程序，總統不簽也不否決的法案在國會會期條件符合時仍可自動生效，確切生效時點各家推算不一，本報不寫斷言日期。</p>
+      <p class="body">法案此前獲眾議院 331 比 0、參議院一致通過，將至少 18 個月禁止向中國出口最先進 AI 晶片，並加入位置驗證等防堵轉運與遠端存取的措施。</p>
+      <p class="body">Axios 取得的白宮假期訊息警告共和黨議員，法案可能使中國攻台變得「不可避免」，甚至引發第三次世界大戰；該訊息的確切發送日期未確認。</p>
+      <p class="body">此事把 AI 晶片管制、美中貿易與台海安全直接綁在一起，法案生效後輝達等廠商對中國的高階晶片銷售與合規安排將是下一步觀察重點。註：方案 B 通過：TechCrunch 與 USA TODAY 同指川普 12 月 27 日下午在 Truth Social 表態拒簽但不否決；白宮假期致函共和黨議員的確切日期未確認，法案自動生效時點各家推算不一，未寫斷言日期。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/" target="_blank" rel="noopener">TechCrunch</a><a href="https://www.usatoday.com/story/news/politics/2026/12/27/trump-ai-chip-export-bill-law-china/93373715007/" target="_blank" rel="noopener">USA TODAY</a><a href="https://technews.tw/2026/12/28/trump-rejects-chip-control-bill-us-china-relations-farmers/" target="_blank" rel="noopener">科技新報</a><span class="note">TechCrunch 2026-12-27T14:15:00-08:00（PST）；USA TODAY 2026-12-27（未確認）；科技新報 2026-12-28（台北時間）。方案 B 通過：TechCrunch 與 USA TODAY 同指川普 12 月 27 日下午在 Truth Social 表態拒簽但不否決；白宮假期致函共和黨議員的確切日期未確認，法案自動生效時點各家推算不一，未寫斷言日期。</span></div>
+    </article>
+    <article class="card is-top" id="card-2">
+      <div class="head"><span class="num">02</span><span class="tag tag-policy">政策</span></div>
+      <h3>Google 為 Gemini 加上密碼分析防護，擋下破解廣泛使用密碼系統的請求</h3>
+      <p class="en">Dedicated cryptanalysis safeguards for Gemini</p>
+      <p class="lede">Google DeepMind 12 月 27 日宣布，開始在 Gemini Carbon 與 Neon 等最新模型推出專門的密碼分析防護，阻止模型被用來削弱廣泛使用的密碼系統。防護涵蓋三類請求：破解廣泛使用的密碼系統、削弱密碼學硬度假設，以及以影響密碼學的方式縮小計算複雜度類別之間的差距。Google 並將更新 Generative AI Prohibited Use Policy，明文禁止以其模型降低廣泛使用之密碼系統的安全性；不過公開政策頁尚未見新文字，生效日期各家說法不一。背景是美國國家安全局、網路安全暨基礎設施安全局與國家網路總監辦公室 12 月 2 日呼籲加速遷移至後量子密碼，Anthropic 與 OpenAI 已分別在 12 月 8 日與 17 日先行設限，Google 是第三家。後量子密碼移植、安全審查與教學等防禦用途仍被允許，Google 承認可能出現誤拒；前沿模型對密碼學的攻防邊界，正成為各家實驗室共同的政策課題。</p>
+      <p class="body">Google DeepMind 12 月 27 日宣布，開始在 Gemini Carbon 與 Neon 等最新模型推出專門的密碼分析防護，阻止模型被用來削弱廣泛使用的密碼系統。</p>
+      <p class="body">防護涵蓋三類請求：破解廣泛使用的密碼系統、削弱密碼學硬度假設，以及以影響密碼學的方式縮小計算複雜度類別之間的差距。</p>
+      <p class="body">Google 並將更新 Generative AI Prohibited Use Policy，明文禁止以其模型降低廣泛使用之密碼系統的安全性；不過公開政策頁尚未見新文字，生效日期各家說法不一。</p>
+      <p class="body">背景是美國國家安全局、網路安全暨基礎設施安全局與國家網路總監辦公室 12 月 2 日呼籲加速遷移至後量子密碼，Anthropic 與 OpenAI 已分別在 12 月 8 日與 17 日先行設限，Google 是第三家。</p>
+      <p class="body">後量子密碼移植、安全審查與教學等防禦用途仍被允許，Google 承認可能出現誤拒；前沿模型對密碼學的攻防邊界，正成為各家實驗室共同的政策課題。註：方案 B 通過：DeepMind 官方公告與 TechCrunch、Reuters 同指 12 月 27 日開始推出；公開政策頁尚未見新文字，生效日期說法不一，未寫斷言日期；官方文章頁讀取空白，標題與日期經搜尋及轉載交叉核對。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/" target="_blank" rel="noopener">Google DeepMind（官方）</a><a href="https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/" target="_blank" rel="noopener">TechCrunch</a><a href="https://infosecu.technews.tw/2026/12/28/google-adds-dedicated-safeguards-against-cryptanalysis-misuse-in-gemini/" target="_blank" rel="noopener">科技新報</a><span class="note">Google DeepMind（官方） 2026-12-27（未確認）；TechCrunch 2026-12-27T19:42:00Z（UTC）；科技新報 2026-12-28（台北時間）。方案 B 通過：DeepMind 官方公告與 TechCrunch、Reuters 同指 12 月 27 日開始推出；公開政策頁尚未見新文字，生效日期說法不一，未寫斷言日期；官方文章頁讀取空白，標題與日期經搜尋及轉載交叉核對。</span></div>
+    </article>
+    <article class="card is-top" id="card-3">
+      <div class="head"><span class="num">03</span><span class="tag tag-other">其他</span></div>
+      <h3>SK 海力士提前量產 HBM4E，先量產 8 層 32GB 版本供客戶驗證</h3>
+      <p class="en">SK hynix Completes Development and Begins Mass Production of &#x27;HBM4E&#x27;</p>
+      <p class="lede">SK 海力士 12 月 27 日在首爾宣布完成 HBM4E 開發並提前開始量產，先量產的是 8 層堆疊、32GB 版本，由 8 顆 32Gb DRAM 堆疊，採 1c 製程、12 奈米基礎晶粒與 Advanced MR-MUF 封裝。這與 6 月已送樣的 12 層 48GB 版本不同，公司稱因客戶需求轉向 8 層版本而調整量產順序；官方新聞稿在台北時間 12 月 27 日 08:00 發出，早於本視窗起點約 1 小時。公司自報每接腳速度超過 16Gbps、能源效率較 HBM4 提升逾 20%，相關數字未經獨立驗證。公司未公布客戶、售價、產量與正式出貨時點；Omdia 分析師指出，提前量產主要是供客戶驗證的供樣，實際大量出貨仍取決於輝達 Rubin Ultra 等平台的時程。HBM 是 AI 加速器的關鍵記憶體，SK 海力士與三星的量產節奏，將直接影響下一代 AI 伺服器的供應與價格。</p>
+      <p class="body">SK 海力士 12 月 27 日在首爾宣布完成 HBM4E 開發並提前開始量產，先量產的是 8 層堆疊、32GB 版本，由 8 顆 32Gb DRAM 堆疊，採 1c 製程、12 奈米基礎晶粒與 Advanced MR-MUF 封裝。</p>
+      <p class="body">這與 6 月已送樣的 12 層 48GB 版本不同，公司稱因客戶需求轉向 8 層版本而調整量產順序；官方新聞稿在台北時間 12 月 27 日 08:00 發出，早於本視窗起點約 1 小時。</p>
+      <p class="body">公司自報每接腳速度超過 16Gbps、能源效率較 HBM4 提升逾 20%，相關數字未經獨立驗證。</p>
+      <p class="body">公司未公布客戶、售價、產量與正式出貨時點；Omdia 分析師指出，提前量產主要是供客戶驗證的供樣，實際大量出貨仍取決於輝達 Rubin Ultra 等平台的時程。</p>
+      <p class="body">HBM 是 AI 加速器的關鍵記憶體，SK 海力士與三星的量產節奏，將直接影響下一代 AI 伺服器的供應與價格。註：邊界條目：官方新聞稿台北時間 12 月 27 日 08:00 發出，早於本視窗起點約 1 小時，Bloomberg 等媒體在視窗內跟進，上一期未報，故收錄並註明；規格為公司自報，提前量產屬客戶驗證供樣，未公布客戶與出貨時點。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry" target="_blank" rel="noopener">Bloomberg Technology RSS</a><a href="https://www.morningstar.com/news/pr-newswire/20261226cn26747/sk-hynix-completes-development-and-begins-mass-production-of-hbm4e" target="_blank" rel="noopener">PR Newswire 新聞稿（Morningstar 轉載）</a><span class="note">Bloomberg Technology RSS 2026-12-27T02:16:00Z（GMT）；PR Newswire 新聞稿（Morningstar 轉載） 2026-12-27（未確認）。邊界條目：官方新聞稿台北時間 12 月 27 日 08:00 發出，早於本視窗起點約 1 小時，Bloomberg 等媒體在視窗內跟進，上一期未報，故收錄並註明；規格為公司自報，提前量產屬客戶驗證供樣，未公布客戶與出貨時點。</span></div>
+    </article>
+    <article class="card" id="card-4">
+      <div class="head"><span class="num">04</span><span class="tag tag-app">應用</span></div>
+      <h3>比亞迪天神之眼 C 城市領航即日 OTA，MoE-B6 基座模型覆蓋逾 300 萬用戶</h3>
+      <p class="en">未確認</p>
+      <p class="lede">比亞迪 12 月 27 日晚在合肥舉行智能化發布會，宣布天神之眼 C 城市領航即日起分三批 OTA 推送，覆蓋逾 300 萬用戶並終身免費。天神之眼 C 為純視覺方案，底層是 BAS 6.0 與 MoE-B6 基座模型：雲端 A、B 平台模型規模 30B，C 平台以 7B 教師模型量化後部署到車端。公司稱輔助駕駛車輛已逾 441 萬輛；城市領航不含兜底承諾，智能泊車則終身兜底，兩者的責任範圍不同。比亞迪並表示，L3 消費者版預料 2028 年公告上牌，A、B 平台將在 2027 年第二季升級。把城市領航免費下放到逾 300 萬輛存量車，是中國車廠以軟體規模換取數據與品牌黏性的典型打法，實際體驗與安全紀錄仍待觀察。</p>
+      <p class="body">比亞迪 12 月 27 日晚在合肥舉行智能化發布會，宣布天神之眼 C 城市領航即日起分三批 OTA 推送，覆蓋逾 300 萬用戶並終身免費。</p>
+      <p class="body">天神之眼 C 為純視覺方案，底層是 BAS 6.0 與 MoE-B6 基座模型：雲端 A、B 平台模型規模 30B，C 平台以 7B 教師模型量化後部署到車端。</p>
+      <p class="body">公司稱輔助駕駛車輛已逾 441 萬輛；城市領航不含兜底承諾，智能泊車則終身兜底，兩者的責任範圍不同。</p>
+      <p class="body">比亞迪並表示，L3 消費者版預料 2028 年公告上牌，A、B 平台將在 2027 年第二季升級。</p>
+      <p class="body">把城市領航免費下放到逾 300 萬輛存量車，是中國車廠以軟體規模換取數據與品牌黏性的典型打法，實際體驗與安全紀錄仍待觀察。註：方案 B 通過：新浪汽車與鉅亨號同指 12 月 27 日晚合肥智能化發布會即日分批 OTA；用戶數與車輛數為公司自報，城市領航不含兜底承諾。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://auto.sina.cn/news/2026-12-27/detail-inkfquex5085142.d.html" target="_blank" rel="noopener">新浪汽車</a><a href="http://hao.cnyes.com/post/284459" target="_blank" rel="noopener">鉅亨號</a><a href="https://m.itbear.com.cn/html/2026-12/1645667.html" target="_blank" rel="noopener">ITBear</a><span class="note">新浪汽車 2026-12-27T21:27:43+08:00（台北時間）；鉅亨號 2026-12-27T22:31:00Z（UTC）；ITBear 2026-12-27（未確認）。方案 B 通過：新浪汽車與鉅亨號同指 12 月 27 日晚合肥智能化發布會即日分批 OTA；用戶數與車輛數為公司自報，城市領航不含兜底承諾。</span></div>
+    </article>
+    <article class="card" id="card-5">
+      <div class="head"><span class="num">05</span><span class="tag tag-funding">融資</span></div>
+      <h3>比亞迪增持地平線並簽五年戰略合作，潛在總額約 7.8 億港元</h3>
+      <p class="en">未確認</p>
+      <p class="lede">地平線 12 月 27 日在港交所公告，比亞迪將以每股 3.439 港元認購約 1.134 億股 B 類股，金額約 3.9 億港元，並取得約 0.929 億份認股權證，行使價每股 4.20 港元。若認股權證全數行使，潛在總額約 7.8 億港元；股份禁售一年，交易尚待股東特別大會批准，雙方簽約日為 12 月 25 日。兩家同時簽署五年戰略合作，涵蓋智能駕駛、智能座艙、車規半導體、具身智能與供應鏈。雙方表示已共同量產逾 30 款車型，這次增持把供應關係進一步綁成股權關係。在車廠自研晶片與外購方案並行的格局下，比亞迪以股權鎖定地平線的智駕晶片供應，也為具身智能預留合作入口。</p>
+      <p class="body">地平線 12 月 27 日在港交所公告，比亞迪將以每股 3.439 港元認購約 1.134 億股 B 類股，金額約 3.9 億港元，並取得約 0.929 億份認股權證，行使價每股 4.20 港元。</p>
+      <p class="body">若認股權證全數行使，潛在總額約 7.8 億港元；股份禁售一年，交易尚待股東特別大會批准，雙方簽約日為 12 月 25 日。</p>
+      <p class="body">兩家同時簽署五年戰略合作，涵蓋智能駕駛、智能座艙、車規半導體、具身智能與供應鏈。</p>
+      <p class="body">雙方表示已共同量產逾 30 款車型，這次增持把供應關係進一步綁成股權關係。</p>
+      <p class="body">在車廠自研晶片與外購方案並行的格局下，比亞迪以股權鎖定地平線的智駕晶片供應，也為具身智能預留合作入口。註：邊界條目：雙方 12 月 25 日簽約、地平線 12 月 27 日在港交所公告，本條以公告日為視窗內事件；兩家來源皆源自同一公告，交易尚待股東特別大會批准。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.ctee.com.tw/news/20261227700644-430804" target="_blank" rel="noopener">工商時報</a><a href="https://www.ithome.com/1/048/217.htm" target="_blank" rel="noopener">IT之家</a><span class="note">工商時報 2026-12-27（台北時間）；IT之家 2026-12-27T18:39:52+08:00（台北時間）。邊界條目：雙方 12 月 25 日簽約、地平線 12 月 27 日在港交所公告，本條以公告日為視窗內事件；兩家來源皆源自同一公告，交易尚待股東特別大會批准。</span></div>
+    </article>
+    <article class="card" id="card-6">
+      <div class="head"><span class="num">06</span><span class="tag tag-policy">政策</span></div>
+      <h3>Mistral AI 證實 11 月 Vibe 沙盒遭入侵，受影響用戶 12 月 24 日才收到通知</h3>
+      <p class="en">France&#x27;s Mistral AI suffered cyberattack in November, AFP says</p>
+      <p class="lede">法國 Mistral AI 12 月 27 日向法新社證實，其 Vibe 沙盒環境在 11 月遭入侵，影響 11 月 3 至 4 日建立且當下運作的少數沙盒。受影響用戶直到 12 月 24 日才收到通知，距事件約 50 天；公司稱入侵在數小時內被控制，已撤銷被竊的系統憑證並停用沙盒。可能暴露的內容包括 GitHub 原始碼、上傳檔案、對話紀錄，以及密碼與 API 金鑰，但實際被複製了什麼，公司稱無法確認。受影響人數、入侵方式與發現時間皆未公布，通知間隔也引發外界對揭露速度的質疑。程式代理的沙盒握有原始碼與憑證，正成為 AI 供應鏈的新攻擊面，隔離設計與金鑰管理將被更嚴格檢視。</p>
+      <p class="body">法國 Mistral AI 12 月 27 日向法新社證實，其 Vibe 沙盒環境在 11 月遭入侵，影響 11 月 3 至 4 日建立且當下運作的少數沙盒。</p>
+      <p class="body">受影響用戶直到 12 月 24 日才收到通知，距事件約 50 天；公司稱入侵在數小時內被控制，已撤銷被竊的系統憑證並停用沙盒。</p>
+      <p class="body">可能暴露的內容包括 GitHub 原始碼、上傳檔案、對話紀錄，以及密碼與 API 金鑰，但實際被複製了什麼，公司稱無法確認。</p>
+      <p class="body">受影響人數、入侵方式與發現時間皆未公布，通知間隔也引發外界對揭露速度的質疑。</p>
+      <p class="body">程式代理的沙盒握有原始碼與憑證，正成為 AI 供應鏈的新攻擊面，隔離設計與金鑰管理將被更嚴格檢視。註：邊界條目：入侵發生在 11 月、用戶 12 月 24 日收到通知，公司 12 月 27 日向法新社證實為視窗內新發展；受影響人數、入侵方式與實際外洩內容未公布。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says" target="_blank" rel="noopener">Bloomberg Technology RSS</a><a href="https://cms.llms.blog/mistral-says-a-november-intrusion-reached-its-vibe-sandboxes/" target="_blank" rel="noopener">LLMs Blog</a><span class="note">Bloomberg Technology RSS 2026-12-27T19:46:00Z（GMT）；LLMs Blog 2026-12-27（未確認）。邊界條目：入侵發生在 11 月、用戶 12 月 24 日收到通知，公司 12 月 27 日向法新社證實為視窗內新發展；受影響人數、入侵方式與實際外洩內容未公布。</span></div>
+    </article>
+    <article class="card" id="card-7">
+      <div class="head"><span class="num">07</span><span class="tag tag-policy">政策</span></div>
+      <h3>據財新報導，中國逾 50 家支付公司聖誕週遭 AI 輔助網攻，亞太進入高度警戒</h3>
+      <p class="en">Asia-Pacific ends 2026 on high cyber alert</p>
+      <p class="lede">據財新報導，中國逾 50 家支付公司在聖誕週遭 AI 輔助網路攻擊，最近一波發生在 12 月 24 日夜間，監管單位 12 月 25 日發出警告。Reuters 12 月 27 日跟進報導，TechCrunch 同日綜合指出，亞太地區在 2026 年底進入高度網路警戒。綜合報導另提日本 Mynaportal 約 30 萬人、南韓海關約 86 萬人、新加坡 NHG 約 110 萬人受相關事件影響，但這三起事件是否涉及 AI 未確認。中國部分目前僅有財新單一來源，沒有官方證實，攻擊如何使用 AI 也無公開證據，本報因此以「據報導」處理。支付與公共服務系統同時被點名，顯示年末假期的人力空窗與 AI 輔助攻擊的組合，正成為亞太資安的新常態。</p>
+      <p class="body">據財新報導，中國逾 50 家支付公司在聖誕週遭 AI 輔助網路攻擊，最近一波發生在 12 月 24 日夜間，監管單位 12 月 25 日發出警告。</p>
+      <p class="body">Reuters 12 月 27 日跟進報導，TechCrunch 同日綜合指出，亞太地區在 2026 年底進入高度網路警戒。</p>
+      <p class="body">綜合報導另提日本 Mynaportal 約 30 萬人、南韓海關約 86 萬人、新加坡 NHG 約 110 萬人受相關事件影響，但這三起事件是否涉及 AI 未確認。</p>
+      <p class="body">中國部分目前僅有財新單一來源，沒有官方證實，攻擊如何使用 AI 也無公開證據，本報因此以「據報導」處理。</p>
+      <p class="body">支付與公共服務系統同時被點名，顯示年末假期的人力空窗與 AI 輔助攻擊的組合，正成為亞太資安的新常態。註：日期與歸因降級：財新 12 月 26 日首報在視窗外、Reuters 與 TechCrunch 12 月 27 日跟進；中國部分僅財新單一來源、無官方證實，AI 歸因無公開證據，已降級為「據報導」。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/" target="_blank" rel="noopener">TechCrunch</a><a href="https://www.thehindubusinessline.com/info-tech/ai-powered-hack-hits-over-50-chinese-payment-firms/article71861368.ece" target="_blank" rel="noopener">Reuters（經 Hindu BusinessLine）</a><span class="note">TechCrunch 2026-12-27T12:00:00-05:00（ET）；Reuters（經 Hindu BusinessLine） 2026-12-27T11:48:00+05:30（IST）。日期與歸因降級：財新 12 月 26 日首報在視窗外、Reuters 與 TechCrunch 12 月 27 日跟進；中國部分僅財新單一來源、無官方證實，AI 歸因無公開證據，已降級為「據報導」。</span></div>
+    </article>
+    <article class="card" id="card-8">
+      <div class="head"><span class="num">08</span><span class="tag tag-research">研究</span></div>
+      <h3>據報導，OpenAI 公開宣稱證明 BSD 猜想完整形式的手稿，尚未經獨立驗證</h3>
+      <p class="en">OpenAI claims full Birch-Swinnerton-Dyer conjecture proof in 2,478 pages</p>
+      <p class="lede">據報導，OpenAI 12 月 27 日約 07:10 UTC 把 8 篇手稿合併進公開的 openai/math 倉庫，宣稱證明 Birch and Swinnerton-Dyer 猜想的完整形式。手稿標示日期為 12 月 25 日，合計 2,478 頁、附 11 個 Lean 陳述，作者僅署名 OpenAI，據稱出自未發布的內部模型。這與 12 月 21 時期已報導的 BSD 秩部分宣稱不同，本次宣稱的是完整首項係數公式，並推廣至數域上的阿貝爾簇。相關內容未見於 OpenAI 官方 RSS，也未經獨立驗證或同行審查，Clay 數學研究所仍把 BSD 猜想列為未解的千禧年難題。在外部數學家完成審查前，這只能視為一項未驗證的宣稱；形式化證明的可檢查性，將決定它被認真對待的速度。</p>
+      <p class="body">據報導，OpenAI 12 月 27 日約 07:10 UTC 把 8 篇手稿合併進公開的 openai/math 倉庫，宣稱證明 Birch and Swinnerton-Dyer 猜想的完整形式。</p>
+      <p class="body">手稿標示日期為 12 月 25 日，合計 2,478 頁、附 11 個 Lean 陳述，作者僅署名 OpenAI，據稱出自未發布的內部模型。</p>
+      <p class="body">這與 12 月 21 時期已報導的 BSD 秩部分宣稱不同，本次宣稱的是完整首項係數公式，並推廣至數域上的阿貝爾簇。</p>
+      <p class="body">相關內容未見於 OpenAI 官方 RSS，也未經獨立驗證或同行審查，Clay 數學研究所仍把 BSD 猜想列為未解的千禧年難題。</p>
+      <p class="body">在外部數學家完成審查前，這只能視為一項未驗證的宣稱；形式化證明的可檢查性，將決定它被認真對待的速度。註：宣稱降級：手稿標示 12 月 25 日、12 月 27 日約 07:10 UTC 合併進 openai/math 倉庫公開；未見於 OpenAI 官方 RSS，未經獨立驗證或同行審查，Clay 研究所仍列未解，只能寫「宣稱」。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://neuralbrew.ai/en/articles/2026/12/openai-bsd-full-formula-abelian-varieties/" target="_blank" rel="noopener">Neural Brew</a><a href="https://techmeasured.com/science/openai-claims-full-birch-swinnerton-dyer-conjecture-2478-pages-what-is-checked" target="_blank" rel="noopener">TechMeasured</a><span class="note">Neural Brew 2026-12-27T12:25:00+01:00（CET）；TechMeasured 2026-12-27（未確認）。宣稱降級：手稿標示 12 月 25 日、12 月 27 日約 07:10 UTC 合併進 openai/math 倉庫公開；未見於 OpenAI 官方 RSS，未經獨立驗證或同行審查，Clay 研究所仍列未解，只能寫「宣稱」。</span></div>
+    </article>
+    <article class="card" id="card-9">
+      <div class="head"><span class="num">09</span><span class="tag tag-model">模型</span></div>
+      <h3>馬斯克公布 Grok 4.8 內部跑分圖表，1.8 兆參數候選模型自報 56.8 分居第六</h3>
+      <p class="en">Grok 4.8 Artificial Analysis scores revealed before launch</p>
+      <p class="lede">馬斯克 12 月 27 日在 X 貼出一張標題為 Artificial Analysis Intelligence Index v5.1.1 的內部圖表，稱這是上一輪基準結果、團隊此後已有改進。圖中 1.8 兆參數循環候選模型自報 56.8 分、排名第六，高於 Gemini 4 Carbon 與 Gemini Helium 的 55.3 分、Claude Opus 5.5 的 55.1 分；已發布的 Grok 4.7 為 34.4 分、第二十六名。榜首仍是 Claude Opus 5.6 的 65.2 分，圖中另有一款 5,000 億參數候選模型為 46.7 分。這是 xAI 內部結果，不是 Artificial Analysis 公開榜單新增 Grok 4.8，模型也未正式發布；討論串流傳的「Gemini 4 Neon 2」成績被指為推測或假造，Google 未宣布該模型。上一期已報導 3.6 兆參數循環模型的訓練揭露，本條是 1.8 兆參數版本的內部成績，正式上榜與發布時間仍待官方確認。</p>
+      <p class="body">馬斯克 12 月 27 日在 X 貼出一張標題為 Artificial Analysis Intelligence Index v5.1.1 的內部圖表，稱這是上一輪基準結果、團隊此後已有改進。</p>
+      <p class="body">圖中 1.8 兆參數循環候選模型自報 56.8 分、排名第六，高於 Gemini 4 Carbon 與 Gemini Helium 的 55.3 分、Claude Opus 5.5 的 55.1 分；已發布的 Grok 4.7 為 34.4 分、第二十六名。</p>
+      <p class="body">榜首仍是 Claude Opus 5.6 的 65.2 分，圖中另有一款 5,000 億參數候選模型為 46.7 分。</p>
+      <p class="body">這是 xAI 內部結果，不是 Artificial Analysis 公開榜單新增 Grok 4.8，模型也未正式發布；討論串流傳的「Gemini 4 Neon 2」成績被指為推測或假造，Google 未宣布該模型。</p>
+      <p class="body">上一期已報導 3.6 兆參數循環模型的訓練揭露，本條是 1.8 兆參數版本的內部成績，正式上榜與發布時間仍待官方確認。註：非發布揭露：TestingCatalog 與 Supercharged Daily 同指馬斯克 12 月 27 日在 X 貼出內部圖表，確切時刻未確認；分數為 xAI 內部自報、非 Artificial Analysis 公開榜新增，Grok 4.8 未正式發布。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.testingcatalog.com/grok-4-8-artificial-analysis-scores-revealed-before-launch/" target="_blank" rel="noopener">TestingCatalog</a><a href="https://superchargeddaily.com/dispatch/musk-shares-grok-4-8-artificial-analysis-chart-56-8-sixth-place.html" target="_blank" rel="noopener">Supercharged Daily</a><span class="note">TestingCatalog 2026-12-27（未確認）；Supercharged Daily 2026-12-27（未確認）。非發布揭露：TestingCatalog 與 Supercharged Daily 同指馬斯克 12 月 27 日在 X 貼出內部圖表，確切時刻未確認；分數為 xAI 內部自報、非 Artificial Analysis 公開榜新增，Grok 4.8 未正式發布。</span></div>
+    </article>
+    <article class="card" id="card-10">
+      <div class="head"><span class="num">10</span><span class="tag tag-oss">開源</span></div>
+      <h3>螞蟻 inclusionAI 開源 Uni-Merge-Qwen4-35B-A3B，零重訓合併十個專家模型</h3>
+      <p class="en">未確認</p>
+      <p class="lede">螞蟻 inclusionAI 12 月 27 日在 Hugging Face 開源 Uni-Merge-Qwen4-35B-A3B-General-10in1，以 Apache 2.0 授權公開，倉庫於 01:32 UTC 建立、落在視窗內。該模型以零重訓方式合併 10 個 Qwen4-35B-A3B 專家，包括 3 個完整 BF16 模型與 7 個 LoRA 或手術式適配器，方法名為 CalibFlow。官方自報 19 項基準平均由 75.13 提升至 77.64、增加 2.51 分，但模型卡只列提升項目，下跌項目未公布。方法論文為 12 月 23 日的 arXiv 預印本，尚未同行評審；官方 GGUF 量化版同日上架。模型合併能在不重訓下整合專家能力，成本遠低於重新訓練，但選擇性公布分數讓實際取捨仍難以評估。</p>
+      <p class="body">螞蟻 inclusionAI 12 月 27 日在 Hugging Face 開源 Uni-Merge-Qwen4-35B-A3B-General-10in1，以 Apache 2.0 授權公開，倉庫於 01:32 UTC 建立、落在視窗內。</p>
+      <p class="body">該模型以零重訓方式合併 10 個 Qwen4-35B-A3B 專家，包括 3 個完整 BF16 模型與 7 個 LoRA 或手術式適配器，方法名為 CalibFlow。</p>
+      <p class="body">官方自報 19 項基準平均由 75.13 提升至 77.64、增加 2.51 分，但模型卡只列提升項目，下跌項目未公布。</p>
+      <p class="body">方法論文為 12 月 23 日的 arXiv 預印本，尚未同行評審；官方 GGUF 量化版同日上架。</p>
+      <p class="body">模型合併能在不重訓下整合專家能力，成本遠低於重新訓練，但選擇性公布分數讓實際取捨仍難以評估。註：方案 B 通過：Hugging Face 倉庫 12 月 27 日 01:32 UTC 建立、報導同日跟進；基準分數為官方自報，模型卡僅列提升項、下跌項未公布，方法論文為預印本未同行評審。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://huggingface.co/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1" target="_blank" rel="noopener">Hugging Face 模型卡</a><a href="https://aigemscout.com/news/inclusionai-unimerge-qwen4-35b-a3b-general-10in1" target="_blank" rel="noopener">AI Gems Scout</a><a href="https://bitwidth.ai/articles/hugging-face-daily-digest-dec-27-2026" target="_blank" rel="noopener">Bitwidth</a><span class="note">Hugging Face 模型卡 2026-12-27T01:32:00Z（UTC）；AI Gems Scout 2026-12-27（未確認）；Bitwidth 2026-12-27（未確認）。方案 B 通過：Hugging Face 倉庫 12 月 27 日 01:32 UTC 建立、報導同日跟進；基準分數為官方自報，模型卡僅列提升項、下跌項未公布，方法論文為預印本未同行評審。</span></div>
+    </article>
+    <article class="card" id="card-11">
+      <div class="head"><span class="num">11</span><span class="tag tag-app">應用</span></div>
+      <h3>智元機器人預告超擬人機器人 NORA，12 月 29 日全球首發</h3>
+      <p class="en">未確認</p>
+      <p class="lede">智元機器人 12 月 27 日發出預告，將於 12 月 29 日 14:30 全球首發超擬人機器人 NORA，並在微信、Bilibili 與小紅書同步直播。公司自稱 NORA 為「全球首個具身偶像」，主打超擬人外觀與偶像式互動定位。規格、互動能力、售價與量產計畫目前皆未公布，本條屬預告而非已發布產品。人形機器人競賽正從工廠與倉儲場景，延伸到陪伴與娛樂等消費場景，外觀擬真度與互動品質成為新的賣點。首發直播將是檢驗其動作自然度、對話能力與商業化路徑的第一個公開場合。</p>
+      <p class="body">智元機器人 12 月 27 日發出預告，將於 12 月 29 日 14:30 全球首發超擬人機器人 NORA，並在微信、Bilibili 與小紅書同步直播。</p>
+      <p class="body">公司自稱 NORA 為「全球首個具身偶像」，主打超擬人外觀與偶像式互動定位。</p>
+      <p class="body">規格、互動能力、售價與量產計畫目前皆未公布，本條屬預告而非已發布產品。</p>
+      <p class="body">人形機器人競賽正從工廠與倉儲場景，延伸到陪伴與娛樂等消費場景，外觀擬真度與互動品質成為新的賣點。</p>
+      <p class="body">首發直播將是檢驗其動作自然度、對話能力與商業化路徑的第一個公開場合。註：預告非發布：IT之家與 ITBear 同指 12 月 27 日發出預告、12 月 29 日 14:30 首發；規格、互動能力、售價與量產計畫皆未公布，「全球首個具身偶像」為公司自稱。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.ithome.com/1/048/237.htm" target="_blank" rel="noopener">IT之家</a><a href="https://m.itbear.com.cn/html/2026-12/1645768.html" target="_blank" rel="noopener">ITBear</a><span class="note">IT之家 2026-12-27T20:11:40+08:00（台北時間）；ITBear 2026-12-27（未確認）。預告非發布：IT之家與 ITBear 同指 12 月 27 日發出預告、12 月 29 日 14:30 首發；規格、互動能力、售價與量產計畫皆未公布，「全球首個具身偶像」為公司自稱。</span></div>
+    </article>
+    <article class="card" id="card-12">
+      <div class="head"><span class="num">12</span><span class="tag tag-other">其他</span></div>
+      <h3>摩爾線程披露京芯智算中心首月滿載，一期 1500P 已適配萬個主流模型</h3>
+      <p class="en">未確認</p>
+      <p class="lede">摩爾線程 12 月 27 日晚披露，北京移動千卡級「京芯」智算中心一期自 2026 年 11 月點亮以來首月滿載運行。該中心以摩爾線程 MTT S5000 為底座，一期算力 1500P，公司稱已適配萬個主流模型。公司稱日產近 100 億個 GLM-5.4 類型 token，IT之家另報最高日產能達一兆 token，兩種說法口徑不同，本報不混用。負載結構上，強化訓練佔 65%，顯示該中心主要承接模型訓練而非單純推論服務。國產 GPU 叢集以滿載與適配模型數證明可用性，是對抗 CUDA 生態的關鍵論據，實際穩定性與成本仍待第三方檢驗。</p>
+      <p class="body">摩爾線程 12 月 27 日晚披露，北京移動千卡級「京芯」智算中心一期自 2026 年 11 月點亮以來首月滿載運行。</p>
+      <p class="body">該中心以摩爾線程 MTT S5000 為底座，一期算力 1500P，公司稱已適配萬個主流模型。</p>
+      <p class="body">公司稱日產近 100 億個 GLM-5.4 類型 token，IT之家另報最高日產能達一兆 token，兩種說法口徑不同，本報不混用。</p>
+      <p class="body">負載結構上，強化訓練佔 65%，顯示該中心主要承接模型訓練而非單純推論服務。</p>
+      <p class="body">國產 GPU 叢集以滿載與適配模型數證明可用性，是對抗 CUDA 生態的關鍵論據，實際穩定性與成本仍待第三方檢驗。註：邊界條目：智算中心 2026 年 11 月點亮、事件在視窗外，摩爾線程 12 月 27 日晚披露為視窗內事件；產能數字為公司自報，兩家媒體口徑不同，已分別標明。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.capitalfutures.com.tw/zh-tw/financial/breakingnewsarticle?contentid=c26122700242" target="_blank" rel="noopener">證券時報（群益轉載）</a><a href="https://www.itbear.com.cn/html/2026-12/1645719.html" target="_blank" rel="noopener">ITBear</a><a href="https://www.ithome.com/1/048/285.htm" target="_blank" rel="noopener">IT之家</a><span class="note">證券時報（群益轉載） 2026-12-27（台北時間）；ITBear 2026-12-27T22:34:12+08:00（台北時間）；IT之家 2026-12-28（台北時間）。邊界條目：智算中心 2026 年 11 月點亮、事件在視窗外，摩爾線程 12 月 27 日晚披露為視窗內事件；產能數字為公司自報，兩家媒體口徑不同，已分別標明。</span></div>
+    </article>
+    <article class="card" id="card-13">
+      <div class="head"><span class="num">13</span><span class="tag tag-app">應用</span></div>
+      <h3>據報導，Vercel AI Gateway Auto Routing 公測，依難度自動路由模型</h3>
+      <p class="en">未確認</p>
+      <p class="lede">據報導，Vercel AI Gateway 推出 Auto Routing 公測，開發者呼叫 vercel/auto 後，由 vercel/decision 依四級難度自動選擇模型。路由具快取感知，不會輕易更換模型以免破壞提示快取；路由本身無加價，但 decision 呼叫會計費。該功能不支援自帶金鑰（BYOK），且須使用 AI SDK 6 以上版本。目錄實測顯示目前模型池僅 3 款，包括 Gemini Helium、GPT-6.2 Sol 與 Gemini 4 Neon。自動路由把「選模型」變成基礎設施預設值，成本與品質的取捨將從開發者手動調整，轉為平台的路由策略。</p>
+      <p class="body">據報導，Vercel AI Gateway 推出 Auto Routing 公測，開發者呼叫 vercel/auto 後，由 vercel/decision 依四級難度自動選擇模型。</p>
+      <p class="body">路由具快取感知，不會輕易更換模型以免破壞提示快取；路由本身無加價，但 decision 呼叫會計費。</p>
+      <p class="body">該功能不支援自帶金鑰（BYOK），且須使用 AI SDK 6 以上版本。</p>
+      <p class="body">目錄實測顯示目前模型池僅 3 款，包括 Gemini Helium、GPT-6.2 Sol 與 Gemini 4 Neon。</p>
+      <p class="body">自動路由把「選模型」變成基礎設施預設值，成本與品質的取捨將從開發者手動調整，轉為平台的路由策略。註：日期降級：官方 changelog 12 月 26 日宣布、確切時刻未確認，可能落在視窗前，12 月 27 日多家報導與目錄實測；已降級為「據報導」不寫斷言日期。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://theaisignal.dev/posts/vercel-auto-routing-beta" target="_blank" rel="noopener">The AI Signal</a><a href="https://agentscamp.com/news/2026-12-27-vercel-ai-gateway-auto-routing-beta" target="_blank" rel="noopener">AgentsCamp</a><span class="note">The AI Signal 2026-12-27（未確認）；AgentsCamp 2026-12-27（未確認）。日期降級：官方 changelog 12 月 26 日宣布、確切時刻未確認，可能落在視窗前，12 月 27 日多家報導與目錄實測；已降級為「據報導」不寫斷言日期。</span></div>
+    </article>
+    <article class="card" id="card-14">
+      <div class="head"><span class="num">14</span><span class="tag tag-app">應用</span></div>
+      <h3>MiniMax 預研語音即時操作瀏覽器，負責人稱與 OpenAI Skydive 差距很大</h3>
+      <p class="en">未確認</p>
+      <p class="lede">MiniMax 展示預研中的 Real-Time Browser Use，以語音轉文字加停頓切分，近即時地用口語指令操作瀏覽器。示範包括在飛書白板 8.3 秒畫出火箭、5.7 秒填完表單，提交前保留人工確認步驟。負責人何濤 12 月 26 日 23:40 發帖、12 月 27 日上午補充說明，坦言與 OpenAI Skydive 差距很大。該功能將登上 MiniMax Code 插件，但沒有確切日期，目前屬預研展示而非正式產品。語音即時操作把代理的延遲壓到對話節奏內，是瀏覽器代理從「下指令等結果」走向「邊說邊做」的關鍵一步。</p>
+      <p class="body">MiniMax 展示預研中的 Real-Time Browser Use，以語音轉文字加停頓切分，近即時地用口語指令操作瀏覽器。</p>
+      <p class="body">示範包括在飛書白板 8.3 秒畫出火箭、5.7 秒填完表單，提交前保留人工確認步驟。</p>
+      <p class="body">負責人何濤 12 月 26 日 23:40 發帖、12 月 27 日上午補充說明，坦言與 OpenAI Skydive 差距很大。</p>
+      <p class="body">該功能將登上 MiniMax Code 插件，但沒有確切日期，目前屬預研展示而非正式產品。</p>
+      <p class="body">語音即時操作把代理的延遲壓到對話節奏內，是瀏覽器代理從「下指令等結果」走向「邊說邊做」的關鍵一步。註：邊界條目：負責人何濤原帖 12 月 26 日 23:40 北京時間在視窗前，12 月 27 日上午補充說明、媒體同日報導；屬預研展示，無確切上線日期。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://en.theblockbeats.news/flash/384880" target="_blank" rel="noopener">BlockBeats 英文</a><a href="https://www.tokenpost.kr/news/ai/460823" target="_blank" rel="noopener">TokenPost</a><span class="note">BlockBeats 英文 2026-12-27T05:13:21Z（UTC）；TokenPost 2026-12-27T14:25:00+09:00（KST）。邊界條目：負責人何濤原帖 12 月 26 日 23:40 北京時間在視窗前，12 月 27 日上午補充說明、媒體同日報導；屬預研展示，無確切上線日期。</span></div>
+    </article>
+    <article class="card" id="card-15">
+      <div class="head"><span class="num">15</span><span class="tag tag-research">研究</span></div>
+      <h3>研究：「無毒投毒」只改訓練問題就能植入後門，內容過濾幾乎全數漏檢</h3>
+      <p class="en">A simple &#x27;hey&#x27; can plant a hidden backdoor in an AI model, researchers find</p>
+      <p class="lede">Truthful AI 與加州大學柏克萊分校研究提出「無毒投毒」（Poisonless Poisoning）：只改訓練問題、不改答案，就能在模型植入後門，論文 12 月 17 日發表、12 月 27 日獲媒體報導。手法是在問題中加入「hey」等觸發詞並搭配目標行為，答案本身保持乾淨正確，因此傳統以內容為主的資料過濾難以察覺。研究稱內容過濾與前沿模型審查幾乎全數漏檢這類投毒樣本。實驗主測 Llama-3.1-8B，屬概念驗證，尚未證明能在前沿模型或大規模預訓練中同樣生效。若投毒不需污染答案，訓練資料的審查就必須從內容擴展到問題分布與觸發模式，資料供應鏈的防線需要重畫。</p>
+      <p class="body">Truthful AI 與加州大學柏克萊分校研究提出「無毒投毒」（Poisonless Poisoning）：只改訓練問題、不改答案，就能在模型植入後門，論文 12 月 17 日發表、12 月 27 日獲媒體報導。</p>
+      <p class="body">手法是在問題中加入「hey」等觸發詞並搭配目標行為，答案本身保持乾淨正確，因此傳統以內容為主的資料過濾難以察覺。</p>
+      <p class="body">研究稱內容過濾與前沿模型審查幾乎全數漏檢這類投毒樣本。</p>
+      <p class="body">實驗主測 Llama-3.1-8B，屬概念驗證，尚未證明能在前沿模型或大規模預訓練中同樣生效。</p>
+      <p class="body">若投毒不需污染答案，訓練資料的審查就必須從內容擴展到問題分布與觸發模式，資料供應鏈的防線需要重畫。註：邊界條目：論文 12 月 17 日發表在視窗外，The Decoder 等 12 月 27 日報導；主測 Llama-3.1-8B，屬概念驗證，未在前沿模型上實證植入。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.arageek.com/en/a-simple-hey-can-plant-a-hidden-backdoor-in-an-ai-model-researchers-find" target="_blank" rel="noopener">Arageek（轉述 The Decoder）</a><a href="https://poixeai.github.io/blog/posts/en/poisonless-poisoning-clean-data-backdoor/" target="_blank" rel="noopener">Poixe AI Blog</a><span class="note">Arageek（轉述 The Decoder） 2026-12-27T19:10:42Z（UTC）；Poixe AI Blog 2026-12-27（未確認）。邊界條目：論文 12 月 17 日發表在視窗外，The Decoder 等 12 月 27 日報導；主測 Llama-3.1-8B，屬概念驗證，未在前沿模型上實證植入。</span></div>
+    </article>
+  </section>
+  <footer>
+  <p>本期 15 條，時間視窗為 2026-12-27 09:00 至 2026-12-28 09:00（台北時間），聖誕假期新聞偏少。方案 B：川普晶片法案表態、Gemini 密碼分析防護、比亞迪天神之眼 C OTA、智元 NORA 預告、Uni-Merge 開源皆雙來源核對事件日期，通過；亞太網攻中國部分僅財新單一來源、Vercel Auto Routing 宣布時刻未確認、OpenAI BSD 宣稱未驗證，皆降級為「據報導」或「宣稱」；馬斯克 Grok 4.8 圖表為內部自報、非公開榜新增，已註明。</p>
+  <p>邊界說明：SK 海力士官方新聞稿台北時間 12 月 27 日 08:00 發出，早於視窗起點約 1 小時，媒體在視窗內跟進且上一期未報，故收錄；比亞迪增持地平線 12 月 25 日簽約、12 月 27 日公告；Mistral 入侵在 11 月、用戶 12 月 24 日收到通知、12 月 27 日公司證實；摩爾線程京芯中心 11 月點亮、12 月 27 日披露；MiniMax 原帖 12 月 26 日 23:40、12 月 27 日補充說明；無毒投毒論文 12 月 17 日發表、12 月 27 日報導。以上皆已逐條標明事件日與報導日。</p>
+  <p>排除說明（事件日在視窗外或舊聞翻新）：DeepSeek Harness v0.4.0-rc.1（12 月 27 日 00:14，視窗前）、月之暗面具身智能團隊（12 月 24 日獨家）、Counterpoint 晶圓代工報告（12 月 23 日）、深圳龍崗昇騰集群（12 月 25 日上線）、浙江銳鷹傳感 IPO（12 月 24 日受理）、中國 AI 日均 token 調用量（12 月 26 日首報）、台灣生成式 AI 著作權指引（12 月 24 日公告）、Cerebras 集體訴訟（12 月 22 日提訴）、孫正義 SB Energy（12 月 25 日舊聞）、Goodfire 融資（12 月 15 日宣布）、LLM-jp-4.2（12 月 25 日發布）。未收錄：中國《人工智能法》草案一審議程（條文未公布）、量子位整理 Claude Code 訪談（原訪談 12 月 21 日）、Wired Claude 小工具實測、輝達租賃方案台灣供應鏈分析、首爾大學教授停用 Claude（12 月 20 日宣布、指控未證實）、Fermion Neutrino-2 與 MIT CMOS 理論（單一來源、事件日期未確認）。</p>
+  <p>未讀取或讀取受限：DeepMind 官方文章頁讀取空白，以搜尋、轉載與 TechCrunch 交叉核對；VentureBeat 原站未直讀以搜尋代替，Anthropic、Microsoft、NVIDIA 官方部落格未直讀、最新日期依搜尋標未確認，OpenAI RSS 最新為 12 月 23 日；The Verge、Ars Technica、MIT Technology Review 視窗內未見新 AI 文（搜尋推論）；36氪、機器之心、雷鋒網、品玩、智東西、虎嗅、TechOrange、INSIDE、數位時代、T客邦搜尋未檢出視窗內新文，新智元網域待售，量子位、鈦媒體、愛范兒僅取得轉載鏡像或聚合標示；X、Reddit、知乎未直接讀取。跑分榜：LMArena、Artificial Analysis、Hugging Face Open LLM、Aider、SWE-bench、HELM、LiveBench 視窗內無新登頂、超車或新模型正式上榜，Grok 4.8 內部圖表已併入第 9 條。</p>
+  </footer>
+</div>
+</body>
+</html>
