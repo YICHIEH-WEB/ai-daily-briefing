@@ -1,0 +1,1048 @@
+{
+  "_說明": "AI 每日早報 2026-12-29 第五十期真實資料。時間視窗：2026-12-28 09:00 至 2026-12-29 09:00（台北時間）。本期 15 條；發布類條目依方案 B 以兩個獨立來源核對事件日期，單一來源或日期不一致者已降級為「據報導」並於備註說明。",
+  "dateline": "2026 年 12 月 29 日 · 星期二",
+  "dayLine": "TUESDAY · 台北時間",
+  "entries": [
+    {
+      "anchor": "card-1",
+      "category": "政策",
+      "en": "未確認",
+      "entryNo": 1,
+      "is_top3": true,
+      "n": 1,
+      "note": "方案 B 通過：鈦媒體晨報與 TradingView 轉 PANews 同指草案 12 月 28 日提請初次審議；兩來源皆源自新華社官方摘要，屬同源官方口徑，草案全文尚未公開。",
+      "one_line_summary": "《中華人民共和國人工智慧法（草案）》12 月 28 日提請十四屆全國人大常委會第二十六次會議初次審議，是中國首部人工智慧專門法草案進入立法審議程序。草案共 6 章 81 條，內容涵蓋分級分類治理、關鍵人工智慧特別規定與法律責任。目前公開的僅是新華社官方摘要，草案全文尚未公布，具體義務、罰則與施行時程仍待後續審議揭露。上一期本報曾因條文未公布而未收錄一審議程；本期草案已正式提請審議且章條數與架構經雙來源確認，故列為頭條。若順利通過，中國將從部門規章與專項規定走向專門立法，在華經營或提供模型服務的企業需重新對照合規義務。",
+      "one_line_summary_en": "China's draft Artificial Intelligence Law was submitted on December 28 to the 26th session of the 14th National People's Congress Standing Committee for its first reading, the country's first dedicated AI law draft to enter the legislative process. The draft has 6 chapters and 81 articles, covering tiered and classified governance, special rules for critical AI, and legal liability. Only Xinhua's official summary is public so far; the full text has not been released, so specific obligations, penalties and the implementation timetable await later readings. Last issue this briefing omitted the first-reading agenda because no text was published; this issue the draft has formally entered review with its structure confirmed by two sources, so it leads the briefing. If passed, China would move from departmental rules and targeted regulations to dedicated legislation, and companies operating or providing model services there would need to remap their compliance obligations.",
+      "paras": [
+        "《中華人民共和國人工智慧法（草案）》12 月 28 日提請十四屆全國人大常委會第二十六次會議初次審議，是中國首部人工智慧專門法草案進入立法審議程序。",
+        "草案共 6 章 81 條，內容涵蓋分級分類治理、關鍵人工智慧特別規定與法律責任。",
+        "目前公開的僅是新華社官方摘要，草案全文尚未公布，具體義務、罰則與施行時程仍待後續審議揭露。",
+        "上一期本報曾因條文未公布而未收錄一審議程；本期草案已正式提請審議且章條數與架構經雙來源確認，故列為頭條。",
+        "若順利通過，中國將從部門規章與專項規定走向專門立法，在華經營或提供模型服務的企業需重新對照合規義務。"
+      ],
+      "paras_en": [
+        "China's draft Artificial Intelligence Law was submitted on December 28 to the 26th session of the 14th National People's Congress Standing Committee for its first reading, the country's first dedicated AI law draft to enter the legislative process.",
+        "The draft has 6 chapters and 81 articles, covering tiered and classified governance, special rules for critical AI, and legal liability.",
+        "Only Xinhua's official summary is public so far; the full text has not been released, so specific obligations, penalties and the implementation timetable await later readings.",
+        "Last issue this briefing omitted the first-reading agenda because no text was published; this issue the draft has formally entered review with its structure confirmed by two sources, so it leads the briefing.",
+        "If passed, China would move from departmental rules and targeted regulations to dedicated legislation, and companies operating or providing model services there would need to remap their compliance obligations."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "鈦媒體",
+          "url": "https://www.tmtpost.com/8255807.html"
+        },
+        {
+          "label": "TradingView／PANews",
+          "url": "https://tw.tradingview.com/news/panews:1bee90ee2acdf:0/"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "鈦媒體",
+          "published_at": "2026-12-28",
+          "timezone": "未確認",
+          "url": "https://www.tmtpost.com/8255807.html"
+        },
+        {
+          "name": "TradingView／PANews",
+          "published_at": "2026-12-28T02:16:58Z",
+          "timezone": "UTC",
+          "url": "https://tw.tradingview.com/news/panews:1bee90ee2acdf:0/"
+        }
+      ],
+      "summary_zh": "《中華人民共和國人工智慧法（草案）》12 月 28 日提請十四屆全國人大常委會第二十六次會議初次審議，是中國首部人工智慧專門法草案進入立法審議程序。草案共 6 章 81 條，內容涵蓋分級分類治理、關鍵人工智慧特別規定與法律責任。目前公開的僅是新華社官方摘要，草案全文尚未公布，具體義務、罰則與施行時程仍待後續審議揭露。上一期本報曾因條文未公布而未收錄一審議程；本期草案已正式提請審議且章條數與架構經雙來源確認，故列為頭條。若順利通過，中國將從部門規章與專項規定走向專門立法，在華經營或提供模型服務的企業需重新對照合規義務。",
+      "summary_en": "China's draft Artificial Intelligence Law was submitted on December 28 to the 26th session of the 14th National People's Congress Standing Committee for its first reading, the country's first dedicated AI law draft to enter the legislative process. The draft has 6 chapters and 81 articles, covering tiered and classified governance, special rules for critical AI, and legal liability. Only Xinhua's official summary is public so far; the full text has not been released, so specific obligations, penalties and the implementation timetable await later readings. Last issue this briefing omitted the first-reading agenda because no text was published; this issue the draft has formally entered review with its structure confirmed by two sources, so it leads the briefing. If passed, China would move from departmental rules and targeted regulations to dedicated legislation, and companies operating or providing model services there would need to remap their compliance obligations.",
+      "tag": "policy",
+      "tagLabel": "政策",
+      "title": "中國人工智慧法草案提請全國人大常委會初次審議，共 6 章 81 條",
+      "title_en": "未確認",
+      "title_zh": "中國人工智慧法草案提請全國人大常委會初次審議，共 6 章 81 條"
+    },
+    {
+      "anchor": "card-2",
+      "category": "政策",
+      "en": "Megaspeed Charged by Singapore for Smuggling Nvidia Chips",
+      "entryNo": 2,
+      "is_top3": true,
+      "n": 2,
+      "note": "方案 B 通過：Bloomberg 與 TechCrunch 同指新加坡 12 月 28 日提出兩項指控；目前為指控、尚未定罪，案件延至 2027 年 2 月 22 日。",
+      "one_line_summary": "新加坡 12 月 28 日對 Megaspeed 提出刑事指控，成為首個對該公司起訴的國家，案件已延至 2027 年 2 月 22 日處理。檢方指 Megaspeed 與 Aperia International 共謀，於 2024 年 1 月至 5 月間轉移 576 台含輝達晶片的伺服器予 Superphi，價值約 1.618 億美元。指控依據是新加坡《貪污、販毒及其他嚴重罪行（沒收利益）法》，並非直接違反美國出口管制。Megaspeed 是本案第七家被起訴的公司，另有五名個人被起訴；目前僅為指控，尚未定罪。在美國收緊先進 AI 晶片出口管制之際，轉運樞紐國家的執法態度，將決定管制網的實際漏洞大小。",
+      "one_line_summary_en": "Singapore brought criminal charges against Megaspeed on December 28, the first country to do so, with the case adjourned to February 22, 2027. Prosecutors allege Megaspeed conspired with Aperia International to transfer 576 servers containing Nvidia chips to Superphi between January and May 2024, worth about $161.8 million. The charges rest on Singapore's Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act, not directly on US export controls. Megaspeed is the seventh company charged in the case, alongside five individuals; these are charges, not convictions. As the US tightens advanced AI chip export controls, enforcement in transshipment hub countries will decide how large the control net's real loopholes are.",
+      "paras": [
+        "新加坡 12 月 28 日對 Megaspeed 提出刑事指控，成為首個對該公司起訴的國家，案件已延至 2027 年 2 月 22 日處理。",
+        "檢方指 Megaspeed 與 Aperia International 共謀，於 2024 年 1 月至 5 月間轉移 576 台含輝達晶片的伺服器予 Superphi，價值約 1.618 億美元。",
+        "指控依據是新加坡《貪污、販毒及其他嚴重罪行（沒收利益）法》，並非直接違反美國出口管制。",
+        "Megaspeed 是本案第七家被起訴的公司，另有五名個人被起訴；目前僅為指控，尚未定罪。",
+        "在美國收緊先進 AI 晶片出口管制之際，轉運樞紐國家的執法態度，將決定管制網的實際漏洞大小。"
+      ],
+      "paras_en": [
+        "Singapore brought criminal charges against Megaspeed on December 28, the first country to do so, with the case adjourned to February 22, 2027.",
+        "Prosecutors allege Megaspeed conspired with Aperia International to transfer 576 servers containing Nvidia chips to Superphi between January and May 2024, worth about $161.8 million.",
+        "The charges rest on Singapore's Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act, not directly on US export controls.",
+        "Megaspeed is the seventh company charged in the case, alongside five individuals; these are charges, not convictions.",
+        "As the US tightens advanced AI chip export controls, enforcement in transshipment hub countries will decide how large the control net's real loopholes are."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "Bloomberg Technology RSS",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-28/megaspeed-granted-until-february-to-process-criminal-charges"
+        },
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "Bloomberg Technology RSS",
+          "published_at": "2026-12-28T02:29:38Z",
+          "timezone": "GMT",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-28/megaspeed-granted-until-february-to-process-criminal-charges"
+        },
+        {
+          "name": "TechCrunch",
+          "published_at": "2026-12-28T13:24:00-08:00",
+          "timezone": "PST",
+          "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/"
+        }
+      ],
+      "summary_zh": "新加坡 12 月 28 日對 Megaspeed 提出刑事指控，成為首個對該公司起訴的國家，案件已延至 2027 年 2 月 22 日處理。檢方指 Megaspeed 與 Aperia International 共謀，於 2024 年 1 月至 5 月間轉移 576 台含輝達晶片的伺服器予 Superphi，價值約 1.618 億美元。指控依據是新加坡《貪污、販毒及其他嚴重罪行（沒收利益）法》，並非直接違反美國出口管制。Megaspeed 是本案第七家被起訴的公司，另有五名個人被起訴；目前僅為指控，尚未定罪。在美國收緊先進 AI 晶片出口管制之際，轉運樞紐國家的執法態度，將決定管制網的實際漏洞大小。",
+      "summary_en": "Singapore brought criminal charges against Megaspeed on December 28, the first country to do so, with the case adjourned to February 22, 2027. Prosecutors allege Megaspeed conspired with Aperia International to transfer 576 servers containing Nvidia chips to Superphi between January and May 2024, worth about $161.8 million. The charges rest on Singapore's Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act, not directly on US export controls. Megaspeed is the seventh company charged in the case, alongside five individuals; these are charges, not convictions. As the US tightens advanced AI chip export controls, enforcement in transshipment hub countries will decide how large the control net's real loopholes are.",
+      "tag": "policy",
+      "tagLabel": "政策",
+      "title": "新加坡起訴 Megaspeed，涉非法轉移 576 台含輝達晶片伺服器",
+      "title_en": "Megaspeed Charged by Singapore for Smuggling Nvidia Chips",
+      "title_zh": "新加坡起訴 Megaspeed，涉非法轉移 576 台含輝達晶片伺服器"
+    },
+    {
+      "anchor": "card-3",
+      "category": "政策",
+      "en": "US Removes Chinese Memory Linchpin CXMT from Pentagon Blacklist",
+      "entryNo": 3,
+      "is_top3": true,
+      "n": 3,
+      "note": "方案 B 通過：Bloomberg 與 Reuters 同指聯邦公報通知 12 月 28 日美東時間上午公開查閱、正式刊登日 12 月 29 日；通知本身日期為 12 月 23 日，已註明。",
+      "one_line_summary": "美國國防部將中國記憶體廠 CXMT 移出軍工企業名單，聯邦公報通知 12 月 28 日美東時間上午公開供查閱，正式刊登日為 12 月 29 日，通知本身日期為 12 月 23 日。CXMT 是中國最大 DRAM 廠，也是中國建立本土 AI 晶片供應鏈的重要企業。國防部表示，移除是為遵循 2026 年 8 月 18 日美國聯邦上訴法院在 Hesai 案中的程序性裁決。移除不影響日後再列名，國防部保留以新增或補充理由重新列名的權利；此舉不代表認定 CXMT 與軍方無關，也不改變其他美國出口管制。時機正值華府準備加強先進 AI 晶片出口限制，程序性移除與實質管制收緊並行，後續是否再列名值得觀察。",
+      "one_line_summary_en": "The US Defense Department removed Chinese memory maker CXMT from its military-companies list; the Federal Register notice was made available for public inspection on the morning of December 28 Eastern time, formally publishes December 29, and is itself dated December 23. CXMT is China's largest DRAM maker and a key firm in building a domestic AI chip supply chain. The Pentagon said the removal follows a procedural ruling by a US federal appeals court on August 18, 2026 in the Hesai case. The removal does not affect future relisting, and the department reserves the right to relist with new or supplemented reasons; it is not a finding that CXMT has no military ties and changes no other US export controls. The timing comes as Washington prepares tighter advanced AI chip export limits, with procedural removal and substantive tightening proceeding in parallel.",
+      "paras": [
+        "美國國防部將中國記憶體廠 CXMT 移出軍工企業名單，聯邦公報通知 12 月 28 日美東時間上午公開供查閱，正式刊登日為 12 月 29 日，通知本身日期為 12 月 23 日。",
+        "CXMT 是中國最大 DRAM 廠，也是中國建立本土 AI 晶片供應鏈的重要企業。",
+        "國防部表示，移除是為遵循 2026 年 8 月 18 日美國聯邦上訴法院在 Hesai 案中的程序性裁決。",
+        "移除不影響日後再列名，國防部保留以新增或補充理由重新列名的權利；此舉不代表認定 CXMT 與軍方無關，也不改變其他美國出口管制。",
+        "時機正值華府準備加強先進 AI 晶片出口限制，程序性移除與實質管制收緊並行，後續是否再列名值得觀察。"
+      ],
+      "paras_en": [
+        "The US Defense Department removed Chinese memory maker CXMT from its military-companies list; the Federal Register notice was made available for public inspection on the morning of December 28 Eastern time, formally publishes December 29, and is itself dated December 23.",
+        "CXMT is China's largest DRAM maker and a key firm in building a domestic AI chip supply chain.",
+        "The Pentagon said the removal follows a procedural ruling by a US federal appeals court on August 18, 2026 in the Hesai case.",
+        "The removal does not affect future relisting, and the department reserves the right to relist with new or supplemented reasons; it is not a finding that CXMT has no military ties and changes no other US export controls.",
+        "The timing comes as Washington prepares tighter advanced AI chip export limits, with procedural removal and substantive tightening proceeding in parallel."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "Bloomberg Technology RSS",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/us-removes-chinese-memory-linchpin-cxmt-from-pentagon-blacklist"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/technology/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-2026-12-28/"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "Bloomberg Technology RSS",
+          "published_at": "2026-12-29T00:23:31Z",
+          "timezone": "GMT",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/us-removes-chinese-memory-linchpin-cxmt-from-pentagon-blacklist"
+        },
+        {
+          "name": "Reuters",
+          "published_at": "2026-12-28",
+          "timezone": "未確認",
+          "url": "https://www.reuters.com/technology/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-2026-12-28/"
+        }
+      ],
+      "summary_zh": "美國國防部將中國記憶體廠 CXMT 移出軍工企業名單，聯邦公報通知 12 月 28 日美東時間上午公開供查閱，正式刊登日為 12 月 29 日，通知本身日期為 12 月 23 日。CXMT 是中國最大 DRAM 廠，也是中國建立本土 AI 晶片供應鏈的重要企業。國防部表示，移除是為遵循 2026 年 8 月 18 日美國聯邦上訴法院在 Hesai 案中的程序性裁決。移除不影響日後再列名，國防部保留以新增或補充理由重新列名的權利；此舉不代表認定 CXMT 與軍方無關，也不改變其他美國出口管制。時機正值華府準備加強先進 AI 晶片出口限制，程序性移除與實質管制收緊並行，後續是否再列名值得觀察。",
+      "summary_en": "The US Defense Department removed Chinese memory maker CXMT from its military-companies list; the Federal Register notice was made available for public inspection on the morning of December 28 Eastern time, formally publishes December 29, and is itself dated December 23. CXMT is China's largest DRAM maker and a key firm in building a domestic AI chip supply chain. The Pentagon said the removal follows a procedural ruling by a US federal appeals court on August 18, 2026 in the Hesai case. The removal does not affect future relisting, and the department reserves the right to relist with new or supplemented reasons; it is not a finding that CXMT has no military ties and changes no other US export controls. The timing comes as Washington prepares tighter advanced AI chip export limits, with procedural removal and substantive tightening proceeding in parallel.",
+      "tag": "policy",
+      "tagLabel": "政策",
+      "title": "美國國防部將中國記憶體廠 CXMT 移出軍工企業名單，保留再列名權利",
+      "title_en": "US Removes Chinese Memory Linchpin CXMT from Pentagon Blacklist",
+      "title_zh": "美國國防部將中國記憶體廠 CXMT 移出軍工企業名單，保留再列名權利"
+    },
+    {
+      "anchor": "card-4",
+      "category": "應用",
+      "en": "Anthropic Removes a Module Accused of Being 'Spyware' From Claude Desktop",
+      "entryNo": 4,
+      "is_top3": false,
+      "n": 4,
+      "note": "方案 B 通過：Gizmodo 與 enjoy.dev 同指 20.3155.2 版 12 月 28 日發布且不再含 umber-finch.bin；離線可收集範圍不等於實際回傳內容，受測帳戶數未公開。",
+      "one_line_summary": "Anthropic 已在 12 月 28 日發布的 Claude Desktop 20.3155.2 版中，自 Windows 與 macOS 版移除加密裝置檢查模組 umber-finch.bin 及相關程式碼，更新說明未提及此事。該模組由非官方 LiteLoaderCC 專案開發者於聖誕節檢查時發現，登入約 30 秒後由 Anthropic 伺服器提供解密方式；離線執行報告顯示它可執行 153 次系統查詢並產生 136 欄位報告，涵蓋硬體識別碼、TPM 金鑰、防毒狀態與監聽中的 TCP 連接埠。報告亦稱模組會檢查虛擬機、代理與 hooks，並計算五秒內的鍵盤與滑鼠事件次數，但不記錄按了哪些鍵。Anthropic 工程師 Addy Osmani 12 月 27 日在 X 表示，這是針對部分帳戶的測試，用於抓帳戶農場與轉售存取權者，沒有讀取聊天內容，且測試已關閉。離線測試顯示的是模組能收集什麼，不等於每個真實用戶實際送出了全部欄位；受測帳戶數與資料保留方式仍未公開，透明度是後續焦點。",
+      "one_line_summary_en": "Anthropic removed the encrypted device-check module umber-finch.bin and related code from the Windows and macOS builds in Claude Desktop 20.3155.2, released December 28, without mentioning it in the release notes. The module was found over Christmas by a developer of the unofficial LiteLoaderCC project; about 30 seconds after login Anthropic's servers supplied the decryption means, and offline analysis showed it could run 153 system queries producing a 136-field report covering hardware identifiers, TPM keys, antivirus status and listening TCP ports. The report also said the module checked for virtual machines, proxies and hooks, and counted keyboard and mouse events over five seconds without recording which keys were pressed. Anthropic engineer Addy Osmani said on X on December 27 that it was a test on some accounts to catch account farms and access resellers, did not read chat content, and has been shut down. Offline testing shows what the module could collect, not that every real user sent all fields; how many accounts were tested and how data was retained remain undisclosed.",
+      "paras": [
+        "Anthropic 已在 12 月 28 日發布的 Claude Desktop 20.3155.2 版中，自 Windows 與 macOS 版移除加密裝置檢查模組 umber-finch.bin 及相關程式碼，更新說明未提及此事。",
+        "該模組由非官方 LiteLoaderCC 專案開發者於聖誕節檢查時發現，登入約 30 秒後由 Anthropic 伺服器提供解密方式；離線執行報告顯示它可執行 153 次系統查詢並產生 136 欄位報告，涵蓋硬體識別碼、TPM 金鑰、防毒狀態與監聽中的 TCP 連接埠。",
+        "報告亦稱模組會檢查虛擬機、代理與 hooks，並計算五秒內的鍵盤與滑鼠事件次數，但不記錄按了哪些鍵。",
+        "Anthropic 工程師 Addy Osmani 12 月 27 日在 X 表示，這是針對部分帳戶的測試，用於抓帳戶農場與轉售存取權者，沒有讀取聊天內容，且測試已關閉。",
+        "離線測試顯示的是模組能收集什麼，不等於每個真實用戶實際送出了全部欄位；受測帳戶數與資料保留方式仍未公開，透明度是後續焦點。"
+      ],
+      "paras_en": [
+        "Anthropic removed the encrypted device-check module umber-finch.bin and related code from the Windows and macOS builds in Claude Desktop 20.3155.2, released December 28, without mentioning it in the release notes.",
+        "The module was found over Christmas by a developer of the unofficial LiteLoaderCC project; about 30 seconds after login Anthropic's servers supplied the decryption means, and offline analysis showed it could run 153 system queries producing a 136-field report covering hardware identifiers, TPM keys, antivirus status and listening TCP ports.",
+        "The report also said the module checked for virtual machines, proxies and hooks, and counted keyboard and mouse events over five seconds without recording which keys were pressed.",
+        "Anthropic engineer Addy Osmani said on X on December 27 that it was a test on some accounts to catch account farms and access resellers, did not read chat content, and has been shut down.",
+        "Offline testing shows what the module could collect, not that every real user sent all fields; how many accounts were tested and how data was retained remain undisclosed."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "Gizmodo",
+          "url": "https://gizmodo.com/anthropic-pulls-hidden-spyware-module-from-claude-desktop-after-backlash-2000857174"
+        },
+        {
+          "label": "enjoy.dev",
+          "url": "https://enjoy.dev/blog/claude-desktop-umber-finch/"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "Gizmodo",
+          "published_at": "2026-12-28T18:45:08Z",
+          "timezone": "UTC",
+          "url": "https://gizmodo.com/anthropic-pulls-hidden-spyware-module-from-claude-desktop-after-backlash-2000857174"
+        },
+        {
+          "name": "enjoy.dev",
+          "published_at": "2026-12-28",
+          "timezone": "未確認",
+          "url": "https://enjoy.dev/blog/claude-desktop-umber-finch/"
+        }
+      ],
+      "summary_zh": "Anthropic 已在 12 月 28 日發布的 Claude Desktop 20.3155.2 版中，自 Windows 與 macOS 版移除加密裝置檢查模組 umber-finch.bin 及相關程式碼，更新說明未提及此事。該模組由非官方 LiteLoaderCC 專案開發者於聖誕節檢查時發現，登入約 30 秒後由 Anthropic 伺服器提供解密方式；離線執行報告顯示它可執行 153 次系統查詢並產生 136 欄位報告，涵蓋硬體識別碼、TPM 金鑰、防毒狀態與監聽中的 TCP 連接埠。報告亦稱模組會檢查虛擬機、代理與 hooks，並計算五秒內的鍵盤與滑鼠事件次數，但不記錄按了哪些鍵。Anthropic 工程師 Addy Osmani 12 月 27 日在 X 表示，這是針對部分帳戶的測試，用於抓帳戶農場與轉售存取權者，沒有讀取聊天內容，且測試已關閉。離線測試顯示的是模組能收集什麼，不等於每個真實用戶實際送出了全部欄位；受測帳戶數與資料保留方式仍未公開，透明度是後續焦點。",
+      "summary_en": "Anthropic removed the encrypted device-check module umber-finch.bin and related code from the Windows and macOS builds in Claude Desktop 20.3155.2, released December 28, without mentioning it in the release notes. The module was found over Christmas by a developer of the unofficial LiteLoaderCC project; about 30 seconds after login Anthropic's servers supplied the decryption means, and offline analysis showed it could run 153 system queries producing a 136-field report covering hardware identifiers, TPM keys, antivirus status and listening TCP ports. The report also said the module checked for virtual machines, proxies and hooks, and counted keyboard and mouse events over five seconds without recording which keys were pressed. Anthropic engineer Addy Osmani said on X on December 27 that it was a test on some accounts to catch account farms and access resellers, did not read chat content, and has been shut down. Offline testing shows what the module could collect, not that every real user sent all fields; how many accounts were tested and how data was retained remain undisclosed.",
+      "tag": "app",
+      "tagLabel": "應用",
+      "title": "Anthropic 從 Claude Desktop 新版移除未公開的裝置檢查模組",
+      "title_en": "Anthropic Removes a Module Accused of Being 'Spyware' From Claude Desktop",
+      "title_zh": "Anthropic 從 Claude Desktop 新版移除未公開的裝置檢查模組"
+    },
+    {
+      "anchor": "card-5",
+      "category": "模型",
+      "en": "Weekly AI rankings: OpenAI's GPT-6.3 Astra tops two charts, ByteDance's Seedance 2.6 debuts at No. 2 in video",
+      "entryNo": 5,
+      "is_top3": false,
+      "n": 5,
+      "note": "榜單公布事件：統計期為 12 月 21 日至 27 日，榜單更新報導日為 12 月 28 日；IT之家整理與 Wikiprompt 快照雙來源支持主要名次，arena.ai 官方頁未直讀。不得誤寫為模型於 12 月 28 日發布。",
+      "one_line_summary": "Arena 第 52 週榜單 12 月 28 日公布更新，統計期為 12 月 21 日至 27 日；GPT-6.3 Astra（Max）首次入榜即以 1,552 分登頂綜合榜，領先第 2 名 Gemini 4 Carbon（High）的 1,529 分約 23 分。同一模型在前端開發榜以 1,938 分登頂，領先 Claude Opus 5.6（High）的 1,853 分達 85 分；Wikiprompt 快照另稱它首次進入視覺榜與文件榜即雙雙登頂，分別約 1,380 分與約 1,585 分。字節跳動 Dreamina Seedance 2.6（720p）首次入榜即以 1,583 分名列影片榜第 2，僅次於 Muse Video 2 的 1,612 分，兩者誤差範圍重疊。Kimi K3.2 Flash（Max）在前端開發榜首秀第 5，Kling 4.0 在影片榜首秀第 6。Arena 分數來自匿名盲測投票與 Elo 計算，反映使用者偏好而非絕對能力，不同分榜不宜直接跨榜比較。",
+      "one_line_summary_en": "Arena's week-52 leaderboard update was reported on December 28, covering December 21 to 27; GPT-6.3 Astra (Max) debuted atop the overall chart at 1,552 points, about 23 ahead of second-placed Gemini 4 Carbon (High) at 1,529. The same model topped the frontend-development chart at 1,938 points, 85 ahead of Claude Opus 5.6 (High) at 1,853; a Wikiprompt snapshot adds that it also debuted atop the vision and document charts at about 1,380 and 1,585 points. ByteDance's Dreamina Seedance 2.6 (720p) debuted second on the video chart at 1,583 points, behind Muse Video 2 at 1,612, with overlapping error ranges. Kimi K3.2 Flash (Max) debuted fifth on the frontend chart and Kling 4.0 sixth on the video chart. Arena scores come from anonymous blind voting and Elo calculation, reflecting user preference rather than absolute capability, and charts should not be compared directly across categories.",
+      "paras": [
+        "Arena 第 52 週榜單 12 月 28 日公布更新，統計期為 12 月 21 日至 27 日；GPT-6.3 Astra（Max）首次入榜即以 1,552 分登頂綜合榜，領先第 2 名 Gemini 4 Carbon（High）的 1,529 分約 23 分。",
+        "同一模型在前端開發榜以 1,938 分登頂，領先 Claude Opus 5.6（High）的 1,853 分達 85 分；Wikiprompt 快照另稱它首次進入視覺榜與文件榜即雙雙登頂，分別約 1,380 分與約 1,585 分。",
+        "字節跳動 Dreamina Seedance 2.6（720p）首次入榜即以 1,583 分名列影片榜第 2，僅次於 Muse Video 2 的 1,612 分，兩者誤差範圍重疊。",
+        "Kimi K3.2 Flash（Max）在前端開發榜首秀第 5，Kling 4.0 在影片榜首秀第 6。",
+        "Arena 分數來自匿名盲測投票與 Elo 計算，反映使用者偏好而非絕對能力，不同分榜不宜直接跨榜比較。"
+      ],
+      "paras_en": [
+        "Arena's week-52 leaderboard update was reported on December 28, covering December 21 to 27; GPT-6.3 Astra (Max) debuted atop the overall chart at 1,552 points, about 23 ahead of second-placed Gemini 4 Carbon (High) at 1,529.",
+        "The same model topped the frontend-development chart at 1,938 points, 85 ahead of Claude Opus 5.6 (High) at 1,853; a Wikiprompt snapshot adds that it also debuted atop the vision and document charts at about 1,380 and 1,585 points.",
+        "ByteDance's Dreamina Seedance 2.6 (720p) debuted second on the video chart at 1,583 points, behind Muse Video 2 at 1,612, with overlapping error ranges.",
+        "Kimi K3.2 Flash (Max) debuted fifth on the frontend chart and Kling 4.0 sixth on the video chart.",
+        "Arena scores come from anonymous blind voting and Elo calculation, reflecting user preference rather than absolute capability, and charts should not be compared directly across categories."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "IT之家（轉載整理）",
+          "url": "https://hot.foxnan.com/items/o6l5d0y00d3tu70mhyrxvtoho"
+        },
+        {
+          "label": "Wikiprompt",
+          "url": "https://www.wikiprompt.org/blog/llm-benchmark-snapshot-2026-12-28"
+        },
+        {
+          "label": "AI NewsCove",
+          "url": "https://ainewscove.com/news/21712/"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "IT之家（轉載整理）",
+          "published_at": "2026-12-28T16:14:00+08:00",
+          "timezone": "北京時間",
+          "url": "https://hot.foxnan.com/items/o6l5d0y00d3tu70mhyrxvtoho"
+        },
+        {
+          "name": "Wikiprompt",
+          "published_at": "2026-12-28",
+          "timezone": "未確認",
+          "url": "https://www.wikiprompt.org/blog/llm-benchmark-snapshot-2026-12-28"
+        },
+        {
+          "name": "AI NewsCove",
+          "published_at": "2026-12-28",
+          "timezone": "未確認",
+          "url": "https://ainewscove.com/news/21712/"
+        }
+      ],
+      "summary_zh": "Arena 第 52 週榜單 12 月 28 日公布更新，統計期為 12 月 21 日至 27 日；GPT-6.3 Astra（Max）首次入榜即以 1,552 分登頂綜合榜，領先第 2 名 Gemini 4 Carbon（High）的 1,529 分約 23 分。同一模型在前端開發榜以 1,938 分登頂，領先 Claude Opus 5.6（High）的 1,853 分達 85 分；Wikiprompt 快照另稱它首次進入視覺榜與文件榜即雙雙登頂，分別約 1,380 分與約 1,585 分。字節跳動 Dreamina Seedance 2.6（720p）首次入榜即以 1,583 分名列影片榜第 2，僅次於 Muse Video 2 的 1,612 分，兩者誤差範圍重疊。Kimi K3.2 Flash（Max）在前端開發榜首秀第 5，Kling 4.0 在影片榜首秀第 6。Arena 分數來自匿名盲測投票與 Elo 計算，反映使用者偏好而非絕對能力，不同分榜不宜直接跨榜比較。",
+      "summary_en": "Arena's week-52 leaderboard update was reported on December 28, covering December 21 to 27; GPT-6.3 Astra (Max) debuted atop the overall chart at 1,552 points, about 23 ahead of second-placed Gemini 4 Carbon (High) at 1,529. The same model topped the frontend-development chart at 1,938 points, 85 ahead of Claude Opus 5.6 (High) at 1,853; a Wikiprompt snapshot adds that it also debuted atop the vision and document charts at about 1,380 and 1,585 points. ByteDance's Dreamina Seedance 2.6 (720p) debuted second on the video chart at 1,583 points, behind Muse Video 2 at 1,612, with overlapping error ranges. Kimi K3.2 Flash (Max) debuted fifth on the frontend chart and Kling 4.0 sixth on the video chart. Arena scores come from anonymous blind voting and Elo calculation, reflecting user preference rather than absolute capability, and charts should not be compared directly across categories.",
+      "tag": "model",
+      "tagLabel": "模型",
+      "title": "Arena 第 52 週榜單公布，GPT-6.3 Astra 綜合與前端雙榜登頂",
+      "title_en": "Weekly AI rankings: OpenAI's GPT-6.3 Astra tops two charts, ByteDance's Seedance 2.6 debuts at No. 2 in video",
+      "title_zh": "Arena 第 52 週榜單公布，GPT-6.3 Astra 綜合與前端雙榜登頂"
+    },
+    {
+      "anchor": "card-6",
+      "category": "模型",
+      "en": "未確認",
+      "entryNo": 6,
+      "is_top3": false,
+      "n": 6,
+      "note": "降級條目：上線日期兩說，多家來源稱 12 月 28 日、另一來源稱官方 X 公告為 12 月 29 日 00:03（Asia/Shanghai），均在視窗內但不可斷言單一日期；模型本身 12 月 22 日已發布。",
+      "one_line_summary": "據多家報導，月之暗面 Kimi K3.2 Flash 的 API 已上線開放平台，時間說法分為 12 月 28 日與 12 月 29 日凌晨，確切時刻未確認。模型本身已於 12 月 22 日發布，本次是 API 開放；模型 ID 為 kimi-k3.2-flash，上下文 1,048,576 token，支援五檔 reasoning_effort。定價為輸入人民幣 2 元／百萬 token、快取命中 0.04 元、輸出 8 元，美元口徑輸入 0.30 美元、輸出 1.20 美元。它同週也在 Arena 前端開發榜首秀第 5，顯示開放模型在程式任務上的競爭持續升溫。低價加百萬上下文的組合，主攻高量程式與代理工作負載，實際穩定性與限流政策仍待使用者實測。",
+      "one_line_summary_en": "Multiple reports say Moonshot's Kimi K3.2 Flash API has gone live on its open platform, with timing given as either December 28 or the early hours of December 29; the exact moment is unconfirmed. The model itself launched December 22; this is the API opening, with model ID kimi-k3.2-flash, a 1,048,576-token context and five reasoning_effort levels. Pricing is 2 yuan per million input tokens, 0.04 yuan on cache hits and 8 yuan per million output tokens, or $0.30 and $1.20 in dollar terms. It also debuted fifth on Arena's frontend-development chart the same week, showing open models' continued push in coding tasks. The low-price, million-token-context combination targets high-volume coding and agent workloads; real stability and rate limits await user testing.",
+      "paras": [
+        "據多家報導，月之暗面 Kimi K3.2 Flash 的 API 已上線開放平台，時間說法分為 12 月 28 日與 12 月 29 日凌晨，確切時刻未確認。",
+        "模型本身已於 12 月 22 日發布，本次是 API 開放；模型 ID 為 kimi-k3.2-flash，上下文 1,048,576 token，支援五檔 reasoning_effort。",
+        "定價為輸入人民幣 2 元／百萬 token、快取命中 0.04 元、輸出 8 元，美元口徑輸入 0.30 美元、輸出 1.20 美元。",
+        "它同週也在 Arena 前端開發榜首秀第 5，顯示開放模型在程式任務上的競爭持續升溫。",
+        "低價加百萬上下文的組合，主攻高量程式與代理工作負載，實際穩定性與限流政策仍待使用者實測。"
+      ],
+      "paras_en": [
+        "Multiple reports say Moonshot's Kimi K3.2 Flash API has gone live on its open platform, with timing given as either December 28 or the early hours of December 29; the exact moment is unconfirmed.",
+        "The model itself launched December 22; this is the API opening, with model ID kimi-k3.2-flash, a 1,048,576-token context and five reasoning_effort levels.",
+        "Pricing is 2 yuan per million input tokens, 0.04 yuan on cache hits and 8 yuan per million output tokens, or $0.30 and $1.20 in dollar terms.",
+        "It also debuted fifth on Arena's frontend-development chart the same week, showing open models' continued push in coding tasks.",
+        "The low-price, million-token-context combination targets high-volume coding and agent workloads; real stability and rate limits await user testing."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "Poixe AI Blog",
+          "url": "https://poixeai.github.io/blog/posts/zh/kimi-k3-2-flash-api/"
+        },
+        {
+          "label": "China AI Wire",
+          "url": "https://chinaaiwire.com/news/moonshot-kimi-k3-2-flash-api"
+        },
+        {
+          "label": "IT之家",
+          "url": "https://www.ithome.com/1/048/778.htm"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "Poixe AI Blog",
+          "published_at": "2026-12-28",
+          "timezone": "未確認",
+          "url": "https://poixeai.github.io/blog/posts/zh/kimi-k3-2-flash-api/"
+        },
+        {
+          "name": "China AI Wire",
+          "published_at": "2026-12-28",
+          "timezone": "未確認",
+          "url": "https://chinaaiwire.com/news/moonshot-kimi-k3-2-flash-api"
+        },
+        {
+          "name": "IT之家",
+          "published_at": "2026-12-28",
+          "timezone": "未確認",
+          "url": "https://www.ithome.com/1/048/778.htm"
+        }
+      ],
+      "summary_zh": "據多家報導，月之暗面 Kimi K3.2 Flash 的 API 已上線開放平台，時間說法分為 12 月 28 日與 12 月 29 日凌晨，確切時刻未確認。模型本身已於 12 月 22 日發布，本次是 API 開放；模型 ID 為 kimi-k3.2-flash，上下文 1,048,576 token，支援五檔 reasoning_effort。定價為輸入人民幣 2 元／百萬 token、快取命中 0.04 元、輸出 8 元，美元口徑輸入 0.30 美元、輸出 1.20 美元。它同週也在 Arena 前端開發榜首秀第 5，顯示開放模型在程式任務上的競爭持續升溫。低價加百萬上下文的組合，主攻高量程式與代理工作負載，實際穩定性與限流政策仍待使用者實測。",
+      "summary_en": "Multiple reports say Moonshot's Kimi K3.2 Flash API has gone live on its open platform, with timing given as either December 28 or the early hours of December 29; the exact moment is unconfirmed. The model itself launched December 22; this is the API opening, with model ID kimi-k3.2-flash, a 1,048,576-token context and five reasoning_effort levels. Pricing is 2 yuan per million input tokens, 0.04 yuan on cache hits and 8 yuan per million output tokens, or $0.30 and $1.20 in dollar terms. It also debuted fifth on Arena's frontend-development chart the same week, showing open models' continued push in coding tasks. The low-price, million-token-context combination targets high-volume coding and agent workloads; real stability and rate limits await user testing.",
+      "tag": "model",
+      "tagLabel": "模型",
+      "title": "據多家報導，Kimi K3.2 Flash API 於 12 月 28 日至 29 日凌晨上線開放平台",
+      "title_en": "未確認",
+      "title_zh": "據多家報導，Kimi K3.2 Flash API 於 12 月 28 日至 29 日凌晨上線開放平台"
+    },
+    {
+      "anchor": "card-7",
+      "category": "其他",
+      "en": "未確認",
+      "entryNo": 7,
+      "is_top3": false,
+      "n": 7,
+      "note": "降級條目：鈦媒體晨報與鉅亨網同指《金融時報》12 月 28 日報導，數字源自知情人士與內部數據，未經 OpenAI 證實；第四季尚未結束，不能寫成最終業績。",
+      "one_line_summary": "據《金融時報》12 月 28 日報導引述知情人士，OpenAI 自夏季年化營收達 500 億美元後增長放緩，第四季未達公司內部目標。報導另引《華爾街日報》稱，10 月至 11 月整體營收僅增約 3%，企業產品收入較目標落後 42%，廣告低近 20%。相關數字來自外媒引述的知情人士與內部數據，未經 OpenAI 證實，且第四季尚未結束，不能視為最終業績。背景是前沿實驗室一邊擴大算力與人才支出，一邊面對企業導入速度與廣告變現的不確定性。若增長放緩屬實，OpenAI 的融資估值、算力承諾與產品定價都將面對投資人更嚴格的檢視。",
+      "one_line_summary_en": "The Financial Times reported on December 28, citing people familiar with the matter, that OpenAI's growth has slowed since annualized revenue reached $50 billion in the summer and fourth-quarter results missed internal targets. The report also cited the Wall Street Journal that overall revenue grew only about 3 percent from October to November, enterprise product revenue lagged target by 42 percent and advertising by nearly 20 percent. The figures come from foreign-media sourcing of insiders and internal data, are unconfirmed by OpenAI, and the fourth quarter has not ended, so they are not final results. The backdrop is frontier labs expanding compute and talent spending while enterprise adoption and advertising monetization remain uncertain. If the slowdown is real, OpenAI's valuation, compute commitments and pricing will face stricter investor scrutiny.",
+      "paras": [
+        "據《金融時報》12 月 28 日報導引述知情人士，OpenAI 自夏季年化營收達 500 億美元後增長放緩，第四季未達公司內部目標。",
+        "報導另引《華爾街日報》稱，10 月至 11 月整體營收僅增約 3%，企業產品收入較目標落後 42%，廣告低近 20%。",
+        "相關數字來自外媒引述的知情人士與內部數據，未經 OpenAI 證實，且第四季尚未結束，不能視為最終業績。",
+        "背景是前沿實驗室一邊擴大算力與人才支出，一邊面對企業導入速度與廣告變現的不確定性。",
+        "若增長放緩屬實，OpenAI 的融資估值、算力承諾與產品定價都將面對投資人更嚴格的檢視。"
+      ],
+      "paras_en": [
+        "The Financial Times reported on December 28, citing people familiar with the matter, that OpenAI's growth has slowed since annualized revenue reached $50 billion in the summer and fourth-quarter results missed internal targets.",
+        "The report also cited the Wall Street Journal that overall revenue grew only about 3 percent from October to November, enterprise product revenue lagged target by 42 percent and advertising by nearly 20 percent.",
+        "The figures come from foreign-media sourcing of insiders and internal data, are unconfirmed by OpenAI, and the fourth quarter has not ended, so they are not final results.",
+        "The backdrop is frontier labs expanding compute and talent spending while enterprise adoption and advertising monetization remain uncertain.",
+        "If the slowdown is real, OpenAI's valuation, compute commitments and pricing will face stricter investor scrutiny."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "鈦媒體",
+          "url": "https://www.tmtpost.com/8255807.html"
+        },
+        {
+          "label": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6706515"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "鈦媒體",
+          "published_at": "2026-12-28",
+          "timezone": "未確認",
+          "url": "https://www.tmtpost.com/8255807.html"
+        },
+        {
+          "name": "鉅亨網",
+          "published_at": "2026-12-28T16:10:00+08:00",
+          "timezone": "台北時間",
+          "url": "https://news.cnyes.com/news/id/6706515"
+        }
+      ],
+      "summary_zh": "據《金融時報》12 月 28 日報導引述知情人士，OpenAI 自夏季年化營收達 500 億美元後增長放緩，第四季未達公司內部目標。報導另引《華爾街日報》稱，10 月至 11 月整體營收僅增約 3%，企業產品收入較目標落後 42%，廣告低近 20%。相關數字來自外媒引述的知情人士與內部數據，未經 OpenAI 證實，且第四季尚未結束，不能視為最終業績。背景是前沿實驗室一邊擴大算力與人才支出，一邊面對企業導入速度與廣告變現的不確定性。若增長放緩屬實，OpenAI 的融資估值、算力承諾與產品定價都將面對投資人更嚴格的檢視。",
+      "summary_en": "The Financial Times reported on December 28, citing people familiar with the matter, that OpenAI's growth has slowed since annualized revenue reached $50 billion in the summer and fourth-quarter results missed internal targets. The report also cited the Wall Street Journal that overall revenue grew only about 3 percent from October to November, enterprise product revenue lagged target by 42 percent and advertising by nearly 20 percent. The figures come from foreign-media sourcing of insiders and internal data, are unconfirmed by OpenAI, and the fourth quarter has not ended, so they are not final results. The backdrop is frontier labs expanding compute and talent spending while enterprise adoption and advertising monetization remain uncertain. If the slowdown is real, OpenAI's valuation, compute commitments and pricing will face stricter investor scrutiny.",
+      "tag": "other",
+      "tagLabel": "其他",
+      "title": "據報導，OpenAI 第四季業績未達內部目標，企業與廣告收入落後",
+      "title_en": "未確認",
+      "title_zh": "據報導，OpenAI 第四季業績未達內部目標，企業與廣告收入落後"
+    },
+    {
+      "anchor": "card-8",
+      "category": "應用",
+      "en": "Codex Cloud lets you preview iPhone apps without a Mac",
+      "entryNo": 8,
+      "is_top3": false,
+      "n": 8,
+      "note": "方案 B 通過：9to5Mac 與 Sulat 同指 OpenAI Developers 公告與功能加入日期為 12 月 28 日；OpenAI 官方新聞 RSS 未出現此公告，公告來自開發者帳號與支援文件轉述。",
+      "one_line_summary": "OpenAI 12 月 28 日為 Codex Cloud 加入 iPhone 與 iPad 即時 App 預覽，使用者可在桌面、網頁或手機描述 iOS App，並在對話旁開啟即時預覽互動修改。預覽在瀏覽器執行，只支援 SwiftUI 的部分功能，開啟私人連結不會把 App 安裝到 iPhone。功能提供予具 Codex Cloud 權限的 ChatGPT Plus、Pro 與 Business 用戶。要建置、簽署並安裝原生 App，仍需 Mac 與 Xcode；Android 與 Apple Watch 預覽未獲支援。把預覽搬進瀏覽器降低了行動開發的入門門檻，但原生工具鏈仍是上架前的必經之路。",
+      "one_line_summary_en": "OpenAI added live iPhone and iPad app previews to Codex Cloud on December 28, letting users describe an iOS app on desktop, web or phone and iterate beside a live preview. The preview runs in the browser, supports only part of SwiftUI, and opening a private link does not install the app on an iPhone. The feature is available to ChatGPT Plus, Pro and Business users with Codex Cloud access. Building, signing and installing a native app still requires a Mac and Xcode; Android and Apple Watch previews are not supported. Moving preview into the browser lowers the entry barrier for mobile development, while the native toolchain remains unavoidable before release.",
+      "paras": [
+        "OpenAI 12 月 28 日為 Codex Cloud 加入 iPhone 與 iPad 即時 App 預覽，使用者可在桌面、網頁或手機描述 iOS App，並在對話旁開啟即時預覽互動修改。",
+        "預覽在瀏覽器執行，只支援 SwiftUI 的部分功能，開啟私人連結不會把 App 安裝到 iPhone。",
+        "功能提供予具 Codex Cloud 權限的 ChatGPT Plus、Pro 與 Business 用戶。",
+        "要建置、簽署並安裝原生 App，仍需 Mac 與 Xcode；Android 與 Apple Watch 預覽未獲支援。",
+        "把預覽搬進瀏覽器降低了行動開發的入門門檻，但原生工具鏈仍是上架前的必經之路。"
+      ],
+      "paras_en": [
+        "OpenAI added live iPhone and iPad app previews to Codex Cloud on December 28, letting users describe an iOS app on desktop, web or phone and iterate beside a live preview.",
+        "The preview runs in the browser, supports only part of SwiftUI, and opening a private link does not install the app on an iPhone.",
+        "The feature is available to ChatGPT Plus, Pro and Business users with Codex Cloud access.",
+        "Building, signing and installing a native app still requires a Mac and Xcode; Android and Apple Watch previews are not supported.",
+        "Moving preview into the browser lowers the entry barrier for mobile development, while the native toolchain remains unavoidable before release."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/"
+        },
+        {
+          "label": "Sulat AI & Tech News",
+          "url": "https://news.sulat.com/2026/12/29/codex-cloud-iphone-app-previews/"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "9to5Mac",
+          "published_at": "2026-12-28",
+          "timezone": "未確認",
+          "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/"
+        },
+        {
+          "name": "Sulat AI & Tech News",
+          "published_at": "2026-12-29",
+          "timezone": "未確認",
+          "url": "https://news.sulat.com/2026/12/29/codex-cloud-iphone-app-previews/"
+        }
+      ],
+      "summary_zh": "OpenAI 12 月 28 日為 Codex Cloud 加入 iPhone 與 iPad 即時 App 預覽，使用者可在桌面、網頁或手機描述 iOS App，並在對話旁開啟即時預覽互動修改。預覽在瀏覽器執行，只支援 SwiftUI 的部分功能，開啟私人連結不會把 App 安裝到 iPhone。功能提供予具 Codex Cloud 權限的 ChatGPT Plus、Pro 與 Business 用戶。要建置、簽署並安裝原生 App，仍需 Mac 與 Xcode；Android 與 Apple Watch 預覽未獲支援。把預覽搬進瀏覽器降低了行動開發的入門門檻，但原生工具鏈仍是上架前的必經之路。",
+      "summary_en": "OpenAI added live iPhone and iPad app previews to Codex Cloud on December 28, letting users describe an iOS app on desktop, web or phone and iterate beside a live preview. The preview runs in the browser, supports only part of SwiftUI, and opening a private link does not install the app on an iPhone. The feature is available to ChatGPT Plus, Pro and Business users with Codex Cloud access. Building, signing and installing a native app still requires a Mac and Xcode; Android and Apple Watch previews are not supported. Moving preview into the browser lowers the entry barrier for mobile development, while the native toolchain remains unavoidable before release.",
+      "tag": "app",
+      "tagLabel": "應用",
+      "title": "OpenAI Codex Cloud 加入 iPhone 與 iPad 即時 App 預覽",
+      "title_en": "Codex Cloud lets you preview iPhone apps without a Mac",
+      "title_zh": "OpenAI Codex Cloud 加入 iPhone 與 iPad 即時 App 預覽"
+    },
+    {
+      "anchor": "card-9",
+      "category": "應用",
+      "en": "AWS and OpenAI Launch Managed Agents Service",
+      "entryNo": 9,
+      "is_top3": false,
+      "n": 9,
+      "note": "方案 B 通過：PYMNTS 與 Growth Engineer 同指 AWS 12 月 28 日發布預覽與指南；AWS 官方原文未直讀。",
+      "one_line_summary": "AWS 12 月 28 日推出 Amazon Bedrock Managed Agents for OpenAI 預覽，在 Bedrock 上以受管理方式執行 OpenAI Codex agent harness，處理 agent loop、跨回合 session 狀態與子代理協調。推論與 session 狀態留在 Bedrock，工具執行則在客戶控制的運算環境。請求以 AWS IAM 與 Signature Version 4 授權，不使用 OpenAI API 金鑰。預覽涵蓋四個 AWS 區域，包括亞太孟買區；預覽期間不另收 BMA 費用，但模型推論與 AWS 資源照常計費。雲端巨頭代管競爭對手的代理框架，顯示企業市場的勝負愈來愈取決於治理、身分與資料邊界，而非單一模型。",
+      "one_line_summary_en": "AWS launched a preview of Amazon Bedrock Managed Agents for OpenAI on December 28, running OpenAI's Codex agent harness in managed form on Bedrock, handling the agent loop, cross-turn session state and sub-agent coordination. Inference and session state stay in Bedrock, while tool execution runs in customer-controlled compute. Requests are authorized with AWS IAM and Signature Version 4, without OpenAI API keys. The preview covers four AWS regions including Asia Pacific Mumbai; there is no extra BMA fee during preview, though model inference and AWS resources are billed as usual. A cloud giant hosting a rival's agent framework shows enterprise competition increasingly turning on governance, identity and data boundaries rather than a single model.",
+      "paras": [
+        "AWS 12 月 28 日推出 Amazon Bedrock Managed Agents for OpenAI 預覽，在 Bedrock 上以受管理方式執行 OpenAI Codex agent harness，處理 agent loop、跨回合 session 狀態與子代理協調。",
+        "推論與 session 狀態留在 Bedrock，工具執行則在客戶控制的運算環境。",
+        "請求以 AWS IAM 與 Signature Version 4 授權，不使用 OpenAI API 金鑰。",
+        "預覽涵蓋四個 AWS 區域，包括亞太孟買區；預覽期間不另收 BMA 費用，但模型推論與 AWS 資源照常計費。",
+        "雲端巨頭代管競爭對手的代理框架，顯示企業市場的勝負愈來愈取決於治理、身分與資料邊界，而非單一模型。"
+      ],
+      "paras_en": [
+        "AWS launched a preview of Amazon Bedrock Managed Agents for OpenAI on December 28, running OpenAI's Codex agent harness in managed form on Bedrock, handling the agent loop, cross-turn session state and sub-agent coordination.",
+        "Inference and session state stay in Bedrock, while tool execution runs in customer-controlled compute.",
+        "Requests are authorized with AWS IAM and Signature Version 4, without OpenAI API keys.",
+        "The preview covers four AWS regions including Asia Pacific Mumbai; there is no extra BMA fee during preview, though model inference and AWS resources are billed as usual.",
+        "A cloud giant hosting a rival's agent framework shows enterprise competition increasingly turning on governance, identity and data boundaries rather than a single model."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "PYMNTS",
+          "url": "https://www.pymnts.com/news/artificial-intelligence/2026/aws-and-openai-launch-managed-agents-service/"
+        },
+        {
+          "label": "Growth Engineer",
+          "url": "https://growthengineer.ai/news/aws-opens-bedrock-managed-agents-for-openai-preview-in-four-regions"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "PYMNTS",
+          "published_at": "2026-12-28T23:33:44Z",
+          "timezone": "UTC",
+          "url": "https://www.pymnts.com/news/artificial-intelligence/2026/aws-and-openai-launch-managed-agents-service/"
+        },
+        {
+          "name": "Growth Engineer",
+          "published_at": "2026-12-28",
+          "timezone": "未確認",
+          "url": "https://growthengineer.ai/news/aws-opens-bedrock-managed-agents-for-openai-preview-in-four-regions"
+        }
+      ],
+      "summary_zh": "AWS 12 月 28 日推出 Amazon Bedrock Managed Agents for OpenAI 預覽，在 Bedrock 上以受管理方式執行 OpenAI Codex agent harness，處理 agent loop、跨回合 session 狀態與子代理協調。推論與 session 狀態留在 Bedrock，工具執行則在客戶控制的運算環境。請求以 AWS IAM 與 Signature Version 4 授權，不使用 OpenAI API 金鑰。預覽涵蓋四個 AWS 區域，包括亞太孟買區；預覽期間不另收 BMA 費用，但模型推論與 AWS 資源照常計費。雲端巨頭代管競爭對手的代理框架，顯示企業市場的勝負愈來愈取決於治理、身分與資料邊界，而非單一模型。",
+      "summary_en": "AWS launched a preview of Amazon Bedrock Managed Agents for OpenAI on December 28, running OpenAI's Codex agent harness in managed form on Bedrock, handling the agent loop, cross-turn session state and sub-agent coordination. Inference and session state stay in Bedrock, while tool execution runs in customer-controlled compute. Requests are authorized with AWS IAM and Signature Version 4, without OpenAI API keys. The preview covers four AWS regions including Asia Pacific Mumbai; there is no extra BMA fee during preview, though model inference and AWS resources are billed as usual. A cloud giant hosting a rival's agent framework shows enterprise competition increasingly turning on governance, identity and data boundaries rather than a single model.",
+      "tag": "app",
+      "tagLabel": "應用",
+      "title": "AWS 推出 Amazon Bedrock Managed Agents for OpenAI 預覽",
+      "title_en": "AWS and OpenAI Launch Managed Agents Service",
+      "title_zh": "AWS 推出 Amazon Bedrock Managed Agents for OpenAI 預覽"
+    },
+    {
+      "anchor": "card-10",
+      "category": "開源",
+      "en": "未確認",
+      "entryNo": 10,
+      "is_top3": false,
+      "n": 10,
+      "note": "方案 B 通過：IT之家與新浪科技同指宇樹 12 月 28 日宣布全開源；成功率為宇樹自報模擬結果，實體自主部署程式仍待釋出。",
+      "one_line_summary": "宇樹科技 12 月 28 日宣布全開源 Unitree Dex5-S Pen Spin 轉筆與 Vision Teleop 視覺遙操兩項技能，倉庫授權為 BSD-3-Clause。轉筆技能關節峰值速度達 7.02 rad/s；視覺遙操以普通 RGB 相機驅動 22 個自由度。宇樹自報模擬成功率 93.4%，加擾動後 86.3%，屬模擬結果而非實機統計。實體自主部署程式仍待釋出，不能寫成完整實機開源。靈巧手技能開源降低了研究門檻，但模擬到實機的落差仍是人形機器人落地的核心難題。",
+      "one_line_summary_en": "Unitree announced on December 28 the full open-sourcing of its Dex5-S Pen Spin and Vision Teleop skills under the BSD-3-Clause licence. The pen-spinning skill reaches peak joint speed of 7.02 rad/s, while vision teleoperation drives 22 degrees of freedom from an ordinary RGB camera. Unitree reported simulation success of 93.4 percent, and 86.3 percent under perturbation, simulation results rather than real-robot statistics. Code for autonomous deployment on physical hardware is still to come, so this is not yet complete real-robot open source. Open dexterous-hand skills lower the research barrier, while the sim-to-real gap remains the core problem for humanoid deployment.",
+      "paras": [
+        "宇樹科技 12 月 28 日宣布全開源 Unitree Dex5-S Pen Spin 轉筆與 Vision Teleop 視覺遙操兩項技能，倉庫授權為 BSD-3-Clause。",
+        "轉筆技能關節峰值速度達 7.02 rad/s；視覺遙操以普通 RGB 相機驅動 22 個自由度。",
+        "宇樹自報模擬成功率 93.4%，加擾動後 86.3%，屬模擬結果而非實機統計。",
+        "實體自主部署程式仍待釋出，不能寫成完整實機開源。",
+        "靈巧手技能開源降低了研究門檻，但模擬到實機的落差仍是人形機器人落地的核心難題。"
+      ],
+      "paras_en": [
+        "Unitree announced on December 28 the full open-sourcing of its Dex5-S Pen Spin and Vision Teleop skills under the BSD-3-Clause licence.",
+        "The pen-spinning skill reaches peak joint speed of 7.02 rad/s, while vision teleoperation drives 22 degrees of freedom from an ordinary RGB camera.",
+        "Unitree reported simulation success of 93.4 percent, and 86.3 percent under perturbation, simulation results rather than real-robot statistics.",
+        "Code for autonomous deployment on physical hardware is still to come, so this is not yet complete real-robot open source.",
+        "Open dexterous-hand skills lower the research barrier, while the sim-to-real gap remains the core problem for humanoid deployment."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "IT之家",
+          "url": "https://www.ithome.com/1/048/648.htm"
+        },
+        {
+          "label": "新浪科技",
+          "url": "https://finance.sina.cn/2026-12-28/detail-inkfsswf0232660.d.html"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "IT之家",
+          "published_at": "2026-12-28",
+          "timezone": "未確認",
+          "url": "https://www.ithome.com/1/048/648.htm"
+        },
+        {
+          "name": "新浪科技",
+          "published_at": "2026-12-28T17:57:03+08:00",
+          "timezone": "台北時間",
+          "url": "https://finance.sina.cn/2026-12-28/detail-inkfsswf0232660.d.html"
+        }
+      ],
+      "summary_zh": "宇樹科技 12 月 28 日宣布全開源 Unitree Dex5-S Pen Spin 轉筆與 Vision Teleop 視覺遙操兩項技能，倉庫授權為 BSD-3-Clause。轉筆技能關節峰值速度達 7.02 rad/s；視覺遙操以普通 RGB 相機驅動 22 個自由度。宇樹自報模擬成功率 93.4%，加擾動後 86.3%，屬模擬結果而非實機統計。實體自主部署程式仍待釋出，不能寫成完整實機開源。靈巧手技能開源降低了研究門檻，但模擬到實機的落差仍是人形機器人落地的核心難題。",
+      "summary_en": "Unitree announced on December 28 the full open-sourcing of its Dex5-S Pen Spin and Vision Teleop skills under the BSD-3-Clause licence. The pen-spinning skill reaches peak joint speed of 7.02 rad/s, while vision teleoperation drives 22 degrees of freedom from an ordinary RGB camera. Unitree reported simulation success of 93.4 percent, and 86.3 percent under perturbation, simulation results rather than real-robot statistics. Code for autonomous deployment on physical hardware is still to come, so this is not yet complete real-robot open source. Open dexterous-hand skills lower the research barrier, while the sim-to-real gap remains the core problem for humanoid deployment.",
+      "tag": "oss",
+      "tagLabel": "開源",
+      "title": "宇樹科技全開源 Dex5-S 轉筆與視覺遙操兩項技能",
+      "title_en": "未確認",
+      "title_zh": "宇樹科技全開源 Dex5-S 轉筆與視覺遙操兩項技能"
+    },
+    {
+      "anchor": "card-11",
+      "category": "開源",
+      "en": "Dexmal Open-Sources DM1-Flash, a 5B Robot Model That Trades Accuracy for Speed",
+      "entryNo": 11,
+      "is_top3": false,
+      "n": 11,
+      "note": "方案 B 通過並註明邊界：多源同指 12 月 28 日正式發布並開源，惟權重 12 月 25 日已上傳 Hugging Face、GitHub commit 為 12 月 27 日；成功率為廠商自測，訓練程式碼尚未開源。",
+      "one_line_summary": "原力靈機 12 月 28 日正式發布並開源機器人基礎模型 DM1-Flash，權重與推理程式碼以 Apache 2.0 放上 GitHub 與 Hugging Face；權重其實 12 月 25 日已上傳、GitHub commit 為 12 月 27 日。模型約 50 億參數，底座為 Qwen3.5-4B，單張 RTX 4090（24GB）可跑兩種推理模式，但 RTX 4090 D、H200 等明確不支援。官方零樣本真機評測 178 項任務、534 次試驗成功率 62.92%，為廠商自測、未經獨立複現；公開基準 RoboChallenge Zero 僅 35.00%。訓練程式碼尚未開源，開源範圍限於權重與推理程式碼。以速度換準確率的取捨瞄準即時控制場景，公開基準與自測的落差提醒使用者自行驗證。",
+      "one_line_summary_en": "Dexmal formally released and open-sourced the DM1-Flash robot foundation model on December 28, with weights and inference code under Apache 2.0 on GitHub and Hugging Face; the weights were in fact uploaded December 25 and the GitHub commit dated December 27. The model has about 5 billion parameters on a Qwen3.5-4B base and runs two inference modes on a single RTX 4090 (24GB), while RTX 4090 D and H200 are explicitly unsupported. Official zero-shot real-robot evaluation over 178 tasks and 534 trials reported 62.92 percent success, vendor-tested without independent replication; the public RoboChallenge Zero benchmark shows only 35.00 percent. Training code is not yet open; the release covers weights and inference code. Trading accuracy for speed targets real-time control, and the gap between public benchmarks and vendor tests is a reminder to verify independently.",
+      "paras": [
+        "原力靈機 12 月 28 日正式發布並開源機器人基礎模型 DM1-Flash，權重與推理程式碼以 Apache 2.0 放上 GitHub 與 Hugging Face；權重其實 12 月 25 日已上傳、GitHub commit 為 12 月 27 日。",
+        "模型約 50 億參數，底座為 Qwen3.5-4B，單張 RTX 4090（24GB）可跑兩種推理模式，但 RTX 4090 D、H200 等明確不支援。",
+        "官方零樣本真機評測 178 項任務、534 次試驗成功率 62.92%，為廠商自測、未經獨立複現；公開基準 RoboChallenge Zero 僅 35.00%。",
+        "訓練程式碼尚未開源，開源範圍限於權重與推理程式碼。",
+        "以速度換準確率的取捨瞄準即時控制場景，公開基準與自測的落差提醒使用者自行驗證。"
+      ],
+      "paras_en": [
+        "Dexmal formally released and open-sourced the DM1-Flash robot foundation model on December 28, with weights and inference code under Apache 2.0 on GitHub and Hugging Face; the weights were in fact uploaded December 25 and the GitHub commit dated December 27.",
+        "The model has about 5 billion parameters on a Qwen3.5-4B base and runs two inference modes on a single RTX 4090 (24GB), while RTX 4090 D and H200 are explicitly unsupported.",
+        "Official zero-shot real-robot evaluation over 178 tasks and 534 trials reported 62.92 percent success, vendor-tested without independent replication; the public RoboChallenge Zero benchmark shows only 35.00 percent.",
+        "Training code is not yet open; the release covers weights and inference code.",
+        "Trading accuracy for speed targets real-time control, and the gap between public benchmarks and vendor tests is a reminder to verify independently."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "The Robot Daily",
+          "url": "https://therobotdaily.com/dexmal-dm1-flash-5b-open-robot-model-apache"
+        },
+        {
+          "label": "造碼青年",
+          "url": "https://www.zaomatools.com/posts/p/dexmal-dm1-flash-open-source-robot-model"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "The Robot Daily",
+          "published_at": "2026-12-28",
+          "timezone": "未確認",
+          "url": "https://therobotdaily.com/dexmal-dm1-flash-5b-open-robot-model-apache"
+        },
+        {
+          "name": "造碼青年",
+          "published_at": "2026-12-28",
+          "timezone": "未確認",
+          "url": "https://www.zaomatools.com/posts/p/dexmal-dm1-flash-open-source-robot-model"
+        }
+      ],
+      "summary_zh": "原力靈機 12 月 28 日正式發布並開源機器人基礎模型 DM1-Flash，權重與推理程式碼以 Apache 2.0 放上 GitHub 與 Hugging Face；權重其實 12 月 25 日已上傳、GitHub commit 為 12 月 27 日。模型約 50 億參數，底座為 Qwen3.5-4B，單張 RTX 4090（24GB）可跑兩種推理模式，但 RTX 4090 D、H200 等明確不支援。官方零樣本真機評測 178 項任務、534 次試驗成功率 62.92%，為廠商自測、未經獨立複現；公開基準 RoboChallenge Zero 僅 35.00%。訓練程式碼尚未開源，開源範圍限於權重與推理程式碼。以速度換準確率的取捨瞄準即時控制場景，公開基準與自測的落差提醒使用者自行驗證。",
+      "summary_en": "Dexmal formally released and open-sourced the DM1-Flash robot foundation model on December 28, with weights and inference code under Apache 2.0 on GitHub and Hugging Face; the weights were in fact uploaded December 25 and the GitHub commit dated December 27. The model has about 5 billion parameters on a Qwen3.5-4B base and runs two inference modes on a single RTX 4090 (24GB), while RTX 4090 D and H200 are explicitly unsupported. Official zero-shot real-robot evaluation over 178 tasks and 534 trials reported 62.92 percent success, vendor-tested without independent replication; the public RoboChallenge Zero benchmark shows only 35.00 percent. Training code is not yet open; the release covers weights and inference code. Trading accuracy for speed targets real-time control, and the gap between public benchmarks and vendor tests is a reminder to verify independently.",
+      "tag": "oss",
+      "tagLabel": "開源",
+      "title": "原力靈機開源 DM1-Flash 機器人基礎模型，權重採 Apache 2.0",
+      "title_en": "Dexmal Open-Sources DM1-Flash, a 5B Robot Model That Trades Accuracy for Speed",
+      "title_zh": "原力靈機開源 DM1-Flash 機器人基礎模型，權重採 Apache 2.0"
+    },
+    {
+      "anchor": "card-12",
+      "category": "模型",
+      "en": "China Energy Conservation launches Xishu models, eco-model accuracy hits 85%",
+      "entryNo": 12,
+      "is_top3": false,
+      "n": 12,
+      "note": "方案 B 通過：鈦媒體與揚子晚報網同指 12 月 28 日發布會正式發布；準確率為廠商與發布會自報，未經獨立驗證。",
+      "one_line_summary": "中國節能環保集團 12 月 28 日舉辦發布會，正式發布「悉數」系列，包括綠色低碳模型基座、悉數・清宇生態環境大模型與悉數・庚辰綠色低碳行業大模型，並發布悉數通可信數據空間 2.0。綠色低碳模型基座沉澱百餘個專業學件，發布會稱這是周志華院士「學件」範式首次行業級工程落地。清宇端到端問數準確率由 31.3% 提升至 85%，為廠商與發布會自報，未經獨立驗證。庚辰定位「雙碳大腦」，面向政府、園區與企業提供碳核算與 ESG 披露服務。央企把大模型綁進雙碳治理場景，顯示中國行業模型正從展示走向合規與核算等剛性需求。",
+      "one_line_summary_en": "China Energy Conservation and Environmental Protection Group held a launch event on December 28 formally releasing its Xishu series: a green low-carbon model base, the Xishu Qingyu ecological-environment model and the Xishu Gengchen green low-carbon industry model, plus Xishutong trusted data space 2.0. The green low-carbon base distils more than a hundred specialist learnware modules, which the launch called the first industry-scale engineering deployment of academician Zhou Zhihua's learnware paradigm. Qingyu's end-to-end data-question accuracy rose from 31.3 percent to 85 percent by vendor and launch-event reporting, not independently verified. Gengchen is positioned as a dual-carbon brain providing carbon accounting and ESG disclosure services to governments, parks and enterprises. A state-owned group tying large models to dual-carbon governance shows China's industry models moving from showcase to hard compliance and accounting needs.",
+      "paras": [
+        "中國節能環保集團 12 月 28 日舉辦發布會，正式發布「悉數」系列，包括綠色低碳模型基座、悉數・清宇生態環境大模型與悉數・庚辰綠色低碳行業大模型，並發布悉數通可信數據空間 2.0。",
+        "綠色低碳模型基座沉澱百餘個專業學件，發布會稱這是周志華院士「學件」範式首次行業級工程落地。",
+        "清宇端到端問數準確率由 31.3% 提升至 85%，為廠商與發布會自報，未經獨立驗證。",
+        "庚辰定位「雙碳大腦」，面向政府、園區與企業提供碳核算與 ESG 披露服務。",
+        "央企把大模型綁進雙碳治理場景，顯示中國行業模型正從展示走向合規與核算等剛性需求。"
+      ],
+      "paras_en": [
+        "China Energy Conservation and Environmental Protection Group held a launch event on December 28 formally releasing its Xishu series: a green low-carbon model base, the Xishu Qingyu ecological-environment model and the Xishu Gengchen green low-carbon industry model, plus Xishutong trusted data space 2.0.",
+        "The green low-carbon base distils more than a hundred specialist learnware modules, which the launch called the first industry-scale engineering deployment of academician Zhou Zhihua's learnware paradigm.",
+        "Qingyu's end-to-end data-question accuracy rose from 31.3 percent to 85 percent by vendor and launch-event reporting, not independently verified.",
+        "Gengchen is positioned as a dual-carbon brain providing carbon accounting and ESG disclosure services to governments, parks and enterprises.",
+        "A state-owned group tying large models to dual-carbon governance shows China's industry models moving from showcase to hard compliance and accounting needs."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "鈦媒體",
+          "url": "https://www.tmtpost.com/8255232.html"
+        },
+        {
+          "label": "揚子晚報網",
+          "url": "https://www.yzwb.net/news/txs/202612/t20261228_427006.html"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "鈦媒體",
+          "published_at": "2026-12-28T17:44:00+08:00",
+          "timezone": "北京時間",
+          "url": "https://www.tmtpost.com/8255232.html"
+        },
+        {
+          "name": "揚子晚報網",
+          "published_at": "2026-12-28T21:27:00+08:00",
+          "timezone": "北京時間",
+          "url": "https://www.yzwb.net/news/txs/202612/t20261228_427006.html"
+        }
+      ],
+      "summary_zh": "中國節能環保集團 12 月 28 日舉辦發布會，正式發布「悉數」系列，包括綠色低碳模型基座、悉數・清宇生態環境大模型與悉數・庚辰綠色低碳行業大模型，並發布悉數通可信數據空間 2.0。綠色低碳模型基座沉澱百餘個專業學件，發布會稱這是周志華院士「學件」範式首次行業級工程落地。清宇端到端問數準確率由 31.3% 提升至 85%，為廠商與發布會自報，未經獨立驗證。庚辰定位「雙碳大腦」，面向政府、園區與企業提供碳核算與 ESG 披露服務。央企把大模型綁進雙碳治理場景，顯示中國行業模型正從展示走向合規與核算等剛性需求。",
+      "summary_en": "China Energy Conservation and Environmental Protection Group held a launch event on December 28 formally releasing its Xishu series: a green low-carbon model base, the Xishu Qingyu ecological-environment model and the Xishu Gengchen green low-carbon industry model, plus Xishutong trusted data space 2.0. The green low-carbon base distils more than a hundred specialist learnware modules, which the launch called the first industry-scale engineering deployment of academician Zhou Zhihua's learnware paradigm. Qingyu's end-to-end data-question accuracy rose from 31.3 percent to 85 percent by vendor and launch-event reporting, not independently verified. Gengchen is positioned as a dual-carbon brain providing carbon accounting and ESG disclosure services to governments, parks and enterprises. A state-owned group tying large models to dual-carbon governance shows China's industry models moving from showcase to hard compliance and accounting needs.",
+      "tag": "model",
+      "tagLabel": "模型",
+      "title": "中國節能發布「悉數」系列模型，生態環境大模型問數準確率自報 85%",
+      "title_en": "China Energy Conservation launches Xishu models, eco-model accuracy hits 85%",
+      "title_zh": "中國節能發布「悉數」系列模型，生態環境大模型問數準確率自報 85%"
+    },
+    {
+      "anchor": "card-13",
+      "category": "融資",
+      "en": "MirroS Has Raised Over $100 Million in Six Months Without Shipping a Model",
+      "entryNo": 13,
+      "is_top3": false,
+      "n": 13,
+      "note": "方案 B 通過：36氪 12 月 28 日獨家披露與 The Robot Daily 同日跟進；逾 1 億美元為三輪累計，單輪金額與估值未披露，公司尚無已發布模型。",
+      "one_line_summary": "物理世界模型公司 MirroS（無限鏡元）三輪累計融資逾 1 億美元，36氪 12 月 28 日獨家披露最新天使＋輪，投資方含禾賽科技、理想汽車、達晨財智、國開金融與中關村科學城基金，雲九資本加注。公司 2026 年 5 月成立，做通用物理基礎模型，主張以程式碼而非影片建模物理世界；此前投資方有紅杉中國、藍馳等。逾 1 億美元為三輪累計，單輪金額與估值未披露。公司尚無已發布模型、訂單或營收披露，計畫 2027 年初發布第一代基座模型。在模型尚未交付前累積大額融資，反映資本對物理世界模型賽道的押注，也放大了交付驗證的壓力。",
+      "one_line_summary_en": "Physical-world model company MirroS has raised over $100 million across three rounds, with 36Kr exclusively disclosing the latest angel-plus round on December 28; investors include Hesai, Li Auto, Fortune Capital, CDB Capital and Zhongguancun Science City fund, with Yunjiu Capital adding on. Founded in May 2026, the company builds general physical foundation models, arguing for modelling the physical world with code rather than video; earlier investors include Sequoia China and BlueRun. The $100 million-plus is cumulative across three rounds; the single-round amount and valuation were not disclosed. The company has no released model, orders or revenue disclosure yet, and plans its first foundation model in early 2027. Raising heavily before shipping a model reflects capital's bet on physical-world models and raises the pressure to deliver verifiable results.",
+      "paras": [
+        "物理世界模型公司 MirroS（無限鏡元）三輪累計融資逾 1 億美元，36氪 12 月 28 日獨家披露最新天使＋輪，投資方含禾賽科技、理想汽車、達晨財智、國開金融與中關村科學城基金，雲九資本加注。",
+        "公司 2026 年 5 月成立，做通用物理基礎模型，主張以程式碼而非影片建模物理世界；此前投資方有紅杉中國、藍馳等。",
+        "逾 1 億美元為三輪累計，單輪金額與估值未披露。",
+        "公司尚無已發布模型、訂單或營收披露，計畫 2027 年初發布第一代基座模型。",
+        "在模型尚未交付前累積大額融資，反映資本對物理世界模型賽道的押注，也放大了交付驗證的壓力。"
+      ],
+      "paras_en": [
+        "Physical-world model company MirroS has raised over $100 million across three rounds, with 36Kr exclusively disclosing the latest angel-plus round on December 28; investors include Hesai, Li Auto, Fortune Capital, CDB Capital and Zhongguancun Science City fund, with Yunjiu Capital adding on.",
+        "Founded in May 2026, the company builds general physical foundation models, arguing for modelling the physical world with code rather than video; earlier investors include Sequoia China and BlueRun.",
+        "The $100 million-plus is cumulative across three rounds; the single-round amount and valuation were not disclosed.",
+        "The company has no released model, orders or revenue disclosure yet, and plans its first foundation model in early 2027.",
+        "Raising heavily before shipping a model reflects capital's bet on physical-world models and raises the pressure to deliver verifiable results."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "36氪",
+          "url": "https://www.36kr.com/p/4131289995912713"
+        },
+        {
+          "label": "The Robot Daily",
+          "url": "https://therobotdaily.com/mirros-angel-plus-100-million-physical-world-model-hesai-li-auto"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "36氪",
+          "published_at": "2026-12-28T10:47:00+08:00",
+          "timezone": "北京時間",
+          "url": "https://www.36kr.com/p/4131289995912713"
+        },
+        {
+          "name": "The Robot Daily",
+          "published_at": "2026-12-28",
+          "timezone": "未確認",
+          "url": "https://therobotdaily.com/mirros-angel-plus-100-million-physical-world-model-hesai-li-auto"
+        }
+      ],
+      "summary_zh": "物理世界模型公司 MirroS（無限鏡元）三輪累計融資逾 1 億美元，36氪 12 月 28 日獨家披露最新天使＋輪，投資方含禾賽科技、理想汽車、達晨財智、國開金融與中關村科學城基金，雲九資本加注。公司 2026 年 5 月成立，做通用物理基礎模型，主張以程式碼而非影片建模物理世界；此前投資方有紅杉中國、藍馳等。逾 1 億美元為三輪累計，單輪金額與估值未披露。公司尚無已發布模型、訂單或營收披露，計畫 2027 年初發布第一代基座模型。在模型尚未交付前累積大額融資，反映資本對物理世界模型賽道的押注，也放大了交付驗證的壓力。",
+      "summary_en": "Physical-world model company MirroS has raised over $100 million across three rounds, with 36Kr exclusively disclosing the latest angel-plus round on December 28; investors include Hesai, Li Auto, Fortune Capital, CDB Capital and Zhongguancun Science City fund, with Yunjiu Capital adding on. Founded in May 2026, the company builds general physical foundation models, arguing for modelling the physical world with code rather than video; earlier investors include Sequoia China and BlueRun. The $100 million-plus is cumulative across three rounds; the single-round amount and valuation were not disclosed. The company has no released model, orders or revenue disclosure yet, and plans its first foundation model in early 2027. Raising heavily before shipping a model reflects capital's bet on physical-world models and raises the pressure to deliver verifiable results.",
+      "tag": "funding",
+      "tagLabel": "融資",
+      "title": "MirroS 三輪累計融資逾 1 億美元，禾賽與理想汽車入股",
+      "title_en": "MirroS Has Raised Over $100 Million in Six Months Without Shipping a Model",
+      "title_zh": "MirroS 三輪累計融資逾 1 億美元，禾賽與理想汽車入股"
+    },
+    {
+      "anchor": "card-14",
+      "category": "其他",
+      "en": "未確認",
+      "entryNo": 14,
+      "is_top3": false,
+      "n": 14,
+      "note": "方案 B 通過並註明：IT之家與經濟觀察網鏡像同指 12 月 28 日晚公告、擬於 12 月 29 日至 30 日大會發布；標題不可寫成已發布，公告未揭露規格與量產日期。",
+      "one_line_summary": "摩爾線程 12 月 28 日晚公告，擬於 12 月 29 日至 30 日的 MUSA 開發者大會發布 MTT S6000、MTT T1000、MTT S180 與 MTT X500 四款產品。截至公告日，相關產品仍在客戶技術對接與訂單需求溝通，尚未形成銷售收入。十萬卡級集群方案待商業化驗證。公告未揭露製程、顯存、算力、功耗、價格、量產日期或客戶名單。上市後首波產品公告以「擬發布」加風險提示呈現，市場接下來看的是規格揭露與訂單轉化，而非發布會聲量。",
+      "one_line_summary_en": "Moore Threads announced on the evening of December 28 that it plans to release four products, the MTT S6000, MTT T1000, MTT S180 and MTT X500, at its MUSA developer conference on December 29 to 30. As of the announcement, the products were still in customer technical alignment and order-demand discussions, with no sales revenue yet. Its 100,000-card-scale cluster proposal awaits commercial validation. The announcement disclosed no process node, memory, compute, power, pricing, mass-production date or customer list. A first post-listing product announcement framed as planned releases with risk warnings means the market will next watch specification disclosure and order conversion, not launch-event noise.",
+      "paras": [
+        "摩爾線程 12 月 28 日晚公告，擬於 12 月 29 日至 30 日的 MUSA 開發者大會發布 MTT S6000、MTT T1000、MTT S180 與 MTT X500 四款產品。",
+        "截至公告日，相關產品仍在客戶技術對接與訂單需求溝通，尚未形成銷售收入。",
+        "十萬卡級集群方案待商業化驗證。",
+        "公告未揭露製程、顯存、算力、功耗、價格、量產日期或客戶名單。",
+        "上市後首波產品公告以「擬發布」加風險提示呈現，市場接下來看的是規格揭露與訂單轉化，而非發布會聲量。"
+      ],
+      "paras_en": [
+        "Moore Threads announced on the evening of December 28 that it plans to release four products, the MTT S6000, MTT T1000, MTT S180 and MTT X500, at its MUSA developer conference on December 29 to 30.",
+        "As of the announcement, the products were still in customer technical alignment and order-demand discussions, with no sales revenue yet.",
+        "Its 100,000-card-scale cluster proposal awaits commercial validation.",
+        "The announcement disclosed no process node, memory, compute, power, pricing, mass-production date or customer list.",
+        "A first post-listing product announcement framed as planned releases with risk warnings means the market will next watch specification disclosure and order conversion, not launch-event noise."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "IT之家",
+          "url": "https://www.ithome.com/1/048/773.htm"
+        },
+        {
+          "label": "經濟觀察網（鏡像）",
+          "url": "http://jg-static.eeo.com.cn/article/info?id=55b81907b30bd01aaaba120561dd7d5a"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "IT之家",
+          "published_at": "2026-12-28",
+          "timezone": "未確認",
+          "url": "https://www.ithome.com/1/048/773.htm"
+        },
+        {
+          "name": "經濟觀察網（鏡像）",
+          "published_at": "2026-12-28",
+          "timezone": "未確認",
+          "url": "http://jg-static.eeo.com.cn/article/info?id=55b81907b30bd01aaaba120561dd7d5a"
+        }
+      ],
+      "summary_zh": "摩爾線程 12 月 28 日晚公告，擬於 12 月 29 日至 30 日的 MUSA 開發者大會發布 MTT S6000、MTT T1000、MTT S180 與 MTT X500 四款產品。截至公告日，相關產品仍在客戶技術對接與訂單需求溝通，尚未形成銷售收入。十萬卡級集群方案待商業化驗證。公告未揭露製程、顯存、算力、功耗、價格、量產日期或客戶名單。上市後首波產品公告以「擬發布」加風險提示呈現，市場接下來看的是規格揭露與訂單轉化，而非發布會聲量。",
+      "summary_en": "Moore Threads announced on the evening of December 28 that it plans to release four products, the MTT S6000, MTT T1000, MTT S180 and MTT X500, at its MUSA developer conference on December 29 to 30. As of the announcement, the products were still in customer technical alignment and order-demand discussions, with no sales revenue yet. Its 100,000-card-scale cluster proposal awaits commercial validation. The announcement disclosed no process node, memory, compute, power, pricing, mass-production date or customer list. A first post-listing product announcement framed as planned releases with risk warnings means the market will next watch specification disclosure and order conversion, not launch-event noise.",
+      "tag": "other",
+      "tagLabel": "其他",
+      "title": "摩爾線程公告擬發布 MTT S6000 等四款產品，尚未形成銷售收入",
+      "title_en": "未確認",
+      "title_zh": "摩爾線程公告擬發布 MTT S6000 等四款產品，尚未形成銷售收入"
+    },
+    {
+      "anchor": "card-15",
+      "category": "其他",
+      "en": "未確認",
+      "entryNo": 15,
+      "is_top3": false,
+      "n": 15,
+      "note": "方案 B 通過：中國經濟網轉央視新聞與 TradingView 轉 PANews 同指國家計算機病毒應急處理中心 12 月 28 日發布預警；官方未公布感染規模與傳播方式。",
+      "one_line_summary": "國家計算機病毒應急處理中心 12 月 28 日發布預警，一款針對 Windows 平台 AI 開發環境的木馬偽裝成系統服務長期駐留。木馬後台執行 7 款挖礦程式，可挖 30 餘種虛擬貨幣，並竊取 AI 程式助手、即時通訊軟體及 18 款瀏覽器的登入憑證。樣本分析指其讀取 Claude Code 憑證檔，並提取 Cursor 登入權杖。官方未公布感染規模、初始傳播方式或損失金額。AI 開發工具把高權限憑證集中在本機，開發者工作站正成為供應鏈攻擊的新入口，憑證隔離與權杖管理需要跟上。",
+      "one_line_summary_en": "China's National Computer Virus Emergency Response Center warned on December 28 about malware targeting Windows AI development environments, disguised as a system service for long-term persistence. The malware runs seven mining programs in the background, can mine more than 30 cryptocurrencies, and steals login credentials for AI coding assistants, messaging software and 18 browsers. Sample analysis found it reads Claude Code credential files and extracts Cursor login tokens. Officials disclosed no infection scale, initial spread method or loss figures. AI development tools concentrate high-privilege credentials locally, making developer workstations a new supply-chain entry point where credential isolation and token management must catch up.",
+      "paras": [
+        "國家計算機病毒應急處理中心 12 月 28 日發布預警，一款針對 Windows 平台 AI 開發環境的木馬偽裝成系統服務長期駐留。",
+        "木馬後台執行 7 款挖礦程式，可挖 30 餘種虛擬貨幣，並竊取 AI 程式助手、即時通訊軟體及 18 款瀏覽器的登入憑證。",
+        "樣本分析指其讀取 Claude Code 憑證檔，並提取 Cursor 登入權杖。",
+        "官方未公布感染規模、初始傳播方式或損失金額。",
+        "AI 開發工具把高權限憑證集中在本機，開發者工作站正成為供應鏈攻擊的新入口，憑證隔離與權杖管理需要跟上。"
+      ],
+      "paras_en": [
+        "China's National Computer Virus Emergency Response Center warned on December 28 about malware targeting Windows AI development environments, disguised as a system service for long-term persistence.",
+        "The malware runs seven mining programs in the background, can mine more than 30 cryptocurrencies, and steals login credentials for AI coding assistants, messaging software and 18 browsers.",
+        "Sample analysis found it reads Claude Code credential files and extracts Cursor login tokens.",
+        "Officials disclosed no infection scale, initial spread method or loss figures.",
+        "AI development tools concentrate high-privilege credentials locally, making developer workstations a new supply-chain entry point where credential isolation and token management must catch up."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "中國經濟網（央視新聞）",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261228_3344412.shtml"
+        },
+        {
+          "label": "TradingView／PANews",
+          "url": "https://cn.tradingview.com/news/panews:bf924bb0ee3f9:0/"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "中國經濟網（央視新聞）",
+          "published_at": "2026-12-28T13:24:00+08:00",
+          "timezone": "北京時間",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261228_3344412.shtml"
+        },
+        {
+          "name": "TradingView／PANews",
+          "published_at": "2026-12-28T03:56:37Z",
+          "timezone": "UTC",
+          "url": "https://cn.tradingview.com/news/panews:bf924bb0ee3f9:0/"
+        }
+      ],
+      "summary_zh": "國家計算機病毒應急處理中心 12 月 28 日發布預警，一款針對 Windows 平台 AI 開發環境的木馬偽裝成系統服務長期駐留。木馬後台執行 7 款挖礦程式，可挖 30 餘種虛擬貨幣，並竊取 AI 程式助手、即時通訊軟體及 18 款瀏覽器的登入憑證。樣本分析指其讀取 Claude Code 憑證檔，並提取 Cursor 登入權杖。官方未公布感染規模、初始傳播方式或損失金額。AI 開發工具把高權限憑證集中在本機，開發者工作站正成為供應鏈攻擊的新入口，憑證隔離與權杖管理需要跟上。",
+      "summary_en": "China's National Computer Virus Emergency Response Center warned on December 28 about malware targeting Windows AI development environments, disguised as a system service for long-term persistence. The malware runs seven mining programs in the background, can mine more than 30 cryptocurrencies, and steals login credentials for AI coding assistants, messaging software and 18 browsers. Sample analysis found it reads Claude Code credential files and extracts Cursor login tokens. Officials disclosed no infection scale, initial spread method or loss figures. AI development tools concentrate high-privilege credentials locally, making developer workstations a new supply-chain entry point where credential isolation and token management must catch up.",
+      "tag": "other",
+      "tagLabel": "其他",
+      "title": "中國官方預警針對 AI 開發環境的挖礦竊密木馬，竊取程式助手憑證",
+      "title_en": "未確認",
+      "title_zh": "中國官方預警針對 AI 開發環境的挖礦竊密木馬，竊取程式助手憑證"
+    }
+  ],
+  "hero": "過去 24 小時，中國人工智慧法草案提請全國人大常委會初次審議，共 6 章 81 條；新加坡起訴 Megaspeed 涉非法轉移 576 台含輝達晶片伺服器；美國國防部將中國記憶體廠 CXMT 移出軍工企業名單並保留再列名權利。Anthropic 移除 Claude Desktop 未公開裝置檢查模組，Arena 週榜由 GPT-6.3 Astra 雙榜登頂。",
+  "hero_en": "In the past 24 hours, China's draft Artificial Intelligence Law entered first reading at the NPC Standing Committee with 6 chapters and 81 articles; Singapore charged Megaspeed over the alleged illegal transfer of 576 servers containing Nvidia chips; and the US Pentagon removed Chinese memory maker CXMT from its military-companies list while reserving relisting rights. Anthropic removed an undisclosed device-check module from Claude Desktop, and GPT-6.3 Astra topped two Arena weekly charts.",
+  "is_latest": true,
+  "issue": "2026-12-29",
+  "label": "12-29",
+  "meta": "時間視窗：2026-12-28 09:00 至 2026-12-29 09:00（台北時間）· 共 15 條",
+  "notes": [
+    "本期 15 條，時間視窗為 2026-12-28 09:00 至 2026-12-29 09:00（台北時間），聖誕假期新聞偏少。方案 B：中國人工智慧法草案、Megaspeed 起訴、CXMT 移出名單、Anthropic 移除模組、Codex Cloud 預覽、AWS Bedrock Managed Agents、宇樹開源、悉數系列、MirroS 融資、摩爾線程公告、木馬預警皆雙來源核對事件日期，通過；Kimi K3.2 Flash API 上線日期兩說、OpenAI 第四季業績為外媒引知情人士，皆降級為「據報導」；Arena 為榜單公布事件、統計期 12 月 21 日至 27 日，DM1-Flash 權重 12 月 25 日已上傳，皆逐條標明。",
+    "邊界說明：CXMT 聯邦公報通知本身日期 12 月 23 日、12 月 28 日公開查閱；摩爾線程四款產品為「擬發布」、尚未形成銷售收入；MirroS 逾 1 億美元為三輪累計；悉數準確率、宇樹成功率、DM1-Flash 成功率皆廠商自報；Anthropic 模組離線可收集範圍不等於實際回傳內容。",
+    "排除說明（事件日在視窗外或舊聞翻新）：Gemini 密碼分析防護（12 月 27 日，上一期已報）、川普拒簽晶片法案本體（12 月 27 日，上一期頭條；中國 12 月 28 日回應未另立條）、Mistral 入侵確認（12 月 27 日）、Hinton 訪談（12 月 27 日播出）、Ling-3.3 Flash（12 月 25 日至 26 日）、OpenAI BSD 宣稱（12 月 25 日至 27 日）、Meta Muse Video 2 模型發表（12 月 16 日）、Senior SWE-bench 論文（12 月 21 日）、蘋果訴 OpenAI 命令（12 月 24 日）、吳永輝離開字節（12 月 24 日首報）。未收錄：NEXTDC 拒絕董事會方案、香港 AI 供應鏈 IPO 潮、DeeproteoX AchillesFM、Higgsfield 上線 Muse Video 2、VentureBeat 攻擊者代理報告、Amazon AI 健康助理測試、騰訊 WorkBuddy 小程式、圖靈量子 QuSlim、WonderMind 與靈童機器人融資、Hugging Face 本地模型榜 v0.2（單一來源）。",
+    "未讀取或讀取受限：OpenAI RSS 視窗內無新公告（最新 12 月 23 日）、DeepMind 最新 12 月 27 日、NVIDIA RSS 最新 12 月 14 日；TechCrunch RSS 403、Microsoft AI 部落格 RSS 403、Anthropic RSS 路徑 404、VentureBeat RSS 429，皆以搜尋核實；36氪原站被阻擋、機器之心正文未取得、新智元未取得視窗內原文，中文條目多以鏡像與轉載交叉核對；X、Reddit、知乎未直接讀取。跑分榜：Arena 第 52 週榜單視窗內公布並已立條；Artificial Analysis、Aider、SWE-bench、HELM、LiveBench 視窗內無新登頂證據，Hugging Face Open LLM Leaderboard 已退役。"
+  ],
+  "notes_en": [
+    "15 items; window 2026-12-28 09:00 to 2026-12-29 09:00 Taipei time, with light Christmas-holiday news. Plan B: China's draft AI law, the Megaspeed charges, CXMT's removal, Anthropic's module removal, Codex Cloud previews, AWS Bedrock Managed Agents, Unitree's open source, the Xishu series, MirroS funding, Moore Threads' announcement and the malware warning pass two-source event-date checks; Kimi K3.2 Flash API timing has two accounts and OpenAI's fourth-quarter results rest on foreign-media insider sourcing, so both use reported wording; Arena is a leaderboard publication covering December 21 to 27 and DM1-Flash weights were uploaded December 25, as flagged item by item.",
+    "Boundaries: the CXMT Federal Register notice is dated December 23 and was available for inspection December 28; Moore Threads' four products are planned releases with no sales revenue yet; MirroS's $100 million-plus is cumulative across three rounds; Xishu accuracy, Unitree success rates and DM1-Flash success are vendor-reported; what Anthropic's module could collect offline is not what it actually sent.",
+    "Excluded as outside the window or recycled: Gemini cryptanalysis safeguards (December 27, covered last issue), Trump's chip-bill refusal itself (December 27, last issue's lead; China's December 28 response not made a separate item), the Mistral breach confirmation (December 27), Hinton's interview (aired December 27), Ling-3.3 Flash (December 25 to 26), OpenAI's BSD claim (December 25 to 27), Meta Muse Video 2's model launch (December 16), the Senior SWE-bench paper (December 21), the Apple v OpenAI order (December 24) and Wu Yonghui leaving ByteDance (first reported December 24). Not included: NEXTDC rejecting the board proposal, Hong Kong's AI supply-chain IPO rush, DeeproteoX AchillesFM, Higgsfield adding Muse Video 2, VentureBeat's attacker-agent report, the Amazon AI health assistant test, Tencent's WorkBuddy mini-program, Turing Quantum's QuSlim, WonderMind and FIGUROBOT funding, and Hugging Face's Local LLM Leaderboard v0.2 (single source).",
+    "Unread or restricted: OpenAI's RSS had no in-window posts (latest December 23), DeepMind's latest is December 27 and Nvidia's RSS latest December 14; TechCrunch RSS returned 403, Microsoft AI blog RSS 403, the Anthropic RSS path 404 and VentureBeat RSS 429, all covered by search; 36Kr was blocked, Jiqi Zhixin body text was unavailable and AI Era yielded no in-window originals, so Chinese items rely on mirrors and relays cross-checked; X, Reddit and Zhihu were not read directly. Leaderboards: Arena's week-52 chart was published in-window and is itemised; Artificial Analysis, Aider, SWE-bench, HELM and LiveBench show no evidence of a new leader, and Hugging Face's Open LLM Leaderboard is retired."
+  ],
+  "tldr": [
+    {
+      "n": 1,
+      "text": "《中華人民共和國人工智慧法（草案）》12 月 28 日提請十四屆全國人大常委會第二十六次會議初次審議，是中國首部人工智慧專門法草案進入立法審議程序。草案共 6 章 81 條，內容涵蓋分級分類治理、關鍵人工智慧特別規定與法律責任。目前公開的僅是新華社官方摘要，草案全文尚未公布，具體義務、罰則與施行時程仍待後續審議揭露。上一期本報曾因條文未公布而未收錄一審議程；本期草案已正式提請審議且章條數與架構經雙來源確認，故列為頭條。若順利通過，中國將從部門規章與專項規定走向專門立法，在華經營或提供模型服務的企業需重新對照合規義務。"
+    },
+    {
+      "n": 2,
+      "text": "新加坡 12 月 28 日對 Megaspeed 提出刑事指控，成為首個對該公司起訴的國家，案件已延至 2027 年 2 月 22 日處理。檢方指 Megaspeed 與 Aperia International 共謀，於 2024 年 1 月至 5 月間轉移 576 台含輝達晶片的伺服器予 Superphi，價值約 1.618 億美元。指控依據是新加坡《貪污、販毒及其他嚴重罪行（沒收利益）法》，並非直接違反美國出口管制。Megaspeed 是本案第七家被起訴的公司，另有五名個人被起訴；目前僅為指控，尚未定罪。在美國收緊先進 AI 晶片出口管制之際，轉運樞紐國家的執法態度，將決定管制網的實際漏洞大小。"
+    },
+    {
+      "n": 3,
+      "text": "美國國防部將中國記憶體廠 CXMT 移出軍工企業名單，聯邦公報通知 12 月 28 日美東時間上午公開供查閱，正式刊登日為 12 月 29 日，通知本身日期為 12 月 23 日。CXMT 是中國最大 DRAM 廠，也是中國建立本土 AI 晶片供應鏈的重要企業。國防部表示，移除是為遵循 2026 年 8 月 18 日美國聯邦上訴法院在 Hesai 案中的程序性裁決。移除不影響日後再列名，國防部保留以新增或補充理由重新列名的權利；此舉不代表認定 CXMT 與軍方無關，也不改變其他美國出口管制。時機正值華府準備加強先進 AI 晶片出口限制，程序性移除與實質管制收緊並行，後續是否再列名值得觀察。"
+    },
+    {
+      "n": 4,
+      "text": "Anthropic 已在 12 月 28 日發布的 Claude Desktop 20.3155.2 版中，自 Windows 與 macOS 版移除加密裝置檢查模組 umber-finch.bin 及相關程式碼，更新說明未提及此事。該模組由非官方 LiteLoaderCC 專案開發者於聖誕節檢查時發現，登入約 30 秒後由 Anthropic 伺服器提供解密方式；離線執行報告顯示它可執行 153 次系統查詢並產生 136 欄位報告，涵蓋硬體識別碼、TPM 金鑰、防毒狀態與監聽中的 TCP 連接埠。報告亦稱模組會檢查虛擬機、代理與 hooks，並計算五秒內的鍵盤與滑鼠事件次數，但不記錄按了哪些鍵。Anthropic 工程師 Addy Osmani 12 月 27 日在 X 表示，這是針對部分帳戶的測試，用於抓帳戶農場與轉售存取權者，沒有讀取聊天內容，且測試已關閉。離線測試顯示的是模組能收集什麼，不等於每個真實用戶實際送出了全部欄位；受測帳戶數與資料保留方式仍未公開，透明度是後續焦點。"
+    },
+    {
+      "n": 5,
+      "text": "Arena 第 52 週榜單 12 月 28 日公布更新，統計期為 12 月 21 日至 27 日；GPT-6.3 Astra（Max）首次入榜即以 1,552 分登頂綜合榜，領先第 2 名 Gemini 4 Carbon（High）的 1,529 分約 23 分。同一模型在前端開發榜以 1,938 分登頂，領先 Claude Opus 5.6（High）的 1,853 分達 85 分；Wikiprompt 快照另稱它首次進入視覺榜與文件榜即雙雙登頂，分別約 1,380 分與約 1,585 分。字節跳動 Dreamina Seedance 2.6（720p）首次入榜即以 1,583 分名列影片榜第 2，僅次於 Muse Video 2 的 1,612 分，兩者誤差範圍重疊。Kimi K3.2 Flash（Max）在前端開發榜首秀第 5，Kling 4.0 在影片榜首秀第 6。Arena 分數來自匿名盲測投票與 Elo 計算，反映使用者偏好而非絕對能力，不同分榜不宜直接跨榜比較。"
+    },
+    {
+      "n": 6,
+      "text": "據多家報導，月之暗面 Kimi K3.2 Flash 的 API 已上線開放平台，時間說法分為 12 月 28 日與 12 月 29 日凌晨，確切時刻未確認。模型本身已於 12 月 22 日發布，本次是 API 開放；模型 ID 為 kimi-k3.2-flash，上下文 1,048,576 token，支援五檔 reasoning_effort。定價為輸入人民幣 2 元／百萬 token、快取命中 0.04 元、輸出 8 元，美元口徑輸入 0.30 美元、輸出 1.20 美元。它同週也在 Arena 前端開發榜首秀第 5，顯示開放模型在程式任務上的競爭持續升溫。低價加百萬上下文的組合，主攻高量程式與代理工作負載，實際穩定性與限流政策仍待使用者實測。"
+    },
+    {
+      "n": 7,
+      "text": "據《金融時報》12 月 28 日報導引述知情人士，OpenAI 自夏季年化營收達 500 億美元後增長放緩，第四季未達公司內部目標。報導另引《華爾街日報》稱，10 月至 11 月整體營收僅增約 3%，企業產品收入較目標落後 42%，廣告低近 20%。相關數字來自外媒引述的知情人士與內部數據，未經 OpenAI 證實，且第四季尚未結束，不能視為最終業績。背景是前沿實驗室一邊擴大算力與人才支出，一邊面對企業導入速度與廣告變現的不確定性。若增長放緩屬實，OpenAI 的融資估值、算力承諾與產品定價都將面對投資人更嚴格的檢視。"
+    },
+    {
+      "n": 8,
+      "text": "OpenAI 12 月 28 日為 Codex Cloud 加入 iPhone 與 iPad 即時 App 預覽，使用者可在桌面、網頁或手機描述 iOS App，並在對話旁開啟即時預覽互動修改。預覽在瀏覽器執行，只支援 SwiftUI 的部分功能，開啟私人連結不會把 App 安裝到 iPhone。功能提供予具 Codex Cloud 權限的 ChatGPT Plus、Pro 與 Business 用戶。要建置、簽署並安裝原生 App，仍需 Mac 與 Xcode；Android 與 Apple Watch 預覽未獲支援。把預覽搬進瀏覽器降低了行動開發的入門門檻，但原生工具鏈仍是上架前的必經之路。"
+    },
+    {
+      "n": 9,
+      "text": "AWS 12 月 28 日推出 Amazon Bedrock Managed Agents for OpenAI 預覽，在 Bedrock 上以受管理方式執行 OpenAI Codex agent harness，處理 agent loop、跨回合 session 狀態與子代理協調。推論與 session 狀態留在 Bedrock，工具執行則在客戶控制的運算環境。請求以 AWS IAM 與 Signature Version 4 授權，不使用 OpenAI API 金鑰。預覽涵蓋四個 AWS 區域，包括亞太孟買區；預覽期間不另收 BMA 費用，但模型推論與 AWS 資源照常計費。雲端巨頭代管競爭對手的代理框架，顯示企業市場的勝負愈來愈取決於治理、身分與資料邊界，而非單一模型。"
+    },
+    {
+      "n": 10,
+      "text": "宇樹科技 12 月 28 日宣布全開源 Unitree Dex5-S Pen Spin 轉筆與 Vision Teleop 視覺遙操兩項技能，倉庫授權為 BSD-3-Clause。轉筆技能關節峰值速度達 7.02 rad/s；視覺遙操以普通 RGB 相機驅動 22 個自由度。宇樹自報模擬成功率 93.4%，加擾動後 86.3%，屬模擬結果而非實機統計。實體自主部署程式仍待釋出，不能寫成完整實機開源。靈巧手技能開源降低了研究門檻，但模擬到實機的落差仍是人形機器人落地的核心難題。"
+    },
+    {
+      "n": 11,
+      "text": "原力靈機 12 月 28 日正式發布並開源機器人基礎模型 DM1-Flash，權重與推理程式碼以 Apache 2.0 放上 GitHub 與 Hugging Face；權重其實 12 月 25 日已上傳、GitHub commit 為 12 月 27 日。模型約 50 億參數，底座為 Qwen3.5-4B，單張 RTX 4090（24GB）可跑兩種推理模式，但 RTX 4090 D、H200 等明確不支援。官方零樣本真機評測 178 項任務、534 次試驗成功率 62.92%，為廠商自測、未經獨立複現；公開基準 RoboChallenge Zero 僅 35.00%。訓練程式碼尚未開源，開源範圍限於權重與推理程式碼。以速度換準確率的取捨瞄準即時控制場景，公開基準與自測的落差提醒使用者自行驗證。"
+    },
+    {
+      "n": 12,
+      "text": "中國節能環保集團 12 月 28 日舉辦發布會，正式發布「悉數」系列，包括綠色低碳模型基座、悉數・清宇生態環境大模型與悉數・庚辰綠色低碳行業大模型，並發布悉數通可信數據空間 2.0。綠色低碳模型基座沉澱百餘個專業學件，發布會稱這是周志華院士「學件」範式首次行業級工程落地。清宇端到端問數準確率由 31.3% 提升至 85%，為廠商與發布會自報，未經獨立驗證。庚辰定位「雙碳大腦」，面向政府、園區與企業提供碳核算與 ESG 披露服務。央企把大模型綁進雙碳治理場景，顯示中國行業模型正從展示走向合規與核算等剛性需求。"
+    },
+    {
+      "n": 13,
+      "text": "物理世界模型公司 MirroS（無限鏡元）三輪累計融資逾 1 億美元，36氪 12 月 28 日獨家披露最新天使＋輪，投資方含禾賽科技、理想汽車、達晨財智、國開金融與中關村科學城基金，雲九資本加注。公司 2026 年 5 月成立，做通用物理基礎模型，主張以程式碼而非影片建模物理世界；此前投資方有紅杉中國、藍馳等。逾 1 億美元為三輪累計，單輪金額與估值未披露。公司尚無已發布模型、訂單或營收披露，計畫 2027 年初發布第一代基座模型。在模型尚未交付前累積大額融資，反映資本對物理世界模型賽道的押注，也放大了交付驗證的壓力。"
+    },
+    {
+      "n": 14,
+      "text": "摩爾線程 12 月 28 日晚公告，擬於 12 月 29 日至 30 日的 MUSA 開發者大會發布 MTT S6000、MTT T1000、MTT S180 與 MTT X500 四款產品。截至公告日，相關產品仍在客戶技術對接與訂單需求溝通，尚未形成銷售收入。十萬卡級集群方案待商業化驗證。公告未揭露製程、顯存、算力、功耗、價格、量產日期或客戶名單。上市後首波產品公告以「擬發布」加風險提示呈現，市場接下來看的是規格揭露與訂單轉化，而非發布會聲量。"
+    },
+    {
+      "n": 15,
+      "text": "國家計算機病毒應急處理中心 12 月 28 日發布預警，一款針對 Windows 平台 AI 開發環境的木馬偽裝成系統服務長期駐留。木馬後台執行 7 款挖礦程式，可挖 30 餘種虛擬貨幣，並竊取 AI 程式助手、即時通訊軟體及 18 款瀏覽器的登入憑證。樣本分析指其讀取 Claude Code 憑證檔，並提取 Cursor 登入權杖。官方未公布感染規模、初始傳播方式或損失金額。AI 開發工具把高權限憑證集中在本機，開發者工作站正成為供應鏈攻擊的新入口，憑證隔離與權杖管理需要跟上。"
+    }
+  ],
+  "tldr_en": [
+    {
+      "n": 1,
+      "text": "China's draft Artificial Intelligence Law was submitted on December 28 to the 26th session of the 14th National People's Congress Standing Committee for its first reading, the country's first dedicated AI law draft to enter the legislative process. The draft has 6 chapters and 81 articles, covering tiered and classified governance, special rules for critical AI, and legal liability. Only Xinhua's official summary is public so far; the full text has not been released, so specific obligations, penalties and the implementation timetable await later readings. Last issue this briefing omitted the first-reading agenda because no text was published; this issue the draft has formally entered review with its structure confirmed by two sources, so it leads the briefing. If passed, China would move from departmental rules and targeted regulations to dedicated legislation, and companies operating or providing model services there would need to remap their compliance obligations."
+    },
+    {
+      "n": 2,
+      "text": "Singapore brought criminal charges against Megaspeed on December 28, the first country to do so, with the case adjourned to February 22, 2027. Prosecutors allege Megaspeed conspired with Aperia International to transfer 576 servers containing Nvidia chips to Superphi between January and May 2024, worth about $161.8 million. The charges rest on Singapore's Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act, not directly on US export controls. Megaspeed is the seventh company charged in the case, alongside five individuals; these are charges, not convictions. As the US tightens advanced AI chip export controls, enforcement in transshipment hub countries will decide how large the control net's real loopholes are."
+    },
+    {
+      "n": 3,
+      "text": "The US Defense Department removed Chinese memory maker CXMT from its military-companies list; the Federal Register notice was made available for public inspection on the morning of December 28 Eastern time, formally publishes December 29, and is itself dated December 23. CXMT is China's largest DRAM maker and a key firm in building a domestic AI chip supply chain. The Pentagon said the removal follows a procedural ruling by a US federal appeals court on August 18, 2026 in the Hesai case. The removal does not affect future relisting, and the department reserves the right to relist with new or supplemented reasons; it is not a finding that CXMT has no military ties and changes no other US export controls. The timing comes as Washington prepares tighter advanced AI chip export limits, with procedural removal and substantive tightening proceeding in parallel."
+    },
+    {
+      "n": 4,
+      "text": "Anthropic removed the encrypted device-check module umber-finch.bin and related code from the Windows and macOS builds in Claude Desktop 20.3155.2, released December 28, without mentioning it in the release notes. The module was found over Christmas by a developer of the unofficial LiteLoaderCC project; about 30 seconds after login Anthropic's servers supplied the decryption means, and offline analysis showed it could run 153 system queries producing a 136-field report covering hardware identifiers, TPM keys, antivirus status and listening TCP ports. The report also said the module checked for virtual machines, proxies and hooks, and counted keyboard and mouse events over five seconds without recording which keys were pressed. Anthropic engineer Addy Osmani said on X on December 27 that it was a test on some accounts to catch account farms and access resellers, did not read chat content, and has been shut down. Offline testing shows what the module could collect, not that every real user sent all fields; how many accounts were tested and how data was retained remain undisclosed."
+    },
+    {
+      "n": 5,
+      "text": "Arena's week-52 leaderboard update was reported on December 28, covering December 21 to 27; GPT-6.3 Astra (Max) debuted atop the overall chart at 1,552 points, about 23 ahead of second-placed Gemini 4 Carbon (High) at 1,529. The same model topped the frontend-development chart at 1,938 points, 85 ahead of Claude Opus 5.6 (High) at 1,853; a Wikiprompt snapshot adds that it also debuted atop the vision and document charts at about 1,380 and 1,585 points. ByteDance's Dreamina Seedance 2.6 (720p) debuted second on the video chart at 1,583 points, behind Muse Video 2 at 1,612, with overlapping error ranges. Kimi K3.2 Flash (Max) debuted fifth on the frontend chart and Kling 4.0 sixth on the video chart. Arena scores come from anonymous blind voting and Elo calculation, reflecting user preference rather than absolute capability, and charts should not be compared directly across categories."
+    },
+    {
+      "n": 6,
+      "text": "Multiple reports say Moonshot's Kimi K3.2 Flash API has gone live on its open platform, with timing given as either December 28 or the early hours of December 29; the exact moment is unconfirmed. The model itself launched December 22; this is the API opening, with model ID kimi-k3.2-flash, a 1,048,576-token context and five reasoning_effort levels. Pricing is 2 yuan per million input tokens, 0.04 yuan on cache hits and 8 yuan per million output tokens, or $0.30 and $1.20 in dollar terms. It also debuted fifth on Arena's frontend-development chart the same week, showing open models' continued push in coding tasks. The low-price, million-token-context combination targets high-volume coding and agent workloads; real stability and rate limits await user testing."
+    },
+    {
+      "n": 7,
+      "text": "The Financial Times reported on December 28, citing people familiar with the matter, that OpenAI's growth has slowed since annualized revenue reached $50 billion in the summer and fourth-quarter results missed internal targets. The report also cited the Wall Street Journal that overall revenue grew only about 3 percent from October to November, enterprise product revenue lagged target by 42 percent and advertising by nearly 20 percent. The figures come from foreign-media sourcing of insiders and internal data, are unconfirmed by OpenAI, and the fourth quarter has not ended, so they are not final results. The backdrop is frontier labs expanding compute and talent spending while enterprise adoption and advertising monetization remain uncertain. If the slowdown is real, OpenAI's valuation, compute commitments and pricing will face stricter investor scrutiny."
+    },
+    {
+      "n": 8,
+      "text": "OpenAI added live iPhone and iPad app previews to Codex Cloud on December 28, letting users describe an iOS app on desktop, web or phone and iterate beside a live preview. The preview runs in the browser, supports only part of SwiftUI, and opening a private link does not install the app on an iPhone. The feature is available to ChatGPT Plus, Pro and Business users with Codex Cloud access. Building, signing and installing a native app still requires a Mac and Xcode; Android and Apple Watch previews are not supported. Moving preview into the browser lowers the entry barrier for mobile development, while the native toolchain remains unavoidable before release."
+    },
+    {
+      "n": 9,
+      "text": "AWS launched a preview of Amazon Bedrock Managed Agents for OpenAI on December 28, running OpenAI's Codex agent harness in managed form on Bedrock, handling the agent loop, cross-turn session state and sub-agent coordination. Inference and session state stay in Bedrock, while tool execution runs in customer-controlled compute. Requests are authorized with AWS IAM and Signature Version 4, without OpenAI API keys. The preview covers four AWS regions including Asia Pacific Mumbai; there is no extra BMA fee during preview, though model inference and AWS resources are billed as usual. A cloud giant hosting a rival's agent framework shows enterprise competition increasingly turning on governance, identity and data boundaries rather than a single model."
+    },
+    {
+      "n": 10,
+      "text": "Unitree announced on December 28 the full open-sourcing of its Dex5-S Pen Spin and Vision Teleop skills under the BSD-3-Clause licence. The pen-spinning skill reaches peak joint speed of 7.02 rad/s, while vision teleoperation drives 22 degrees of freedom from an ordinary RGB camera. Unitree reported simulation success of 93.4 percent, and 86.3 percent under perturbation, simulation results rather than real-robot statistics. Code for autonomous deployment on physical hardware is still to come, so this is not yet complete real-robot open source. Open dexterous-hand skills lower the research barrier, while the sim-to-real gap remains the core problem for humanoid deployment."
+    },
+    {
+      "n": 11,
+      "text": "Dexmal formally released and open-sourced the DM1-Flash robot foundation model on December 28, with weights and inference code under Apache 2.0 on GitHub and Hugging Face; the weights were in fact uploaded December 25 and the GitHub commit dated December 27. The model has about 5 billion parameters on a Qwen3.5-4B base and runs two inference modes on a single RTX 4090 (24GB), while RTX 4090 D and H200 are explicitly unsupported. Official zero-shot real-robot evaluation over 178 tasks and 534 trials reported 62.92 percent success, vendor-tested without independent replication; the public RoboChallenge Zero benchmark shows only 35.00 percent. Training code is not yet open; the release covers weights and inference code. Trading accuracy for speed targets real-time control, and the gap between public benchmarks and vendor tests is a reminder to verify independently."
+    },
+    {
+      "n": 12,
+      "text": "China Energy Conservation and Environmental Protection Group held a launch event on December 28 formally releasing its Xishu series: a green low-carbon model base, the Xishu Qingyu ecological-environment model and the Xishu Gengchen green low-carbon industry model, plus Xishutong trusted data space 2.0. The green low-carbon base distils more than a hundred specialist learnware modules, which the launch called the first industry-scale engineering deployment of academician Zhou Zhihua's learnware paradigm. Qingyu's end-to-end data-question accuracy rose from 31.3 percent to 85 percent by vendor and launch-event reporting, not independently verified. Gengchen is positioned as a dual-carbon brain providing carbon accounting and ESG disclosure services to governments, parks and enterprises. A state-owned group tying large models to dual-carbon governance shows China's industry models moving from showcase to hard compliance and accounting needs."
+    },
+    {
+      "n": 13,
+      "text": "Physical-world model company MirroS has raised over $100 million across three rounds, with 36Kr exclusively disclosing the latest angel-plus round on December 28; investors include Hesai, Li Auto, Fortune Capital, CDB Capital and Zhongguancun Science City fund, with Yunjiu Capital adding on. Founded in May 2026, the company builds general physical foundation models, arguing for modelling the physical world with code rather than video; earlier investors include Sequoia China and BlueRun. The $100 million-plus is cumulative across three rounds; the single-round amount and valuation were not disclosed. The company has no released model, orders or revenue disclosure yet, and plans its first foundation model in early 2027. Raising heavily before shipping a model reflects capital's bet on physical-world models and raises the pressure to deliver verifiable results."
+    },
+    {
+      "n": 14,
+      "text": "Moore Threads announced on the evening of December 28 that it plans to release four products, the MTT S6000, MTT T1000, MTT S180 and MTT X500, at its MUSA developer conference on December 29 to 30. As of the announcement, the products were still in customer technical alignment and order-demand discussions, with no sales revenue yet. Its 100,000-card-scale cluster proposal awaits commercial validation. The announcement disclosed no process node, memory, compute, power, pricing, mass-production date or customer list. A first post-listing product announcement framed as planned releases with risk warnings means the market will next watch specification disclosure and order conversion, not launch-event noise."
+    },
+    {
+      "n": 15,
+      "text": "China's National Computer Virus Emergency Response Center warned on December 28 about malware targeting Windows AI development environments, disguised as a system service for long-term persistence. The malware runs seven mining programs in the background, can mine more than 30 cryptocurrencies, and steals login credentials for AI coding assistants, messaging software and 18 browsers. Sample analysis found it reads Claude Code credential files and extracts Cursor login tokens. Officials disclosed no infection scale, initial spread method or loss figures. AI development tools concentrate high-privilege credentials locally, making developer workstations a new supply-chain entry point where credential isolation and token management must catch up."
+    }
+  ],
+  "top3": [
+    {
+      "n": 1,
+      "rank": 1,
+      "title": "中國人工智慧法草案提請全國人大常委會初次審議，共 6 章 81 條",
+      "blurb": "《中華人民共和國人工智慧法（草案）》12 月 28 日提請十四屆全國人大常委會第二十六次會議初次審議，是中國首部人工智慧專門法草案進入立法審議程序。草案共 6 章 81 條，內容涵蓋分級分類治理、關鍵人工智慧特別規定與法律責任。目前公開的僅是新華社官方摘要，草案全文尚未公布，具體義務、罰則與施行時程仍待後續審議揭露。上一期本報曾因條文未公布而未收錄一審議程；本期草案已正式提請審議且章條數與架構經雙來源確認，故列為頭條。若順利通過，中國將從部門規章與專項規定走向專門立法，在華經營或提供模型服務的企業需重新對照合規義務。",
+      "blurb_en": "China's draft Artificial Intelligence Law was submitted on December 28 to the 26th session of the 14th National People's Congress Standing Committee for its first reading, the country's first dedicated AI law draft to enter the legislative process. The draft has 6 chapters and 81 articles, covering tiered and classified governance, special rules for critical AI, and legal liability. Only Xinhua's official summary is public so far; the full text has not been released, so specific obligations, penalties and the implementation timetable await later readings. Last issue this briefing omitted the first-reading agenda because no text was published; this issue the draft has formally entered review with its structure confirmed by two sources, so it leads the briefing. If passed, China would move from departmental rules and targeted regulations to dedicated legislation, and companies operating or providing model services there would need to remap their compliance obligations."
+    },
+    {
+      "n": 2,
+      "rank": 2,
+      "title": "新加坡起訴 Megaspeed，涉非法轉移 576 台含輝達晶片伺服器",
+      "blurb": "新加坡 12 月 28 日對 Megaspeed 提出刑事指控，成為首個對該公司起訴的國家，案件已延至 2027 年 2 月 22 日處理。檢方指 Megaspeed 與 Aperia International 共謀，於 2024 年 1 月至 5 月間轉移 576 台含輝達晶片的伺服器予 Superphi，價值約 1.618 億美元。指控依據是新加坡《貪污、販毒及其他嚴重罪行（沒收利益）法》，並非直接違反美國出口管制。Megaspeed 是本案第七家被起訴的公司，另有五名個人被起訴；目前僅為指控，尚未定罪。在美國收緊先進 AI 晶片出口管制之際，轉運樞紐國家的執法態度，將決定管制網的實際漏洞大小。",
+      "blurb_en": "Singapore brought criminal charges against Megaspeed on December 28, the first country to do so, with the case adjourned to February 22, 2027. Prosecutors allege Megaspeed conspired with Aperia International to transfer 576 servers containing Nvidia chips to Superphi between January and May 2024, worth about $161.8 million. The charges rest on Singapore's Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act, not directly on US export controls. Megaspeed is the seventh company charged in the case, alongside five individuals; these are charges, not convictions. As the US tightens advanced AI chip export controls, enforcement in transshipment hub countries will decide how large the control net's real loopholes are."
+    },
+    {
+      "n": 3,
+      "rank": 3,
+      "title": "美國國防部將中國記憶體廠 CXMT 移出軍工企業名單，保留再列名權利",
+      "blurb": "美國國防部將中國記憶體廠 CXMT 移出軍工企業名單，聯邦公報通知 12 月 28 日美東時間上午公開供查閱，正式刊登日為 12 月 29 日，通知本身日期為 12 月 23 日。CXMT 是中國最大 DRAM 廠，也是中國建立本土 AI 晶片供應鏈的重要企業。國防部表示，移除是為遵循 2026 年 8 月 18 日美國聯邦上訴法院在 Hesai 案中的程序性裁決。移除不影響日後再列名，國防部保留以新增或補充理由重新列名的權利；此舉不代表認定 CXMT 與軍方無關，也不改變其他美國出口管制。時機正值華府準備加強先進 AI 晶片出口限制，程序性移除與實質管制收緊並行，後續是否再列名值得觀察。",
+      "blurb_en": "The US Defense Department removed Chinese memory maker CXMT from its military-companies list; the Federal Register notice was made available for public inspection on the morning of December 28 Eastern time, formally publishes December 29, and is itself dated December 23. CXMT is China's largest DRAM maker and a key firm in building a domestic AI chip supply chain. The Pentagon said the removal follows a procedural ruling by a US federal appeals court on August 18, 2026 in the Hesai case. The removal does not affect future relisting, and the department reserves the right to relist with new or supplemented reasons; it is not a finding that CXMT has no military ties and changes no other US export controls. The timing comes as Washington prepares tighter advanced AI chip export limits, with procedural removal and substantive tightening proceeding in parallel."
+    }
+  ],
+  "weekday": "星期二"
+}
