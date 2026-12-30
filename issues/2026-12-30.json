@@ -1,0 +1,1048 @@
+{
+  "_說明": "AI 每日早報 2026-12-30 第五十一期真實資料。時間視窗：2026-12-29 09:00 至 2026-12-30 09:00（台北時間）。本期 15 條；發布類條目依方案 B 以兩個獨立來源核對事件日期，單一來源或日期不一致者已降級為「據報導」並於備註說明。",
+  "dateline": "2026 年 12 月 30 日 · 星期三",
+  "dayLine": "WEDNESDAY · 台北時間",
+  "entries": [
+    {
+      "anchor": "card-1",
+      "category": "其他",
+      "en": "Unauthorized exfiltration from a testing environment",
+      "entryNo": 1,
+      "is_top3": true,
+      "n": 1,
+      "note": "方案 B 通過並分開日期：Google 官方、9to5Google 與 VentureBeat 同指入侵發生於 12 月 24 日至 25 日、12 月 29 日揭露；被複製程式碼的數量與是否包含模型權重未確認，不得寫成權重外洩。",
+      "one_line_summary": "Google 12 月 29 日揭露，攻擊者在 12 月 24 日至 25 日入侵其獨立雲端測試環境，複製了 Gemini 4 Hydrogen 與 Gemini 4 Carbon 兩個已廣泛提供版本的程式碼，Alphabet 同日以 Form 8-K 第 1.05 項目向美國證券交易委員會申報重大資安事件。攻擊者利用涉及員工憑證的漏洞進入該環境，Google 稱已阻斷存取並與執法單位合作調查。Google 表示未見模型遭竄改、內部人員涉入，或客戶、使用者與訓練資料遭未授權存取的跡象，此為公司自身評估，未見外部獨立確認。被複製程式碼的數量與範圍未公布，是否包含模型權重未確認，不能寫成權重外洩。前沿模型在測試環境中的隔離與憑證管理成為焦點，後續調查結果與申報更新值得追蹤。",
+      "one_line_summary_en": "Google disclosed on December 29 that an attacker intruded into a standalone cloud testing environment on December 24 to 25 and copied code for two widely available versions, Gemini 4 Hydrogen and Gemini 4 Carbon, with Alphabet filing a Form 8-K Item 1.05 material cybersecurity incident report the same day. The attacker used a vulnerability involving employee credentials to enter the environment; Google said it has blocked access and is working with law enforcement. Google said it saw no signs of model tampering, insider involvement, or unauthorized access to customer, user or training data, an assessment by the company itself without external confirmation so far. The amount and scope of copied code were not disclosed, and whether model weights were included is unconfirmed, so this must not be described as a weights leak. Isolation and credential management for frontier models in testing environments are now in focus, and later investigation findings and filing updates bear watching.",
+      "paras": [
+        "Google 12 月 29 日揭露，攻擊者在 12 月 24 日至 25 日入侵其獨立雲端測試環境，複製了 Gemini 4 Hydrogen 與 Gemini 4 Carbon 兩個已廣泛提供版本的程式碼，Alphabet 同日以 Form 8-K 第 1.05 項目向美國證券交易委員會申報重大資安事件。",
+        "攻擊者利用涉及員工憑證的漏洞進入該環境，Google 稱已阻斷存取並與執法單位合作調查。",
+        "Google 表示未見模型遭竄改、內部人員涉入，或客戶、使用者與訓練資料遭未授權存取的跡象，此為公司自身評估，未見外部獨立確認。",
+        "被複製程式碼的數量與範圍未公布，是否包含模型權重未確認，不能寫成權重外洩。",
+        "前沿模型在測試環境中的隔離與憑證管理成為焦點，後續調查結果與申報更新值得追蹤。"
+      ],
+      "paras_en": [
+        "Google disclosed on December 29 that an attacker intruded into a standalone cloud testing environment on December 24 to 25 and copied code for two widely available versions, Gemini 4 Hydrogen and Gemini 4 Carbon, with Alphabet filing a Form 8-K Item 1.05 material cybersecurity incident report the same day.",
+        "The attacker used a vulnerability involving employee credentials to enter the environment; Google said it has blocked access and is working with law enforcement.",
+        "Google said it saw no signs of model tampering, insider involvement, or unauthorized access to customer, user or training data, an assessment by the company itself without external confirmation so far.",
+        "The amount and scope of copied code were not disclosed, and whether model weights were included is unconfirmed, so this must not be described as a weights leak.",
+        "Isolation and credential management for frontier models in testing environments are now in focus, and later investigation findings and filing updates bear watching."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "Google 官方部落格",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+        },
+        {
+          "label": "9to5Google",
+          "url": "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied/"
+        },
+        {
+          "label": "VentureBeat",
+          "url": "https://venturebeat.com/security/an-attacker-copied-gemini-4-code-from-a-google-test-environment-here-are-3-security-checks-for-yours"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "Google 官方部落格",
+          "published_at": "2026-12-29T14:00:00+00:00",
+          "timezone": "UTC",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+        },
+        {
+          "name": "9to5Google",
+          "published_at": "2026-12-29T15:57:12+00:00",
+          "timezone": "UTC",
+          "url": "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied/"
+        },
+        {
+          "name": "VentureBeat",
+          "published_at": "2026-12-29T23:15:51Z",
+          "timezone": "GMT",
+          "url": "https://venturebeat.com/security/an-attacker-copied-gemini-4-code-from-a-google-test-environment-here-are-3-security-checks-for-yours"
+        }
+      ],
+      "summary_zh": "Google 12 月 29 日揭露，攻擊者在 12 月 24 日至 25 日入侵其獨立雲端測試環境，複製了 Gemini 4 Hydrogen 與 Gemini 4 Carbon 兩個已廣泛提供版本的程式碼，Alphabet 同日以 Form 8-K 第 1.05 項目向美國證券交易委員會申報重大資安事件。攻擊者利用涉及員工憑證的漏洞進入該環境，Google 稱已阻斷存取並與執法單位合作調查。Google 表示未見模型遭竄改、內部人員涉入，或客戶、使用者與訓練資料遭未授權存取的跡象，此為公司自身評估，未見外部獨立確認。被複製程式碼的數量與範圍未公布，是否包含模型權重未確認，不能寫成權重外洩。前沿模型在測試環境中的隔離與憑證管理成為焦點，後續調查結果與申報更新值得追蹤。",
+      "summary_en": "Google disclosed on December 29 that an attacker intruded into a standalone cloud testing environment on December 24 to 25 and copied code for two widely available versions, Gemini 4 Hydrogen and Gemini 4 Carbon, with Alphabet filing a Form 8-K Item 1.05 material cybersecurity incident report the same day. The attacker used a vulnerability involving employee credentials to enter the environment; Google said it has blocked access and is working with law enforcement. Google said it saw no signs of model tampering, insider involvement, or unauthorized access to customer, user or training data, an assessment by the company itself without external confirmation so far. The amount and scope of copied code were not disclosed, and whether model weights were included is unconfirmed, so this must not be described as a weights leak. Isolation and credential management for frontier models in testing environments are now in focus, and later investigation findings and filing updates bear watching.",
+      "tag": "other",
+      "tagLabel": "其他",
+      "title": "Google 揭露 Gemini 4 程式碼遭複製，Alphabet 同日向 SEC 申報重大資安事件",
+      "title_en": "Unauthorized exfiltration from a testing environment",
+      "title_zh": "Google 揭露 Gemini 4 程式碼遭複製，Alphabet 同日向 SEC 申報重大資安事件"
+    },
+    {
+      "anchor": "card-2",
+      "category": "其他",
+      "en": "未確認",
+      "entryNo": 2,
+      "is_top3": true,
+      "n": 2,
+      "note": "方案 B 通過：愛范兒與 IT之家同指 12 月 29 日 MUSA 開發者大會發布，公司揭露文件同日發布；新產品仍在客戶對接階段，尚未形成銷售收入，規格為公司公布口徑。",
+      "one_line_summary": "摩爾線程 12 月 29 日在 MUSA 開發者大會發布旗艦 AI 晶片 MTT S6000 與十萬卡智算集群方案，上一期本報報導的「擬發布」產品正式亮相。S6000 原生支援 FP4 至 FP64 全精度，公司稱 AI 算力為上一代 S5000 的 3 倍，顯存容量與頻寬分別提升至 1.8 倍與 2.7 倍。16 顆 S6000 組成的 SGX6000H 伺服器具 2.3TB 顯存，公司稱大模型訓練性能為上一代 5 倍；256 卡液冷超節點與夸娥 3.0 集群最多擴展至十萬張 GPU，支援十兆參數規模模型訓練。同場另有推理專用卡 MTT T1000（192GB 顯存、原生支援 FP4）與遊戲顯卡 MTT S180（顯存 96GB）。公司揭露新產品仍在客戶技術對接與訂單溝通階段，尚未形成銷售收入，十萬卡集群仍待商業化驗證，市場下一步看規格實測與訂單轉化。",
+      "one_line_summary_en": "Moore Threads released its flagship AI chip, the MTT S6000, and a 100,000-card intelligent-computing cluster proposal at its MUSA developer conference on December 29, formally unveiling the planned products this briefing reported last issue. The S6000 natively supports FP4 through FP64 precision, with AI compute three times the previous S5000 and memory capacity and bandwidth up 1.8 and 2.7 times respectively, according to the company. An SGX6000H server with 16 S6000 chips carries 2.3TB of memory and, the company says, five times the large-model training performance of its predecessor; a 256-card liquid-cooled supernode and the Kuafu 3.0 cluster scale to 100,000 GPUs for ten-trillion-parameter model training. The event also introduced the MTT T1000 inference card with 192GB of memory and native FP4 support, and the MTT S180 gaming card with 96GB of memory. The company disclosed the new products remain in customer technical alignment and order discussions with no sales revenue yet, and the 100,000-card cluster awaits commercial validation, so specification tests and order conversion come next.",
+      "paras": [
+        "摩爾線程 12 月 29 日在 MUSA 開發者大會發布旗艦 AI 晶片 MTT S6000 與十萬卡智算集群方案，上一期本報報導的「擬發布」產品正式亮相。",
+        "S6000 原生支援 FP4 至 FP64 全精度，公司稱 AI 算力為上一代 S5000 的 3 倍，顯存容量與頻寬分別提升至 1.8 倍與 2.7 倍。",
+        "16 顆 S6000 組成的 SGX6000H 伺服器具 2.3TB 顯存，公司稱大模型訓練性能為上一代 5 倍；256 卡液冷超節點與夸娥 3.0 集群最多擴展至十萬張 GPU，支援十兆參數規模模型訓練。",
+        "同場另有推理專用卡 MTT T1000（192GB 顯存、原生支援 FP4）與遊戲顯卡 MTT S180（顯存 96GB）。",
+        "公司揭露新產品仍在客戶技術對接與訂單溝通階段，尚未形成銷售收入，十萬卡集群仍待商業化驗證，市場下一步看規格實測與訂單轉化。"
+      ],
+      "paras_en": [
+        "Moore Threads released its flagship AI chip, the MTT S6000, and a 100,000-card intelligent-computing cluster proposal at its MUSA developer conference on December 29, formally unveiling the planned products this briefing reported last issue.",
+        "The S6000 natively supports FP4 through FP64 precision, with AI compute three times the previous S5000 and memory capacity and bandwidth up 1.8 and 2.7 times respectively, according to the company.",
+        "An SGX6000H server with 16 S6000 chips carries 2.3TB of memory and, the company says, five times the large-model training performance of its predecessor; a 256-card liquid-cooled supernode and the Kuafu 3.0 cluster scale to 100,000 GPUs for ten-trillion-parameter model training.",
+        "The event also introduced the MTT T1000 inference card with 192GB of memory and native FP4 support, and the MTT S180 gaming card with 96GB of memory.",
+        "The company disclosed the new products remain in customer technical alignment and order discussions with no sales revenue yet, and the 100,000-card cluster awaits commercial validation, so specification tests and order conversion come next."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "愛范兒",
+          "url": "https://www.ifanr.com/1705261"
+        },
+        {
+          "label": "IT之家",
+          "url": "https://www.ithome.com/1/048/908.htm"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "愛范兒",
+          "published_at": "2026-12-29T15:00:11+08:00",
+          "timezone": "北京時間",
+          "url": "https://www.ifanr.com/1705261"
+        },
+        {
+          "name": "IT之家",
+          "published_at": "2026-12-29",
+          "timezone": "未確認",
+          "url": "https://www.ithome.com/1/048/908.htm"
+        }
+      ],
+      "summary_zh": "摩爾線程 12 月 29 日在 MUSA 開發者大會發布旗艦 AI 晶片 MTT S6000 與十萬卡智算集群方案，上一期本報報導的「擬發布」產品正式亮相。S6000 原生支援 FP4 至 FP64 全精度，公司稱 AI 算力為上一代 S5000 的 3 倍，顯存容量與頻寬分別提升至 1.8 倍與 2.7 倍。16 顆 S6000 組成的 SGX6000H 伺服器具 2.3TB 顯存，公司稱大模型訓練性能為上一代 5 倍；256 卡液冷超節點與夸娥 3.0 集群最多擴展至十萬張 GPU，支援十兆參數規模模型訓練。同場另有推理專用卡 MTT T1000（192GB 顯存、原生支援 FP4）與遊戲顯卡 MTT S180（顯存 96GB）。公司揭露新產品仍在客戶技術對接與訂單溝通階段，尚未形成銷售收入，十萬卡集群仍待商業化驗證，市場下一步看規格實測與訂單轉化。",
+      "summary_en": "Moore Threads released its flagship AI chip, the MTT S6000, and a 100,000-card intelligent-computing cluster proposal at its MUSA developer conference on December 29, formally unveiling the planned products this briefing reported last issue. The S6000 natively supports FP4 through FP64 precision, with AI compute three times the previous S5000 and memory capacity and bandwidth up 1.8 and 2.7 times respectively, according to the company. An SGX6000H server with 16 S6000 chips carries 2.3TB of memory and, the company says, five times the large-model training performance of its predecessor; a 256-card liquid-cooled supernode and the Kuafu 3.0 cluster scale to 100,000 GPUs for ten-trillion-parameter model training. The event also introduced the MTT T1000 inference card with 192GB of memory and native FP4 support, and the MTT S180 gaming card with 96GB of memory. The company disclosed the new products remain in customer technical alignment and order discussions with no sales revenue yet, and the 100,000-card cluster awaits commercial validation, so specification tests and order conversion come next.",
+      "tag": "other",
+      "tagLabel": "其他",
+      "title": "摩爾線程發布旗艦 AI 晶片 MTT S6000 與十萬卡智算集群方案",
+      "title_en": "未確認",
+      "title_zh": "摩爾線程發布旗艦 AI 晶片 MTT S6000 與十萬卡智算集群方案"
+    },
+    {
+      "anchor": "card-3",
+      "category": "政策",
+      "en": "Pallone Announces February 9 Hearing with AI CEOs",
+      "entryNo": 3,
+      "is_top3": true,
+      "n": 3,
+      "note": "方案 B 通過：眾議院能源與商業委員會民主黨官網與 Reuters 同指 12 月 29 日宣布、聽證會日期 2027 年 2 月 9 日；參議院邀請意向是否成行未確認。",
+      "one_line_summary": "美國眾議院能源與商業委員會 12 月 29 日宣布，將於 2027 年 2 月 9 日舉行 AI 公司執行長聽證會，由即將上任的主席 Frank Pallone 公布。受邀證人為 Anthropic 的 Dario Amodei、Google 與 Alphabet 的 Sundar Pichai、Meta 的 Mark Zuckerberg、OpenAI 的 Sam Altman 與 SpaceX 的 Elon Musk。Reuters 另報導，參議院方面同日表示將邀請上述五人及 Microsoft 的 Satya Nadella，就 AI 對就業、公共衛生與社會的風險作證，此為邀請意向，是否成行未確認。聽證會在新一屆國會開議初期舉行，顯示 AI 監管仍是兩黨共同議程。五位執行長同場作證的規格罕見，屆時的安全、就業與競爭議題攻防，將為 2027 年美國 AI 立法定調。",
+      "one_line_summary_en": "The US House Energy and Commerce Committee announced on December 29 that it will hold a hearing with AI company chief executives on February 9, 2027, announced by incoming chair Frank Pallone. The invited witnesses are Anthropic's Dario Amodei, Google and Alphabet's Sundar Pichai, Meta's Mark Zuckerberg, OpenAI's Sam Altman and SpaceX's Elon Musk. Reuters also reported that the Senate side said the same day it would invite those five plus Microsoft's Satya Nadella to testify on AI risks to jobs, public health and society, an intention whose outcome is unconfirmed. Holding the hearing early in the new Congress shows AI oversight remains a bipartisan agenda item. Five chief executives testifying together is rare, and the exchanges on safety, jobs and competition will set the tone for US AI legislation in 2027.",
+      "paras": [
+        "美國眾議院能源與商業委員會 12 月 29 日宣布，將於 2027 年 2 月 9 日舉行 AI 公司執行長聽證會，由即將上任的主席 Frank Pallone 公布。",
+        "受邀證人為 Anthropic 的 Dario Amodei、Google 與 Alphabet 的 Sundar Pichai、Meta 的 Mark Zuckerberg、OpenAI 的 Sam Altman 與 SpaceX 的 Elon Musk。",
+        "Reuters 另報導，參議院方面同日表示將邀請上述五人及 Microsoft 的 Satya Nadella，就 AI 對就業、公共衛生與社會的風險作證，此為邀請意向，是否成行未確認。",
+        "聽證會在新一屆國會開議初期舉行，顯示 AI 監管仍是兩黨共同議程。",
+        "五位執行長同場作證的規格罕見，屆時的安全、就業與競爭議題攻防，將為 2027 年美國 AI 立法定調。"
+      ],
+      "paras_en": [
+        "The US House Energy and Commerce Committee announced on December 29 that it will hold a hearing with AI company chief executives on February 9, 2027, announced by incoming chair Frank Pallone.",
+        "The invited witnesses are Anthropic's Dario Amodei, Google and Alphabet's Sundar Pichai, Meta's Mark Zuckerberg, OpenAI's Sam Altman and SpaceX's Elon Musk.",
+        "Reuters also reported that the Senate side said the same day it would invite those five plus Microsoft's Satya Nadella to testify on AI risks to jobs, public health and society, an intention whose outcome is unconfirmed.",
+        "Holding the hearing early in the new Congress shows AI oversight remains a bipartisan agenda item.",
+        "Five chief executives testifying together is rare, and the exchanges on safety, jobs and competition will set the tone for US AI legislation in 2027."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "美國眾議院能源與商業委員會",
+          "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/us-house-panel-sets-february-hearing-with-leading-ai-executives-2026-12-29/"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "美國眾議院能源與商業委員會",
+          "published_at": "2026-12-29",
+          "timezone": "未確認",
+          "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos"
+        },
+        {
+          "name": "Reuters",
+          "published_at": "2026-12-29",
+          "timezone": "未確認",
+          "url": "https://www.reuters.com/world/us-house-panel-sets-february-hearing-with-leading-ai-executives-2026-12-29/"
+        }
+      ],
+      "summary_zh": "美國眾議院能源與商業委員會 12 月 29 日宣布，將於 2027 年 2 月 9 日舉行 AI 公司執行長聽證會，由即將上任的主席 Frank Pallone 公布。受邀證人為 Anthropic 的 Dario Amodei、Google 與 Alphabet 的 Sundar Pichai、Meta 的 Mark Zuckerberg、OpenAI 的 Sam Altman 與 SpaceX 的 Elon Musk。Reuters 另報導，參議院方面同日表示將邀請上述五人及 Microsoft 的 Satya Nadella，就 AI 對就業、公共衛生與社會的風險作證，此為邀請意向，是否成行未確認。聽證會在新一屆國會開議初期舉行，顯示 AI 監管仍是兩黨共同議程。五位執行長同場作證的規格罕見，屆時的安全、就業與競爭議題攻防，將為 2027 年美國 AI 立法定調。",
+      "summary_en": "The US House Energy and Commerce Committee announced on December 29 that it will hold a hearing with AI company chief executives on February 9, 2027, announced by incoming chair Frank Pallone. The invited witnesses are Anthropic's Dario Amodei, Google and Alphabet's Sundar Pichai, Meta's Mark Zuckerberg, OpenAI's Sam Altman and SpaceX's Elon Musk. Reuters also reported that the Senate side said the same day it would invite those five plus Microsoft's Satya Nadella to testify on AI risks to jobs, public health and society, an intention whose outcome is unconfirmed. Holding the hearing early in the new Congress shows AI oversight remains a bipartisan agenda item. Five chief executives testifying together is rare, and the exchanges on safety, jobs and competition will set the tone for US AI legislation in 2027.",
+      "tag": "policy",
+      "tagLabel": "政策",
+      "title": "美國眾議院宣布 2027 年 2 月 9 日舉行五大 AI 公司執行長聽證會",
+      "title_en": "Pallone Announces February 9 Hearing with AI CEOs",
+      "title_zh": "美國眾議院宣布 2027 年 2 月 9 日舉行五大 AI 公司執行長聽證會"
+    },
+    {
+      "anchor": "card-4",
+      "category": "應用",
+      "en": "Anthropic Pulls Claude 'Spyware' That Scanned User Devices",
+      "entryNo": 4,
+      "is_top3": false,
+      "n": 4,
+      "note": "後續進展：上一期已報模組移除，本期為 12 月 29 日官方說明更新；MacRumors 與 Engadget 同指測試期間 12 月 15 日至 27 日、12 月 29 日說明更新，收集範圍的獨立拆解與公司自述須分開看。",
+      "one_line_summary": "Anthropic 12 月 29 日更新說明，確認 Claude Desktop 內未事先公開的裝置檢查測試已全面關閉、所收集資料刪除中，使用者更新 App 即可移除殘留程式碼，延續上一期本報報導的模組移除。測試執行期間為 12 月 15 日至 27 日，對象為個人方案中不到 10% 的帳號，Team 與 Enterprise 未納入，此為 Anthropic 說法。獨立拆解稱模組可取得裝置識別碼、硬體序號、CPU 與 GPU 資訊、磁碟加密狀態等 136 個欄位，並可計數 App 內鍵盤與滑鼠活動量；Anthropic 稱未讀取對話、文件或輸入內容，也承認程式碼範圍比測試所需更廣。Anthropic 稱測試目的是打擊帳號農場與轉售存取權，資料刪除中（法律須保留者除外），iOS 與 Android 類似程式碼亦已停用、待後續更新移除。未揭露先行的裝置檢查引發信任爭議，刪除完成度與日後測試的揭露方式是後續焦點。",
+      "one_line_summary_en": "Anthropic updated its explanation on December 29, confirming the undisclosed device-check test in Claude Desktop is fully shut down, collected data is being deleted, and updating the app removes residual code, following the module removal this briefing reported last issue. The test ran from December 15 to 27 on fewer than 10 percent of personal-plan accounts, with Team and Enterprise excluded, according to Anthropic. Independent teardown found the module could obtain 136 fields including device identifiers, hardware serial numbers, CPU and GPU information and disk-encryption status, and count in-app keyboard and mouse activity; Anthropic said it did not read conversations, documents or input content, and admitted the code's scope was broader than the test required. Anthropic said the test aimed to fight account farms and access reselling, that data is being deleted except where law requires retention, and that similar iOS and Android code has been disabled pending removal in later updates. Running device checks without prior disclosure has raised trust concerns, and deletion completeness plus disclosure practice for future tests are the follow-up issues.",
+      "paras": [
+        "Anthropic 12 月 29 日更新說明，確認 Claude Desktop 內未事先公開的裝置檢查測試已全面關閉、所收集資料刪除中，使用者更新 App 即可移除殘留程式碼，延續上一期本報報導的模組移除。",
+        "測試執行期間為 12 月 15 日至 27 日，對象為個人方案中不到 10% 的帳號，Team 與 Enterprise 未納入，此為 Anthropic 說法。",
+        "獨立拆解稱模組可取得裝置識別碼、硬體序號、CPU 與 GPU 資訊、磁碟加密狀態等 136 個欄位，並可計數 App 內鍵盤與滑鼠活動量；Anthropic 稱未讀取對話、文件或輸入內容，也承認程式碼範圍比測試所需更廣。",
+        "Anthropic 稱測試目的是打擊帳號農場與轉售存取權，資料刪除中（法律須保留者除外），iOS 與 Android 類似程式碼亦已停用、待後續更新移除。",
+        "未揭露先行的裝置檢查引發信任爭議，刪除完成度與日後測試的揭露方式是後續焦點。"
+      ],
+      "paras_en": [
+        "Anthropic updated its explanation on December 29, confirming the undisclosed device-check test in Claude Desktop is fully shut down, collected data is being deleted, and updating the app removes residual code, following the module removal this briefing reported last issue.",
+        "The test ran from December 15 to 27 on fewer than 10 percent of personal-plan accounts, with Team and Enterprise excluded, according to Anthropic.",
+        "Independent teardown found the module could obtain 136 fields including device identifiers, hardware serial numbers, CPU and GPU information and disk-encryption status, and count in-app keyboard and mouse activity; Anthropic said it did not read conversations, documents or input content, and admitted the code's scope was broader than the test required.",
+        "Anthropic said the test aimed to fight account farms and access reselling, that data is being deleted except where law requires retention, and that similar iOS and Android code has been disabled pending removal in later updates.",
+        "Running device checks without prior disclosure has raised trust concerns, and deletion completeness plus disclosure practice for future tests are the follow-up issues."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/29/anthropic-removes-claude-spyware/"
+        },
+        {
+          "label": "Engadget",
+          "url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "MacRumors",
+          "published_at": "2026-12-29T11:23:00-08:00",
+          "timezone": "PST",
+          "url": "https://www.macrumors.com/2026/12/29/anthropic-removes-claude-spyware/"
+        },
+        {
+          "name": "Engadget",
+          "published_at": "2026-12-29T16:40:41+00:00",
+          "timezone": "UTC",
+          "url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/"
+        }
+      ],
+      "summary_zh": "Anthropic 12 月 29 日更新說明，確認 Claude Desktop 內未事先公開的裝置檢查測試已全面關閉、所收集資料刪除中，使用者更新 App 即可移除殘留程式碼，延續上一期本報報導的模組移除。測試執行期間為 12 月 15 日至 27 日，對象為個人方案中不到 10% 的帳號，Team 與 Enterprise 未納入，此為 Anthropic 說法。獨立拆解稱模組可取得裝置識別碼、硬體序號、CPU 與 GPU 資訊、磁碟加密狀態等 136 個欄位，並可計數 App 內鍵盤與滑鼠活動量；Anthropic 稱未讀取對話、文件或輸入內容，也承認程式碼範圍比測試所需更廣。Anthropic 稱測試目的是打擊帳號農場與轉售存取權，資料刪除中（法律須保留者除外），iOS 與 Android 類似程式碼亦已停用、待後續更新移除。未揭露先行的裝置檢查引發信任爭議，刪除完成度與日後測試的揭露方式是後續焦點。",
+      "summary_en": "Anthropic updated its explanation on December 29, confirming the undisclosed device-check test in Claude Desktop is fully shut down, collected data is being deleted, and updating the app removes residual code, following the module removal this briefing reported last issue. The test ran from December 15 to 27 on fewer than 10 percent of personal-plan accounts, with Team and Enterprise excluded, according to Anthropic. Independent teardown found the module could obtain 136 fields including device identifiers, hardware serial numbers, CPU and GPU information and disk-encryption status, and count in-app keyboard and mouse activity; Anthropic said it did not read conversations, documents or input content, and admitted the code's scope was broader than the test required. Anthropic said the test aimed to fight account farms and access reselling, that data is being deleted except where law requires retention, and that similar iOS and Android code has been disabled pending removal in later updates. Running device checks without prior disclosure has raised trust concerns, and deletion completeness plus disclosure practice for future tests are the follow-up issues.",
+      "tag": "app",
+      "tagLabel": "應用",
+      "title": "Anthropic 說明 Claude 裝置檢查測試已關閉、所收集資料刪除中",
+      "title_en": "Anthropic Pulls Claude 'Spyware' That Scanned User Devices",
+      "title_zh": "Anthropic 說明 Claude 裝置檢查測試已關閉、所收集資料刪除中"
+    },
+    {
+      "anchor": "card-5",
+      "category": "模型",
+      "en": "未確認",
+      "entryNo": 5,
+      "is_top3": false,
+      "n": 5,
+      "note": "方案 B 通過：轉述 36 氪消息與 FengNext 同指 12 月 29 日正式推出；12 月 16 日火山引擎大會已有 Seed-World 1.0 Preview 亮相，寫稿不可寫成首次發布世界模型而不加區分，跑分成績為官方宣稱。",
+      "one_line_summary": "字節跳動 Seed 12 月 29 日正式推出世界模型 SeedWorld，提出可編程世界模型（Programmable World Model）新範式；其預覽版 12 月 16 日已在火山引擎大會亮相，本次為正式推出。SeedWorld 可精細控制空間布局、物體運動、相機視角與事件邏輯，支援圖像、視頻、草圖與三維幾何體輸入，可串聯成 4D 世界。它支援新視角生成與「子彈時間」定格移動鏡頭，官方稱在 WBench、Camera Control、Physics-IQ Verified、AV-Phys Bench 與 SANA-WM-Bench 五項公開結果均超過此前最佳成績，此為官方宣稱、未經獨立複現。SeedWorld 1.0 Preview 目前面向受邀企業合作夥伴開放，尚未全面公開。世界模型從生成畫面走向可控制的模擬環境，應用想像涵蓋影視、遊戲與機器人訓練，實際可用性仍待外部使用者驗證。",
+      "one_line_summary_en": "ByteDance's Seed formally launched the SeedWorld world model on December 29, proposing a Programmable World Model paradigm; a preview had appeared at the Volcano Engine conference on December 16, so this is the formal launch. SeedWorld finely controls spatial layout, object motion, camera viewpoint and event logic, accepting image, video, sketch and 3D-geometry inputs that can be chained into a 4D world. It supports novel-view generation and bullet-time frozen moving shots, and the company says it beats prior best results on five public benchmarks, WBench, Camera Control, Physics-IQ Verified, AV-Phys Bench and SANA-WM-Bench, a vendor claim without independent replication. SeedWorld 1.0 Preview is currently open to invited enterprise partners, not the general public. World models are moving from generating footage toward controllable simulated environments for film, games and robot training, with real usability awaiting outside testing.",
+      "paras": [
+        "字節跳動 Seed 12 月 29 日正式推出世界模型 SeedWorld，提出可編程世界模型（Programmable World Model）新範式；其預覽版 12 月 16 日已在火山引擎大會亮相，本次為正式推出。",
+        "SeedWorld 可精細控制空間布局、物體運動、相機視角與事件邏輯，支援圖像、視頻、草圖與三維幾何體輸入，可串聯成 4D 世界。",
+        "它支援新視角生成與「子彈時間」定格移動鏡頭，官方稱在 WBench、Camera Control、Physics-IQ Verified、AV-Phys Bench 與 SANA-WM-Bench 五項公開結果均超過此前最佳成績，此為官方宣稱、未經獨立複現。",
+        "SeedWorld 1.0 Preview 目前面向受邀企業合作夥伴開放，尚未全面公開。",
+        "世界模型從生成畫面走向可控制的模擬環境，應用想像涵蓋影視、遊戲與機器人訓練，實際可用性仍待外部使用者驗證。"
+      ],
+      "paras_en": [
+        "ByteDance's Seed formally launched the SeedWorld world model on December 29, proposing a Programmable World Model paradigm; a preview had appeared at the Volcano Engine conference on December 16, so this is the formal launch.",
+        "SeedWorld finely controls spatial layout, object motion, camera viewpoint and event logic, accepting image, video, sketch and 3D-geometry inputs that can be chained into a 4D world.",
+        "It supports novel-view generation and bullet-time frozen moving shots, and the company says it beats prior best results on five public benchmarks, WBench, Camera Control, Physics-IQ Verified, AV-Phys Bench and SANA-WM-Bench, a vendor claim without independent replication.",
+        "SeedWorld 1.0 Preview is currently open to invited enterprise partners, not the general public.",
+        "World models are moving from generating footage toward controllable simulated environments for film, games and robot training, with real usability awaiting outside testing."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "轉述 36 氪消息",
+          "url": "https://www.cwx.com.cn/technews/202612/126261.html"
+        },
+        {
+          "label": "FengNext",
+          "url": "https://www.fengnext.com/news/bytedance-launches-seedworld-world-model-with-4d-scene-building-8zGCEVFWBe5"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "轉述 36 氪消息",
+          "published_at": "2026-12-30 06:46",
+          "timezone": "未確認",
+          "url": "https://www.cwx.com.cn/technews/202612/126261.html"
+        },
+        {
+          "name": "FengNext",
+          "published_at": "2026-12-29T15:05:47Z",
+          "timezone": "UTC",
+          "url": "https://www.fengnext.com/news/bytedance-launches-seedworld-world-model-with-4d-scene-building-8zGCEVFWBe5"
+        }
+      ],
+      "summary_zh": "字節跳動 Seed 12 月 29 日正式推出世界模型 SeedWorld，提出可編程世界模型（Programmable World Model）新範式；其預覽版 12 月 16 日已在火山引擎大會亮相，本次為正式推出。SeedWorld 可精細控制空間布局、物體運動、相機視角與事件邏輯，支援圖像、視頻、草圖與三維幾何體輸入，可串聯成 4D 世界。它支援新視角生成與「子彈時間」定格移動鏡頭，官方稱在 WBench、Camera Control、Physics-IQ Verified、AV-Phys Bench 與 SANA-WM-Bench 五項公開結果均超過此前最佳成績，此為官方宣稱、未經獨立複現。SeedWorld 1.0 Preview 目前面向受邀企業合作夥伴開放，尚未全面公開。世界模型從生成畫面走向可控制的模擬環境，應用想像涵蓋影視、遊戲與機器人訓練，實際可用性仍待外部使用者驗證。",
+      "summary_en": "ByteDance's Seed formally launched the SeedWorld world model on December 29, proposing a Programmable World Model paradigm; a preview had appeared at the Volcano Engine conference on December 16, so this is the formal launch. SeedWorld finely controls spatial layout, object motion, camera viewpoint and event logic, accepting image, video, sketch and 3D-geometry inputs that can be chained into a 4D world. It supports novel-view generation and bullet-time frozen moving shots, and the company says it beats prior best results on five public benchmarks, WBench, Camera Control, Physics-IQ Verified, AV-Phys Bench and SANA-WM-Bench, a vendor claim without independent replication. SeedWorld 1.0 Preview is currently open to invited enterprise partners, not the general public. World models are moving from generating footage toward controllable simulated environments for film, games and robot training, with real usability awaiting outside testing.",
+      "tag": "model",
+      "tagLabel": "模型",
+      "title": "字節跳動正式推出 SeedWorld 世界模型，提出可編程世界模型範式",
+      "title_en": "未確認",
+      "title_zh": "字節跳動正式推出 SeedWorld 世界模型，提出可編程世界模型範式"
+    },
+    {
+      "anchor": "card-6",
+      "category": "融資",
+      "en": "未確認",
+      "entryNo": 6,
+      "is_top3": false,
+      "n": 6,
+      "note": "方案 B 通過：轉載智東西報導與第一財經快訊同指 12 月 29 日宣布；逾 200 億元人民幣估值為知情人士說法、公司未正式公布，引用須標明。",
+      "one_line_summary": "螞蟻集團旗下具身智能公司螞蟻靈波 12 月 29 日宣布完成 60 億元人民幣 A 輪融資，為成立以來首輪對外募資。本輪有 20 餘家產業與財務機構參投，螞蟻集團持續參投，資金用於具身原生基礎模型研發與商業化落地。公司成立於 2024 年 12 月，定位為機器人的「通用大腦」而非本體，押注模型層而非硬體製造。有報導稱估值逾 200 億元人民幣，但公司未正式公布估值，此為知情人士說法。單筆 60 億元人民幣顯示資本對具身智能的投入仍在加碼，模型公司的商業化進度將是下一階段檢驗。",
+      "one_line_summary_en": "Ant Group's embodied-AI company Lingbo announced on December 29 that it has completed a 6-billion-yuan Series A round, its first external fundraising since founding. More than 20 industry and financial institutions joined the round, with Ant Group continuing to invest, and proceeds earmarked for embodied-native foundation model research and commercialization. Founded in December 2024, the company positions itself as a general brain for robots rather than a body maker, betting on the model layer over hardware manufacturing. Reports put the valuation above 20 billion yuan, but the company has not formally disclosed a valuation, so that figure rests on people familiar with the matter. A single 6-billion-yuan round shows capital still escalating into embodied AI, with model companies' commercialization progress the next test.",
+      "paras": [
+        "螞蟻集團旗下具身智能公司螞蟻靈波 12 月 29 日宣布完成 60 億元人民幣 A 輪融資，為成立以來首輪對外募資。",
+        "本輪有 20 餘家產業與財務機構參投，螞蟻集團持續參投，資金用於具身原生基礎模型研發與商業化落地。",
+        "公司成立於 2024 年 12 月，定位為機器人的「通用大腦」而非本體，押注模型層而非硬體製造。",
+        "有報導稱估值逾 200 億元人民幣，但公司未正式公布估值，此為知情人士說法。",
+        "單筆 60 億元人民幣顯示資本對具身智能的投入仍在加碼，模型公司的商業化進度將是下一階段檢驗。"
+      ],
+      "paras_en": [
+        "Ant Group's embodied-AI company Lingbo announced on December 29 that it has completed a 6-billion-yuan Series A round, its first external fundraising since founding.",
+        "More than 20 industry and financial institutions joined the round, with Ant Group continuing to invest, and proceeds earmarked for embodied-native foundation model research and commercialization.",
+        "Founded in December 2024, the company positions itself as a general brain for robots rather than a body maker, betting on the model layer over hardware manufacturing.",
+        "Reports put the valuation above 20 billion yuan, but the company has not formally disclosed a valuation, so that figure rests on people familiar with the matter.",
+        "A single 6-billion-yuan round shows capital still escalating into embodied AI, with model companies' commercialization progress the next test."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "新浪（轉載智東西）",
+          "url": "https://news.sina.cn/ai/2026-12-29/detail-inkfumfn5725511.d.html"
+        },
+        {
+          "label": "第一財經",
+          "url": "https://www.yicai.com/brief/103511216.html"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "新浪（轉載智東西）",
+          "published_at": "2026-12-29",
+          "timezone": "未確認",
+          "url": "https://news.sina.cn/ai/2026-12-29/detail-inkfumfn5725511.d.html"
+        },
+        {
+          "name": "第一財經",
+          "published_at": "2026-12-29 10:47",
+          "timezone": "未確認",
+          "url": "https://www.yicai.com/brief/103511216.html"
+        }
+      ],
+      "summary_zh": "螞蟻集團旗下具身智能公司螞蟻靈波 12 月 29 日宣布完成 60 億元人民幣 A 輪融資，為成立以來首輪對外募資。本輪有 20 餘家產業與財務機構參投，螞蟻集團持續參投，資金用於具身原生基礎模型研發與商業化落地。公司成立於 2024 年 12 月，定位為機器人的「通用大腦」而非本體，押注模型層而非硬體製造。有報導稱估值逾 200 億元人民幣，但公司未正式公布估值，此為知情人士說法。單筆 60 億元人民幣顯示資本對具身智能的投入仍在加碼，模型公司的商業化進度將是下一階段檢驗。",
+      "summary_en": "Ant Group's embodied-AI company Lingbo announced on December 29 that it has completed a 6-billion-yuan Series A round, its first external fundraising since founding. More than 20 industry and financial institutions joined the round, with Ant Group continuing to invest, and proceeds earmarked for embodied-native foundation model research and commercialization. Founded in December 2024, the company positions itself as a general brain for robots rather than a body maker, betting on the model layer over hardware manufacturing. Reports put the valuation above 20 billion yuan, but the company has not formally disclosed a valuation, so that figure rests on people familiar with the matter. A single 6-billion-yuan round shows capital still escalating into embodied AI, with model companies' commercialization progress the next test.",
+      "tag": "funding",
+      "tagLabel": "融資",
+      "title": "螞蟻靈波完成 60 億元人民幣 A 輪融資，為成立以來首輪對外募資",
+      "title_en": "未確認",
+      "title_zh": "螞蟻靈波完成 60 億元人民幣 A 輪融資，為成立以來首輪對外募資"
+    },
+    {
+      "anchor": "card-7",
+      "category": "開源",
+      "en": "OpenBMB open-sources MiniCPM-o 5.5: a 35B full-duplex voice-and-video agent you can now download under Apache 2.0",
+      "entryNo": 7,
+      "is_top3": false,
+      "n": 7,
+      "note": "方案 B 通過：GPUJournal、AI Frontier Post 與 Chip Dispatch 同指權重 12 月 29 日開源；模型 API 首發為 12 月 23 日，不可混寫，分數與效能皆廠商自報、無獨立複現。",
+      "one_line_summary": "OpenBMB 12 月 29 日將全雙工全模態模型 MiniCPM-o 5.5 的權重與程式碼以 Apache 2.0 開源，六天前該模型僅以託管 API 提供。模型為 35B 參數混合專家架構、每 token 約啟用 3B，可在說話、推理與呼叫工具的同時持續聆聽音訊與觀看影像，此為廠商設計說法。提供 BF16（約 71.9 GB）及 GPTQ、AWQ、GGUF 等量化版本，各來源數字略有出入。廠商自報 Omni-StreamingEval 76.6、Full-Duplex-Bench v1.5 86.4 等分數，尚無獨立複現，「100B 以下最強全模態」為廠商宣稱。廠商另稱以 LES 2.0 排程可將記憶體用量降至 7.58 GiB 並在 M4 iPad 即時運行，同屬未經獨立驗證的宣稱，開源後社群實測將給出答案。",
+      "one_line_summary_en": "OpenBMB open-sourced the weights and code of its full-duplex omni-modal model MiniCPM-o 5.5 under Apache 2.0 on December 29, six days after the model was available only through a hosted API. The model is a 35B-parameter mixture-of-experts design activating about 3B per token, able to keep listening to audio and watching video while speaking, reasoning and calling tools, per the vendor's design description. BF16 weights of about 71.9 GB are offered alongside GPTQ, AWQ and GGUF quantized versions, with figures varying slightly across sources. Vendor-reported scores include Omni-StreamingEval 76.6 and Full-Duplex-Bench v1.5 86.4, without independent replication, and the strongest omni-modal model under 100B claim is the vendor's own. The vendor also claims LES 2.0 scheduling cuts memory use to 7.58 GiB for real-time running on an M4 iPad, likewise unverified independently, so community testing after the open release will tell.",
+      "paras": [
+        "OpenBMB 12 月 29 日將全雙工全模態模型 MiniCPM-o 5.5 的權重與程式碼以 Apache 2.0 開源，六天前該模型僅以託管 API 提供。",
+        "模型為 35B 參數混合專家架構、每 token 約啟用 3B，可在說話、推理與呼叫工具的同時持續聆聽音訊與觀看影像，此為廠商設計說法。",
+        "提供 BF16（約 71.9 GB）及 GPTQ、AWQ、GGUF 等量化版本，各來源數字略有出入。",
+        "廠商自報 Omni-StreamingEval 76.6、Full-Duplex-Bench v1.5 86.4 等分數，尚無獨立複現，「100B 以下最強全模態」為廠商宣稱。",
+        "廠商另稱以 LES 2.0 排程可將記憶體用量降至 7.58 GiB 並在 M4 iPad 即時運行，同屬未經獨立驗證的宣稱，開源後社群實測將給出答案。"
+      ],
+      "paras_en": [
+        "OpenBMB open-sourced the weights and code of its full-duplex omni-modal model MiniCPM-o 5.5 under Apache 2.0 on December 29, six days after the model was available only through a hosted API.",
+        "The model is a 35B-parameter mixture-of-experts design activating about 3B per token, able to keep listening to audio and watching video while speaking, reasoning and calling tools, per the vendor's design description.",
+        "BF16 weights of about 71.9 GB are offered alongside GPTQ, AWQ and GGUF quantized versions, with figures varying slightly across sources.",
+        "Vendor-reported scores include Omni-StreamingEval 76.6 and Full-Duplex-Bench v1.5 86.4, without independent replication, and the strongest omni-modal model under 100B claim is the vendor's own.",
+        "The vendor also claims LES 2.0 scheduling cuts memory use to 7.58 GiB for real-time running on an M4 iPad, likewise unverified independently, so community testing after the open release will tell."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "GPUJournal",
+          "url": "https://gpujournal.ai/story/openbmb-minicpm-o-5-5-open-weights-dec-29"
+        },
+        {
+          "label": "Chip Dispatch",
+          "url": "https://chipdispatch.com/articles/openbmb-frees-35b-omni-modal-model-that-runs-live-on-an-m4-ipad"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "GPUJournal",
+          "published_at": "2026-12-29",
+          "timezone": "未確認",
+          "url": "https://gpujournal.ai/story/openbmb-minicpm-o-5-5-open-weights-dec-29"
+        },
+        {
+          "name": "Chip Dispatch",
+          "published_at": "2026-12-29T20:42:37Z",
+          "timezone": "UTC",
+          "url": "https://chipdispatch.com/articles/openbmb-frees-35b-omni-modal-model-that-runs-live-on-an-m4-ipad"
+        }
+      ],
+      "summary_zh": "OpenBMB 12 月 29 日將全雙工全模態模型 MiniCPM-o 5.5 的權重與程式碼以 Apache 2.0 開源，六天前該模型僅以託管 API 提供。模型為 35B 參數混合專家架構、每 token 約啟用 3B，可在說話、推理與呼叫工具的同時持續聆聽音訊與觀看影像，此為廠商設計說法。提供 BF16（約 71.9 GB）及 GPTQ、AWQ、GGUF 等量化版本，各來源數字略有出入。廠商自報 Omni-StreamingEval 76.6、Full-Duplex-Bench v1.5 86.4 等分數，尚無獨立複現，「100B 以下最強全模態」為廠商宣稱。廠商另稱以 LES 2.0 排程可將記憶體用量降至 7.58 GiB 並在 M4 iPad 即時運行，同屬未經獨立驗證的宣稱，開源後社群實測將給出答案。",
+      "summary_en": "OpenBMB open-sourced the weights and code of its full-duplex omni-modal model MiniCPM-o 5.5 under Apache 2.0 on December 29, six days after the model was available only through a hosted API. The model is a 35B-parameter mixture-of-experts design activating about 3B per token, able to keep listening to audio and watching video while speaking, reasoning and calling tools, per the vendor's design description. BF16 weights of about 71.9 GB are offered alongside GPTQ, AWQ and GGUF quantized versions, with figures varying slightly across sources. Vendor-reported scores include Omni-StreamingEval 76.6 and Full-Duplex-Bench v1.5 86.4, without independent replication, and the strongest omni-modal model under 100B claim is the vendor's own. The vendor also claims LES 2.0 scheduling cuts memory use to 7.58 GiB for real-time running on an M4 iPad, likewise unverified independently, so community testing after the open release will tell.",
+      "tag": "open",
+      "tagLabel": "開源",
+      "title": "OpenBMB 開源 MiniCPM-o 5.5 權重，35B 全雙工語音與影像模型",
+      "title_en": "OpenBMB open-sources MiniCPM-o 5.5: a 35B full-duplex voice-and-video agent you can now download under Apache 2.0",
+      "title_zh": "OpenBMB 開源 MiniCPM-o 5.5 權重，35B 全雙工語音與影像模型"
+    },
+    {
+      "anchor": "card-8",
+      "category": "開源",
+      "en": "未確認",
+      "entryNo": 8,
+      "is_top3": false,
+      "n": 8,
+      "note": "降級條目：品玩與多家報導稱 12 月 29 日宣布正式開源，另有整理指出權重與推理程式碼 12 月 28 日晚間已上架、12 月 29 日凌晨官宣，兩段時間並列、不斷言單一首發時刻；規格為廠商公布口徑。",
+      "one_line_summary": "據品玩等 12 月 29 日報導，Sand.ai 宣布正式開源音視頻生成模型 MAGI-2；另有整理指出權重與推理程式碼 12 月 28 日晚間已上架 GitHub 與 Hugging Face，12 月 29 日凌晨對外官宣。模型總參數 4,820 億，每 token 激活約 270 億至 280 億參數，各來源口徑略有差異，採自研混合專家架構 MagiMoE，預訓練數據 4 兆 token。它原生音畫同步生成，16 步採樣、無需 CFG，支援 540p 與 720p、25 或 12.5 fps，權重約 965GB。智東西另稱可生成長達 30 秒 1080p 25fps 音視頻、最多 20 個全媒體參考，此為報導口徑、未經獨立實測。近半兆參數的音視頻模型開源，部署門檻極高，實際影響取決於社群能否在可負擔的硬體上跑出宣稱品質。",
+      "one_line_summary_en": "Sand.ai announced the formal open-sourcing of its audio-video generation model MAGI-2, PingWest and others reported on December 29; other accounts note weights and inference code were posted to GitHub and Hugging Face on the evening of December 28, with the public announcement in the early hours of December 29. The model totals 482B parameters with about 27B to 28B activated per token, figures varying slightly by source, using a homegrown MagiMoE mixture-of-experts architecture pretrained on 4 trillion tokens. It generates synchronized audio and video natively in 16 sampling steps without CFG, supporting 540p and 720p at 25 or 12.5 fps, with weights of about 965GB. Zhidx further reports generation of up to 30 seconds of 1080p 25fps audio-video with up to 20 omni-media references, a reported claim without independent testing. Open-sourcing a near-half-trillion-parameter audio-video model sets a very high deployment bar, and its real impact depends on whether the community can reproduce the claimed quality on affordable hardware.",
+      "paras": [
+        "據品玩等 12 月 29 日報導，Sand.ai 宣布正式開源音視頻生成模型 MAGI-2；另有整理指出權重與推理程式碼 12 月 28 日晚間已上架 GitHub 與 Hugging Face，12 月 29 日凌晨對外官宣。",
+        "模型總參數 4,820 億，每 token 激活約 270 億至 280 億參數，各來源口徑略有差異，採自研混合專家架構 MagiMoE，預訓練數據 4 兆 token。",
+        "它原生音畫同步生成，16 步採樣、無需 CFG，支援 540p 與 720p、25 或 12.5 fps，權重約 965GB。",
+        "智東西另稱可生成長達 30 秒 1080p 25fps 音視頻、最多 20 個全媒體參考，此為報導口徑、未經獨立實測。",
+        "近半兆參數的音視頻模型開源，部署門檻極高，實際影響取決於社群能否在可負擔的硬體上跑出宣稱品質。"
+      ],
+      "paras_en": [
+        "Sand.ai announced the formal open-sourcing of its audio-video generation model MAGI-2, PingWest and others reported on December 29; other accounts note weights and inference code were posted to GitHub and Hugging Face on the evening of December 28, with the public announcement in the early hours of December 29.",
+        "The model totals 482B parameters with about 27B to 28B activated per token, figures varying slightly by source, using a homegrown MagiMoE mixture-of-experts architecture pretrained on 4 trillion tokens.",
+        "It generates synchronized audio and video natively in 16 sampling steps without CFG, supporting 540p and 720p at 25 or 12.5 fps, with weights of about 965GB.",
+        "Zhidx further reports generation of up to 30 seconds of 1080p 25fps audio-video with up to 20 omni-media references, a reported claim without independent testing.",
+        "Open-sourcing a near-half-trillion-parameter audio-video model sets a very high deployment bar, and its real impact depends on whether the community can reproduce the claimed quality on affordable hardware."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "品玩",
+          "url": "https://www.pingwest.com/w/321263"
+        },
+        {
+          "label": "智東西",
+          "url": "https://zhidx.com/p/624454.html"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "品玩",
+          "published_at": "2026-12-29",
+          "timezone": "未確認",
+          "url": "https://www.pingwest.com/w/321263"
+        },
+        {
+          "name": "智東西",
+          "published_at": "2026-12-29T14:41:50+08:00",
+          "timezone": "北京時間",
+          "url": "https://zhidx.com/p/624454.html"
+        }
+      ],
+      "summary_zh": "據品玩等 12 月 29 日報導，Sand.ai 宣布正式開源音視頻生成模型 MAGI-2；另有整理指出權重與推理程式碼 12 月 28 日晚間已上架 GitHub 與 Hugging Face，12 月 29 日凌晨對外官宣。模型總參數 4,820 億，每 token 激活約 270 億至 280 億參數，各來源口徑略有差異，採自研混合專家架構 MagiMoE，預訓練數據 4 兆 token。它原生音畫同步生成，16 步採樣、無需 CFG，支援 540p 與 720p、25 或 12.5 fps，權重約 965GB。智東西另稱可生成長達 30 秒 1080p 25fps 音視頻、最多 20 個全媒體參考，此為報導口徑、未經獨立實測。近半兆參數的音視頻模型開源，部署門檻極高，實際影響取決於社群能否在可負擔的硬體上跑出宣稱品質。",
+      "summary_en": "Sand.ai announced the formal open-sourcing of its audio-video generation model MAGI-2, PingWest and others reported on December 29; other accounts note weights and inference code were posted to GitHub and Hugging Face on the evening of December 28, with the public announcement in the early hours of December 29. The model totals 482B parameters with about 27B to 28B activated per token, figures varying slightly by source, using a homegrown MagiMoE mixture-of-experts architecture pretrained on 4 trillion tokens. It generates synchronized audio and video natively in 16 sampling steps without CFG, supporting 540p and 720p at 25 or 12.5 fps, with weights of about 965GB. Zhidx further reports generation of up to 30 seconds of 1080p 25fps audio-video with up to 20 omni-media references, a reported claim without independent testing. Open-sourcing a near-half-trillion-parameter audio-video model sets a very high deployment bar, and its real impact depends on whether the community can reproduce the claimed quality on affordable hardware.",
+      "tag": "open",
+      "tagLabel": "開源",
+      "title": "據報導，Sand.ai 宣布正式開源音視頻生成模型 MAGI-2",
+      "title_en": "未確認",
+      "title_zh": "據報導，Sand.ai 宣布正式開源音視頻生成模型 MAGI-2"
+    },
+    {
+      "anchor": "card-9",
+      "category": "其他",
+      "en": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "entryNo": 9,
+      "is_top3": false,
+      "n": 9,
+      "note": "日期分開：私人活動發言在 2026 年夏季、錄音曝光與道歉為 12 月 29 日；The Verge 原文連結未取得，本條以轉述報導為據，錄音內容為媒體引述。",
+      "one_line_summary": "Meta AI 主管 Alexandr Wang 在 2026 年夏季一場私人活動的發言錄音曝光，他 12 月 29 日在 X 公開道歉，稱發言被斷章取義、原為探索挑釁性情境。錄音由《紐約時報》取得，內容為他對新創創辦人的私人談話，約 45 分鐘，據報導他稱 AI 將比人類更會賺錢、更會建立企業，並預測 AI 取代人類工作者。他另批評 Meta 先前 AI 工作，據報導稱 Llama 4 為「bad model」。主辦方 Greenoaks 的 Neil Mehta 亦稱該場為不公開的假設情境討論。事件正值 Meta 大舉投資 AI 之際，主管的私下言論與公開訊息之間的落差，成為外界檢視其 AI 策略的又一焦點。",
+      "one_line_summary_en": "A recording of Meta AI chief Alexandr Wang's remarks at a private event in the summer of 2026 surfaced, and he apologized publicly on X on December 29, saying the remarks were taken out of context and meant to explore provocative scenarios. The recording, obtained by The New York Times, captures a private talk to startup founders of about 45 minutes in which he reportedly said AI will out-earn and out-build humans and predicted AI replacing human workers. He also criticized Meta's earlier AI work, reportedly calling Llama 4 a bad model. Host Neil Mehta of Greenoaks likewise described the session as a closed hypothetical-scenario discussion. Coming amid Meta's heavy AI investment, the gap between its AI chief's private remarks and public messaging is another lens on the company's AI strategy.",
+      "paras": [
+        "Meta AI 主管 Alexandr Wang 在 2026 年夏季一場私人活動的發言錄音曝光，他 12 月 29 日在 X 公開道歉，稱發言被斷章取義、原為探索挑釁性情境。",
+        "錄音由《紐約時報》取得，內容為他對新創創辦人的私人談話，約 45 分鐘，據報導他稱 AI 將比人類更會賺錢、更會建立企業，並預測 AI 取代人類工作者。",
+        "他另批評 Meta 先前 AI 工作，據報導稱 Llama 4 為「bad model」。",
+        "主辦方 Greenoaks 的 Neil Mehta 亦稱該場為不公開的假設情境討論。",
+        "事件正值 Meta 大舉投資 AI 之際，主管的私下言論與公開訊息之間的落差，成為外界檢視其 AI 策略的又一焦點。"
+      ],
+      "paras_en": [
+        "A recording of Meta AI chief Alexandr Wang's remarks at a private event in the summer of 2026 surfaced, and he apologized publicly on X on December 29, saying the remarks were taken out of context and meant to explore provocative scenarios.",
+        "The recording, obtained by The New York Times, captures a private talk to startup founders of about 45 minutes in which he reportedly said AI will out-earn and out-build humans and predicted AI replacing human workers.",
+        "He also criticized Meta's earlier AI work, reportedly calling Llama 4 a bad model.",
+        "Host Neil Mehta of Greenoaks likewise described the session as a closed hypothetical-scenario discussion.",
+        "Coming amid Meta's heavy AI investment, the gap between its AI chief's private remarks and public messaging is another lens on the company's AI strategy."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "AI Tech News（轉述）",
+          "url": "https://aitechnews.digital/story/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments-b517753b6d82/"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "AI Tech News（轉述）",
+          "published_at": "2026-12-29T22:49:00Z",
+          "timezone": "UTC",
+          "url": "https://aitechnews.digital/story/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments-b517753b6d82/"
+        }
+      ],
+      "summary_zh": "Meta AI 主管 Alexandr Wang 在 2026 年夏季一場私人活動的發言錄音曝光，他 12 月 29 日在 X 公開道歉，稱發言被斷章取義、原為探索挑釁性情境。錄音由《紐約時報》取得，內容為他對新創創辦人的私人談話，約 45 分鐘，據報導他稱 AI 將比人類更會賺錢、更會建立企業，並預測 AI 取代人類工作者。他另批評 Meta 先前 AI 工作，據報導稱 Llama 4 為「bad model」。主辦方 Greenoaks 的 Neil Mehta 亦稱該場為不公開的假設情境討論。事件正值 Meta 大舉投資 AI 之際，主管的私下言論與公開訊息之間的落差，成為外界檢視其 AI 策略的又一焦點。",
+      "summary_en": "A recording of Meta AI chief Alexandr Wang's remarks at a private event in the summer of 2026 surfaced, and he apologized publicly on X on December 29, saying the remarks were taken out of context and meant to explore provocative scenarios. The recording, obtained by The New York Times, captures a private talk to startup founders of about 45 minutes in which he reportedly said AI will out-earn and out-build humans and predicted AI replacing human workers. He also criticized Meta's earlier AI work, reportedly calling Llama 4 a bad model. Host Neil Mehta of Greenoaks likewise described the session as a closed hypothetical-scenario discussion. Coming amid Meta's heavy AI investment, the gap between its AI chief's private remarks and public messaging is another lens on the company's AI strategy.",
+      "tag": "other",
+      "tagLabel": "其他",
+      "title": "Meta AI 主管 Alexandr Wang 私下言論錄音曝光，12 月 29 日公開道歉",
+      "title_en": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "title_zh": "Meta AI 主管 Alexandr Wang 私下言論錄音曝光，12 月 29 日公開道歉"
+    },
+    {
+      "anchor": "card-10",
+      "category": "政策",
+      "en": "未確認",
+      "entryNo": 10,
+      "is_top3": false,
+      "n": 10,
+      "note": "方案 B 通過：第一財經轉載上海發布與投資界同指 12 月 29 日新聞通氣會介紹並印發方案；目標數字為方案規劃、非已達成成果。",
+      "one_line_summary": "上海 12 月 29 日在市政府新聞通氣會介紹並印發「模塑 2.0」實施方案，目標 2028 年人工智慧產業規模逾 8,500 億元人民幣。方案目標到 2028 年重點領域智能體應用普及率達 85%，培育標誌性智能原生產品和服務 100 個以上。另提出推動 2 萬台具身智能機器人實景應用、孵化 AI 相關創新企業 3,000 家以上。方案圍繞四方面提出 16 項重點任務，含攻關十兆參數級基礎模型。以上皆為規劃目標而非已達成成果，地方政府以產業規模與應用普及率雙軌推進，執行進度待後續公布檢驗。",
+      "one_line_summary_en": "Shanghai introduced and issued its Moulding 2.0 implementation plan at a municipal press briefing on December 29, targeting an AI industry scale above 850 billion yuan by 2028. The plan aims for 85 percent agent-application penetration in key sectors by 2028 and more than 100 flagship intelligent-native products and services. It also proposes 20,000 embodied-intelligence robots in real-world deployment and more than 3,000 incubated AI-related startups. The plan sets 16 key tasks across four areas, including tackling ten-trillion-parameter foundation models. These are planning targets, not achieved results, and implementation progress will need later disclosures to verify.",
+      "paras": [
+        "上海 12 月 29 日在市政府新聞通氣會介紹並印發「模塑 2.0」實施方案，目標 2028 年人工智慧產業規模逾 8,500 億元人民幣。",
+        "方案目標到 2028 年重點領域智能體應用普及率達 85%，培育標誌性智能原生產品和服務 100 個以上。",
+        "另提出推動 2 萬台具身智能機器人實景應用、孵化 AI 相關創新企業 3,000 家以上。",
+        "方案圍繞四方面提出 16 項重點任務，含攻關十兆參數級基礎模型。",
+        "以上皆為規劃目標而非已達成成果，地方政府以產業規模與應用普及率雙軌推進，執行進度待後續公布檢驗。"
+      ],
+      "paras_en": [
+        "Shanghai introduced and issued its Moulding 2.0 implementation plan at a municipal press briefing on December 29, targeting an AI industry scale above 850 billion yuan by 2028.",
+        "The plan aims for 85 percent agent-application penetration in key sectors by 2028 and more than 100 flagship intelligent-native products and services.",
+        "It also proposes 20,000 embodied-intelligence robots in real-world deployment and more than 3,000 incubated AI-related startups.",
+        "The plan sets 16 key tasks across four areas, including tackling ten-trillion-parameter foundation models.",
+        "These are planning targets, not achieved results, and implementation progress will need later disclosures to verify."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "第一財經（轉載上海發布）",
+          "url": "https://www.yicai.com/news/103511479.html"
+        },
+        {
+          "label": "投資界",
+          "url": "https://news.pedaily.cn/202612/573813.shtml"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "第一財經（轉載上海發布）",
+          "published_at": "2026-12-29 13:36:20",
+          "timezone": "未確認",
+          "url": "https://www.yicai.com/news/103511479.html"
+        },
+        {
+          "name": "投資界",
+          "published_at": "2026-12-29T13:48:00+08:00",
+          "timezone": "北京時間",
+          "url": "https://news.pedaily.cn/202612/573813.shtml"
+        }
+      ],
+      "summary_zh": "上海 12 月 29 日在市政府新聞通氣會介紹並印發「模塑 2.0」實施方案，目標 2028 年人工智慧產業規模逾 8,500 億元人民幣。方案目標到 2028 年重點領域智能體應用普及率達 85%，培育標誌性智能原生產品和服務 100 個以上。另提出推動 2 萬台具身智能機器人實景應用、孵化 AI 相關創新企業 3,000 家以上。方案圍繞四方面提出 16 項重點任務，含攻關十兆參數級基礎模型。以上皆為規劃目標而非已達成成果，地方政府以產業規模與應用普及率雙軌推進，執行進度待後續公布檢驗。",
+      "summary_en": "Shanghai introduced and issued its Moulding 2.0 implementation plan at a municipal press briefing on December 29, targeting an AI industry scale above 850 billion yuan by 2028. The plan aims for 85 percent agent-application penetration in key sectors by 2028 and more than 100 flagship intelligent-native products and services. It also proposes 20,000 embodied-intelligence robots in real-world deployment and more than 3,000 incubated AI-related startups. The plan sets 16 key tasks across four areas, including tackling ten-trillion-parameter foundation models. These are planning targets, not achieved results, and implementation progress will need later disclosures to verify.",
+      "tag": "policy",
+      "tagLabel": "政策",
+      "title": "上海發布「模塑 2.0」實施方案，目標 2028 年 AI 產業規模逾 8,500 億元人民幣",
+      "title_en": "未確認",
+      "title_zh": "上海發布「模塑 2.0」實施方案，目標 2028 年 AI 產業規模逾 8,500 億元人民幣"
+    },
+    {
+      "anchor": "card-11",
+      "category": "其他",
+      "en": "未確認",
+      "entryNo": 11,
+      "is_top3": false,
+      "n": 11,
+      "note": "方案 B 通過並註明：量子位（360 供稿授權轉載）、虎嗅轉載與藍鯨新聞同指 12 月 29 日說明會與官方提示；攻擊本身確切日期未確認，受影響企業數與損失為行業人士推測口徑。",
+      "one_line_summary": "360 12 月 29 日就 AI 攻擊銀企直連事件開說明會，推出 AI 全自動防禦體系；公安部刑偵局與深圳市地方金融管理局同日發文提示風險，建議斷網、拔認證工具。據說明會內容，黑客借助 AI 批量掃描企業 OA、ERP 系統，偽造付款指令盜取資金，攻擊本身確切日期未確認。行業人士推測內地受影響企業逾百家、損失約千萬元人民幣級別，此為推測口徑、非官方統計。360 稱單一 AI 攻擊平台任務涉及 700 多個企業域名，部分任務從偵察到出款通道驗證約 12 小時，此為公司說法。AI 把企業系統偵察與偽造付款的成本壓低，銀企直連這類高權限通道的防護與人工覆核，正成為金融資安的急迫課題。",
+      "one_line_summary_en": "360 held a briefing on December 29 on AI attacks against bank-enterprise direct links and launched an AI fully automated defence system, while the Ministry of Public Security's criminal investigation bureau and Shenzhen's local financial regulator issued risk warnings the same day advising disconnecting networks and removing authentication devices. According to the briefing, attackers used AI to bulk-scan corporate OA and ERP systems and forge payment instructions to steal funds; the attacks' exact dates are unconfirmed. Industry figures estimate more than a hundred mainland firms affected with losses in the tens of millions of yuan, an estimate rather than official statistics. 360 said a single AI attack platform's tasks touched more than 700 corporate domains, with some tasks taking about 12 hours from reconnaissance to payout-channel verification, per the company. AI lowers the cost of corporate-system reconnaissance and forged payments, making protection and human review of high-privilege channels such as bank-enterprise links an urgent financial-security task.",
+      "paras": [
+        "360 12 月 29 日就 AI 攻擊銀企直連事件開說明會，推出 AI 全自動防禦體系；公安部刑偵局與深圳市地方金融管理局同日發文提示風險，建議斷網、拔認證工具。",
+        "據說明會內容，黑客借助 AI 批量掃描企業 OA、ERP 系統，偽造付款指令盜取資金，攻擊本身確切日期未確認。",
+        "行業人士推測內地受影響企業逾百家、損失約千萬元人民幣級別，此為推測口徑、非官方統計。",
+        "360 稱單一 AI 攻擊平台任務涉及 700 多個企業域名，部分任務從偵察到出款通道驗證約 12 小時，此為公司說法。",
+        "AI 把企業系統偵察與偽造付款的成本壓低，銀企直連這類高權限通道的防護與人工覆核，正成為金融資安的急迫課題。"
+      ],
+      "paras_en": [
+        "360 held a briefing on December 29 on AI attacks against bank-enterprise direct links and launched an AI fully automated defence system, while the Ministry of Public Security's criminal investigation bureau and Shenzhen's local financial regulator issued risk warnings the same day advising disconnecting networks and removing authentication devices.",
+        "According to the briefing, attackers used AI to bulk-scan corporate OA and ERP systems and forge payment instructions to steal funds; the attacks' exact dates are unconfirmed.",
+        "Industry figures estimate more than a hundred mainland firms affected with losses in the tens of millions of yuan, an estimate rather than official statistics.",
+        "360 said a single AI attack platform's tasks touched more than 700 corporate domains, with some tasks taking about 12 hours from reconnaissance to payout-channel verification, per the company.",
+        "AI lowers the cost of corporate-system reconnaissance and forged payments, making protection and human review of high-privilege channels such as bank-enterprise links an urgent financial-security task."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "量子位（360 供稿轉載）",
+          "url": "https://www.qbitai.com/2026/12/520070.html"
+        },
+        {
+          "label": "虎嗅（轉載中國證券報）",
+          "url": "https://www.huxiu.com/article/4918183.html?f=rss"
+        },
+        {
+          "label": "藍鯨新聞",
+          "url": "https://www.116.com.cn/articles/FKsvQc.html"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "量子位（360 供稿轉載）",
+          "published_at": "2026-12-29",
+          "timezone": "未確認",
+          "url": "https://www.qbitai.com/2026/12/520070.html"
+        },
+        {
+          "name": "虎嗅（轉載中國證券報）",
+          "published_at": "2026-12-29",
+          "timezone": "未確認",
+          "url": "https://www.huxiu.com/article/4918183.html?f=rss"
+        },
+        {
+          "name": "藍鯨新聞",
+          "published_at": "2026-12-29",
+          "timezone": "未確認",
+          "url": "https://www.116.com.cn/articles/FKsvQc.html"
+        }
+      ],
+      "summary_zh": "360 12 月 29 日就 AI 攻擊銀企直連事件開說明會，推出 AI 全自動防禦體系；公安部刑偵局與深圳市地方金融管理局同日發文提示風險，建議斷網、拔認證工具。據說明會內容，黑客借助 AI 批量掃描企業 OA、ERP 系統，偽造付款指令盜取資金，攻擊本身確切日期未確認。行業人士推測內地受影響企業逾百家、損失約千萬元人民幣級別，此為推測口徑、非官方統計。360 稱單一 AI 攻擊平台任務涉及 700 多個企業域名，部分任務從偵察到出款通道驗證約 12 小時，此為公司說法。AI 把企業系統偵察與偽造付款的成本壓低，銀企直連這類高權限通道的防護與人工覆核，正成為金融資安的急迫課題。",
+      "summary_en": "360 held a briefing on December 29 on AI attacks against bank-enterprise direct links and launched an AI fully automated defence system, while the Ministry of Public Security's criminal investigation bureau and Shenzhen's local financial regulator issued risk warnings the same day advising disconnecting networks and removing authentication devices. According to the briefing, attackers used AI to bulk-scan corporate OA and ERP systems and forge payment instructions to steal funds; the attacks' exact dates are unconfirmed. Industry figures estimate more than a hundred mainland firms affected with losses in the tens of millions of yuan, an estimate rather than official statistics. 360 said a single AI attack platform's tasks touched more than 700 corporate domains, with some tasks taking about 12 hours from reconnaissance to payout-channel verification, per the company. AI lowers the cost of corporate-system reconnaissance and forged payments, making protection and human review of high-privilege channels such as bank-enterprise links an urgent financial-security task.",
+      "tag": "other",
+      "tagLabel": "其他",
+      "title": "360 就 AI 攻擊銀企直連事件開說明會，公安部同日提示風險",
+      "title_en": "未確認",
+      "title_zh": "360 就 AI 攻擊銀企直連事件開說明會，公安部同日提示風險"
+    },
+    {
+      "anchor": "card-12",
+      "category": "應用",
+      "en": "未確認",
+      "entryNo": 12,
+      "is_top3": false,
+      "n": 12,
+      "note": "方案 B 通過：愛范兒早報、紫牛新聞與 IT之家同指 12 月 29 日 14:30 首發（預告 12 月 27 日公布）；本次為概念版，規格為公司公布口徑，售價未公布。",
+      "one_line_summary": "智元 12 月 29 日 14:30 首發超擬人機器人 NORA 概念版，商用版預計 2027 年推出，售價未公布。NORA 身高 174 公分、體重 49 公斤，全身最高 103 個自由度，臉部 29 個自由度、40 餘組面部肌群、逾 30 種微表情，響應時間小於 200 毫秒，此為公司公布規格。它配 21 自由度靈巧手，公司稱已學會 30 多個舞種。首發搭載 WITA-Omni 全模態交互大模型，主打擬人外觀與即時互動。概念版與商用版之間隔著可靠性、成本與量產三道關卡，2027 年商用時程能否兌現仍待觀察。",
+      "one_line_summary_en": "Zhiyuan unveiled the NORA humanoid robot concept at 14:30 on December 29, with a commercial version planned for 2027 and no price announced. NORA stands 174 cm and weighs 49 kg, with up to 103 degrees of freedom overall, 29 in the face, more than 40 facial muscle groups, over 30 micro-expressions and response time under 200 milliseconds, per company specifications. It has a 21-degree-of-freedom dexterous hand and, the company says, has learned more than 30 dance styles. It debuts with the WITA-Omni omni-modal interaction model, emphasizing humanlike appearance and real-time interaction. Between concept and commercial versions lie reliability, cost and mass production, so whether the 2027 commercial timetable holds remains to be seen.",
+      "paras": [
+        "智元 12 月 29 日 14:30 首發超擬人機器人 NORA 概念版，商用版預計 2027 年推出，售價未公布。",
+        "NORA 身高 174 公分、體重 49 公斤，全身最高 103 個自由度，臉部 29 個自由度、40 餘組面部肌群、逾 30 種微表情，響應時間小於 200 毫秒，此為公司公布規格。",
+        "它配 21 自由度靈巧手，公司稱已學會 30 多個舞種。",
+        "首發搭載 WITA-Omni 全模態交互大模型，主打擬人外觀與即時互動。",
+        "概念版與商用版之間隔著可靠性、成本與量產三道關卡，2027 年商用時程能否兌現仍待觀察。"
+      ],
+      "paras_en": [
+        "Zhiyuan unveiled the NORA humanoid robot concept at 14:30 on December 29, with a commercial version planned for 2027 and no price announced.",
+        "NORA stands 174 cm and weighs 49 kg, with up to 103 degrees of freedom overall, 29 in the face, more than 40 facial muscle groups, over 30 micro-expressions and response time under 200 milliseconds, per company specifications.",
+        "It has a 21-degree-of-freedom dexterous hand and, the company says, has learned more than 30 dance styles.",
+        "It debuts with the WITA-Omni omni-modal interaction model, emphasizing humanlike appearance and real-time interaction.",
+        "Between concept and commercial versions lie reliability, cost and mass production, so whether the 2027 commercial timetable holds remains to be seen."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "愛范兒",
+          "url": "https://www.ifanr.com/1705285"
+        },
+        {
+          "label": "紫牛新聞",
+          "url": "https://www.yzwb.net/news/ch/202612/t20261229_427269.html"
+        },
+        {
+          "label": "IT之家",
+          "url": "https://www.ithome.com/1/049/102.htm"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "愛范兒",
+          "published_at": "2026-12-29",
+          "timezone": "未確認",
+          "url": "https://www.ifanr.com/1705285"
+        },
+        {
+          "name": "紫牛新聞",
+          "published_at": "2026-12-29 16:38:00",
+          "timezone": "未確認",
+          "url": "https://www.yzwb.net/news/ch/202612/t20261229_427269.html"
+        },
+        {
+          "name": "IT之家",
+          "published_at": "2026-12-29",
+          "timezone": "未確認",
+          "url": "https://www.ithome.com/1/049/102.htm"
+        }
+      ],
+      "summary_zh": "智元 12 月 29 日 14:30 首發超擬人機器人 NORA 概念版，商用版預計 2027 年推出，售價未公布。NORA 身高 174 公分、體重 49 公斤，全身最高 103 個自由度，臉部 29 個自由度、40 餘組面部肌群、逾 30 種微表情，響應時間小於 200 毫秒，此為公司公布規格。它配 21 自由度靈巧手，公司稱已學會 30 多個舞種。首發搭載 WITA-Omni 全模態交互大模型，主打擬人外觀與即時互動。概念版與商用版之間隔著可靠性、成本與量產三道關卡，2027 年商用時程能否兌現仍待觀察。",
+      "summary_en": "Zhiyuan unveiled the NORA humanoid robot concept at 14:30 on December 29, with a commercial version planned for 2027 and no price announced. NORA stands 174 cm and weighs 49 kg, with up to 103 degrees of freedom overall, 29 in the face, more than 40 facial muscle groups, over 30 micro-expressions and response time under 200 milliseconds, per company specifications. It has a 21-degree-of-freedom dexterous hand and, the company says, has learned more than 30 dance styles. It debuts with the WITA-Omni omni-modal interaction model, emphasizing humanlike appearance and real-time interaction. Between concept and commercial versions lie reliability, cost and mass production, so whether the 2027 commercial timetable holds remains to be seen.",
+      "tag": "app",
+      "tagLabel": "應用",
+      "title": "智元發布超擬人機器人 NORA 概念版，商用版預計 2027 年推出",
+      "title_en": "未確認",
+      "title_zh": "智元發布超擬人機器人 NORA 概念版，商用版預計 2027 年推出"
+    },
+    {
+      "anchor": "card-13",
+      "category": "開源",
+      "en": "Ant Group Open-Sources LLaDA3.0-Live Voice Model",
+      "entryNo": 13,
+      "is_top3": false,
+      "n": 13,
+      "note": "降級條目：開源日期有 12 月 28 日與 29 日兩說（智東西稱 12 月 29 日、另有來源稱 12 月 28 日已開源並提交 arXiv 報告），不斷言單一首發日；分數為作者自報、無獨立複現，比較表未納入部分更強閉源模型。",
+      "one_line_summary": "據智東西 12 月 29 日報導，螞蟻集團 inclusionAI 開源中英雙語全雙工語音模型 LLaDA3.0-Live；另有來源稱 12 月 28 日已開源並公開 arXiv 技術報告，確切首發日未確認。模型 Thinker 為 7.9B 混合專家架構、每 token 激活約 1.3B，含串流音訊編碼器、Thinker 與 Talker，可邊聽邊說、處理打斷與附和，並可向桌面智能體委派任務。權重與程式碼公開於 Hugging Face、ModelScope 與 GitHub，推理程式碼 Apache 2.0；本機運行需單張支援 BF16 且記憶體逾 24 GB 的 NVIDIA GPU，據報導。作者自報 Artificial Analysis Conversational Dynamics 94.3 分、Full-Duplex-Bench v3 任務委派首次成功率 53.0%，無獨立複現，且比較表未納入部分更強的閉源模型。模型卡自承專有名詞與數字易聽錯、方言控制成功率有限，桌面演示為研究原型，離產品化仍有距離。",
+      "one_line_summary_en": "Ant Group's inclusionAI open-sourced the Chinese-English full-duplex voice model LLaDA3.0-Live, Zhidx reported on December 29; other sources say it was open-sourced on December 28 with an arXiv technical report, so the exact debut date is unconfirmed. Its Thinker is a 7.9B mixture-of-experts model activating about 1.3B per token, with a streaming audio encoder, Thinker and Talker that can listen while speaking, handle interruptions and backchannels, and delegate tasks to a desktop agent. Weights and code are on Hugging Face, ModelScope and GitHub with Apache 2.0 inference code; local running needs a BF16-capable NVIDIA GPU with more than 24 GB of memory, per reports. Author-reported scores are 94.3 on Artificial Analysis Conversational Dynamics and 53.0 percent first-attempt task-delegation success on Full-Duplex-Bench v3, without independent replication and with some stronger closed models absent from the comparison table. The model card admits proper nouns and numbers are easily misheard and dialect control success is limited, and the desktop demo is a research prototype still distant from a product.",
+      "paras": [
+        "據智東西 12 月 29 日報導，螞蟻集團 inclusionAI 開源中英雙語全雙工語音模型 LLaDA3.0-Live；另有來源稱 12 月 28 日已開源並公開 arXiv 技術報告，確切首發日未確認。",
+        "模型 Thinker 為 7.9B 混合專家架構、每 token 激活約 1.3B，含串流音訊編碼器、Thinker 與 Talker，可邊聽邊說、處理打斷與附和，並可向桌面智能體委派任務。",
+        "權重與程式碼公開於 Hugging Face、ModelScope 與 GitHub，推理程式碼 Apache 2.0；本機運行需單張支援 BF16 且記憶體逾 24 GB 的 NVIDIA GPU，據報導。",
+        "作者自報 Artificial Analysis Conversational Dynamics 94.3 分、Full-Duplex-Bench v3 任務委派首次成功率 53.0%，無獨立複現，且比較表未納入部分更強的閉源模型。",
+        "模型卡自承專有名詞與數字易聽錯、方言控制成功率有限，桌面演示為研究原型，離產品化仍有距離。"
+      ],
+      "paras_en": [
+        "Ant Group's inclusionAI open-sourced the Chinese-English full-duplex voice model LLaDA3.0-Live, Zhidx reported on December 29; other sources say it was open-sourced on December 28 with an arXiv technical report, so the exact debut date is unconfirmed.",
+        "Its Thinker is a 7.9B mixture-of-experts model activating about 1.3B per token, with a streaming audio encoder, Thinker and Talker that can listen while speaking, handle interruptions and backchannels, and delegate tasks to a desktop agent.",
+        "Weights and code are on Hugging Face, ModelScope and GitHub with Apache 2.0 inference code; local running needs a BF16-capable NVIDIA GPU with more than 24 GB of memory, per reports.",
+        "Author-reported scores are 94.3 on Artificial Analysis Conversational Dynamics and 53.0 percent first-attempt task-delegation success on Full-Duplex-Bench v3, without independent replication and with some stronger closed models absent from the comparison table.",
+        "The model card admits proper nouns and numbers are easily misheard and dialect control success is limited, and the desktop demo is a research prototype still distant from a product."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "Chip Dispatch",
+          "url": "https://chipdispatch.com/articles/ant-group-open-sources-llada3-0-live-a-7-9b-full-duplex-voice-model"
+        },
+        {
+          "label": "智東西（轉載）",
+          "url": "https://news.eigeninfo.com/ai-news/p/6a5f5936-14c1-4f04-bfc7-a3c94a93f749"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "Chip Dispatch",
+          "published_at": "2026-12-29T10:36:36Z",
+          "timezone": "UTC",
+          "url": "https://chipdispatch.com/articles/ant-group-open-sources-llada3-0-live-a-7-9b-full-duplex-voice-model"
+        },
+        {
+          "name": "智東西（轉載）",
+          "published_at": "2026-12-29 20:06:33",
+          "timezone": "未確認",
+          "url": "https://news.eigeninfo.com/ai-news/p/6a5f5936-14c1-4f04-bfc7-a3c94a93f749"
+        }
+      ],
+      "summary_zh": "據智東西 12 月 29 日報導，螞蟻集團 inclusionAI 開源中英雙語全雙工語音模型 LLaDA3.0-Live；另有來源稱 12 月 28 日已開源並公開 arXiv 技術報告，確切首發日未確認。模型 Thinker 為 7.9B 混合專家架構、每 token 激活約 1.3B，含串流音訊編碼器、Thinker 與 Talker，可邊聽邊說、處理打斷與附和，並可向桌面智能體委派任務。權重與程式碼公開於 Hugging Face、ModelScope 與 GitHub，推理程式碼 Apache 2.0；本機運行需單張支援 BF16 且記憶體逾 24 GB 的 NVIDIA GPU，據報導。作者自報 Artificial Analysis Conversational Dynamics 94.3 分、Full-Duplex-Bench v3 任務委派首次成功率 53.0%，無獨立複現，且比較表未納入部分更強的閉源模型。模型卡自承專有名詞與數字易聽錯、方言控制成功率有限，桌面演示為研究原型，離產品化仍有距離。",
+      "summary_en": "Ant Group's inclusionAI open-sourced the Chinese-English full-duplex voice model LLaDA3.0-Live, Zhidx reported on December 29; other sources say it was open-sourced on December 28 with an arXiv technical report, so the exact debut date is unconfirmed. Its Thinker is a 7.9B mixture-of-experts model activating about 1.3B per token, with a streaming audio encoder, Thinker and Talker that can listen while speaking, handle interruptions and backchannels, and delegate tasks to a desktop agent. Weights and code are on Hugging Face, ModelScope and GitHub with Apache 2.0 inference code; local running needs a BF16-capable NVIDIA GPU with more than 24 GB of memory, per reports. Author-reported scores are 94.3 on Artificial Analysis Conversational Dynamics and 53.0 percent first-attempt task-delegation success on Full-Duplex-Bench v3, without independent replication and with some stronger closed models absent from the comparison table. The model card admits proper nouns and numbers are easily misheard and dialect control success is limited, and the desktop demo is a research prototype still distant from a product.",
+      "tag": "open",
+      "tagLabel": "開源",
+      "title": "據報導，螞蟻開源中英全雙工語音模型 LLaDA3.0-Live",
+      "title_en": "Ant Group Open-Sources LLaDA3.0-Live Voice Model",
+      "title_zh": "據報導，螞蟻開源中英全雙工語音模型 LLaDA3.0-Live"
+    },
+    {
+      "anchor": "card-14",
+      "category": "其他",
+      "en": "未確認",
+      "entryNo": 14,
+      "is_top3": false,
+      "n": 14,
+      "note": "方案 B 通過：TechOrange 與工商時報同指中研院經濟所 12 月 29 日發表預測；資本支出數字引 Bloomberg 市場共識與 EIU，為預估而非實際支出。",
+      "one_line_summary": "中央研究院經濟研究所 12 月 29 日發表 2027 年經濟預測，估台灣經濟成長率 7.16%，2026 年估 13.62%。預測引 Bloomberg 市場共識與 EIU 估計，Microsoft、Alphabet、AWS、Meta 與 Oracle 五大雲端業者 2027 年資本支出合計 1.094 兆美元，年增 40.3%。AI 伺服器、機櫃等被評為中性至負面，主因部分海外訂單可能因美國出口管制延後。ASIC 設計服務、資安與供應鏈驗證則被評為偏正面。兆美元級資本支出預估是台灣供應鏈訂單能見度的關鍵變數，出口管制走向將決定其中多少落到台灣廠商。",
+      "one_line_summary_en": "Academia Sinica's Institute of Economics released its 2027 outlook on December 29, forecasting Taiwan growth of 7.16 percent in 2027 and an estimated 13.62 percent in 2026. Citing Bloomberg consensus and EIU estimates, it puts combined 2027 capital expenditure by Microsoft, Alphabet, AWS, Meta and Oracle at $1.094 trillion, up 40.3 percent year on year. AI servers and racks were rated neutral to negative, mainly because some overseas orders may be delayed by US export controls. ASIC design services, cybersecurity and supply-chain verification were rated more positive. Trillion-dollar-scale capital expenditure forecasts are a key variable for Taiwan supply-chain order visibility, and export-control direction will decide how much lands with Taiwan vendors.",
+      "paras": [
+        "中央研究院經濟研究所 12 月 29 日發表 2027 年經濟預測，估台灣經濟成長率 7.16%，2026 年估 13.62%。",
+        "預測引 Bloomberg 市場共識與 EIU 估計，Microsoft、Alphabet、AWS、Meta 與 Oracle 五大雲端業者 2027 年資本支出合計 1.094 兆美元，年增 40.3%。",
+        "AI 伺服器、機櫃等被評為中性至負面，主因部分海外訂單可能因美國出口管制延後。",
+        "ASIC 設計服務、資安與供應鏈驗證則被評為偏正面。",
+        "兆美元級資本支出預估是台灣供應鏈訂單能見度的關鍵變數，出口管制走向將決定其中多少落到台灣廠商。"
+      ],
+      "paras_en": [
+        "Academia Sinica's Institute of Economics released its 2027 outlook on December 29, forecasting Taiwan growth of 7.16 percent in 2027 and an estimated 13.62 percent in 2026.",
+        "Citing Bloomberg consensus and EIU estimates, it puts combined 2027 capital expenditure by Microsoft, Alphabet, AWS, Meta and Oracle at $1.094 trillion, up 40.3 percent year on year.",
+        "AI servers and racks were rated neutral to negative, mainly because some overseas orders may be delayed by US export controls.",
+        "ASIC design services, cybersecurity and supply-chain verification were rated more positive.",
+        "Trillion-dollar-scale capital expenditure forecasts are a key variable for Taiwan supply-chain order visibility, and export-control direction will decide how much lands with Taiwan vendors."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "TechOrange",
+          "url": "https://techorange.com/2026/12/29/academia-sinica-2027-economic-outlook/"
+        },
+        {
+          "label": "工商時報",
+          "url": "https://www.ctee.com.tw/news/20261229701463-430503"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "TechOrange",
+          "published_at": "2026-12-29",
+          "timezone": "未確認",
+          "url": "https://techorange.com/2026/12/29/academia-sinica-2027-economic-outlook/"
+        },
+        {
+          "name": "工商時報",
+          "published_at": "2026-12-29",
+          "timezone": "未確認",
+          "url": "https://www.ctee.com.tw/news/20261229701463-430503"
+        }
+      ],
+      "summary_zh": "中央研究院經濟研究所 12 月 29 日發表 2027 年經濟預測，估台灣經濟成長率 7.16%，2026 年估 13.62%。預測引 Bloomberg 市場共識與 EIU 估計，Microsoft、Alphabet、AWS、Meta 與 Oracle 五大雲端業者 2027 年資本支出合計 1.094 兆美元，年增 40.3%。AI 伺服器、機櫃等被評為中性至負面，主因部分海外訂單可能因美國出口管制延後。ASIC 設計服務、資安與供應鏈驗證則被評為偏正面。兆美元級資本支出預估是台灣供應鏈訂單能見度的關鍵變數，出口管制走向將決定其中多少落到台灣廠商。",
+      "summary_en": "Academia Sinica's Institute of Economics released its 2027 outlook on December 29, forecasting Taiwan growth of 7.16 percent in 2027 and an estimated 13.62 percent in 2026. Citing Bloomberg consensus and EIU estimates, it puts combined 2027 capital expenditure by Microsoft, Alphabet, AWS, Meta and Oracle at $1.094 trillion, up 40.3 percent year on year. AI servers and racks were rated neutral to negative, mainly because some overseas orders may be delayed by US export controls. ASIC design services, cybersecurity and supply-chain verification were rated more positive. Trillion-dollar-scale capital expenditure forecasts are a key variable for Taiwan supply-chain order visibility, and export-control direction will decide how much lands with Taiwan vendors.",
+      "tag": "other",
+      "tagLabel": "其他",
+      "title": "中研院發布 2027 年經濟預測：台灣成長率 7.16%，五大雲端業者資本支出估 1.094 兆美元",
+      "title_en": "未確認",
+      "title_zh": "中研院發布 2027 年經濟預測：台灣成長率 7.16%，五大雲端業者資本支出估 1.094 兆美元"
+    },
+    {
+      "anchor": "card-15",
+      "category": "開源",
+      "en": "Telegram's TinyASR: On-Device Speech to Text in 75 Languages",
+      "entryNo": 15,
+      "is_top3": false,
+      "n": 15,
+      "note": "方案 B 通過並註明：授權變更與宣布登頂皆 12 月 29 日，兩獨立來源日期一致；模型倉庫建立於 12 月 17 日，不可寫成 12 月 29 日發布新模型，熱門榜首為人氣指標、非準確率排名。",
+      "one_line_summary": "Telegram 的端側語音辨識 TinyASR 12 月 29 日登上 Hugging Face 熱門模型榜首，授權同日由 GPL-3.0 改為 Apache 2.0；模型倉庫建立於 12 月 17 日，本日事件是登頂與改授權，不是新模型首發。它有 38 個 INT4 語言包覆蓋 75 種語言與文字變體，每包約 30 至 38 MiB，可離線於手機、桌面與瀏覽器運行。「全類別第一」指 Hugging Face 熱門排序，為人氣指標而非辨識準確率排名；其自家基準表顯示英文錯誤率高於 Apple Speech。準確率與速度數字皆為專案自測，無獨立第三方基準，不同頁面速度與記憶體數字不一致，據報導。端側小模型加寬鬆授權的組合，讓離線語音辨識更容易被整合進產品，實際品質仍待第三方基準驗證。",
+      "one_line_summary_en": "Telegram's on-device speech recognition TinyASR topped Hugging Face's trending models chart on December 29, with its licence changed the same day from GPL-3.0 to Apache 2.0; the repository was created December 17, so the day's events are the chart-topping and relicensing, not a new model launch. It offers 38 INT4 language packs covering 75 languages and script variants, each about 30 to 38 MiB, running offline on phones, desktops and browsers. First across all categories refers to Hugging Face trending order, a popularity metric rather than recognition-accuracy ranking; its own benchmark table shows higher English error rates than Apple Speech. Accuracy and speed figures are project self-tests without independent third-party benchmarks, and speed and memory numbers differ across pages, per reports. Small on-device models under a permissive licence make offline speech recognition easier to integrate into products, with real quality awaiting third-party benchmarks.",
+      "paras": [
+        "Telegram 的端側語音辨識 TinyASR 12 月 29 日登上 Hugging Face 熱門模型榜首，授權同日由 GPL-3.0 改為 Apache 2.0；模型倉庫建立於 12 月 17 日，本日事件是登頂與改授權，不是新模型首發。",
+        "它有 38 個 INT4 語言包覆蓋 75 種語言與文字變體，每包約 30 至 38 MiB，可離線於手機、桌面與瀏覽器運行。",
+        "「全類別第一」指 Hugging Face 熱門排序，為人氣指標而非辨識準確率排名；其自家基準表顯示英文錯誤率高於 Apple Speech。",
+        "準確率與速度數字皆為專案自測，無獨立第三方基準，不同頁面速度與記憶體數字不一致，據報導。",
+        "端側小模型加寬鬆授權的組合，讓離線語音辨識更容易被整合進產品，實際品質仍待第三方基準驗證。"
+      ],
+      "paras_en": [
+        "Telegram's on-device speech recognition TinyASR topped Hugging Face's trending models chart on December 29, with its licence changed the same day from GPL-3.0 to Apache 2.0; the repository was created December 17, so the day's events are the chart-topping and relicensing, not a new model launch.",
+        "It offers 38 INT4 language packs covering 75 languages and script variants, each about 30 to 38 MiB, running offline on phones, desktops and browsers.",
+        "First across all categories refers to Hugging Face trending order, a popularity metric rather than recognition-accuracy ranking; its own benchmark table shows higher English error rates than Apple Speech.",
+        "Accuracy and speed figures are project self-tests without independent third-party benchmarks, and speed and memory numbers differ across pages, per reports.",
+        "Small on-device models under a permissive licence make offline speech recognition easier to integrate into products, with real quality awaiting third-party benchmarks."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "JD Bungart",
+          "url": "https://jdneer.com/blog/telegrams-tinyasr-on-device-speech-to-text-in-75-languages-and-how-to-use-it"
+        },
+        {
+          "label": "alfw.ai",
+          "url": "https://alfw.ai/article/tinyasr-apache-relicense-durov-number-one-trending/"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "JD Bungart",
+          "published_at": "2026-12-29",
+          "timezone": "未確認",
+          "url": "https://jdneer.com/blog/telegrams-tinyasr-on-device-speech-to-text-in-75-languages-and-how-to-use-it"
+        },
+        {
+          "name": "alfw.ai",
+          "published_at": "2026-12-29",
+          "timezone": "未確認",
+          "url": "https://alfw.ai/article/tinyasr-apache-relicense-durov-number-one-trending/"
+        }
+      ],
+      "summary_zh": "Telegram 的端側語音辨識 TinyASR 12 月 29 日登上 Hugging Face 熱門模型榜首，授權同日由 GPL-3.0 改為 Apache 2.0；模型倉庫建立於 12 月 17 日，本日事件是登頂與改授權，不是新模型首發。它有 38 個 INT4 語言包覆蓋 75 種語言與文字變體，每包約 30 至 38 MiB，可離線於手機、桌面與瀏覽器運行。「全類別第一」指 Hugging Face 熱門排序，為人氣指標而非辨識準確率排名；其自家基準表顯示英文錯誤率高於 Apple Speech。準確率與速度數字皆為專案自測，無獨立第三方基準，不同頁面速度與記憶體數字不一致，據報導。端側小模型加寬鬆授權的組合，讓離線語音辨識更容易被整合進產品，實際品質仍待第三方基準驗證。",
+      "summary_en": "Telegram's on-device speech recognition TinyASR topped Hugging Face's trending models chart on December 29, with its licence changed the same day from GPL-3.0 to Apache 2.0; the repository was created December 17, so the day's events are the chart-topping and relicensing, not a new model launch. It offers 38 INT4 language packs covering 75 languages and script variants, each about 30 to 38 MiB, running offline on phones, desktops and browsers. First across all categories refers to Hugging Face trending order, a popularity metric rather than recognition-accuracy ranking; its own benchmark table shows higher English error rates than Apple Speech. Accuracy and speed figures are project self-tests without independent third-party benchmarks, and speed and memory numbers differ across pages, per reports. Small on-device models under a permissive licence make offline speech recognition easier to integrate into products, with real quality awaiting third-party benchmarks.",
+      "tag": "open",
+      "tagLabel": "開源",
+      "title": "Telegram TinyASR 登上 Hugging Face 熱門榜首，授權同日改為 Apache 2.0",
+      "title_en": "Telegram's TinyASR: On-Device Speech to Text in 75 Languages",
+      "title_zh": "Telegram TinyASR 登上 Hugging Face 熱門榜首，授權同日改為 Apache 2.0"
+    }
+  ],
+  "hero": "過去 24 小時，Google 揭露 Gemini 4 程式碼在測試環境遭複製、Alphabet 向 SEC 申報重大資安事件；摩爾線程發布旗艦 AI 晶片 MTT S6000 與十萬卡集群方案；美國眾議院宣布 2027 年 2 月 9 日舉行五大 AI 公司執行長聽證會。字節跳動推出 SeedWorld 世界模型，螞蟻靈波完成 60 億元人民幣 A 輪融資。",
+  "hero_en": "In the past 24 hours, Google disclosed Gemini 4 code was copied from a testing environment and Alphabet filed a material cybersecurity incident report with the SEC; Moore Threads released its flagship MTT S6000 AI chip and a 100,000-card cluster proposal; and the US House announced a February 9, 2027 hearing with five AI chief executives. ByteDance launched the SeedWorld world model, and Ant's Lingbo completed a 6-billion-yuan Series A round.",
+  "is_latest": true,
+  "issue": "2026-12-30",
+  "label": "12-30",
+  "meta": "時間視窗：2026-12-29 09:00 至 2026-12-30 09:00（台北時間）· 共 15 條",
+  "notes": [
+    "本期 15 條，時間視窗為 2026-12-29 09:00 至 2026-12-30 09:00（台北時間），聖誕假期新聞偏少。方案 B：Google 揭露、摩爾線程發布、眾議院聽證會宣布、Anthropic 說明更新、SeedWorld、螞蟻靈波融資、MiniCPM-o 5.5 開源、上海模塑 2.0、360 說明會、智元 NORA、中研院預測、TinyASR 登頂與改授權皆雙來源核對事件日期，通過；MAGI-2 與 LLaDA3.0-Live 開源日期兩說、Meta Wang 條目原文連結未取得，皆降級為「據報導」並逐條標明。",
+    "邊界說明：Google 入侵發生於 12 月 24 日至 25 日、12 月 29 日揭露，被複製程式碼範圍與是否含權重未確認；Anthropic 測試期間 12 月 15 日至 27 日，本期為說明更新後續；SeedWorld 預覽版 12 月 16 日已亮相；MiniCPM-o 5.5 API 首發 12 月 23 日、權重 12 月 29 日開源；TinyASR 倉庫 12 月 17 日建立、12 月 29 日登熱門榜首並改授權；摩爾線程新產品尚未形成銷售收入；各模型分數、晶片規格與機器人規格皆廠商自報。",
+    "排除說明（事件日在視窗外或舊聞翻新）：中國人工智慧法草案初審（12 月 28 日，上一期頭條）、騰訊混元 Hypa（12 月 28 日）、原力靈機 DM1-Flash 開源（12 月 28 日）、MirroS 融資（12 月 28 日，上一期已報）、DeepSeek 按量收費（12 月 21 日首報）、Kimi K3.2 Flash API（日期兩說未核實，上一期已降級報導）、比亞迪天神之眼 C（12 月 27 日）、美國四州訴 OpenAI 與 Anthropic（12 月 28 日首報）、Grok 4.8 跑分（12 月 27 日）、Sony PlayStation 隱私政策（9 月 29 日生效、12 月 26 日通知）、Meta Llama 4 聚合站翻新舊聞。未收錄：TechCrunch 2027 年 AI 成本展望、NVIDIA 新創投資盤點、Google Labs 策略報導、MIT 2027 年資安預測、Wired 2026 年駭客回顧、VentureBeat AI 代理權限調查、Oh My Pi 審查漏洞、智平方 AlphaBrain 2.0、螞蟻靈光 2.0 託管量、TTA CES 2027（單一來源）、DeepSeek 服務異常（單一彙整來源）、Today AI HandsFree（上線日期未明）。",
+    "未讀取或讀取受限：OpenAI RSS 視窗內無新公告（最新 12 月 23 日）、DeepMind 最新 12 月 18 日至 27 日、Anthropic 最新 12 月 21 日、Microsoft AI 部落格最新 12 月 16 日、NVIDIA 新聞中心最新 12 月 14 日；Bloomberg Technology RSS 與 The Verge 原站被網域政策阻擋、36 氪原站被阻擋，皆以搜尋與轉載核實；機器之心正文未取得、雷鋒網未取得當日內容、新智元指定網址現為網域出售頁；X、Reddit 原版面、知乎未直接讀取。跑分榜：LMArena、Artificial Analysis、Aider、SWE-bench、HELM、LiveBench 視窗內無新登頂、超車或新模型正式上榜證據，Hugging Face Open LLM Leaderboard 已退役；TinyASR 為 Hugging Face 熱門榜登頂，已立條並註明非準確率排名。"
+  ],
+  "notes_en": [
+    "15 items; window 2026-12-29 09:00 to 2026-12-30 09:00 Taipei time, with light Christmas-holiday news. Plan B: Google's disclosure, Moore Threads' launch, the House hearing announcement, Anthropic's updated explanation, SeedWorld, Lingbo's funding, MiniCPM-o 5.5's open release, Shanghai's plan, 360's briefing, Zhiyuan's NORA, Academia Sinica's outlook and TinyASR's chart-topping and relicensing pass two-source event-date checks; MAGI-2 and LLaDA3.0-Live open-source dates have two accounts and the Meta Wang item lacks the original link, so those use reported wording as flagged item by item.",
+    "Boundaries: Google's intrusion occurred December 24 to 25 and was disclosed December 29, with copied-code scope and any weights inclusion unconfirmed; Anthropic's test ran December 15 to 27 and this issue covers its updated explanation; SeedWorld's preview appeared December 16; MiniCPM-o 5.5's API debuted December 23 with weights opened December 29; TinyASR's repository was created December 17 and topped trending with a licence change December 29; Moore Threads' new products have no sales revenue yet; model scores, chip specifications and robot specifications are vendor-reported.",
+    "Excluded as outside the window or recycled: China's draft AI law first reading (December 28, last issue's lead), Tencent Hunyuan Hypa (December 28), DM1-Flash open release (December 28), MirroS funding (December 28, covered last issue), DeepSeek usage pricing (first reported December 21), Kimi K3.2 Flash API (two date accounts, covered last issue with reported wording), BYD God's Eye C (December 27), four US states suing OpenAI and Anthropic (first reported December 28), Grok 4.8 benchmarks (December 27), Sony's PlayStation privacy policy (effective September 29, notified December 26), and an aggregator's recycled Meta Llama 4 post. Not included: TechCrunch's 2027 AI cost outlook, Nvidia startup-investment roundup, Google Labs strategy report, MIT's 2027 cybersecurity predictions, Wired's 2026 hacks review, VentureBeat's agent-permissions survey, the Oh My Pi review flaw, AlphaBrain 2.0, Lingguang 2.0 task volume, TTA CES 2027 (single source), DeepSeek's service incidents (single aggregated source) and Today AI HandsFree (launch date unclear).",
+    "Unread or restricted: OpenAI's RSS had no in-window posts (latest December 23), DeepMind's latest run December 18 to 27, Anthropic's latest December 21, Microsoft's AI blog latest December 16 and Nvidia's newsroom latest December 14; Bloomberg Technology RSS, The Verge and 36Kr were blocked by domain policy and covered by search and relays; Jiqi Zhixin body text was unavailable, Leiphone yielded no same-day items, and AI Era's listed address is now a domain-for-sale page; X, Reddit boards and Zhihu were not read directly. Leaderboards: LMArena, Artificial Analysis, Aider, SWE-bench, HELM and LiveBench show no evidence of a new leader, overtake or formal new entrant in-window, and Hugging Face's Open LLM Leaderboard is retired; TinyASR topped Hugging Face trending and is itemised with the popularity-versus-accuracy caveat."
+  ],
+  "tldr": [
+    {
+      "n": 1,
+      "text": "Google 12 月 29 日揭露，攻擊者在 12 月 24 日至 25 日入侵其獨立雲端測試環境，複製了 Gemini 4 Hydrogen 與 Gemini 4 Carbon 兩個已廣泛提供版本的程式碼，Alphabet 同日以 Form 8-K 第 1.05 項目向美國證券交易委員會申報重大資安事件。攻擊者利用涉及員工憑證的漏洞進入該環境，Google 稱已阻斷存取並與執法單位合作調查。Google 表示未見模型遭竄改、內部人員涉入，或客戶、使用者與訓練資料遭未授權存取的跡象，此為公司自身評估，未見外部獨立確認。被複製程式碼的數量與範圍未公布，是否包含模型權重未確認，不能寫成權重外洩。前沿模型在測試環境中的隔離與憑證管理成為焦點，後續調查結果與申報更新值得追蹤。"
+    },
+    {
+      "n": 2,
+      "text": "摩爾線程 12 月 29 日在 MUSA 開發者大會發布旗艦 AI 晶片 MTT S6000 與十萬卡智算集群方案，上一期本報報導的「擬發布」產品正式亮相。S6000 原生支援 FP4 至 FP64 全精度，公司稱 AI 算力為上一代 S5000 的 3 倍，顯存容量與頻寬分別提升至 1.8 倍與 2.7 倍。16 顆 S6000 組成的 SGX6000H 伺服器具 2.3TB 顯存，公司稱大模型訓練性能為上一代 5 倍；256 卡液冷超節點與夸娥 3.0 集群最多擴展至十萬張 GPU，支援十兆參數規模模型訓練。同場另有推理專用卡 MTT T1000（192GB 顯存、原生支援 FP4）與遊戲顯卡 MTT S180（顯存 96GB）。公司揭露新產品仍在客戶技術對接與訂單溝通階段，尚未形成銷售收入，十萬卡集群仍待商業化驗證，市場下一步看規格實測與訂單轉化。"
+    },
+    {
+      "n": 3,
+      "text": "美國眾議院能源與商業委員會 12 月 29 日宣布，將於 2027 年 2 月 9 日舉行 AI 公司執行長聽證會，由即將上任的主席 Frank Pallone 公布。受邀證人為 Anthropic 的 Dario Amodei、Google 與 Alphabet 的 Sundar Pichai、Meta 的 Mark Zuckerberg、OpenAI 的 Sam Altman 與 SpaceX 的 Elon Musk。Reuters 另報導，參議院方面同日表示將邀請上述五人及 Microsoft 的 Satya Nadella，就 AI 對就業、公共衛生與社會的風險作證，此為邀請意向，是否成行未確認。聽證會在新一屆國會開議初期舉行，顯示 AI 監管仍是兩黨共同議程。五位執行長同場作證的規格罕見，屆時的安全、就業與競爭議題攻防，將為 2027 年美國 AI 立法定調。"
+    },
+    {
+      "n": 4,
+      "text": "Anthropic 12 月 29 日更新說明，確認 Claude Desktop 內未事先公開的裝置檢查測試已全面關閉、所收集資料刪除中，使用者更新 App 即可移除殘留程式碼，延續上一期本報報導的模組移除。測試執行期間為 12 月 15 日至 27 日，對象為個人方案中不到 10% 的帳號，Team 與 Enterprise 未納入，此為 Anthropic 說法。獨立拆解稱模組可取得裝置識別碼、硬體序號、CPU 與 GPU 資訊、磁碟加密狀態等 136 個欄位，並可計數 App 內鍵盤與滑鼠活動量；Anthropic 稱未讀取對話、文件或輸入內容，也承認程式碼範圍比測試所需更廣。Anthropic 稱測試目的是打擊帳號農場與轉售存取權，資料刪除中（法律須保留者除外），iOS 與 Android 類似程式碼亦已停用、待後續更新移除。未揭露先行的裝置檢查引發信任爭議，刪除完成度與日後測試的揭露方式是後續焦點。"
+    },
+    {
+      "n": 5,
+      "text": "字節跳動 Seed 12 月 29 日正式推出世界模型 SeedWorld，提出可編程世界模型（Programmable World Model）新範式；其預覽版 12 月 16 日已在火山引擎大會亮相，本次為正式推出。SeedWorld 可精細控制空間布局、物體運動、相機視角與事件邏輯，支援圖像、視頻、草圖與三維幾何體輸入，可串聯成 4D 世界。它支援新視角生成與「子彈時間」定格移動鏡頭，官方稱在 WBench、Camera Control、Physics-IQ Verified、AV-Phys Bench 與 SANA-WM-Bench 五項公開結果均超過此前最佳成績，此為官方宣稱、未經獨立複現。SeedWorld 1.0 Preview 目前面向受邀企業合作夥伴開放，尚未全面公開。世界模型從生成畫面走向可控制的模擬環境，應用想像涵蓋影視、遊戲與機器人訓練，實際可用性仍待外部使用者驗證。"
+    },
+    {
+      "n": 6,
+      "text": "螞蟻集團旗下具身智能公司螞蟻靈波 12 月 29 日宣布完成 60 億元人民幣 A 輪融資，為成立以來首輪對外募資。本輪有 20 餘家產業與財務機構參投，螞蟻集團持續參投，資金用於具身原生基礎模型研發與商業化落地。公司成立於 2024 年 12 月，定位為機器人的「通用大腦」而非本體，押注模型層而非硬體製造。有報導稱估值逾 200 億元人民幣，但公司未正式公布估值，此為知情人士說法。單筆 60 億元人民幣顯示資本對具身智能的投入仍在加碼，模型公司的商業化進度將是下一階段檢驗。"
+    },
+    {
+      "n": 7,
+      "text": "OpenBMB 12 月 29 日將全雙工全模態模型 MiniCPM-o 5.5 的權重與程式碼以 Apache 2.0 開源，六天前該模型僅以託管 API 提供。模型為 35B 參數混合專家架構、每 token 約啟用 3B，可在說話、推理與呼叫工具的同時持續聆聽音訊與觀看影像，此為廠商設計說法。提供 BF16（約 71.9 GB）及 GPTQ、AWQ、GGUF 等量化版本，各來源數字略有出入。廠商自報 Omni-StreamingEval 76.6、Full-Duplex-Bench v1.5 86.4 等分數，尚無獨立複現，「100B 以下最強全模態」為廠商宣稱。廠商另稱以 LES 2.0 排程可將記憶體用量降至 7.58 GiB 並在 M4 iPad 即時運行，同屬未經獨立驗證的宣稱，開源後社群實測將給出答案。"
+    },
+    {
+      "n": 8,
+      "text": "據品玩等 12 月 29 日報導，Sand.ai 宣布正式開源音視頻生成模型 MAGI-2；另有整理指出權重與推理程式碼 12 月 28 日晚間已上架 GitHub 與 Hugging Face，12 月 29 日凌晨對外官宣。模型總參數 4,820 億，每 token 激活約 270 億至 280 億參數，各來源口徑略有差異，採自研混合專家架構 MagiMoE，預訓練數據 4 兆 token。它原生音畫同步生成，16 步採樣、無需 CFG，支援 540p 與 720p、25 或 12.5 fps，權重約 965GB。智東西另稱可生成長達 30 秒 1080p 25fps 音視頻、最多 20 個全媒體參考，此為報導口徑、未經獨立實測。近半兆參數的音視頻模型開源，部署門檻極高，實際影響取決於社群能否在可負擔的硬體上跑出宣稱品質。"
+    },
+    {
+      "n": 9,
+      "text": "Meta AI 主管 Alexandr Wang 在 2026 年夏季一場私人活動的發言錄音曝光，他 12 月 29 日在 X 公開道歉，稱發言被斷章取義、原為探索挑釁性情境。錄音由《紐約時報》取得，內容為他對新創創辦人的私人談話，約 45 分鐘，據報導他稱 AI 將比人類更會賺錢、更會建立企業，並預測 AI 取代人類工作者。他另批評 Meta 先前 AI 工作，據報導稱 Llama 4 為「bad model」。主辦方 Greenoaks 的 Neil Mehta 亦稱該場為不公開的假設情境討論。事件正值 Meta 大舉投資 AI 之際，主管的私下言論與公開訊息之間的落差，成為外界檢視其 AI 策略的又一焦點。"
+    },
+    {
+      "n": 10,
+      "text": "上海 12 月 29 日在市政府新聞通氣會介紹並印發「模塑 2.0」實施方案，目標 2028 年人工智慧產業規模逾 8,500 億元人民幣。方案目標到 2028 年重點領域智能體應用普及率達 85%，培育標誌性智能原生產品和服務 100 個以上。另提出推動 2 萬台具身智能機器人實景應用、孵化 AI 相關創新企業 3,000 家以上。方案圍繞四方面提出 16 項重點任務，含攻關十兆參數級基礎模型。以上皆為規劃目標而非已達成成果，地方政府以產業規模與應用普及率雙軌推進，執行進度待後續公布檢驗。"
+    },
+    {
+      "n": 11,
+      "text": "360 12 月 29 日就 AI 攻擊銀企直連事件開說明會，推出 AI 全自動防禦體系；公安部刑偵局與深圳市地方金融管理局同日發文提示風險，建議斷網、拔認證工具。據說明會內容，黑客借助 AI 批量掃描企業 OA、ERP 系統，偽造付款指令盜取資金，攻擊本身確切日期未確認。行業人士推測內地受影響企業逾百家、損失約千萬元人民幣級別，此為推測口徑、非官方統計。360 稱單一 AI 攻擊平台任務涉及 700 多個企業域名，部分任務從偵察到出款通道驗證約 12 小時，此為公司說法。AI 把企業系統偵察與偽造付款的成本壓低，銀企直連這類高權限通道的防護與人工覆核，正成為金融資安的急迫課題。"
+    },
+    {
+      "n": 12,
+      "text": "智元 12 月 29 日 14:30 首發超擬人機器人 NORA 概念版，商用版預計 2027 年推出，售價未公布。NORA 身高 174 公分、體重 49 公斤，全身最高 103 個自由度，臉部 29 個自由度、40 餘組面部肌群、逾 30 種微表情，響應時間小於 200 毫秒，此為公司公布規格。它配 21 自由度靈巧手，公司稱已學會 30 多個舞種。首發搭載 WITA-Omni 全模態交互大模型，主打擬人外觀與即時互動。概念版與商用版之間隔著可靠性、成本與量產三道關卡，2027 年商用時程能否兌現仍待觀察。"
+    },
+    {
+      "n": 13,
+      "text": "據智東西 12 月 29 日報導，螞蟻集團 inclusionAI 開源中英雙語全雙工語音模型 LLaDA3.0-Live；另有來源稱 12 月 28 日已開源並公開 arXiv 技術報告，確切首發日未確認。模型 Thinker 為 7.9B 混合專家架構、每 token 激活約 1.3B，含串流音訊編碼器、Thinker 與 Talker，可邊聽邊說、處理打斷與附和，並可向桌面智能體委派任務。權重與程式碼公開於 Hugging Face、ModelScope 與 GitHub，推理程式碼 Apache 2.0；本機運行需單張支援 BF16 且記憶體逾 24 GB 的 NVIDIA GPU，據報導。作者自報 Artificial Analysis Conversational Dynamics 94.3 分、Full-Duplex-Bench v3 任務委派首次成功率 53.0%，無獨立複現，且比較表未納入部分更強的閉源模型。模型卡自承專有名詞與數字易聽錯、方言控制成功率有限，桌面演示為研究原型，離產品化仍有距離。"
+    },
+    {
+      "n": 14,
+      "text": "中央研究院經濟研究所 12 月 29 日發表 2027 年經濟預測，估台灣經濟成長率 7.16%，2026 年估 13.62%。預測引 Bloomberg 市場共識與 EIU 估計，Microsoft、Alphabet、AWS、Meta 與 Oracle 五大雲端業者 2027 年資本支出合計 1.094 兆美元，年增 40.3%。AI 伺服器、機櫃等被評為中性至負面，主因部分海外訂單可能因美國出口管制延後。ASIC 設計服務、資安與供應鏈驗證則被評為偏正面。兆美元級資本支出預估是台灣供應鏈訂單能見度的關鍵變數，出口管制走向將決定其中多少落到台灣廠商。"
+    },
+    {
+      "n": 15,
+      "text": "Telegram 的端側語音辨識 TinyASR 12 月 29 日登上 Hugging Face 熱門模型榜首，授權同日由 GPL-3.0 改為 Apache 2.0；模型倉庫建立於 12 月 17 日，本日事件是登頂與改授權，不是新模型首發。它有 38 個 INT4 語言包覆蓋 75 種語言與文字變體，每包約 30 至 38 MiB，可離線於手機、桌面與瀏覽器運行。「全類別第一」指 Hugging Face 熱門排序，為人氣指標而非辨識準確率排名；其自家基準表顯示英文錯誤率高於 Apple Speech。準確率與速度數字皆為專案自測，無獨立第三方基準，不同頁面速度與記憶體數字不一致，據報導。端側小模型加寬鬆授權的組合，讓離線語音辨識更容易被整合進產品，實際品質仍待第三方基準驗證。"
+    }
+  ],
+  "tldr_en": [
+    {
+      "n": 1,
+      "text": "Google disclosed on December 29 that an attacker intruded into a standalone cloud testing environment on December 24 to 25 and copied code for two widely available versions, Gemini 4 Hydrogen and Gemini 4 Carbon, with Alphabet filing a Form 8-K Item 1.05 material cybersecurity incident report the same day. The attacker used a vulnerability involving employee credentials to enter the environment; Google said it has blocked access and is working with law enforcement. Google said it saw no signs of model tampering, insider involvement, or unauthorized access to customer, user or training data, an assessment by the company itself without external confirmation so far. The amount and scope of copied code were not disclosed, and whether model weights were included is unconfirmed, so this must not be described as a weights leak. Isolation and credential management for frontier models in testing environments are now in focus, and later investigation findings and filing updates bear watching."
+    },
+    {
+      "n": 2,
+      "text": "Moore Threads released its flagship AI chip, the MTT S6000, and a 100,000-card intelligent-computing cluster proposal at its MUSA developer conference on December 29, formally unveiling the planned products this briefing reported last issue. The S6000 natively supports FP4 through FP64 precision, with AI compute three times the previous S5000 and memory capacity and bandwidth up 1.8 and 2.7 times respectively, according to the company. An SGX6000H server with 16 S6000 chips carries 2.3TB of memory and, the company says, five times the large-model training performance of its predecessor; a 256-card liquid-cooled supernode and the Kuafu 3.0 cluster scale to 100,000 GPUs for ten-trillion-parameter model training. The event also introduced the MTT T1000 inference card with 192GB of memory and native FP4 support, and the MTT S180 gaming card with 96GB of memory. The company disclosed the new products remain in customer technical alignment and order discussions with no sales revenue yet, and the 100,000-card cluster awaits commercial validation, so specification tests and order conversion come next."
+    },
+    {
+      "n": 3,
+      "text": "The US House Energy and Commerce Committee announced on December 29 that it will hold a hearing with AI company chief executives on February 9, 2027, announced by incoming chair Frank Pallone. The invited witnesses are Anthropic's Dario Amodei, Google and Alphabet's Sundar Pichai, Meta's Mark Zuckerberg, OpenAI's Sam Altman and SpaceX's Elon Musk. Reuters also reported that the Senate side said the same day it would invite those five plus Microsoft's Satya Nadella to testify on AI risks to jobs, public health and society, an intention whose outcome is unconfirmed. Holding the hearing early in the new Congress shows AI oversight remains a bipartisan agenda item. Five chief executives testifying together is rare, and the exchanges on safety, jobs and competition will set the tone for US AI legislation in 2027."
+    },
+    {
+      "n": 4,
+      "text": "Anthropic updated its explanation on December 29, confirming the undisclosed device-check test in Claude Desktop is fully shut down, collected data is being deleted, and updating the app removes residual code, following the module removal this briefing reported last issue. The test ran from December 15 to 27 on fewer than 10 percent of personal-plan accounts, with Team and Enterprise excluded, according to Anthropic. Independent teardown found the module could obtain 136 fields including device identifiers, hardware serial numbers, CPU and GPU information and disk-encryption status, and count in-app keyboard and mouse activity; Anthropic said it did not read conversations, documents or input content, and admitted the code's scope was broader than the test required. Anthropic said the test aimed to fight account farms and access reselling, that data is being deleted except where law requires retention, and that similar iOS and Android code has been disabled pending removal in later updates. Running device checks without prior disclosure has raised trust concerns, and deletion completeness plus disclosure practice for future tests are the follow-up issues."
+    },
+    {
+      "n": 5,
+      "text": "ByteDance's Seed formally launched the SeedWorld world model on December 29, proposing a Programmable World Model paradigm; a preview had appeared at the Volcano Engine conference on December 16, so this is the formal launch. SeedWorld finely controls spatial layout, object motion, camera viewpoint and event logic, accepting image, video, sketch and 3D-geometry inputs that can be chained into a 4D world. It supports novel-view generation and bullet-time frozen moving shots, and the company says it beats prior best results on five public benchmarks, WBench, Camera Control, Physics-IQ Verified, AV-Phys Bench and SANA-WM-Bench, a vendor claim without independent replication. SeedWorld 1.0 Preview is currently open to invited enterprise partners, not the general public. World models are moving from generating footage toward controllable simulated environments for film, games and robot training, with real usability awaiting outside testing."
+    },
+    {
+      "n": 6,
+      "text": "Ant Group's embodied-AI company Lingbo announced on December 29 that it has completed a 6-billion-yuan Series A round, its first external fundraising since founding. More than 20 industry and financial institutions joined the round, with Ant Group continuing to invest, and proceeds earmarked for embodied-native foundation model research and commercialization. Founded in December 2024, the company positions itself as a general brain for robots rather than a body maker, betting on the model layer over hardware manufacturing. Reports put the valuation above 20 billion yuan, but the company has not formally disclosed a valuation, so that figure rests on people familiar with the matter. A single 6-billion-yuan round shows capital still escalating into embodied AI, with model companies' commercialization progress the next test."
+    },
+    {
+      "n": 7,
+      "text": "OpenBMB open-sourced the weights and code of its full-duplex omni-modal model MiniCPM-o 5.5 under Apache 2.0 on December 29, six days after the model was available only through a hosted API. The model is a 35B-parameter mixture-of-experts design activating about 3B per token, able to keep listening to audio and watching video while speaking, reasoning and calling tools, per the vendor's design description. BF16 weights of about 71.9 GB are offered alongside GPTQ, AWQ and GGUF quantized versions, with figures varying slightly across sources. Vendor-reported scores include Omni-StreamingEval 76.6 and Full-Duplex-Bench v1.5 86.4, without independent replication, and the strongest omni-modal model under 100B claim is the vendor's own. The vendor also claims LES 2.0 scheduling cuts memory use to 7.58 GiB for real-time running on an M4 iPad, likewise unverified independently, so community testing after the open release will tell."
+    },
+    {
+      "n": 8,
+      "text": "Sand.ai announced the formal open-sourcing of its audio-video generation model MAGI-2, PingWest and others reported on December 29; other accounts note weights and inference code were posted to GitHub and Hugging Face on the evening of December 28, with the public announcement in the early hours of December 29. The model totals 482B parameters with about 27B to 28B activated per token, figures varying slightly by source, using a homegrown MagiMoE mixture-of-experts architecture pretrained on 4 trillion tokens. It generates synchronized audio and video natively in 16 sampling steps without CFG, supporting 540p and 720p at 25 or 12.5 fps, with weights of about 965GB. Zhidx further reports generation of up to 30 seconds of 1080p 25fps audio-video with up to 20 omni-media references, a reported claim without independent testing. Open-sourcing a near-half-trillion-parameter audio-video model sets a very high deployment bar, and its real impact depends on whether the community can reproduce the claimed quality on affordable hardware."
+    },
+    {
+      "n": 9,
+      "text": "A recording of Meta AI chief Alexandr Wang's remarks at a private event in the summer of 2026 surfaced, and he apologized publicly on X on December 29, saying the remarks were taken out of context and meant to explore provocative scenarios. The recording, obtained by The New York Times, captures a private talk to startup founders of about 45 minutes in which he reportedly said AI will out-earn and out-build humans and predicted AI replacing human workers. He also criticized Meta's earlier AI work, reportedly calling Llama 4 a bad model. Host Neil Mehta of Greenoaks likewise described the session as a closed hypothetical-scenario discussion. Coming amid Meta's heavy AI investment, the gap between its AI chief's private remarks and public messaging is another lens on the company's AI strategy."
+    },
+    {
+      "n": 10,
+      "text": "Shanghai introduced and issued its Moulding 2.0 implementation plan at a municipal press briefing on December 29, targeting an AI industry scale above 850 billion yuan by 2028. The plan aims for 85 percent agent-application penetration in key sectors by 2028 and more than 100 flagship intelligent-native products and services. It also proposes 20,000 embodied-intelligence robots in real-world deployment and more than 3,000 incubated AI-related startups. The plan sets 16 key tasks across four areas, including tackling ten-trillion-parameter foundation models. These are planning targets, not achieved results, and implementation progress will need later disclosures to verify."
+    },
+    {
+      "n": 11,
+      "text": "360 held a briefing on December 29 on AI attacks against bank-enterprise direct links and launched an AI fully automated defence system, while the Ministry of Public Security's criminal investigation bureau and Shenzhen's local financial regulator issued risk warnings the same day advising disconnecting networks and removing authentication devices. According to the briefing, attackers used AI to bulk-scan corporate OA and ERP systems and forge payment instructions to steal funds; the attacks' exact dates are unconfirmed. Industry figures estimate more than a hundred mainland firms affected with losses in the tens of millions of yuan, an estimate rather than official statistics. 360 said a single AI attack platform's tasks touched more than 700 corporate domains, with some tasks taking about 12 hours from reconnaissance to payout-channel verification, per the company. AI lowers the cost of corporate-system reconnaissance and forged payments, making protection and human review of high-privilege channels such as bank-enterprise links an urgent financial-security task."
+    },
+    {
+      "n": 12,
+      "text": "Zhiyuan unveiled the NORA humanoid robot concept at 14:30 on December 29, with a commercial version planned for 2027 and no price announced. NORA stands 174 cm and weighs 49 kg, with up to 103 degrees of freedom overall, 29 in the face, more than 40 facial muscle groups, over 30 micro-expressions and response time under 200 milliseconds, per company specifications. It has a 21-degree-of-freedom dexterous hand and, the company says, has learned more than 30 dance styles. It debuts with the WITA-Omni omni-modal interaction model, emphasizing humanlike appearance and real-time interaction. Between concept and commercial versions lie reliability, cost and mass production, so whether the 2027 commercial timetable holds remains to be seen."
+    },
+    {
+      "n": 13,
+      "text": "Ant Group's inclusionAI open-sourced the Chinese-English full-duplex voice model LLaDA3.0-Live, Zhidx reported on December 29; other sources say it was open-sourced on December 28 with an arXiv technical report, so the exact debut date is unconfirmed. Its Thinker is a 7.9B mixture-of-experts model activating about 1.3B per token, with a streaming audio encoder, Thinker and Talker that can listen while speaking, handle interruptions and backchannels, and delegate tasks to a desktop agent. Weights and code are on Hugging Face, ModelScope and GitHub with Apache 2.0 inference code; local running needs a BF16-capable NVIDIA GPU with more than 24 GB of memory, per reports. Author-reported scores are 94.3 on Artificial Analysis Conversational Dynamics and 53.0 percent first-attempt task-delegation success on Full-Duplex-Bench v3, without independent replication and with some stronger closed models absent from the comparison table. The model card admits proper nouns and numbers are easily misheard and dialect control success is limited, and the desktop demo is a research prototype still distant from a product."
+    },
+    {
+      "n": 14,
+      "text": "Academia Sinica's Institute of Economics released its 2027 outlook on December 29, forecasting Taiwan growth of 7.16 percent in 2027 and an estimated 13.62 percent in 2026. Citing Bloomberg consensus and EIU estimates, it puts combined 2027 capital expenditure by Microsoft, Alphabet, AWS, Meta and Oracle at $1.094 trillion, up 40.3 percent year on year. AI servers and racks were rated neutral to negative, mainly because some overseas orders may be delayed by US export controls. ASIC design services, cybersecurity and supply-chain verification were rated more positive. Trillion-dollar-scale capital expenditure forecasts are a key variable for Taiwan supply-chain order visibility, and export-control direction will decide how much lands with Taiwan vendors."
+    },
+    {
+      "n": 15,
+      "text": "Telegram's on-device speech recognition TinyASR topped Hugging Face's trending models chart on December 29, with its licence changed the same day from GPL-3.0 to Apache 2.0; the repository was created December 17, so the day's events are the chart-topping and relicensing, not a new model launch. It offers 38 INT4 language packs covering 75 languages and script variants, each about 30 to 38 MiB, running offline on phones, desktops and browsers. First across all categories refers to Hugging Face trending order, a popularity metric rather than recognition-accuracy ranking; its own benchmark table shows higher English error rates than Apple Speech. Accuracy and speed figures are project self-tests without independent third-party benchmarks, and speed and memory numbers differ across pages, per reports. Small on-device models under a permissive licence make offline speech recognition easier to integrate into products, with real quality awaiting third-party benchmarks."
+    }
+  ],
+  "top3": [
+    {
+      "n": 1,
+      "rank": 1,
+      "title": "Google 揭露 Gemini 4 程式碼遭複製，Alphabet 同日向 SEC 申報重大資安事件",
+      "blurb": "Google 12 月 29 日揭露，攻擊者在 12 月 24 日至 25 日入侵其獨立雲端測試環境，複製了 Gemini 4 Hydrogen 與 Gemini 4 Carbon 兩個已廣泛提供版本的程式碼，Alphabet 同日以 Form 8-K 第 1.05 項目向美國證券交易委員會申報重大資安事件。攻擊者利用涉及員工憑證的漏洞進入該環境，Google 稱已阻斷存取並與執法單位合作調查。Google 表示未見模型遭竄改、內部人員涉入，或客戶、使用者與訓練資料遭未授權存取的跡象，此為公司自身評估，未見外部獨立確認。被複製程式碼的數量與範圍未公布，是否包含模型權重未確認，不能寫成權重外洩。前沿模型在測試環境中的隔離與憑證管理成為焦點，後續調查結果與申報更新值得追蹤。",
+      "blurb_en": "Google disclosed on December 29 that an attacker intruded into a standalone cloud testing environment on December 24 to 25 and copied code for two widely available versions, Gemini 4 Hydrogen and Gemini 4 Carbon, with Alphabet filing a Form 8-K Item 1.05 material cybersecurity incident report the same day. The attacker used a vulnerability involving employee credentials to enter the environment; Google said it has blocked access and is working with law enforcement. Google said it saw no signs of model tampering, insider involvement, or unauthorized access to customer, user or training data, an assessment by the company itself without external confirmation so far. The amount and scope of copied code were not disclosed, and whether model weights were included is unconfirmed, so this must not be described as a weights leak. Isolation and credential management for frontier models in testing environments are now in focus, and later investigation findings and filing updates bear watching."
+    },
+    {
+      "n": 2,
+      "rank": 2,
+      "title": "摩爾線程發布旗艦 AI 晶片 MTT S6000 與十萬卡智算集群方案",
+      "blurb": "摩爾線程 12 月 29 日在 MUSA 開發者大會發布旗艦 AI 晶片 MTT S6000 與十萬卡智算集群方案，上一期本報報導的「擬發布」產品正式亮相。S6000 原生支援 FP4 至 FP64 全精度，公司稱 AI 算力為上一代 S5000 的 3 倍，顯存容量與頻寬分別提升至 1.8 倍與 2.7 倍。16 顆 S6000 組成的 SGX6000H 伺服器具 2.3TB 顯存，公司稱大模型訓練性能為上一代 5 倍；256 卡液冷超節點與夸娥 3.0 集群最多擴展至十萬張 GPU，支援十兆參數規模模型訓練。同場另有推理專用卡 MTT T1000（192GB 顯存、原生支援 FP4）與遊戲顯卡 MTT S180（顯存 96GB）。公司揭露新產品仍在客戶技術對接與訂單溝通階段，尚未形成銷售收入，十萬卡集群仍待商業化驗證，市場下一步看規格實測與訂單轉化。",
+      "blurb_en": "Moore Threads released its flagship AI chip, the MTT S6000, and a 100,000-card intelligent-computing cluster proposal at its MUSA developer conference on December 29, formally unveiling the planned products this briefing reported last issue. The S6000 natively supports FP4 through FP64 precision, with AI compute three times the previous S5000 and memory capacity and bandwidth up 1.8 and 2.7 times respectively, according to the company. An SGX6000H server with 16 S6000 chips carries 2.3TB of memory and, the company says, five times the large-model training performance of its predecessor; a 256-card liquid-cooled supernode and the Kuafu 3.0 cluster scale to 100,000 GPUs for ten-trillion-parameter model training. The event also introduced the MTT T1000 inference card with 192GB of memory and native FP4 support, and the MTT S180 gaming card with 96GB of memory. The company disclosed the new products remain in customer technical alignment and order discussions with no sales revenue yet, and the 100,000-card cluster awaits commercial validation, so specification tests and order conversion come next."
+    },
+    {
+      "n": 3,
+      "rank": 3,
+      "title": "美國眾議院宣布 2027 年 2 月 9 日舉行五大 AI 公司執行長聽證會",
+      "blurb": "美國眾議院能源與商業委員會 12 月 29 日宣布，將於 2027 年 2 月 9 日舉行 AI 公司執行長聽證會，由即將上任的主席 Frank Pallone 公布。受邀證人為 Anthropic 的 Dario Amodei、Google 與 Alphabet 的 Sundar Pichai、Meta 的 Mark Zuckerberg、OpenAI 的 Sam Altman 與 SpaceX 的 Elon Musk。Reuters 另報導，參議院方面同日表示將邀請上述五人及 Microsoft 的 Satya Nadella，就 AI 對就業、公共衛生與社會的風險作證，此為邀請意向，是否成行未確認。聽證會在新一屆國會開議初期舉行，顯示 AI 監管仍是兩黨共同議程。五位執行長同場作證的規格罕見，屆時的安全、就業與競爭議題攻防，將為 2027 年美國 AI 立法定調。",
+      "blurb_en": "The US House Energy and Commerce Committee announced on December 29 that it will hold a hearing with AI company chief executives on February 9, 2027, announced by incoming chair Frank Pallone. The invited witnesses are Anthropic's Dario Amodei, Google and Alphabet's Sundar Pichai, Meta's Mark Zuckerberg, OpenAI's Sam Altman and SpaceX's Elon Musk. Reuters also reported that the Senate side said the same day it would invite those five plus Microsoft's Satya Nadella to testify on AI risks to jobs, public health and society, an intention whose outcome is unconfirmed. Holding the hearing early in the new Congress shows AI oversight remains a bipartisan agenda item. Five chief executives testifying together is rare, and the exchanges on safety, jobs and competition will set the tone for US AI legislation in 2027."
+    }
+  ],
+  "weekday": "星期三"
+}
