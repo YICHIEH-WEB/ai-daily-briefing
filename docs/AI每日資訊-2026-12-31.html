@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 每日早報 · 2026-12-31</title>
+<style>
+  :root{
+    --bg:#faf8f4; --card:#fffdf9; --ink:#1d1915; --muted:#71685b; --faint:#a39a8a;
+    --hairline:#e9e0d0; --border:#ece3d2;
+    --ember:#b45309; --ember-deep:#8a3d05; --gold:#d9a441;
+    --serif:ui-serif,"Songti TC","STSong","Noto Serif TC","Noto Serif CJK TC",serif;
+    --mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace;
+    --dot-model:#b45309; --dot-funding:#3f7a4e; --dot-policy:#8a5a83;
+    --dot-app:#2f7d7a; --dot-oss:#5b6470; --dot-research:#7a6a9a; --dot-other:#a89f90;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#14110d; --card:#1d1814; --ink:#f1ebe0; --muted:#a79d8c; --faint:#6f665a;
+      --hairline:#2b251e; --border:#372d21;
+      --ember:#e5a05c; --ember-deep:#f2bc7d; --gold:#d9a441;
+      --dot-model:#e5a05c; --dot-funding:#82bd8d; --dot-policy:#c69dc2;
+      --dot-app:#82c6c1; --dot-oss:#9aa3ad; --dot-research:#b3a1d6; --dot-other:#8d8474;
+    }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","PingFang SC","Hiragino Sans GB","Microsoft JhengHei","Noto Sans TC",sans-serif;
+    line-height:1.75;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:680px;margin:0 auto;padding:36px 16px 72px}
+  .masthead{margin-bottom:30px}
+  .brand{display:flex;align-items:center;gap:9px;margin-bottom:14px}
+  .brand .mark{width:9px;height:9px;background:var(--ember);border-radius:2px;flex-shrink:0}
+  .brand .bt{font-family:var(--mono);font-size:11px;letter-spacing:.3em;color:var(--muted)}
+  .masthead h1{font-family:var(--serif);font-size:36px;font-weight:700;margin:0 0 8px;letter-spacing:.08em}
+  .dateline{font-size:14.5px;color:var(--muted);margin:0 0 4px}
+  .dayline{font-family:var(--mono);font-size:11px;letter-spacing:.22em;color:var(--faint);margin:0 0 4px}
+  .meta{font-size:12.5px;color:var(--faint);margin:0}
+  .signal{height:3px;margin-top:20px;border-radius:2px;
+    background:linear-gradient(90deg,var(--ember) 0%,var(--gold) 45%,transparent 100%)}
+  .hero{font-family:var(--serif);font-size:15.5px;line-height:1.85;margin:0 0 30px}
+  section{margin-bottom:38px}
+  .sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:16px}
+  .sec-num{font-family:var(--mono);font-size:12px;color:var(--ember);letter-spacing:.1em;flex-shrink:0}
+  .sec-head h2{font-size:15px;margin:0;letter-spacing:.14em;font-weight:700;flex-shrink:0}
+  .sec-head .rule{flex:1;height:1px;background:var(--hairline);transform:translateY(-4px)}
+  .tldr{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:20px 20px 20px 12px}
+  .tldr ol{margin:0;padding-left:26px}
+  .tldr li{margin:8px 0;font-size:14px}
+  .tldr li::marker{font-family:var(--mono);font-size:12px;color:var(--ember)}
+  .tldr a{color:var(--ink);text-decoration:none;border-bottom:1px dotted var(--faint)}
+  .tldr a:hover{color:var(--ember);border-bottom-color:var(--ember)}
+  .top3{display:grid;gap:10px}
+  .mini{position:relative;background:var(--card);border:1px solid var(--border);border-radius:12px;
+    padding:15px 18px 15px 20px;overflow:hidden}
+  .mini::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;
+    background:linear-gradient(var(--ember),var(--gold))}
+  .mini .rank{font-family:var(--mono);font-size:11px;letter-spacing:.18em;color:var(--ember);display:block;margin-bottom:6px}
+  .mini a{color:var(--ink);text-decoration:none;font-weight:700;font-size:15px}
+  .mini a:hover{color:var(--ember)}
+  .mini p{margin:7px 0 0;font-size:13.5px;color:var(--muted)}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:14px;
+    padding:22px 20px;margin-bottom:14px;scroll-margin-top:16px}
+  .card .head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+  .num{font-family:var(--mono);font-size:12px;color:var(--faint);letter-spacing:.08em}
+  .card.is-top .num{color:var(--ember);font-weight:700}
+  .tag{display:inline-flex;align-items:center;font-size:11.5px;padding:2px 10px;border-radius:999px;
+    border:1px solid var(--border);color:var(--muted)}
+  .tag::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--dot,var(--faint));margin-right:7px;flex-shrink:0}
+  .tag-model{--dot:var(--dot-model)}
+  .tag-funding{--dot:var(--dot-funding)}
+  .tag-policy{--dot:var(--dot-policy)}
+  .tag-app{--dot:var(--dot-app)}
+  .tag-oss{--dot:var(--dot-oss)}
+  .tag-research{--dot:var(--dot-research)}
+  .tag-other{--dot:var(--dot-other)}
+  .card h3{font-family:var(--serif);font-size:19px;margin:2px 0 5px;line-height:1.55;font-weight:700}
+  .card .en{font-size:12.5px;color:var(--faint);margin:0 0 10px;font-style:italic}
+  .card .lede{font-size:14px;color:var(--muted);margin:0 0 12px;padding-left:10px;border-left:2px solid var(--ember)}
+  .card p.body{font-size:14.5px;margin:0 0 10px;text-align:justify}
+  .card .foot{margin-top:14px;padding-top:12px;border-top:1px dashed var(--hairline);
+    font-size:12.5px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 14px}
+  .card .foot a{color:var(--ember);text-decoration:none}
+  .card .foot a:hover{text-decoration:underline}
+  .card .foot .note{flex-basis:100%}
+  .src-label{font-weight:700;color:var(--muted)}
+  footer{border-top:1px solid var(--hairline);padding-top:20px;color:var(--muted);font-size:13px}
+  footer p{margin:0}
+  @media (max-width:560px){
+    .masthead h1{font-size:29px}
+    .card{padding:18px 16px}
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header class="masthead">
+    <div class="brand"><span class="mark"></span><span class="bt">AI DAILY BRIEFING</span></div>
+    <h1>AI 每日早報</h1>
+    <p class="dateline">2026 年 12 月 31 日 · 星期四</p>
+    <p class="dayline">THURSDAY · 台北時間</p>
+    <p class="meta">時間視窗：2026-12-30 09:00 至 2026-12-31 09:00（台北時間）· 共 15 條</p>
+    <div class="signal"></div>
+  </header>
+  <p class="hero">過去 24 小時，紐約時報揭露 SpaceX 曾用 Claude 蒸餾訓練 Grok、馬斯克同日回應否認被斷供；路透社報導 Anthropic 在 Google 遭入侵前後攔截類似入侵嘗試；台灣 MyData 個資影響查詢開放，45.9 萬戶戶籍資料可能受影響。韓國批准投入 4.645 兆韓元成立前沿 AI 公司，阿里同日發布 Qwen-Audio-4 與 Qwen-Image-3.5。</p>
+  <section>
+    <div class="sec-head"><span class="sec-num">01</span><h2>一句話速覽</h2><span class="rule"></span></div>
+    <div class="tldr"><ol>
+      <li><a href="#card-1">紐約時報 12 月 30 日報導，SpaceX 工程師長期以 Anthropic 模型 Claude 的輸出蒸餾訓練 Grok，Anthropic 抗議後，相關存取於 11 月被切斷；馬斯克同日在 X 回應，否認被 Anthropic 斷供。據報導，涉及數百名員工的專案被關閉，一項程式碼蒸餾專案原目標收集 100 萬筆 Claude 程式碼範例，收集約 10 萬筆後喊停；1 月首次切斷後，曾改用個人帳號與第三方服務。馬斯克稱是他本人因「受污染資料」歸屬爭議短暫停止 SpaceX 與 Tesla 使用 Anthropic 工具，數日內已恢復，Tesla 上週已與 Anthropic 簽署長期使用協議。他並稱 Grok 以約 130 兆個 token 訓練，來自 Anthropic 的範例數量「微不足道」；Anthropic 未回應路透社置評請求，SpaceX 股價 12 月 30 日盤中跌逾 3%。前沿模型蒸餾的授權邊界與稽核權成為焦點，雙方說法矛盾之處仍待 Anthropic 或文件證據釐清。</a></li>
+      <li><a href="#card-2">據路透社 12 月 30 日報導，知情人士表示 Anthropic 曾偵測並阻止與 Google 事件類似的入侵嘗試，時間與 Google 12 月 24、25 日入侵大約相同，確切日期未確認。知情人士稱沒有跡象顯示任何資料被竊，原始碼、客戶與員工資料、模型及模型權重均未受影響，此為消息來源說法，未見 Anthropic 公開詳細說明。路透社未能確認是否與 Google 事件為同一攻擊者，Anthropic 也未公開嘗試時間與攔截方式。此事延續上一期本報報導的 Google Gemini 4 程式碼遭複製事件，顯示前沿模型公司在聖誕假期前後同遭鎖定。模型資產的隔離與憑證管理再度成為焦點，後續是否出現官方揭露或監管申報值得追蹤。</a></li>
+      <li><a href="#card-3">數位發展部 12 月 30 日上午 10 時開放民眾查詢自身戶籍資料是否受 MyData 事件影響，原始資安事件於 12 月 16 日發現，官方說明記者會為 12 月 29 日。458,986 戶戶籍資料可能遭不當下載或讀取，約占全國戶數 4.6%。數位發展部研判攻擊者使用 AI 工具，經美國 San Jose 的 IP 繞過身分驗證，再透過內政部戶籍資料庫與 MyData 之間的 API 取得資料，此為官方研判。官方稱未直接入侵 MyData 或內政部戶政系統，疑似外流內容不含信用卡、銀行帳戶、手機號碼、email 或通訊軟體帳號。AI 工具降低攻擊門檻的同時，政府資料 API 的身分驗證與異常存取偵測成為後續檢討焦點。</a></li>
+      <li><a href="#card-4">韓國 12 月 30 日批准投入 4.645 兆韓元公共資金成立民間主導的前沿 AI 公司，並宣布 2027 年配發相當於 33,000 顆 NVIDIA B200 運算效能的 GPU。政府持股低於 30%、民間逾 70%，一般財團 2027 至 2030 年須投入至少 6.968 兆韓元；徵求財團自 12 月 31 日至 2027 年 3 月 30 日，目標 2027 年 7 月成立。GPU 配發約為 2026 年 9,000 顆的 3.7 倍，其中前沿 AI 與本土模型 13,000 顆、政府 AI 專案 10,000 顆、產學研 10,000 顆，中小企業與新創使用費降低約 38%。申請者須提出取得約 1 萬顆 NVIDIA Vera Rubin GPU 的計畫，首個模型目標 2 至 4 兆參數，2027 年先追平全球最佳開源模型。韓國以國家資金加民間財團的模式押注前沿模型，執行關鍵在財團徵求結果與 GPU 取得進度。</a></li>
+      <li><a href="#card-5">彭博 12 月 30 日報導，中國擬對即將成法的美國晶片管制先採取小規模報復，稀土等更大手段保留不用，此為引述中國政府研究人員與顧問的說法，官方未證實。美國 Export Controls Modernization Act 2026 整合 MATCH、AI Overwatch 與 Chip Security 三項法案，眾議院 12 月 21 日以 331 票對 0 票通過，預計 2027 年 1 月 2 日成法。北京首波可能收緊釔等關鍵礦物出口、減少採購美國農產品，並對美國藥品採取貿易救濟措施，據報導。MATCH 法給華府 150 天爭取盟友同意，另有 90 天國安豁免，晶片追蹤要求最長一年合規期。晶片管制與反制進入法制化階段，盟友是否跟進與北京首波措施的實際範圍，將決定供應鏈衝擊大小。</a></li>
+      <li><a href="#card-6">阿里 12 月 30 日發布 Qwen-Audio-4 語音模型系列，包含全雙工即時互動 Live、語音合成 TTS 與語音辨識 ASR 三款，屬閉源 API。TTS 登頂 Artificial Analysis 英文原生音色與英文聲音複製兩榜，中文普通話聲音複製榜為第 3，支援 138 種語言與 24 種方言。Live 可邊聽邊說並在後台執行任務，使用者可中途補充、修改或取消要求，每分鐘價格低至人民幣 0.18 元；ASR 支援 153 種語言與即時多說話人分離。官方稱 TTS 的 DRAMA-Eval 中文 CER 為 2.16%、英文 WER 為 3.69%，ASR 的 16 語平均錯誤率較上代降低 42.2%，部分後訓練在阿里自研平頭哥真武 810 晶片完成。語音模型競爭從辨識準確率擴大到即時互動與聲音複製，榜單名次仍須看實際產品體驗與價格。</a></li>
+      <li><a href="#card-7">阿里通義千問 12 月 30 日發布影像生成與編輯模型 Qwen-Image-3.5，屬閉源 API，主打 100 輪以上一致性編輯。單次最多融合 10 張參考圖，支援原生 RGBA 透明背景輸出與數十種語言文字渲染，無開放權重。模型已在阿里雲 Model Studio 六個地區與 fal.ai 上線，國際定價輸入每張 0.008 美元、1K 輸出每張 0.012 美元、2K 每張 0.024 美元。官方稱其在 Arena 影像編輯榜以 1,481 分並列第 3、阿里機構排名升至第 2，另一來源稱單圖編輯榜第 4，名次口徑有出入。影像模型競爭轉向多輪編輯一致性與設計工作流程整合，價格與透明輸出是其主打賣點。</a></li>
+      <li><a href="#card-8">小米 12 月 30 日發布通用機器人基座模型 Xiaomi-Robotics-2，宣稱同一套權重、無額外微調，僅憑自然語言指令即可在訓練未見環境完成 200 多項開放任務。小米自測 48 項開放任務各測兩次、共 96 次，平均任務進度 78.1%、平均成功率 54.2%。兩台機器人在小米汽車超級工廠連續自主作業 20 小時，合計折疊 3,294 個料箱；家庭場景完成超過 25 分鐘衣物整理流程。它在 RoboCasa365 仿真榜 Non-agentic 組以 69.2% 居首，較上一代高 11.8 個百分點，據小米公布；預訓練規模由上一代超過 10 萬小時提升至 30 萬小時。小米計畫開源並提供 API，但時間未公布，目前不可下載，實際可用性仍待外部驗證。</a></li>
+      <li><a href="#card-9">中國電信 AI 單位 XingChen-AGI 的 Xing4.1-Flash 權重 12 月 30 日出現在 Hugging Face，倉庫建立時間為 07:27 UTC，採 Apache 2.0 授權，但中國電信未發布正式公告，屬靜默上架。模型總參數 285B、每 token 激活 17B，原生支援 1M token 上下文，權重約 572.3 GB、46 個 safetensors 分片。模型卡稱以 8,192 張華為昇騰 910C 加 MindSpore 訓練，發布初期模型卡內容不完整。Artificial Analysis 尚無公開 API，第三方同步資料列其 Intelligence 約 33 分、Coding 約 36 分，LMArena 尚未評分，無獨立複現。國產算力訓練的大型開源權重直接公開，後續看官方是否正式發布與第三方評測結果。</a></li>
+      <li><a href="#card-10">螞蟻集團 inclusionAI 12 月 30 日在 Hugging Face 公開 LLaDA3.0-Air-Preview 權重，公開時間為 08:16 UTC，採 MIT 授權；它與上一期本報報導的 LLaDA3.0-Live 語音模型是不同模型。模型總參數 124B、每 token 激活 5.5B，基於 Ling-3.2-Air，屬視覺語言模型，原生上下文 262,144 token。它以區塊擴散並行起草多個 token，再以一次自回歸推理整段驗證，官方自測一般任務端到端加速 3.27 倍、視覺語言任務 2.58 倍、代理任務 2.44 倍，速度與品質分開測量。官方數字 AIME 2026 為 93.33、GPQA Diamond 為 86.11，無獨立複現；權重約 233 GiB，運行需四張支援 BF16 的 GPU 與專用 SGLang 分支。自投機解碼成為開源模型拚推理速度的新路線，Preview 版的穩定性與第三方實測是後續觀察點。</a></li>
+      <li><a href="#card-11">經濟部投資審議會 12 月 30 日核准 NVIDIA 增資台灣輝達經典股份有限公司新台幣 15 億元，用於商辦大樓土地地上權取得及開發。加上 2026 年 1 月已核准的新台幣 33 億元，兩次增資合計新台幣 48 億元。台灣輝達經典公司為北士科 T17、T18 海外總部簽約主體，報導稱地上權權利金為新台幣 122 億元。從興建到營運的總投資據報導將超過新台幣 400 億元，此為報導口徑，非本次核准金額。增資核准是總部案的資金步驟之一，後續進度看地上權與興建時程。</a></li>
+      <li><a href="#card-12">華為輪值董事長徐直軍 12 月 30 日發表 2027 年新年致辭，預估 2026 年銷售收入超過人民幣 1 兆元，創歷史新高，此為預估值、非經審計財報。鴻蒙手機、平板與 PC 設備總數突破 1 億台，昇騰 950 系列開始規模化服務網路企業與大模型公司，據公司公布。華為協助營運商建成 60 萬個 5G-A 站點，服務 1.8 億用戶。徐直軍稱算力基礎設施是「確定性的大機會」，2027 年將集中資源提升 AI 工廠競爭力並解決供應瓶頸。盤古大模型主要支援華為自有產品、網路與算力平台，並繼續適配昇騰與保持開源，顯示其 AI 策略以基礎設施為主軸。</a></li>
+      <li><a href="#card-13">NRG 12 月 30 日公告與一家未具名 AI 超大規模業者簽署 15 年供電協議，協議於 12 月 29 日簽署，客戶身分未公布。NRG 將在德州 Donie 附近投資約 32 億美元建 1.2GW 燃氣電廠，約 1GW 供資料中心、200MW 供 ERCOT 電網。首部機組預計 2029 年底上線、2030 年初全容量，此為 NRG「Bring Your Own Power」首案。NRG 正與同一客戶洽談另一地點再加 2.4GW，尚未定案。AI 資料中心自帶電源成為新模式，燃氣發電的排放與電網影響是後續爭議焦點。</a></li>
+      <li><a href="#card-14">法國總理 Lecornu 12 月 30 日發文，稱 AI 驅動「前所未有」的網攻浪潮；國民議會與立法選舉網站 12 月 29 日夜間至 30 日顯示「Defaced by 0xRuby」後下線，據報資料未外洩。同一化名先前宣稱竊取稅務地籍 8,100 萬筆紀錄，官方未證實。Lecornu 稱 AI 使攻擊「工業化」，將與 Mistral 等法國與歐洲企業合作建立 AI 網路防禦。France 2030 已編列 1.3 億歐元用於自動化偵測修復，並加速後量子密碼遷移。法國 2027 年 4 月起舉行總統與國會選舉，選舉基礎設施的資安防護成為焦點。</a></li>
+      <li><a href="#card-15">深圳商用服務機器人公司普渡機器人 12 月 30 日宣布完成約 1.5 億美元新融資，投後估值超過 20 億美元。資金將用於新產品開發、製造擴張、研發、供應鏈與全球營運。公告未揭露投資人名單、輪次名稱與交割條款。這是普渡 2026 年第二筆約 1.5 億美元融資，4 月上一輪估值為超過 15 億美元。商用服務機器人持續吸引大額資金，估值成長後續看量產與海外營運數字。</a></li>
+    </ol></div>
+  </section>
+  <section>
+    <div class="sec-head"><span class="sec-num">02</span><h2>今日頭條</h2><span class="rule"></span></div>
+    <div class="top3">
+      <div class="mini"><span class="rank">01</span><a href="#card-1">紐約時報揭露 SpaceX 曾用 Claude 蒸餾訓練 Grok，馬斯克同日回應否認被斷供</a><p>紐約時報 12 月 30 日報導，SpaceX 工程師長期以 Anthropic 模型 Claude 的輸出蒸餾訓練 Grok，Anthropic 抗議後，相關存取於 11 月被切斷；馬斯克同日在 X 回應，否認被 Anthropic 斷供。據報導，涉及數百名員工的專案被關閉，一項程式碼蒸餾專案原目標收集 100 萬筆 Claude 程式碼範例，收集約 10 萬筆後喊停；1 月首次切斷後，曾改用個人帳號與第三方服務。馬斯克稱是他本人因「受污染資料」歸屬爭議短暫停止 SpaceX 與 Tesla 使用 Anthropic 工具，數日內已恢復，Tesla 上週已與 Anthropic 簽署長期使用協議。他並稱 Grok 以約 130 兆個 token 訓練，來自 Anthropic 的範例數量「微不足道」；Anthropic 未回應路透社置評請求，SpaceX 股價 12 月 30 日盤中跌逾 3%。前沿模型蒸餾的授權邊界與稽核權成為焦點，雙方說法矛盾之處仍待 Anthropic 或文件證據釐清。</p></div>
+      <div class="mini"><span class="rank">02</span><a href="#card-2">路透社：Anthropic 在 Google 遭入侵前後攔截類似入侵嘗試，未發現資料被竊</a><p>據路透社 12 月 30 日報導，知情人士表示 Anthropic 曾偵測並阻止與 Google 事件類似的入侵嘗試，時間與 Google 12 月 24、25 日入侵大約相同，確切日期未確認。知情人士稱沒有跡象顯示任何資料被竊，原始碼、客戶與員工資料、模型及模型權重均未受影響，此為消息來源說法，未見 Anthropic 公開詳細說明。路透社未能確認是否與 Google 事件為同一攻擊者，Anthropic 也未公開嘗試時間與攔截方式。此事延續上一期本報報導的 Google Gemini 4 程式碼遭複製事件，顯示前沿模型公司在聖誕假期前後同遭鎖定。模型資產的隔離與憑證管理再度成為焦點，後續是否出現官方揭露或監管申報值得追蹤。</p></div>
+      <div class="mini"><span class="rank">03</span><a href="#card-3">台灣 MyData 個資影響查詢 12 月 30 日上午 10 時開放，45.9 萬戶戶籍資料可能受影響</a><p>數位發展部 12 月 30 日上午 10 時開放民眾查詢自身戶籍資料是否受 MyData 事件影響，原始資安事件於 12 月 16 日發現，官方說明記者會為 12 月 29 日。458,986 戶戶籍資料可能遭不當下載或讀取，約占全國戶數 4.6%。數位發展部研判攻擊者使用 AI 工具，經美國 San Jose 的 IP 繞過身分驗證，再透過內政部戶籍資料庫與 MyData 之間的 API 取得資料，此為官方研判。官方稱未直接入侵 MyData 或內政部戶政系統，疑似外流內容不含信用卡、銀行帳戶、手機號碼、email 或通訊軟體帳號。AI 工具降低攻擊門檻的同時，政府資料 API 的身分驗證與異常存取偵測成為後續檢討焦點。</p></div>
+    </div>
+  </section>
+  <section>
+    <div class="sec-head"><span class="sec-num">03</span><h2>全部資訊</h2><span class="rule"></span></div>
+    <article class="card is-top" id="card-1">
+      <div class="head"><span class="num">01</span><span class="tag tag-other">其他</span></div>
+      <h3>紐約時報揭露 SpaceX 曾用 Claude 蒸餾訓練 Grok，馬斯克同日回應否認被斷供</h3>
+      <p class="en">How Elon Musk Copied Anthropic&#x27;s A.I. and Got Caught</p>
+      <p class="lede">紐約時報 12 月 30 日報導，SpaceX 工程師長期以 Anthropic 模型 Claude 的輸出蒸餾訓練 Grok，Anthropic 抗議後，相關存取於 11 月被切斷；馬斯克同日在 X 回應，否認被 Anthropic 斷供。據報導，涉及數百名員工的專案被關閉，一項程式碼蒸餾專案原目標收集 100 萬筆 Claude 程式碼範例，收集約 10 萬筆後喊停；1 月首次切斷後，曾改用個人帳號與第三方服務。馬斯克稱是他本人因「受污染資料」歸屬爭議短暫停止 SpaceX 與 Tesla 使用 Anthropic 工具，數日內已恢復，Tesla 上週已與 Anthropic 簽署長期使用協議。他並稱 Grok 以約 130 兆個 token 訓練，來自 Anthropic 的範例數量「微不足道」；Anthropic 未回應路透社置評請求，SpaceX 股價 12 月 30 日盤中跌逾 3%。前沿模型蒸餾的授權邊界與稽核權成為焦點，雙方說法矛盾之處仍待 Anthropic 或文件證據釐清。</p>
+      <p class="body">紐約時報 12 月 30 日報導，SpaceX 工程師長期以 Anthropic 模型 Claude 的輸出蒸餾訓練 Grok，Anthropic 抗議後，相關存取於 11 月被切斷；馬斯克同日在 X 回應，否認被 Anthropic 斷供。</p>
+      <p class="body">據報導，涉及數百名員工的專案被關閉，一項程式碼蒸餾專案原目標收集 100 萬筆 Claude 程式碼範例，收集約 10 萬筆後喊停；1 月首次切斷後，曾改用個人帳號與第三方服務。</p>
+      <p class="body">馬斯克稱是他本人因「受污染資料」歸屬爭議短暫停止 SpaceX 與 Tesla 使用 Anthropic 工具，數日內已恢復，Tesla 上週已與 Anthropic 簽署長期使用協議。</p>
+      <p class="body">他並稱 Grok 以約 130 兆個 token 訓練，來自 Anthropic 的範例數量「微不足道」；Anthropic 未回應路透社置評請求，SpaceX 股價 12 月 30 日盤中跌逾 3%。</p>
+      <p class="body">前沿模型蒸餾的授權邊界與稽核權成為焦點，雙方說法矛盾之處仍待 Anthropic 或文件證據釐清。註：方案 B 通過並分開日期：紐約時報報導與馬斯克回應皆 12 月 30 日，蒸餾行為與存取切斷發生於更早（約 11 月）；核心指控來自匿名消息來源，雙方在「誰切斷存取」上說法矛盾，須並陳，Anthropic 未回應置評請求。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt" target="_blank" rel="noopener">Bloomberg</a><a href="https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-to-train-grok-new-york-times-reports-2026-12-30/" target="_blank" rel="noopener">Reuters</a><a href="https://gizmodo.com/elon-musks-spacex-secretly-used-claude-to-train-grok-report-2000859014" target="_blank" rel="noopener">Gizmodo</a><span class="note">Bloomberg 2026-12-30T15:58:50Z（GMT）；Reuters 2026-12-30（未確認）；Gizmodo 2026-12-30（未確認）。方案 B 通過並分開日期：紐約時報報導與馬斯克回應皆 12 月 30 日，蒸餾行為與存取切斷發生於更早（約 11 月）；核心指控來自匿名消息來源，雙方在「誰切斷存取」上說法矛盾，須並陳，Anthropic 未回應置評請求。</span></div>
+    </article>
+    <article class="card is-top" id="card-2">
+      <div class="head"><span class="num">02</span><span class="tag tag-other">其他</span></div>
+      <h3>路透社：Anthropic 在 Google 遭入侵前後攔截類似入侵嘗試，未發現資料被竊</h3>
+      <p class="en">Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says</p>
+      <p class="lede">據路透社 12 月 30 日報導，知情人士表示 Anthropic 曾偵測並阻止與 Google 事件類似的入侵嘗試，時間與 Google 12 月 24、25 日入侵大約相同，確切日期未確認。知情人士稱沒有跡象顯示任何資料被竊，原始碼、客戶與員工資料、模型及模型權重均未受影響，此為消息來源說法，未見 Anthropic 公開詳細說明。路透社未能確認是否與 Google 事件為同一攻擊者，Anthropic 也未公開嘗試時間與攔截方式。此事延續上一期本報報導的 Google Gemini 4 程式碼遭複製事件，顯示前沿模型公司在聖誕假期前後同遭鎖定。模型資產的隔離與憑證管理再度成為焦點，後續是否出現官方揭露或監管申報值得追蹤。</p>
+      <p class="body">據路透社 12 月 30 日報導，知情人士表示 Anthropic 曾偵測並阻止與 Google 事件類似的入侵嘗試，時間與 Google 12 月 24、25 日入侵大約相同，確切日期未確認。</p>
+      <p class="body">知情人士稱沒有跡象顯示任何資料被竊，原始碼、客戶與員工資料、模型及模型權重均未受影響，此為消息來源說法，未見 Anthropic 公開詳細說明。</p>
+      <p class="body">路透社未能確認是否與 Google 事件為同一攻擊者，Anthropic 也未公開嘗試時間與攔截方式。</p>
+      <p class="body">此事延續上一期本報報導的 Google Gemini 4 程式碼遭複製事件，顯示前沿模型公司在聖誕假期前後同遭鎖定。</p>
+      <p class="body">模型資產的隔離與憑證管理再度成為焦點，後續是否出現官方揭露或監管申報值得追蹤。註：降級條目：揭露日期 12 月 30 日，入侵嘗試確切日期未確認，只稱與 Google 12 月 24、25 日事件大約同一時間；消息來自單一匿名知情人士，是否同一攻擊者未確認，不得斷言入侵發生於 12 月 30 日。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/" target="_blank" rel="noopener">Reuters</a><a href="https://www.ifanr.com/1705509" target="_blank" rel="noopener">愛范兒</a><span class="note">Reuters 2026-12-30（未確認）；愛范兒 2026-12-31T08:13:44+08:00（北京時間）。降級條目：揭露日期 12 月 30 日，入侵嘗試確切日期未確認，只稱與 Google 12 月 24、25 日事件大約同一時間；消息來自單一匿名知情人士，是否同一攻擊者未確認，不得斷言入侵發生於 12 月 30 日。</span></div>
+    </article>
+    <article class="card is-top" id="card-3">
+      <div class="head"><span class="num">03</span><span class="tag tag-policy">政策</span></div>
+      <h3>台灣 MyData 個資影響查詢 12 月 30 日上午 10 時開放，45.9 萬戶戶籍資料可能受影響</h3>
+      <p class="en">未確認</p>
+      <p class="lede">數位發展部 12 月 30 日上午 10 時開放民眾查詢自身戶籍資料是否受 MyData 事件影響，原始資安事件於 12 月 16 日發現，官方說明記者會為 12 月 29 日。458,986 戶戶籍資料可能遭不當下載或讀取，約占全國戶數 4.6%。數位發展部研判攻擊者使用 AI 工具，經美國 San Jose 的 IP 繞過身分驗證，再透過內政部戶籍資料庫與 MyData 之間的 API 取得資料，此為官方研判。官方稱未直接入侵 MyData 或內政部戶政系統，疑似外流內容不含信用卡、銀行帳戶、手機號碼、email 或通訊軟體帳號。AI 工具降低攻擊門檻的同時，政府資料 API 的身分驗證與異常存取偵測成為後續檢討焦點。</p>
+      <p class="body">數位發展部 12 月 30 日上午 10 時開放民眾查詢自身戶籍資料是否受 MyData 事件影響，原始資安事件於 12 月 16 日發現，官方說明記者會為 12 月 29 日。</p>
+      <p class="body">458,986 戶戶籍資料可能遭不當下載或讀取，約占全國戶數 4.6%。</p>
+      <p class="body">數位發展部研判攻擊者使用 AI 工具，經美國 San Jose 的 IP 繞過身分驗證，再透過內政部戶籍資料庫與 MyData 之間的 API 取得資料，此為官方研判。</p>
+      <p class="body">官方稱未直接入侵 MyData 或內政部戶政系統，疑似外流內容不含信用卡、銀行帳戶、手機號碼、email 或通訊軟體帳號。</p>
+      <p class="body">AI 工具降低攻擊門檻的同時，政府資料 API 的身分驗證與異常存取偵測成為後續檢討焦點。註：方案 B 通過並分開日期：資安事件 12 月 16 日發現、官方說明記者會 12 月 29 日、查詢開放 12 月 30 日 10 時；攻擊者使用 AI 工具為數位發展部研判，未見外部獨立確認。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://moda.gov.tw/press/press-releases/21940" target="_blank" rel="noopener">數位發展部</a><a href="https://www.4gamers.com.tw/news/detail/84300/mydata-data-breach-458986-household-registration-records-personal-information-lookup-taiwan" target="_blank" rel="noopener">4Gamers</a><span class="note">數位發展部 2026-12-29T07:26:52+08:00（台北時間）；4Gamers 2026-12-30T09:23:39Z（UTC）。方案 B 通過並分開日期：資安事件 12 月 16 日發現、官方說明記者會 12 月 29 日、查詢開放 12 月 30 日 10 時；攻擊者使用 AI 工具為數位發展部研判，未見外部獨立確認。</span></div>
+    </article>
+    <article class="card" id="card-4">
+      <div class="head"><span class="num">04</span><span class="tag tag-policy">政策</span></div>
+      <h3>韓國批准投入 4.645 兆韓元成立前沿 AI 公司，2027 年配發 3.3 萬顆 B200 等效 GPU</h3>
+      <p class="en">South Korea Commits 4.645 Trillion Won to Frontier AI Company</p>
+      <p class="lede">韓國 12 月 30 日批准投入 4.645 兆韓元公共資金成立民間主導的前沿 AI 公司，並宣布 2027 年配發相當於 33,000 顆 NVIDIA B200 運算效能的 GPU。政府持股低於 30%、民間逾 70%，一般財團 2027 至 2030 年須投入至少 6.968 兆韓元；徵求財團自 12 月 31 日至 2027 年 3 月 30 日，目標 2027 年 7 月成立。GPU 配發約為 2026 年 9,000 顆的 3.7 倍，其中前沿 AI 與本土模型 13,000 顆、政府 AI 專案 10,000 顆、產學研 10,000 顆，中小企業與新創使用費降低約 38%。申請者須提出取得約 1 萬顆 NVIDIA Vera Rubin GPU 的計畫，首個模型目標 2 至 4 兆參數，2027 年先追平全球最佳開源模型。韓國以國家資金加民間財團的模式押注前沿模型，執行關鍵在財團徵求結果與 GPU 取得進度。</p>
+      <p class="body">韓國 12 月 30 日批准投入 4.645 兆韓元公共資金成立民間主導的前沿 AI 公司，並宣布 2027 年配發相當於 33,000 顆 NVIDIA B200 運算效能的 GPU。</p>
+      <p class="body">政府持股低於 30%、民間逾 70%，一般財團 2027 至 2030 年須投入至少 6.968 兆韓元；徵求財團自 12 月 31 日至 2027 年 3 月 30 日，目標 2027 年 7 月成立。</p>
+      <p class="body">GPU 配發約為 2026 年 9,000 顆的 3.7 倍，其中前沿 AI 與本土模型 13,000 顆、政府 AI 專案 10,000 顆、產學研 10,000 顆，中小企業與新創使用費降低約 38%。</p>
+      <p class="body">申請者須提出取得約 1 萬顆 NVIDIA Vera Rubin GPU 的計畫，首個模型目標 2 至 4 兆參數，2027 年先追平全球最佳開源模型。</p>
+      <p class="body">韓國以國家資金加民間財團的模式押注前沿模型，執行關鍵在財團徵求結果與 GPU 取得進度。註：方案 B 通過：科技新報與 Chip Dispatch 同指 12 月 30 日宣布；4.645 兆韓元為公共資金投入、公司尚未成立，GPU 為 B200 等效運算效能而非實體顆數。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://technews.tw/2026/12/30/s-korea-to-distribute-33000-gpus-next-year-to-support-ai-development/" target="_blank" rel="noopener">科技新報</a><a href="https://chipdispatch.com/articles/south-korea-commits-4-645-trillion-won-to-frontier-ai-company" target="_blank" rel="noopener">Chip Dispatch</a><span class="note">科技新報 2026-12-30（未確認）；Chip Dispatch 2026-12-30T08:47:22（未確認）。方案 B 通過：科技新報與 Chip Dispatch 同指 12 月 30 日宣布；4.645 兆韓元為公共資金投入、公司尚未成立，GPU 為 B200 等效運算效能而非實體顆數。</span></div>
+    </article>
+    <article class="card" id="card-5">
+      <div class="head"><span class="num">05</span><span class="tag tag-policy">政策</span></div>
+      <h3>彭博：中國擬對美國晶片管制先小規模報復，稀土等大招保留</h3>
+      <p class="en">China Set to Start With Measured Retaliation to US Chip Move</p>
+      <p class="lede">彭博 12 月 30 日報導，中國擬對即將成法的美國晶片管制先採取小規模報復，稀土等更大手段保留不用，此為引述中國政府研究人員與顧問的說法，官方未證實。美國 Export Controls Modernization Act 2026 整合 MATCH、AI Overwatch 與 Chip Security 三項法案，眾議院 12 月 21 日以 331 票對 0 票通過，預計 2027 年 1 月 2 日成法。北京首波可能收緊釔等關鍵礦物出口、減少採購美國農產品，並對美國藥品採取貿易救濟措施，據報導。MATCH 法給華府 150 天爭取盟友同意，另有 90 天國安豁免，晶片追蹤要求最長一年合規期。晶片管制與反制進入法制化階段，盟友是否跟進與北京首波措施的實際範圍，將決定供應鏈衝擊大小。</p>
+      <p class="body">彭博 12 月 30 日報導，中國擬對即將成法的美國晶片管制先採取小規模報復，稀土等更大手段保留不用，此為引述中國政府研究人員與顧問的說法，官方未證實。</p>
+      <p class="body">美國 Export Controls Modernization Act 2026 整合 MATCH、AI Overwatch 與 Chip Security 三項法案，眾議院 12 月 21 日以 331 票對 0 票通過，預計 2027 年 1 月 2 日成法。</p>
+      <p class="body">北京首波可能收緊釔等關鍵礦物出口、減少採購美國農產品，並對美國藥品採取貿易救濟措施，據報導。</p>
+      <p class="body">MATCH 法給華府 150 天爭取盟友同意，另有 90 天國安豁免，晶片追蹤要求最長一年合規期。</p>
+      <p class="body">晶片管制與反制進入法制化階段，盟友是否跟進與北京首波措施的實際範圍，將決定供應鏈衝擊大小。註：單一主要來源加轉述：彭博引中國政府研究人員與顧問說法，中國官方未證實；美國法案預計 2027 年 1 月 2 日成法，報復措施屬研議中說法，不得寫成已決定。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.bloomberg.com/news/articles/2026-12-30/china-set-to-start-with-measured-retaliation-over-us-chip-curbs" target="_blank" rel="noopener">Bloomberg</a><a href="https://theinference.org/article/china-plans-warning-shots-first-as-us-chip-curbs-become-law-on-january-2" target="_blank" rel="noopener">The Inference</a><span class="note">Bloomberg 2026-12-30T12:00:00Z（GMT）；The Inference 2026-12-30（未確認）。單一主要來源加轉述：彭博引中國政府研究人員與顧問說法，中國官方未證實；美國法案預計 2027 年 1 月 2 日成法，報復措施屬研議中說法，不得寫成已決定。</span></div>
+    </article>
+    <article class="card" id="card-6">
+      <div class="head"><span class="num">06</span><span class="tag tag-model">模型</span></div>
+      <h3>阿里發布 Qwen-Audio-4 語音模型系列，TTS 登頂 Artificial Analysis 英文榜</h3>
+      <p class="en">未確認</p>
+      <p class="lede">阿里 12 月 30 日發布 Qwen-Audio-4 語音模型系列，包含全雙工即時互動 Live、語音合成 TTS 與語音辨識 ASR 三款，屬閉源 API。TTS 登頂 Artificial Analysis 英文原生音色與英文聲音複製兩榜，中文普通話聲音複製榜為第 3，支援 138 種語言與 24 種方言。Live 可邊聽邊說並在後台執行任務，使用者可中途補充、修改或取消要求，每分鐘價格低至人民幣 0.18 元；ASR 支援 153 種語言與即時多說話人分離。官方稱 TTS 的 DRAMA-Eval 中文 CER 為 2.16%、英文 WER 為 3.69%，ASR 的 16 語平均錯誤率較上代降低 42.2%，部分後訓練在阿里自研平頭哥真武 810 晶片完成。語音模型競爭從辨識準確率擴大到即時互動與聲音複製，榜單名次仍須看實際產品體驗與價格。</p>
+      <p class="body">阿里 12 月 30 日發布 Qwen-Audio-4 語音模型系列，包含全雙工即時互動 Live、語音合成 TTS 與語音辨識 ASR 三款，屬閉源 API。</p>
+      <p class="body">TTS 登頂 Artificial Analysis 英文原生音色與英文聲音複製兩榜，中文普通話聲音複製榜為第 3，支援 138 種語言與 24 種方言。</p>
+      <p class="body">Live 可邊聽邊說並在後台執行任務，使用者可中途補充、修改或取消要求，每分鐘價格低至人民幣 0.18 元；ASR 支援 153 種語言與即時多說話人分離。</p>
+      <p class="body">官方稱 TTS 的 DRAMA-Eval 中文 CER 為 2.16%、英文 WER 為 3.69%，ASR 的 16 語平均錯誤率較上代降低 42.2%，部分後訓練在阿里自研平頭哥真武 810 晶片完成。</p>
+      <p class="body">語音模型競爭從辨識準確率擴大到即時互動與聲音複製，榜單名次仍須看實際產品體驗與價格。註：方案 B 通過：IT之家與量子位同指 12 月 30 日發布；「全球第一」限英文原生音色與英文聲音複製兩榜，中文普通話聲音複製榜為第 3，不得泛稱全面第一，分數為官方與榜單口徑。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.ithome.com/1/049/674.htm" target="_blank" rel="noopener">IT之家</a><a href="https://www.ifanr.com/1705509" target="_blank" rel="noopener">愛范兒</a><span class="note">IT之家 2026-12-30（未確認）；愛范兒 2026-12-31T08:13:44+08:00（北京時間）。方案 B 通過：IT之家與量子位同指 12 月 30 日發布；「全球第一」限英文原生音色與英文聲音複製兩榜，中文普通話聲音複製榜為第 3，不得泛稱全面第一，分數為官方與榜單口徑。</span></div>
+    </article>
+    <article class="card" id="card-7">
+      <div class="head"><span class="num">07</span><span class="tag tag-model">模型</span></div>
+      <h3>阿里發布 Qwen-Image-3.5 影像模型，主打百輪一致性編輯與透明背景輸出</h3>
+      <p class="en">Qwen-Image-3.5: From Generation to the 100th Edit</p>
+      <p class="lede">阿里通義千問 12 月 30 日發布影像生成與編輯模型 Qwen-Image-3.5，屬閉源 API，主打 100 輪以上一致性編輯。單次最多融合 10 張參考圖，支援原生 RGBA 透明背景輸出與數十種語言文字渲染，無開放權重。模型已在阿里雲 Model Studio 六個地區與 fal.ai 上線，國際定價輸入每張 0.008 美元、1K 輸出每張 0.012 美元、2K 每張 0.024 美元。官方稱其在 Arena 影像編輯榜以 1,481 分並列第 3、阿里機構排名升至第 2，另一來源稱單圖編輯榜第 4，名次口徑有出入。影像模型競爭轉向多輪編輯一致性與設計工作流程整合，價格與透明輸出是其主打賣點。</p>
+      <p class="body">阿里通義千問 12 月 30 日發布影像生成與編輯模型 Qwen-Image-3.5，屬閉源 API，主打 100 輪以上一致性編輯。</p>
+      <p class="body">單次最多融合 10 張參考圖，支援原生 RGBA 透明背景輸出與數十種語言文字渲染，無開放權重。</p>
+      <p class="body">模型已在阿里雲 Model Studio 六個地區與 fal.ai 上線，國際定價輸入每張 0.008 美元、1K 輸出每張 0.012 美元、2K 每張 0.024 美元。</p>
+      <p class="body">官方稱其在 Arena 影像編輯榜以 1,481 分並列第 3、阿里機構排名升至第 2，另一來源稱單圖編輯榜第 4，名次口徑有出入。</p>
+      <p class="body">影像模型競爭轉向多輪編輯一致性與設計工作流程整合，價格與透明輸出是其主打賣點。註：方案 B 通過：Qwen 官方部落格與愛范兒同指 12 月 30 日發布；Arena 影像編輯榜名次口徑有出入，官方稱並列第 3、另一來源稱單圖編輯榜第 4，須註明為官方說法。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://qwen.ai/blog?id=qwen-image-3.5" target="_blank" rel="noopener">Qwen 官方部落格</a><a href="https://agentscamp.com/news/2026-12-30-alibaba-qwen-image-3-5-api-release" target="_blank" rel="noopener">AgentsCamp</a><span class="note">Qwen 官方部落格 2026-12-30（未確認）；AgentsCamp 2026-12-30（未確認）。方案 B 通過：Qwen 官方部落格與愛范兒同指 12 月 30 日發布；Arena 影像編輯榜名次口徑有出入，官方稱並列第 3、另一來源稱單圖編輯榜第 4，須註明為官方說法。</span></div>
+    </article>
+    <article class="card" id="card-8">
+      <div class="head"><span class="num">08</span><span class="tag tag-model">模型</span></div>
+      <h3>小米發布通用機器人基座模型 Xiaomi-Robotics-2，宣稱未見場景完成 200 多項任務</h3>
+      <p class="en">A Generalist Robot Foundation Model for the Real World</p>
+      <p class="lede">小米 12 月 30 日發布通用機器人基座模型 Xiaomi-Robotics-2，宣稱同一套權重、無額外微調，僅憑自然語言指令即可在訓練未見環境完成 200 多項開放任務。小米自測 48 項開放任務各測兩次、共 96 次，平均任務進度 78.1%、平均成功率 54.2%。兩台機器人在小米汽車超級工廠連續自主作業 20 小時，合計折疊 3,294 個料箱；家庭場景完成超過 25 分鐘衣物整理流程。它在 RoboCasa365 仿真榜 Non-agentic 組以 69.2% 居首，較上一代高 11.8 個百分點，據小米公布；預訓練規模由上一代超過 10 萬小時提升至 30 萬小時。小米計畫開源並提供 API，但時間未公布，目前不可下載，實際可用性仍待外部驗證。</p>
+      <p class="body">小米 12 月 30 日發布通用機器人基座模型 Xiaomi-Robotics-2，宣稱同一套權重、無額外微調，僅憑自然語言指令即可在訓練未見環境完成 200 多項開放任務。</p>
+      <p class="body">小米自測 48 項開放任務各測兩次、共 96 次，平均任務進度 78.1%、平均成功率 54.2%。</p>
+      <p class="body">兩台機器人在小米汽車超級工廠連續自主作業 20 小時，合計折疊 3,294 個料箱；家庭場景完成超過 25 分鐘衣物整理流程。</p>
+      <p class="body">它在 RoboCasa365 仿真榜 Non-agentic 組以 69.2% 居首，較上一代高 11.8 個百分點，據小米公布；預訓練規模由上一代超過 10 萬小時提升至 30 萬小時。</p>
+      <p class="body">小米計畫開源並提供 API，但時間未公布，目前不可下載，實際可用性仍待外部驗證。註：方案 B 通過：量子位與愛范兒同指 12 月 30 日發布；參數量說法不一致（量子位稱 5B、愛范兒稱超過百億），不寫死；目前不可下載，開源與 API 僅為計畫、無日期，成績為小米自測。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.ithome.com/1/049/685.htm" target="_blank" rel="noopener">IT之家</a><a href="https://www.ifanr.com/1705509" target="_blank" rel="noopener">愛范兒</a><span class="note">IT之家 2026-12-30（未確認）；愛范兒 2026-12-31T08:13:44+08:00（北京時間）。方案 B 通過：量子位與愛范兒同指 12 月 30 日發布；參數量說法不一致（量子位稱 5B、愛范兒稱超過百億），不寫死；目前不可下載，開源與 API 僅為計畫、無日期，成績為小米自測。</span></div>
+    </article>
+    <article class="card" id="card-9">
+      <div class="head"><span class="num">09</span><span class="tag tag-open">開源</span></div>
+      <h3>中國電信 Xing4.1-Flash 權重上架 Hugging Face，285B MoE 採 Apache 2.0</h3>
+      <p class="en">Xing4.1-Flash Lands on Hugging Face: 285B, Shared Indexers</p>
+      <p class="lede">中國電信 AI 單位 XingChen-AGI 的 Xing4.1-Flash 權重 12 月 30 日出現在 Hugging Face，倉庫建立時間為 07:27 UTC，採 Apache 2.0 授權，但中國電信未發布正式公告，屬靜默上架。模型總參數 285B、每 token 激活 17B，原生支援 1M token 上下文，權重約 572.3 GB、46 個 safetensors 分片。模型卡稱以 8,192 張華為昇騰 910C 加 MindSpore 訓練，發布初期模型卡內容不完整。Artificial Analysis 尚無公開 API，第三方同步資料列其 Intelligence 約 33 分、Coding 約 36 分，LMArena 尚未評分，無獨立複現。國產算力訓練的大型開源權重直接公開，後續看官方是否正式發布與第三方評測結果。</p>
+      <p class="body">中國電信 AI 單位 XingChen-AGI 的 Xing4.1-Flash 權重 12 月 30 日出現在 Hugging Face，倉庫建立時間為 07:27 UTC，採 Apache 2.0 授權，但中國電信未發布正式公告，屬靜默上架。</p>
+      <p class="body">模型總參數 285B、每 token 激活 17B，原生支援 1M token 上下文，權重約 572.3 GB、46 個 safetensors 分片。</p>
+      <p class="body">模型卡稱以 8,192 張華為昇騰 910C 加 MindSpore 訓練，發布初期模型卡內容不完整。</p>
+      <p class="body">Artificial Analysis 尚無公開 API，第三方同步資料列其 Intelligence 約 33 分、Coding 約 36 分，LMArena 尚未評分，無獨立複現。</p>
+      <p class="body">國產算力訓練的大型開源權重直接公開，後續看官方是否正式發布與第三方評測結果。註：方案 B 通過並註明性質：倉庫建立時間 12 月 30 日 07:27 UTC，兩來源日期一致；無官方發布公告，屬靜默上架，不得寫成正式發布，原計畫為 2027 年初正式發布。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.orcarouter.ai/blog/xing4-1-flash-leak" target="_blank" rel="noopener">OrcaRouter</a><a href="https://dailyaibrief.com/news/china-telecom-xing4-1-flash-open-weight-agentic-coding-model-lW6IDvuZ" target="_blank" rel="noopener">Daily AI Brief</a><span class="note">OrcaRouter 2026-12-30（未確認）；Daily AI Brief 2026-12-30（未確認）。方案 B 通過並註明性質：倉庫建立時間 12 月 30 日 07:27 UTC，兩來源日期一致；無官方發布公告，屬靜默上架，不得寫成正式發布，原計畫為 2027 年初正式發布。</span></div>
+    </article>
+    <article class="card" id="card-10">
+      <div class="head"><span class="num">10</span><span class="tag tag-open">開源</span></div>
+      <h3>螞蟻 inclusionAI 開源 LLaDA3.0-Air-Preview，124B 視覺語言模型採 MIT 授權</h3>
+      <p class="en">Ant Group open-sources LLaDA3.0-Air-Preview: a 124B vision-language model that drafts its own tokens and runs 3.27× faster, under MIT</p>
+      <p class="lede">螞蟻集團 inclusionAI 12 月 30 日在 Hugging Face 公開 LLaDA3.0-Air-Preview 權重，公開時間為 08:16 UTC，採 MIT 授權；它與上一期本報報導的 LLaDA3.0-Live 語音模型是不同模型。模型總參數 124B、每 token 激活 5.5B，基於 Ling-3.2-Air，屬視覺語言模型，原生上下文 262,144 token。它以區塊擴散並行起草多個 token，再以一次自回歸推理整段驗證，官方自測一般任務端到端加速 3.27 倍、視覺語言任務 2.58 倍、代理任務 2.44 倍，速度與品質分開測量。官方數字 AIME 2026 為 93.33、GPQA Diamond 為 86.11，無獨立複現；權重約 233 GiB，運行需四張支援 BF16 的 GPU 與專用 SGLang 分支。自投機解碼成為開源模型拚推理速度的新路線，Preview 版的穩定性與第三方實測是後續觀察點。</p>
+      <p class="body">螞蟻集團 inclusionAI 12 月 30 日在 Hugging Face 公開 LLaDA3.0-Air-Preview 權重，公開時間為 08:16 UTC，採 MIT 授權；它與上一期本報報導的 LLaDA3.0-Live 語音模型是不同模型。</p>
+      <p class="body">模型總參數 124B、每 token 激活 5.5B，基於 Ling-3.2-Air，屬視覺語言模型，原生上下文 262,144 token。</p>
+      <p class="body">它以區塊擴散並行起草多個 token，再以一次自回歸推理整段驗證，官方自測一般任務端到端加速 3.27 倍、視覺語言任務 2.58 倍、代理任務 2.44 倍，速度與品質分開測量。</p>
+      <p class="body">官方數字 AIME 2026 為 93.33、GPQA Diamond 為 86.11，無獨立複現；權重約 233 GiB，運行需四張支援 BF16 的 GPU 與專用 SGLang 分支。</p>
+      <p class="body">自投機解碼成為開源模型拚推理速度的新路線，Preview 版的穩定性與第三方實測是後續觀察點。註：方案 B 通過：倉庫公開時間 12 月 30 日 08:16 UTC，兩來源日期一致；與上一期 LLaDA3.0-Live 語音模型為不同模型；加速與分數為官方自測、無獨立複現，屬 Preview。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://gpujournal.ai/story/ant-llada3-0-air-preview-open-weights-dec-30" target="_blank" rel="noopener">GPUJournal</a><a href="https://intelligenz-welt.de/en/articles/llada3-0-air-preview-launch/" target="_blank" rel="noopener">Intelligenz Welt</a><span class="note">GPUJournal 2026-12-30（未確認）；Intelligenz Welt 2026-12-30（未確認）。方案 B 通過：倉庫公開時間 12 月 30 日 08:16 UTC，兩來源日期一致；與上一期 LLaDA3.0-Live 語音模型為不同模型；加速與分數為官方自測、無獨立複現，屬 Preview。</span></div>
+    </article>
+    <article class="card" id="card-11">
+      <div class="head"><span class="num">11</span><span class="tag tag-funding">融資</span></div>
+      <h3>經濟部投審會核准輝達二度增資台灣子公司新台幣 15 億元</h3>
+      <p class="en">未確認</p>
+      <p class="lede">經濟部投資審議會 12 月 30 日核准 NVIDIA 增資台灣輝達經典股份有限公司新台幣 15 億元，用於商辦大樓土地地上權取得及開發。加上 2026 年 1 月已核准的新台幣 33 億元，兩次增資合計新台幣 48 億元。台灣輝達經典公司為北士科 T17、T18 海外總部簽約主體，報導稱地上權權利金為新台幣 122 億元。從興建到營運的總投資據報導將超過新台幣 400 億元，此為報導口徑，非本次核准金額。增資核准是總部案的資金步驟之一，後續進度看地上權與興建時程。</p>
+      <p class="body">經濟部投資審議會 12 月 30 日核准 NVIDIA 增資台灣輝達經典股份有限公司新台幣 15 億元，用於商辦大樓土地地上權取得及開發。</p>
+      <p class="body">加上 2026 年 1 月已核准的新台幣 33 億元，兩次增資合計新台幣 48 億元。</p>
+      <p class="body">台灣輝達經典公司為北士科 T17、T18 海外總部簽約主體，報導稱地上權權利金為新台幣 122 億元。</p>
+      <p class="body">從興建到營運的總投資據報導將超過新台幣 400 億元，此為報導口徑，非本次核准金額。</p>
+      <p class="body">增資核准是總部案的資金步驟之一，後續進度看地上權與興建時程。註：方案 B 通過：兩來源同指 12 月 30 日核准；核准的是增資與資金用途，不等於北士科總部已完工或啟用，總投資數字為報導口徑。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://tw.tradingview.com/news/cnyes:af3e1c23facdf:0/" target="_blank" rel="noopener">鉅亨網</a><a href="https://finance.biggo.com.tw/news/e5446b3e-7214-4dfc-8897-8b2c173d7d19" target="_blank" rel="noopener">BigGo 財經</a><span class="note">鉅亨網 2026-12-30T11:26:39Z（UTC）；BigGo 財經 2026-12-30（未確認）。方案 B 通過：兩來源同指 12 月 30 日核准；核准的是增資與資金用途，不等於北士科總部已完工或啟用，總投資數字為報導口徑。</span></div>
+    </article>
+    <article class="card" id="card-12">
+      <div class="head"><span class="num">12</span><span class="tag tag-other">其他</span></div>
+      <h3>華為預估 2026 年銷售收入突破人民幣 1 兆元，2027 年聚焦 AI 工廠與算力基礎設施</h3>
+      <p class="en">未確認</p>
+      <p class="lede">華為輪值董事長徐直軍 12 月 30 日發表 2027 年新年致辭，預估 2026 年銷售收入超過人民幣 1 兆元，創歷史新高，此為預估值、非經審計財報。鴻蒙手機、平板與 PC 設備總數突破 1 億台，昇騰 950 系列開始規模化服務網路企業與大模型公司，據公司公布。華為協助營運商建成 60 萬個 5G-A 站點，服務 1.8 億用戶。徐直軍稱算力基礎設施是「確定性的大機會」，2027 年將集中資源提升 AI 工廠競爭力並解決供應瓶頸。盤古大模型主要支援華為自有產品、網路與算力平台，並繼續適配昇騰與保持開源，顯示其 AI 策略以基礎設施為主軸。</p>
+      <p class="body">華為輪值董事長徐直軍 12 月 30 日發表 2027 年新年致辭，預估 2026 年銷售收入超過人民幣 1 兆元，創歷史新高，此為預估值、非經審計財報。</p>
+      <p class="body">鴻蒙手機、平板與 PC 設備總數突破 1 億台，昇騰 950 系列開始規模化服務網路企業與大模型公司，據公司公布。</p>
+      <p class="body">華為協助營運商建成 60 萬個 5G-A 站點，服務 1.8 億用戶。</p>
+      <p class="body">徐直軍稱算力基礎設施是「確定性的大機會」，2027 年將集中資源提升 AI 工廠競爭力並解決供應瓶頸。</p>
+      <p class="body">盤古大模型主要支援華為自有產品、網路與算力平台，並繼續適配昇騰與保持開源，顯示其 AI 策略以基礎設施為主軸。註：方案 B 通過：愛范兒與 IT之家同指徐直軍 12 月 30 日發表新年致辭；銷售收入為預估值、非經審計財報，設備與站點數字為公司公布口徑。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.ithome.com/1/049/574.htm" target="_blank" rel="noopener">IT之家</a><a href="https://www.ifanr.com/1705509" target="_blank" rel="noopener">愛范兒</a><span class="note">IT之家 2026-12-30T11:25:21（未確認）；愛范兒 2026-12-31T08:13:44+08:00（北京時間）。方案 B 通過：愛范兒與 IT之家同指徐直軍 12 月 30 日發表新年致辭；銷售收入為預估值、非經審計財報，設備與站點數字為公司公布口徑。</span></div>
+    </article>
+    <article class="card" id="card-13">
+      <div class="head"><span class="num">13</span><span class="tag tag-app">應用</span></div>
+      <h3>NRG 與未具名 AI 業者簽 15 年 1GW 供電協議，將建 32 億美元德州燃氣電廠</h3>
+      <p class="en">NRG to invest $3.2 billion in Texas gas plant for AI data center deal</p>
+      <p class="lede">NRG 12 月 30 日公告與一家未具名 AI 超大規模業者簽署 15 年供電協議，協議於 12 月 29 日簽署，客戶身分未公布。NRG 將在德州 Donie 附近投資約 32 億美元建 1.2GW 燃氣電廠，約 1GW 供資料中心、200MW 供 ERCOT 電網。首部機組預計 2029 年底上線、2030 年初全容量，此為 NRG「Bring Your Own Power」首案。NRG 正與同一客戶洽談另一地點再加 2.4GW，尚未定案。AI 資料中心自帶電源成為新模式，燃氣發電的排放與電網影響是後續爭議焦點。</p>
+      <p class="body">NRG 12 月 30 日公告與一家未具名 AI 超大規模業者簽署 15 年供電協議，協議於 12 月 29 日簽署，客戶身分未公布。</p>
+      <p class="body">NRG 將在德州 Donie 附近投資約 32 億美元建 1.2GW 燃氣電廠，約 1GW 供資料中心、200MW 供 ERCOT 電網。</p>
+      <p class="body">首部機組預計 2029 年底上線、2030 年初全容量，此為 NRG「Bring Your Own Power」首案。</p>
+      <p class="body">NRG 正與同一客戶洽談另一地點再加 2.4GW，尚未定案。</p>
+      <p class="body">AI 資料中心自帶電源成為新模式，燃氣發電的排放與電網影響是後續爭議焦點。註：方案 B 通過並分開日期：協議 12 月 29 日簽署、12 月 30 日公告，Reuters 與 NRG 官方新聞稿日期一致；客戶未具名，不得猜測身分。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.reuters.com/business/energy/nrg-invest-32-billion-texas-gas-plant-ai-data-center-deal-2026-12-30/" target="_blank" rel="noopener">Reuters</a><a href="https://www.morningstar.com/news/business-wire/20261229666816/nrg-announces-power-purchase-agreement-and-development-of-12-gw-of-new-natural-gas-generation-in-texas" target="_blank" rel="noopener">NRG 官方新聞稿</a><span class="note">Reuters 2026-12-30（未確認）；NRG 官方新聞稿 2026-12-30（未確認）。方案 B 通過並分開日期：協議 12 月 29 日簽署、12 月 30 日公告，Reuters 與 NRG 官方新聞稿日期一致；客戶未具名，不得猜測身分。</span></div>
+    </article>
+    <article class="card" id="card-14">
+      <div class="head"><span class="num">14</span><span class="tag tag-policy">政策</span></div>
+      <h3>法國總理稱 AI 驅動「前所未有」網攻浪潮，國民議會網站遭竄改下線</h3>
+      <p class="en">French PM blames AI for &#x27;wave&#x27; of hacks after parliament site hit</p>
+      <p class="lede">法國總理 Lecornu 12 月 30 日發文，稱 AI 驅動「前所未有」的網攻浪潮；國民議會與立法選舉網站 12 月 29 日夜間至 30 日顯示「Defaced by 0xRuby」後下線，據報資料未外洩。同一化名先前宣稱竊取稅務地籍 8,100 萬筆紀錄，官方未證實。Lecornu 稱 AI 使攻擊「工業化」，將與 Mistral 等法國與歐洲企業合作建立 AI 網路防禦。France 2030 已編列 1.3 億歐元用於自動化偵測修復，並加速後量子密碼遷移。法國 2027 年 4 月起舉行總統與國會選舉，選舉基礎設施的資安防護成為焦點。</p>
+      <p class="body">法國總理 Lecornu 12 月 30 日發文，稱 AI 驅動「前所未有」的網攻浪潮；國民議會與立法選舉網站 12 月 29 日夜間至 30 日顯示「Defaced by 0xRuby」後下線，據報資料未外洩。</p>
+      <p class="body">同一化名先前宣稱竊取稅務地籍 8,100 萬筆紀錄，官方未證實。</p>
+      <p class="body">Lecornu 稱 AI 使攻擊「工業化」，將與 Mistral 等法國與歐洲企業合作建立 AI 網路防禦。</p>
+      <p class="body">France 2030 已編列 1.3 億歐元用於自動化偵測修復，並加速後量子密碼遷移。</p>
+      <p class="body">法國 2027 年 4 月起舉行總統與國會選舉，選舉基礎設施的資安防護成為焦點。註：方案 B 通過並分開日期：議會網站 12 月 29 日夜間至 30 日遭竄改、總理 12 月 30 日發文；稅務地籍 8,100 萬筆紀錄遭竊為同一化名宣稱，官方未證實。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://app.ekkow.com/1511043338579132680" target="_blank" rel="noopener">AFP</a><a href="https://www.cybersecurityintelligence.com/blog/france-faces-a-surge-of-cyber-attacks-as-parliament-website-hacked-10071.html" target="_blank" rel="noopener">Cybersecurity Intelligence</a><span class="note">AFP 2026-12-30T11:10:01Z（UTC）；Cybersecurity Intelligence 2026-12-30（未確認）。方案 B 通過並分開日期：議會網站 12 月 29 日夜間至 30 日遭竄改、總理 12 月 30 日發文；稅務地籍 8,100 萬筆紀錄遭竊為同一化名宣稱，官方未證實。</span></div>
+    </article>
+    <article class="card" id="card-15">
+      <div class="head"><span class="num">15</span><span class="tag tag-funding">融資</span></div>
+      <h3>普渡機器人宣布完成約 1.5 億美元新融資，投後估值超過 20 億美元</h3>
+      <p class="en">Pudu Robotics Secures Approximately US$150 Million in New Funding, Post-Money Valuation Exceeds US$2 Billion</p>
+      <p class="lede">深圳商用服務機器人公司普渡機器人 12 月 30 日宣布完成約 1.5 億美元新融資，投後估值超過 20 億美元。資金將用於新產品開發、製造擴張、研發、供應鏈與全球營運。公告未揭露投資人名單、輪次名稱與交割條款。這是普渡 2026 年第二筆約 1.5 億美元融資，4 月上一輪估值為超過 15 億美元。商用服務機器人持續吸引大額資金，估值成長後續看量產與海外營運數字。</p>
+      <p class="body">深圳商用服務機器人公司普渡機器人 12 月 30 日宣布完成約 1.5 億美元新融資，投後估值超過 20 億美元。</p>
+      <p class="body">資金將用於新產品開發、製造擴張、研發、供應鏈與全球營運。</p>
+      <p class="body">公告未揭露投資人名單、輪次名稱與交割條款。</p>
+      <p class="body">這是普渡 2026 年第二筆約 1.5 億美元融資，4 月上一輪估值為超過 15 億美元。</p>
+      <p class="body">商用服務機器人持續吸引大額資金，估值成長後續看量產與海外營運數字。註：方案 B 通過：PR Newswire 官方公告與 The Robot Daily 同指 12 月 30 日宣布；公告未揭露投資人名單、輪次名稱與交割條款，金額與估值為公司公告口徑。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.prnewswire.com/apac/news-releases/pudu-robotics-secures-approximately-us150-million-in-new-funding-post-money-valuation-exceeds-us2-billion-302976373.html" target="_blank" rel="noopener">PR Newswire</a><a href="https://therobotdaily.com/pudu-robotics-150-million-funding-2-billion-valuation" target="_blank" rel="noopener">The Robot Daily</a><span class="note">PR Newswire 2026-12-30T14:00:00Z（UTC）；The Robot Daily 2026-12-30（未確認）。方案 B 通過：PR Newswire 官方公告與 The Robot Daily 同指 12 月 30 日宣布；公告未揭露投資人名單、輪次名稱與交割條款，金額與估值為公司公告口徑。</span></div>
+    </article>
+  </section>
+  <footer>
+  <p>本期 15 條，時間視窗為 2026-12-30 09:00 至 2026-12-31 09:00（台北時間），聖誕假期新聞偏少。方案 B：SpaceX 蒸餾揭露、MyData 查詢開放、韓國前沿 AI 公司、Qwen-Audio-4、Qwen-Image-3.5、Xiaomi-Robotics-2、Xing4.1-Flash 權重上架、LLaDA3.0-Air-Preview 開源、輝達台灣增資、華為新年致辭、NRG 供電協議、法國網攻、普渡機器人融資皆雙來源核對事件日期，通過；Anthropic 入侵嘗試為單一匿名知情人士、確切日期未確認，中國報復說法為彭博單一主要來源，皆降級為「據報導」並逐條標明。</p>
+  <p>邊界說明：SpaceX 蒸餾行為與存取切斷發生於 11 月前後，本期事件為 12 月 30 日報導與回應；MyData 事件 12 月 16 日發現、12 月 30 日開放查詢；Xing4.1-Flash 為靜默上架、無官方發布公告；NRG 協議 12 月 29 日簽署、12 月 30 日公告；法國議會網站 12 月 29 日夜間遭竄改、總理 12 月 30 日發文；各模型分數、機器人成績與融資估值皆廠商或公告口徑。</p>
+  <p>排除說明（事件日在視窗外或舊聞翻新）：元點機器人第 5,000 台交付（12 月 29 日）、智元 AGIBOT WORLD 2026 數據集（12 月 28 日開源）、上海智能算力方案（12 月 29 日印發）、Marlin-4B（12 月 29 日建倉庫）、AdalFlow 後門（12 月 24 至 29 日）、Sony PlayStation 隱私政策（9 月 29 日生效）、朗蘭茲綱領 AI 證明（12 月 28、29 日公開、驗證未完成）、NVIDIA Nemotron 與 Cosmos 聚合站翻新舊聞、Anthropic Constitution v2（12 月 21 日）、新加坡起訴 Megaspeed（12 月 28 日）。未收錄：義大利 Domyn 投標歐盟 AI 超級工廠、五大科技巨頭資本支出預估（與上一期中研院預測主題相近）、FT 中國走私 B200 調查、香港金管局 AI 網絡風險指引、高德 ABot-Sim 0、Kimi 生命科學套件、GroovaMusic 權重公開、openPangu 程式碼開源、NEJM AI 同儕審查、Pixel Camera Coach 移除、Suleyman 2027 年預測（發文日期兩說）、Oracle 向 Broadcom 借款（揭露日期未核實在視窗內）、Sharon AI 合約、Rerun 融資。</p>
+  <p>未讀取或讀取受限：OpenAI RSS 視窗內無新公告（最新 12 月 23 日），DeepMind、Anthropic、Microsoft AI、NVIDIA 官方視窗內無新發布；VentureBeat RSS 未直取（預期 429）；36 氪、機器之心、品玩、虎嗅、智東西、數位時代、T 客邦原文未取得，新智元未能讀取；X、Reddit、知乎未直接讀取，Hugging Face 熱門榜文字擷取失敗，改以搜尋與倉庫時間戳核對。跑分榜：LMArena 與 Artificial Analysis 榜首未變，Qwen-Image-3.5 進 Arena 影像編輯榜、Qwen-Audio-4-TTS 登頂 AA 英文語音榜已分別立條；Aider、SWE-bench、HELM、LiveBench 視窗內無變動，Hugging Face Open LLM Leaderboard 已退役。</p>
+  </footer>
+</div>
+</body>
+</html>
