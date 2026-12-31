@@ -1,0 +1,1038 @@
+{
+  "_說明": "AI 每日早報 2026-12-31 第五十二期真實資料。時間視窗：2026-12-30 09:00 至 2026-12-31 09:00（台北時間）。本期 15 條；發布類條目依方案 B 以兩個獨立來源核對事件日期，單一來源或日期不一致者已降級為「據報導」並於備註說明。",
+  "dateline": "2026 年 12 月 31 日 · 星期四",
+  "dayLine": "THURSDAY · 台北時間",
+  "entries": [
+    {
+      "anchor": "card-1",
+      "category": "其他",
+      "en": "How Elon Musk Copied Anthropic's A.I. and Got Caught",
+      "entryNo": 1,
+      "is_top3": true,
+      "n": 1,
+      "note": "方案 B 通過並分開日期：紐約時報報導與馬斯克回應皆 12 月 30 日，蒸餾行為與存取切斷發生於更早（約 11 月）；核心指控來自匿名消息來源，雙方在「誰切斷存取」上說法矛盾，須並陳，Anthropic 未回應置評請求。",
+      "one_line_summary": "紐約時報 12 月 30 日報導，SpaceX 工程師長期以 Anthropic 模型 Claude 的輸出蒸餾訓練 Grok，Anthropic 抗議後，相關存取於 11 月被切斷；馬斯克同日在 X 回應，否認被 Anthropic 斷供。據報導，涉及數百名員工的專案被關閉，一項程式碼蒸餾專案原目標收集 100 萬筆 Claude 程式碼範例，收集約 10 萬筆後喊停；1 月首次切斷後，曾改用個人帳號與第三方服務。馬斯克稱是他本人因「受污染資料」歸屬爭議短暫停止 SpaceX 與 Tesla 使用 Anthropic 工具，數日內已恢復，Tesla 上週已與 Anthropic 簽署長期使用協議。他並稱 Grok 以約 130 兆個 token 訓練，來自 Anthropic 的範例數量「微不足道」；Anthropic 未回應路透社置評請求，SpaceX 股價 12 月 30 日盤中跌逾 3%。前沿模型蒸餾的授權邊界與稽核權成為焦點，雙方說法矛盾之處仍待 Anthropic 或文件證據釐清。",
+      "one_line_summary_en": "The New York Times reported on December 30 that SpaceX engineers had long used outputs from Anthropic's Claude to distil-train Grok, with access cut in November after Anthropic protested; Elon Musk responded on X the same day, denying Anthropic had cut them off. Projects involving hundreds of employees were shut down, and a code-distillation project that aimed to collect one million Claude code examples stopped after about 100,000, per the report; after a first cutoff in January, personal accounts and third-party services were used instead. Musk said he himself briefly stopped SpaceX and Tesla from using Anthropic tools over a tainted-data ownership dispute, that access resumed within days, and that Tesla signed a long-term usage agreement with Anthropic last week. He also said Grok was trained on about 130 trillion tokens and Anthropic examples were negligible in number; Anthropic did not respond to Reuters' request for comment, and SpaceX shares fell more than 3 percent intraday on December 30. Licensing boundaries and audit rights for frontier-model distillation are now in focus, and the conflicting accounts still await clarification from Anthropic or documentary evidence.",
+      "paras": [
+        "紐約時報 12 月 30 日報導，SpaceX 工程師長期以 Anthropic 模型 Claude 的輸出蒸餾訓練 Grok，Anthropic 抗議後，相關存取於 11 月被切斷；馬斯克同日在 X 回應，否認被 Anthropic 斷供。",
+        "據報導，涉及數百名員工的專案被關閉，一項程式碼蒸餾專案原目標收集 100 萬筆 Claude 程式碼範例，收集約 10 萬筆後喊停；1 月首次切斷後，曾改用個人帳號與第三方服務。",
+        "馬斯克稱是他本人因「受污染資料」歸屬爭議短暫停止 SpaceX 與 Tesla 使用 Anthropic 工具，數日內已恢復，Tesla 上週已與 Anthropic 簽署長期使用協議。",
+        "他並稱 Grok 以約 130 兆個 token 訓練，來自 Anthropic 的範例數量「微不足道」；Anthropic 未回應路透社置評請求，SpaceX 股價 12 月 30 日盤中跌逾 3%。",
+        "前沿模型蒸餾的授權邊界與稽核權成為焦點，雙方說法矛盾之處仍待 Anthropic 或文件證據釐清。"
+      ],
+      "paras_en": [
+        "The New York Times reported on December 30 that SpaceX engineers had long used outputs from Anthropic's Claude to distil-train Grok, with access cut in November after Anthropic protested; Elon Musk responded on X the same day, denying Anthropic had cut them off.",
+        "Projects involving hundreds of employees were shut down, and a code-distillation project that aimed to collect one million Claude code examples stopped after about 100,000, per the report; after a first cutoff in January, personal accounts and third-party services were used instead.",
+        "Musk said he himself briefly stopped SpaceX and Tesla from using Anthropic tools over a tainted-data ownership dispute, that access resumed within days, and that Tesla signed a long-term usage agreement with Anthropic last week.",
+        "He also said Grok was trained on about 130 trillion tokens and Anthropic examples were negligible in number; Anthropic did not respond to Reuters' request for comment, and SpaceX shares fell more than 3 percent intraday on December 30.",
+        "Licensing boundaries and audit rights for frontier-model distillation are now in focus, and the conflicting accounts still await clarification from Anthropic or documentary evidence."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-to-train-grok-new-york-times-reports-2026-12-30/"
+        },
+        {
+          "label": "Gizmodo",
+          "url": "https://gizmodo.com/elon-musks-spacex-secretly-used-claude-to-train-grok-report-2000859014"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "Bloomberg",
+          "published_at": "2026-12-30T15:58:50Z",
+          "timezone": "GMT",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt"
+        },
+        {
+          "name": "Reuters",
+          "published_at": "2026-12-30",
+          "timezone": "未確認",
+          "url": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-to-train-grok-new-york-times-reports-2026-12-30/"
+        },
+        {
+          "name": "Gizmodo",
+          "published_at": "2026-12-30",
+          "timezone": "未確認",
+          "url": "https://gizmodo.com/elon-musks-spacex-secretly-used-claude-to-train-grok-report-2000859014"
+        }
+      ],
+      "summary_zh": "紐約時報 12 月 30 日報導，SpaceX 工程師長期以 Anthropic 模型 Claude 的輸出蒸餾訓練 Grok，Anthropic 抗議後，相關存取於 11 月被切斷；馬斯克同日在 X 回應，否認被 Anthropic 斷供。據報導，涉及數百名員工的專案被關閉，一項程式碼蒸餾專案原目標收集 100 萬筆 Claude 程式碼範例，收集約 10 萬筆後喊停；1 月首次切斷後，曾改用個人帳號與第三方服務。馬斯克稱是他本人因「受污染資料」歸屬爭議短暫停止 SpaceX 與 Tesla 使用 Anthropic 工具，數日內已恢復，Tesla 上週已與 Anthropic 簽署長期使用協議。他並稱 Grok 以約 130 兆個 token 訓練，來自 Anthropic 的範例數量「微不足道」；Anthropic 未回應路透社置評請求，SpaceX 股價 12 月 30 日盤中跌逾 3%。前沿模型蒸餾的授權邊界與稽核權成為焦點，雙方說法矛盾之處仍待 Anthropic 或文件證據釐清。",
+      "summary_en": "The New York Times reported on December 30 that SpaceX engineers had long used outputs from Anthropic's Claude to distil-train Grok, with access cut in November after Anthropic protested; Elon Musk responded on X the same day, denying Anthropic had cut them off. Projects involving hundreds of employees were shut down, and a code-distillation project that aimed to collect one million Claude code examples stopped after about 100,000, per the report; after a first cutoff in January, personal accounts and third-party services were used instead. Musk said he himself briefly stopped SpaceX and Tesla from using Anthropic tools over a tainted-data ownership dispute, that access resumed within days, and that Tesla signed a long-term usage agreement with Anthropic last week. He also said Grok was trained on about 130 trillion tokens and Anthropic examples were negligible in number; Anthropic did not respond to Reuters' request for comment, and SpaceX shares fell more than 3 percent intraday on December 30. Licensing boundaries and audit rights for frontier-model distillation are now in focus, and the conflicting accounts still await clarification from Anthropic or documentary evidence.",
+      "tag": "other",
+      "tagLabel": "其他",
+      "title": "紐約時報揭露 SpaceX 曾用 Claude 蒸餾訓練 Grok，馬斯克同日回應否認被斷供",
+      "title_en": "How Elon Musk Copied Anthropic's A.I. and Got Caught",
+      "title_zh": "紐約時報揭露 SpaceX 曾用 Claude 蒸餾訓練 Grok，馬斯克同日回應否認被斷供"
+    },
+    {
+      "anchor": "card-2",
+      "category": "其他",
+      "en": "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
+      "entryNo": 2,
+      "is_top3": true,
+      "n": 2,
+      "note": "降級條目：揭露日期 12 月 30 日，入侵嘗試確切日期未確認，只稱與 Google 12 月 24、25 日事件大約同一時間；消息來自單一匿名知情人士，是否同一攻擊者未確認，不得斷言入侵發生於 12 月 30 日。",
+      "one_line_summary": "據路透社 12 月 30 日報導，知情人士表示 Anthropic 曾偵測並阻止與 Google 事件類似的入侵嘗試，時間與 Google 12 月 24、25 日入侵大約相同，確切日期未確認。知情人士稱沒有跡象顯示任何資料被竊，原始碼、客戶與員工資料、模型及模型權重均未受影響，此為消息來源說法，未見 Anthropic 公開詳細說明。路透社未能確認是否與 Google 事件為同一攻擊者，Anthropic 也未公開嘗試時間與攔截方式。此事延續上一期本報報導的 Google Gemini 4 程式碼遭複製事件，顯示前沿模型公司在聖誕假期前後同遭鎖定。模型資產的隔離與憑證管理再度成為焦點，後續是否出現官方揭露或監管申報值得追蹤。",
+      "one_line_summary_en": "Anthropic detected and blocked intrusion attempts similar to the Google incident at around the same time as Google's December 24 to 25 breach, a source told Reuters in a December 30 report, with the exact date unconfirmed. The source said there were no signs any data was stolen and that source code, customer and employee data, models and model weights were unaffected, an account without detailed public explanation from Anthropic so far. Reuters could not confirm whether the same attacker was involved, and Anthropic has not disclosed the timing or method of the attempts. The episode follows the Google Gemini 4 code-copying incident this briefing reported last issue, suggesting frontier model companies were targeted around the Christmas holidays. Isolation and credential management for model assets are again in focus, and any official disclosure or regulatory filing bears watching.",
+      "paras": [
+        "據路透社 12 月 30 日報導，知情人士表示 Anthropic 曾偵測並阻止與 Google 事件類似的入侵嘗試，時間與 Google 12 月 24、25 日入侵大約相同，確切日期未確認。",
+        "知情人士稱沒有跡象顯示任何資料被竊，原始碼、客戶與員工資料、模型及模型權重均未受影響，此為消息來源說法，未見 Anthropic 公開詳細說明。",
+        "路透社未能確認是否與 Google 事件為同一攻擊者，Anthropic 也未公開嘗試時間與攔截方式。",
+        "此事延續上一期本報報導的 Google Gemini 4 程式碼遭複製事件，顯示前沿模型公司在聖誕假期前後同遭鎖定。",
+        "模型資產的隔離與憑證管理再度成為焦點，後續是否出現官方揭露或監管申報值得追蹤。"
+      ],
+      "paras_en": [
+        "Anthropic detected and blocked intrusion attempts similar to the Google incident at around the same time as Google's December 24 to 25 breach, a source told Reuters in a December 30 report, with the exact date unconfirmed.",
+        "The source said there were no signs any data was stolen and that source code, customer and employee data, models and model weights were unaffected, an account without detailed public explanation from Anthropic so far.",
+        "Reuters could not confirm whether the same attacker was involved, and Anthropic has not disclosed the timing or method of the attempts.",
+        "The episode follows the Google Gemini 4 code-copying incident this briefing reported last issue, suggesting frontier model companies were targeted around the Christmas holidays.",
+        "Isolation and credential management for model assets are again in focus, and any official disclosure or regulatory filing bears watching."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/"
+        },
+        {
+          "label": "愛范兒",
+          "url": "https://www.ifanr.com/1705509"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "Reuters",
+          "published_at": "2026-12-30",
+          "timezone": "未確認",
+          "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/"
+        },
+        {
+          "name": "愛范兒",
+          "published_at": "2026-12-31T08:13:44+08:00",
+          "timezone": "北京時間",
+          "url": "https://www.ifanr.com/1705509"
+        }
+      ],
+      "summary_zh": "據路透社 12 月 30 日報導，知情人士表示 Anthropic 曾偵測並阻止與 Google 事件類似的入侵嘗試，時間與 Google 12 月 24、25 日入侵大約相同，確切日期未確認。知情人士稱沒有跡象顯示任何資料被竊，原始碼、客戶與員工資料、模型及模型權重均未受影響，此為消息來源說法，未見 Anthropic 公開詳細說明。路透社未能確認是否與 Google 事件為同一攻擊者，Anthropic 也未公開嘗試時間與攔截方式。此事延續上一期本報報導的 Google Gemini 4 程式碼遭複製事件，顯示前沿模型公司在聖誕假期前後同遭鎖定。模型資產的隔離與憑證管理再度成為焦點，後續是否出現官方揭露或監管申報值得追蹤。",
+      "summary_en": "Anthropic detected and blocked intrusion attempts similar to the Google incident at around the same time as Google's December 24 to 25 breach, a source told Reuters in a December 30 report, with the exact date unconfirmed. The source said there were no signs any data was stolen and that source code, customer and employee data, models and model weights were unaffected, an account without detailed public explanation from Anthropic so far. Reuters could not confirm whether the same attacker was involved, and Anthropic has not disclosed the timing or method of the attempts. The episode follows the Google Gemini 4 code-copying incident this briefing reported last issue, suggesting frontier model companies were targeted around the Christmas holidays. Isolation and credential management for model assets are again in focus, and any official disclosure or regulatory filing bears watching.",
+      "tag": "other",
+      "tagLabel": "其他",
+      "title": "路透社：Anthropic 在 Google 遭入侵前後攔截類似入侵嘗試，未發現資料被竊",
+      "title_en": "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
+      "title_zh": "路透社：Anthropic 在 Google 遭入侵前後攔截類似入侵嘗試，未發現資料被竊"
+    },
+    {
+      "anchor": "card-3",
+      "category": "政策",
+      "en": "未確認",
+      "entryNo": 3,
+      "is_top3": true,
+      "n": 3,
+      "note": "方案 B 通過並分開日期：資安事件 12 月 16 日發現、官方說明記者會 12 月 29 日、查詢開放 12 月 30 日 10 時；攻擊者使用 AI 工具為數位發展部研判，未見外部獨立確認。",
+      "one_line_summary": "數位發展部 12 月 30 日上午 10 時開放民眾查詢自身戶籍資料是否受 MyData 事件影響，原始資安事件於 12 月 16 日發現，官方說明記者會為 12 月 29 日。458,986 戶戶籍資料可能遭不當下載或讀取，約占全國戶數 4.6%。數位發展部研判攻擊者使用 AI 工具，經美國 San Jose 的 IP 繞過身分驗證，再透過內政部戶籍資料庫與 MyData 之間的 API 取得資料，此為官方研判。官方稱未直接入侵 MyData 或內政部戶政系統，疑似外流內容不含信用卡、銀行帳戶、手機號碼、email 或通訊軟體帳號。AI 工具降低攻擊門檻的同時，政府資料 API 的身分驗證與異常存取偵測成為後續檢討焦點。",
+      "one_line_summary_en": "Taiwan's Ministry of Digital Affairs opened a lookup at 10 a.m. on December 30 for people to check whether their household registration data was affected by the MyData incident, first discovered December 16 with an official briefing on December 29. Some 458,986 households' registration data may have been improperly downloaded or read, about 4.6 percent of all households nationwide. The ministry assessed that the attacker used AI tools and a San Jose IP address to bypass identity verification, then obtained data through an API between the interior ministry's household database and MyData, an official assessment. Officials said MyData and the household registration system were not directly breached, and the suspected exposed content excludes credit cards, bank accounts, mobile numbers, email and messaging accounts. As AI tools lower attack barriers, identity verification and anomaly detection for government data APIs become the follow-up review focus.",
+      "paras": [
+        "數位發展部 12 月 30 日上午 10 時開放民眾查詢自身戶籍資料是否受 MyData 事件影響，原始資安事件於 12 月 16 日發現，官方說明記者會為 12 月 29 日。",
+        "458,986 戶戶籍資料可能遭不當下載或讀取，約占全國戶數 4.6%。",
+        "數位發展部研判攻擊者使用 AI 工具，經美國 San Jose 的 IP 繞過身分驗證，再透過內政部戶籍資料庫與 MyData 之間的 API 取得資料，此為官方研判。",
+        "官方稱未直接入侵 MyData 或內政部戶政系統，疑似外流內容不含信用卡、銀行帳戶、手機號碼、email 或通訊軟體帳號。",
+        "AI 工具降低攻擊門檻的同時，政府資料 API 的身分驗證與異常存取偵測成為後續檢討焦點。"
+      ],
+      "paras_en": [
+        "Taiwan's Ministry of Digital Affairs opened a lookup at 10 a.m. on December 30 for people to check whether their household registration data was affected by the MyData incident, first discovered December 16 with an official briefing on December 29.",
+        "Some 458,986 households' registration data may have been improperly downloaded or read, about 4.6 percent of all households nationwide.",
+        "The ministry assessed that the attacker used AI tools and a San Jose IP address to bypass identity verification, then obtained data through an API between the interior ministry's household database and MyData, an official assessment.",
+        "Officials said MyData and the household registration system were not directly breached, and the suspected exposed content excludes credit cards, bank accounts, mobile numbers, email and messaging accounts.",
+        "As AI tools lower attack barriers, identity verification and anomaly detection for government data APIs become the follow-up review focus."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "數位發展部",
+          "url": "https://moda.gov.tw/press/press-releases/21940"
+        },
+        {
+          "label": "4Gamers",
+          "url": "https://www.4gamers.com.tw/news/detail/84300/mydata-data-breach-458986-household-registration-records-personal-information-lookup-taiwan"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "數位發展部",
+          "published_at": "2026-12-29T07:26:52+08:00",
+          "timezone": "台北時間",
+          "url": "https://moda.gov.tw/press/press-releases/21940"
+        },
+        {
+          "name": "4Gamers",
+          "published_at": "2026-12-30T09:23:39Z",
+          "timezone": "UTC",
+          "url": "https://www.4gamers.com.tw/news/detail/84300/mydata-data-breach-458986-household-registration-records-personal-information-lookup-taiwan"
+        }
+      ],
+      "summary_zh": "數位發展部 12 月 30 日上午 10 時開放民眾查詢自身戶籍資料是否受 MyData 事件影響，原始資安事件於 12 月 16 日發現，官方說明記者會為 12 月 29 日。458,986 戶戶籍資料可能遭不當下載或讀取，約占全國戶數 4.6%。數位發展部研判攻擊者使用 AI 工具，經美國 San Jose 的 IP 繞過身分驗證，再透過內政部戶籍資料庫與 MyData 之間的 API 取得資料，此為官方研判。官方稱未直接入侵 MyData 或內政部戶政系統，疑似外流內容不含信用卡、銀行帳戶、手機號碼、email 或通訊軟體帳號。AI 工具降低攻擊門檻的同時，政府資料 API 的身分驗證與異常存取偵測成為後續檢討焦點。",
+      "summary_en": "Taiwan's Ministry of Digital Affairs opened a lookup at 10 a.m. on December 30 for people to check whether their household registration data was affected by the MyData incident, first discovered December 16 with an official briefing on December 29. Some 458,986 households' registration data may have been improperly downloaded or read, about 4.6 percent of all households nationwide. The ministry assessed that the attacker used AI tools and a San Jose IP address to bypass identity verification, then obtained data through an API between the interior ministry's household database and MyData, an official assessment. Officials said MyData and the household registration system were not directly breached, and the suspected exposed content excludes credit cards, bank accounts, mobile numbers, email and messaging accounts. As AI tools lower attack barriers, identity verification and anomaly detection for government data APIs become the follow-up review focus.",
+      "tag": "policy",
+      "tagLabel": "政策",
+      "title": "台灣 MyData 個資影響查詢 12 月 30 日上午 10 時開放，45.9 萬戶戶籍資料可能受影響",
+      "title_en": "未確認",
+      "title_zh": "台灣 MyData 個資影響查詢 12 月 30 日上午 10 時開放，45.9 萬戶戶籍資料可能受影響"
+    },
+    {
+      "anchor": "card-4",
+      "category": "政策",
+      "en": "South Korea Commits 4.645 Trillion Won to Frontier AI Company",
+      "entryNo": 4,
+      "is_top3": false,
+      "n": 4,
+      "note": "方案 B 通過：科技新報與 Chip Dispatch 同指 12 月 30 日宣布；4.645 兆韓元為公共資金投入、公司尚未成立，GPU 為 B200 等效運算效能而非實體顆數。",
+      "one_line_summary": "韓國 12 月 30 日批准投入 4.645 兆韓元公共資金成立民間主導的前沿 AI 公司，並宣布 2027 年配發相當於 33,000 顆 NVIDIA B200 運算效能的 GPU。政府持股低於 30%、民間逾 70%，一般財團 2027 至 2030 年須投入至少 6.968 兆韓元；徵求財團自 12 月 31 日至 2027 年 3 月 30 日，目標 2027 年 7 月成立。GPU 配發約為 2026 年 9,000 顆的 3.7 倍，其中前沿 AI 與本土模型 13,000 顆、政府 AI 專案 10,000 顆、產學研 10,000 顆，中小企業與新創使用費降低約 38%。申請者須提出取得約 1 萬顆 NVIDIA Vera Rubin GPU 的計畫，首個模型目標 2 至 4 兆參數，2027 年先追平全球最佳開源模型。韓國以國家資金加民間財團的模式押注前沿模型，執行關鍵在財團徵求結果與 GPU 取得進度。",
+      "one_line_summary_en": "South Korea approved 4.645 trillion won in public funding on December 30 to establish a privately led frontier AI company, and announced distribution of GPU capacity equivalent to 33,000 NVIDIA B200s in 2027. The government will hold under 30 percent and private investors over 70 percent, with consortia required to invest at least 6.968 trillion won from 2027 to 2030; consortium applications run December 31 to March 30, 2027, targeting a July 2027 launch. The GPU allocation is about 3.7 times 2026's 9,000, split among frontier AI and domestic models at 13,000, government AI projects at 10,000 and industry-academia-research at 10,000, with fees for smaller firms and startups cut about 38 percent. Applicants must propose acquiring about 10,000 NVIDIA Vera Rubin GPUs, with a first model targeting two to four trillion parameters and matching the world's best open model in 2027. South Korea is betting on frontier models through state funding plus private consortia, with consortium selection and GPU acquisition as the execution keys.",
+      "paras": [
+        "韓國 12 月 30 日批准投入 4.645 兆韓元公共資金成立民間主導的前沿 AI 公司，並宣布 2027 年配發相當於 33,000 顆 NVIDIA B200 運算效能的 GPU。",
+        "政府持股低於 30%、民間逾 70%，一般財團 2027 至 2030 年須投入至少 6.968 兆韓元；徵求財團自 12 月 31 日至 2027 年 3 月 30 日，目標 2027 年 7 月成立。",
+        "GPU 配發約為 2026 年 9,000 顆的 3.7 倍，其中前沿 AI 與本土模型 13,000 顆、政府 AI 專案 10,000 顆、產學研 10,000 顆，中小企業與新創使用費降低約 38%。",
+        "申請者須提出取得約 1 萬顆 NVIDIA Vera Rubin GPU 的計畫，首個模型目標 2 至 4 兆參數，2027 年先追平全球最佳開源模型。",
+        "韓國以國家資金加民間財團的模式押注前沿模型，執行關鍵在財團徵求結果與 GPU 取得進度。"
+      ],
+      "paras_en": [
+        "South Korea approved 4.645 trillion won in public funding on December 30 to establish a privately led frontier AI company, and announced distribution of GPU capacity equivalent to 33,000 NVIDIA B200s in 2027.",
+        "The government will hold under 30 percent and private investors over 70 percent, with consortia required to invest at least 6.968 trillion won from 2027 to 2030; consortium applications run December 31 to March 30, 2027, targeting a July 2027 launch.",
+        "The GPU allocation is about 3.7 times 2026's 9,000, split among frontier AI and domestic models at 13,000, government AI projects at 10,000 and industry-academia-research at 10,000, with fees for smaller firms and startups cut about 38 percent.",
+        "Applicants must propose acquiring about 10,000 NVIDIA Vera Rubin GPUs, with a first model targeting two to four trillion parameters and matching the world's best open model in 2027.",
+        "South Korea is betting on frontier models through state funding plus private consortia, with consortium selection and GPU acquisition as the execution keys."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "科技新報",
+          "url": "https://technews.tw/2026/12/30/s-korea-to-distribute-33000-gpus-next-year-to-support-ai-development/"
+        },
+        {
+          "label": "Chip Dispatch",
+          "url": "https://chipdispatch.com/articles/south-korea-commits-4-645-trillion-won-to-frontier-ai-company"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "科技新報",
+          "published_at": "2026-12-30",
+          "timezone": "未確認",
+          "url": "https://technews.tw/2026/12/30/s-korea-to-distribute-33000-gpus-next-year-to-support-ai-development/"
+        },
+        {
+          "name": "Chip Dispatch",
+          "published_at": "2026-12-30T08:47:22",
+          "timezone": "未確認",
+          "url": "https://chipdispatch.com/articles/south-korea-commits-4-645-trillion-won-to-frontier-ai-company"
+        }
+      ],
+      "summary_zh": "韓國 12 月 30 日批准投入 4.645 兆韓元公共資金成立民間主導的前沿 AI 公司，並宣布 2027 年配發相當於 33,000 顆 NVIDIA B200 運算效能的 GPU。政府持股低於 30%、民間逾 70%，一般財團 2027 至 2030 年須投入至少 6.968 兆韓元；徵求財團自 12 月 31 日至 2027 年 3 月 30 日，目標 2027 年 7 月成立。GPU 配發約為 2026 年 9,000 顆的 3.7 倍，其中前沿 AI 與本土模型 13,000 顆、政府 AI 專案 10,000 顆、產學研 10,000 顆，中小企業與新創使用費降低約 38%。申請者須提出取得約 1 萬顆 NVIDIA Vera Rubin GPU 的計畫，首個模型目標 2 至 4 兆參數，2027 年先追平全球最佳開源模型。韓國以國家資金加民間財團的模式押注前沿模型，執行關鍵在財團徵求結果與 GPU 取得進度。",
+      "summary_en": "South Korea approved 4.645 trillion won in public funding on December 30 to establish a privately led frontier AI company, and announced distribution of GPU capacity equivalent to 33,000 NVIDIA B200s in 2027. The government will hold under 30 percent and private investors over 70 percent, with consortia required to invest at least 6.968 trillion won from 2027 to 2030; consortium applications run December 31 to March 30, 2027, targeting a July 2027 launch. The GPU allocation is about 3.7 times 2026's 9,000, split among frontier AI and domestic models at 13,000, government AI projects at 10,000 and industry-academia-research at 10,000, with fees for smaller firms and startups cut about 38 percent. Applicants must propose acquiring about 10,000 NVIDIA Vera Rubin GPUs, with a first model targeting two to four trillion parameters and matching the world's best open model in 2027. South Korea is betting on frontier models through state funding plus private consortia, with consortium selection and GPU acquisition as the execution keys.",
+      "tag": "policy",
+      "tagLabel": "政策",
+      "title": "韓國批准投入 4.645 兆韓元成立前沿 AI 公司，2027 年配發 3.3 萬顆 B200 等效 GPU",
+      "title_en": "South Korea Commits 4.645 Trillion Won to Frontier AI Company",
+      "title_zh": "韓國批准投入 4.645 兆韓元成立前沿 AI 公司，2027 年配發 3.3 萬顆 B200 等效 GPU"
+    },
+    {
+      "anchor": "card-5",
+      "category": "政策",
+      "en": "China Set to Start With Measured Retaliation to US Chip Move",
+      "entryNo": 5,
+      "is_top3": false,
+      "n": 5,
+      "note": "單一主要來源加轉述：彭博引中國政府研究人員與顧問說法，中國官方未證實；美國法案預計 2027 年 1 月 2 日成法，報復措施屬研議中說法，不得寫成已決定。",
+      "one_line_summary": "彭博 12 月 30 日報導，中國擬對即將成法的美國晶片管制先採取小規模報復，稀土等更大手段保留不用，此為引述中國政府研究人員與顧問的說法，官方未證實。美國 Export Controls Modernization Act 2026 整合 MATCH、AI Overwatch 與 Chip Security 三項法案，眾議院 12 月 21 日以 331 票對 0 票通過，預計 2027 年 1 月 2 日成法。北京首波可能收緊釔等關鍵礦物出口、減少採購美國農產品，並對美國藥品採取貿易救濟措施，據報導。MATCH 法給華府 150 天爭取盟友同意，另有 90 天國安豁免，晶片追蹤要求最長一年合規期。晶片管制與反制進入法制化階段，盟友是否跟進與北京首波措施的實際範圍，將決定供應鏈衝擊大小。",
+      "one_line_summary_en": "China plans initially measured retaliation against US chip controls about to become law, holding back bigger tools such as rare earths, Bloomberg reported December 30 citing Chinese government researchers and advisers, without official confirmation. The US Export Controls Modernization Act 2026 consolidates the MATCH, AI Overwatch and Chip Security bills, passed the House 331 to 0 on December 21 and is expected to become law on January 2, 2027. Beijing's first wave may tighten exports of critical minerals such as yttrium, reduce purchases of US farm goods and pursue trade remedies on US pharmaceuticals, per the report. The MATCH provisions give Washington 150 days to win allied agreement, with a 90-day national-security waiver and up to a year to comply with chip-tracking requirements. Chip controls and countermeasures are entering a statutory phase, and allied follow-through plus the actual scope of Beijing's first wave will decide the supply-chain impact.",
+      "paras": [
+        "彭博 12 月 30 日報導，中國擬對即將成法的美國晶片管制先採取小規模報復，稀土等更大手段保留不用，此為引述中國政府研究人員與顧問的說法，官方未證實。",
+        "美國 Export Controls Modernization Act 2026 整合 MATCH、AI Overwatch 與 Chip Security 三項法案，眾議院 12 月 21 日以 331 票對 0 票通過，預計 2027 年 1 月 2 日成法。",
+        "北京首波可能收緊釔等關鍵礦物出口、減少採購美國農產品，並對美國藥品採取貿易救濟措施，據報導。",
+        "MATCH 法給華府 150 天爭取盟友同意，另有 90 天國安豁免，晶片追蹤要求最長一年合規期。",
+        "晶片管制與反制進入法制化階段，盟友是否跟進與北京首波措施的實際範圍，將決定供應鏈衝擊大小。"
+      ],
+      "paras_en": [
+        "China plans initially measured retaliation against US chip controls about to become law, holding back bigger tools such as rare earths, Bloomberg reported December 30 citing Chinese government researchers and advisers, without official confirmation.",
+        "The US Export Controls Modernization Act 2026 consolidates the MATCH, AI Overwatch and Chip Security bills, passed the House 331 to 0 on December 21 and is expected to become law on January 2, 2027.",
+        "Beijing's first wave may tighten exports of critical minerals such as yttrium, reduce purchases of US farm goods and pursue trade remedies on US pharmaceuticals, per the report.",
+        "The MATCH provisions give Washington 150 days to win allied agreement, with a 90-day national-security waiver and up to a year to comply with chip-tracking requirements.",
+        "Chip controls and countermeasures are entering a statutory phase, and allied follow-through plus the actual scope of Beijing's first wave will decide the supply-chain impact."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-30/china-set-to-start-with-measured-retaliation-over-us-chip-curbs"
+        },
+        {
+          "label": "The Inference",
+          "url": "https://theinference.org/article/china-plans-warning-shots-first-as-us-chip-curbs-become-law-on-january-2"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "Bloomberg",
+          "published_at": "2026-12-30T12:00:00Z",
+          "timezone": "GMT",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-30/china-set-to-start-with-measured-retaliation-over-us-chip-curbs"
+        },
+        {
+          "name": "The Inference",
+          "published_at": "2026-12-30",
+          "timezone": "未確認",
+          "url": "https://theinference.org/article/china-plans-warning-shots-first-as-us-chip-curbs-become-law-on-january-2"
+        }
+      ],
+      "summary_zh": "彭博 12 月 30 日報導，中國擬對即將成法的美國晶片管制先採取小規模報復，稀土等更大手段保留不用，此為引述中國政府研究人員與顧問的說法，官方未證實。美國 Export Controls Modernization Act 2026 整合 MATCH、AI Overwatch 與 Chip Security 三項法案，眾議院 12 月 21 日以 331 票對 0 票通過，預計 2027 年 1 月 2 日成法。北京首波可能收緊釔等關鍵礦物出口、減少採購美國農產品，並對美國藥品採取貿易救濟措施，據報導。MATCH 法給華府 150 天爭取盟友同意，另有 90 天國安豁免，晶片追蹤要求最長一年合規期。晶片管制與反制進入法制化階段，盟友是否跟進與北京首波措施的實際範圍，將決定供應鏈衝擊大小。",
+      "summary_en": "China plans initially measured retaliation against US chip controls about to become law, holding back bigger tools such as rare earths, Bloomberg reported December 30 citing Chinese government researchers and advisers, without official confirmation. The US Export Controls Modernization Act 2026 consolidates the MATCH, AI Overwatch and Chip Security bills, passed the House 331 to 0 on December 21 and is expected to become law on January 2, 2027. Beijing's first wave may tighten exports of critical minerals such as yttrium, reduce purchases of US farm goods and pursue trade remedies on US pharmaceuticals, per the report. The MATCH provisions give Washington 150 days to win allied agreement, with a 90-day national-security waiver and up to a year to comply with chip-tracking requirements. Chip controls and countermeasures are entering a statutory phase, and allied follow-through plus the actual scope of Beijing's first wave will decide the supply-chain impact.",
+      "tag": "policy",
+      "tagLabel": "政策",
+      "title": "彭博：中國擬對美國晶片管制先小規模報復，稀土等大招保留",
+      "title_en": "China Set to Start With Measured Retaliation to US Chip Move",
+      "title_zh": "彭博：中國擬對美國晶片管制先小規模報復，稀土等大招保留"
+    },
+    {
+      "anchor": "card-6",
+      "category": "模型",
+      "en": "未確認",
+      "entryNo": 6,
+      "is_top3": false,
+      "n": 6,
+      "note": "方案 B 通過：IT之家與量子位同指 12 月 30 日發布；「全球第一」限英文原生音色與英文聲音複製兩榜，中文普通話聲音複製榜為第 3，不得泛稱全面第一，分數為官方與榜單口徑。",
+      "one_line_summary": "阿里 12 月 30 日發布 Qwen-Audio-4 語音模型系列，包含全雙工即時互動 Live、語音合成 TTS 與語音辨識 ASR 三款，屬閉源 API。TTS 登頂 Artificial Analysis 英文原生音色與英文聲音複製兩榜，中文普通話聲音複製榜為第 3，支援 138 種語言與 24 種方言。Live 可邊聽邊說並在後台執行任務，使用者可中途補充、修改或取消要求，每分鐘價格低至人民幣 0.18 元；ASR 支援 153 種語言與即時多說話人分離。官方稱 TTS 的 DRAMA-Eval 中文 CER 為 2.16%、英文 WER 為 3.69%，ASR 的 16 語平均錯誤率較上代降低 42.2%，部分後訓練在阿里自研平頭哥真武 810 晶片完成。語音模型競爭從辨識準確率擴大到即時互動與聲音複製，榜單名次仍須看實際產品體驗與價格。",
+      "one_line_summary_en": "Alibaba released the Qwen-Audio-4 voice model series on December 30, comprising full-duplex Live interaction, TTS synthesis and ASR recognition models as closed APIs. TTS topped Artificial Analysis charts for English native voices and English voice cloning, ranking third for Mandarin voice cloning, supporting 138 languages and 24 dialects. Live can listen while speaking and execute background tasks that users can amend or cancel mid-way, priced from 0.18 yuan per minute; ASR supports 153 languages with real-time multi-speaker separation. The company reports TTS DRAMA-Eval scores of 2.16 percent Chinese CER and 3.69 percent English WER, ASR average error across 16 languages down 42.2 percent from its predecessor, and some post-training done on Alibaba's T-Head Zhenwu 810 chips. Voice-model competition is widening from recognition accuracy to real-time interaction and voice cloning, with chart ranks still to be weighed against product experience and price.",
+      "paras": [
+        "阿里 12 月 30 日發布 Qwen-Audio-4 語音模型系列，包含全雙工即時互動 Live、語音合成 TTS 與語音辨識 ASR 三款，屬閉源 API。",
+        "TTS 登頂 Artificial Analysis 英文原生音色與英文聲音複製兩榜，中文普通話聲音複製榜為第 3，支援 138 種語言與 24 種方言。",
+        "Live 可邊聽邊說並在後台執行任務，使用者可中途補充、修改或取消要求，每分鐘價格低至人民幣 0.18 元；ASR 支援 153 種語言與即時多說話人分離。",
+        "官方稱 TTS 的 DRAMA-Eval 中文 CER 為 2.16%、英文 WER 為 3.69%，ASR 的 16 語平均錯誤率較上代降低 42.2%，部分後訓練在阿里自研平頭哥真武 810 晶片完成。",
+        "語音模型競爭從辨識準確率擴大到即時互動與聲音複製，榜單名次仍須看實際產品體驗與價格。"
+      ],
+      "paras_en": [
+        "Alibaba released the Qwen-Audio-4 voice model series on December 30, comprising full-duplex Live interaction, TTS synthesis and ASR recognition models as closed APIs.",
+        "TTS topped Artificial Analysis charts for English native voices and English voice cloning, ranking third for Mandarin voice cloning, supporting 138 languages and 24 dialects.",
+        "Live can listen while speaking and execute background tasks that users can amend or cancel mid-way, priced from 0.18 yuan per minute; ASR supports 153 languages with real-time multi-speaker separation.",
+        "The company reports TTS DRAMA-Eval scores of 2.16 percent Chinese CER and 3.69 percent English WER, ASR average error across 16 languages down 42.2 percent from its predecessor, and some post-training done on Alibaba's T-Head Zhenwu 810 chips.",
+        "Voice-model competition is widening from recognition accuracy to real-time interaction and voice cloning, with chart ranks still to be weighed against product experience and price."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "IT之家",
+          "url": "https://www.ithome.com/1/049/674.htm"
+        },
+        {
+          "label": "愛范兒",
+          "url": "https://www.ifanr.com/1705509"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "IT之家",
+          "published_at": "2026-12-30",
+          "timezone": "未確認",
+          "url": "https://www.ithome.com/1/049/674.htm"
+        },
+        {
+          "name": "愛范兒",
+          "published_at": "2026-12-31T08:13:44+08:00",
+          "timezone": "北京時間",
+          "url": "https://www.ifanr.com/1705509"
+        }
+      ],
+      "summary_zh": "阿里 12 月 30 日發布 Qwen-Audio-4 語音模型系列，包含全雙工即時互動 Live、語音合成 TTS 與語音辨識 ASR 三款，屬閉源 API。TTS 登頂 Artificial Analysis 英文原生音色與英文聲音複製兩榜，中文普通話聲音複製榜為第 3，支援 138 種語言與 24 種方言。Live 可邊聽邊說並在後台執行任務，使用者可中途補充、修改或取消要求，每分鐘價格低至人民幣 0.18 元；ASR 支援 153 種語言與即時多說話人分離。官方稱 TTS 的 DRAMA-Eval 中文 CER 為 2.16%、英文 WER 為 3.69%，ASR 的 16 語平均錯誤率較上代降低 42.2%，部分後訓練在阿里自研平頭哥真武 810 晶片完成。語音模型競爭從辨識準確率擴大到即時互動與聲音複製，榜單名次仍須看實際產品體驗與價格。",
+      "summary_en": "Alibaba released the Qwen-Audio-4 voice model series on December 30, comprising full-duplex Live interaction, TTS synthesis and ASR recognition models as closed APIs. TTS topped Artificial Analysis charts for English native voices and English voice cloning, ranking third for Mandarin voice cloning, supporting 138 languages and 24 dialects. Live can listen while speaking and execute background tasks that users can amend or cancel mid-way, priced from 0.18 yuan per minute; ASR supports 153 languages with real-time multi-speaker separation. The company reports TTS DRAMA-Eval scores of 2.16 percent Chinese CER and 3.69 percent English WER, ASR average error across 16 languages down 42.2 percent from its predecessor, and some post-training done on Alibaba's T-Head Zhenwu 810 chips. Voice-model competition is widening from recognition accuracy to real-time interaction and voice cloning, with chart ranks still to be weighed against product experience and price.",
+      "tag": "model",
+      "tagLabel": "模型",
+      "title": "阿里發布 Qwen-Audio-4 語音模型系列，TTS 登頂 Artificial Analysis 英文榜",
+      "title_en": "未確認",
+      "title_zh": "阿里發布 Qwen-Audio-4 語音模型系列，TTS 登頂 Artificial Analysis 英文榜"
+    },
+    {
+      "anchor": "card-7",
+      "category": "模型",
+      "en": "Qwen-Image-3.5: From Generation to the 100th Edit",
+      "entryNo": 7,
+      "is_top3": false,
+      "n": 7,
+      "note": "方案 B 通過：Qwen 官方部落格與愛范兒同指 12 月 30 日發布；Arena 影像編輯榜名次口徑有出入，官方稱並列第 3、另一來源稱單圖編輯榜第 4，須註明為官方說法。",
+      "one_line_summary": "阿里通義千問 12 月 30 日發布影像生成與編輯模型 Qwen-Image-3.5，屬閉源 API，主打 100 輪以上一致性編輯。單次最多融合 10 張參考圖，支援原生 RGBA 透明背景輸出與數十種語言文字渲染，無開放權重。模型已在阿里雲 Model Studio 六個地區與 fal.ai 上線，國際定價輸入每張 0.008 美元、1K 輸出每張 0.012 美元、2K 每張 0.024 美元。官方稱其在 Arena 影像編輯榜以 1,481 分並列第 3、阿里機構排名升至第 2，另一來源稱單圖編輯榜第 4，名次口徑有出入。影像模型競爭轉向多輪編輯一致性與設計工作流程整合，價格與透明輸出是其主打賣點。",
+      "one_line_summary_en": "Alibaba's Qwen released the Qwen-Image-3.5 image generation and editing model on December 30 as a closed API, emphasising consistent editing across more than 100 rounds. It fuses up to 10 reference images at once, supports native RGBA transparent output and text rendering in dozens of languages, with no open weights. The model is live in six Alibaba Cloud Model Studio regions and on fal.ai, priced internationally at $0.008 per input image, $0.012 per 1K output and $0.024 per 2K output. The company says it ties for third on Arena's image-editing chart at 1,481 points with Alibaba's organisation rank rising to second, while another source puts it fourth on single-image editing, so ranking accounts differ. Image-model competition is shifting toward multi-round editing consistency and design-workflow integration, with price and transparent output as its selling points.",
+      "paras": [
+        "阿里通義千問 12 月 30 日發布影像生成與編輯模型 Qwen-Image-3.5，屬閉源 API，主打 100 輪以上一致性編輯。",
+        "單次最多融合 10 張參考圖，支援原生 RGBA 透明背景輸出與數十種語言文字渲染，無開放權重。",
+        "模型已在阿里雲 Model Studio 六個地區與 fal.ai 上線，國際定價輸入每張 0.008 美元、1K 輸出每張 0.012 美元、2K 每張 0.024 美元。",
+        "官方稱其在 Arena 影像編輯榜以 1,481 分並列第 3、阿里機構排名升至第 2，另一來源稱單圖編輯榜第 4，名次口徑有出入。",
+        "影像模型競爭轉向多輪編輯一致性與設計工作流程整合，價格與透明輸出是其主打賣點。"
+      ],
+      "paras_en": [
+        "Alibaba's Qwen released the Qwen-Image-3.5 image generation and editing model on December 30 as a closed API, emphasising consistent editing across more than 100 rounds.",
+        "It fuses up to 10 reference images at once, supports native RGBA transparent output and text rendering in dozens of languages, with no open weights.",
+        "The model is live in six Alibaba Cloud Model Studio regions and on fal.ai, priced internationally at $0.008 per input image, $0.012 per 1K output and $0.024 per 2K output.",
+        "The company says it ties for third on Arena's image-editing chart at 1,481 points with Alibaba's organisation rank rising to second, while another source puts it fourth on single-image editing, so ranking accounts differ.",
+        "Image-model competition is shifting toward multi-round editing consistency and design-workflow integration, with price and transparent output as its selling points."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "Qwen 官方部落格",
+          "url": "https://qwen.ai/blog?id=qwen-image-3.5"
+        },
+        {
+          "label": "AgentsCamp",
+          "url": "https://agentscamp.com/news/2026-12-30-alibaba-qwen-image-3-5-api-release"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "Qwen 官方部落格",
+          "published_at": "2026-12-30",
+          "timezone": "未確認",
+          "url": "https://qwen.ai/blog?id=qwen-image-3.5"
+        },
+        {
+          "name": "AgentsCamp",
+          "published_at": "2026-12-30",
+          "timezone": "未確認",
+          "url": "https://agentscamp.com/news/2026-12-30-alibaba-qwen-image-3-5-api-release"
+        }
+      ],
+      "summary_zh": "阿里通義千問 12 月 30 日發布影像生成與編輯模型 Qwen-Image-3.5，屬閉源 API，主打 100 輪以上一致性編輯。單次最多融合 10 張參考圖，支援原生 RGBA 透明背景輸出與數十種語言文字渲染，無開放權重。模型已在阿里雲 Model Studio 六個地區與 fal.ai 上線，國際定價輸入每張 0.008 美元、1K 輸出每張 0.012 美元、2K 每張 0.024 美元。官方稱其在 Arena 影像編輯榜以 1,481 分並列第 3、阿里機構排名升至第 2，另一來源稱單圖編輯榜第 4，名次口徑有出入。影像模型競爭轉向多輪編輯一致性與設計工作流程整合，價格與透明輸出是其主打賣點。",
+      "summary_en": "Alibaba's Qwen released the Qwen-Image-3.5 image generation and editing model on December 30 as a closed API, emphasising consistent editing across more than 100 rounds. It fuses up to 10 reference images at once, supports native RGBA transparent output and text rendering in dozens of languages, with no open weights. The model is live in six Alibaba Cloud Model Studio regions and on fal.ai, priced internationally at $0.008 per input image, $0.012 per 1K output and $0.024 per 2K output. The company says it ties for third on Arena's image-editing chart at 1,481 points with Alibaba's organisation rank rising to second, while another source puts it fourth on single-image editing, so ranking accounts differ. Image-model competition is shifting toward multi-round editing consistency and design-workflow integration, with price and transparent output as its selling points.",
+      "tag": "model",
+      "tagLabel": "模型",
+      "title": "阿里發布 Qwen-Image-3.5 影像模型，主打百輪一致性編輯與透明背景輸出",
+      "title_en": "Qwen-Image-3.5: From Generation to the 100th Edit",
+      "title_zh": "阿里發布 Qwen-Image-3.5 影像模型，主打百輪一致性編輯與透明背景輸出"
+    },
+    {
+      "anchor": "card-8",
+      "category": "模型",
+      "en": "A Generalist Robot Foundation Model for the Real World",
+      "entryNo": 8,
+      "is_top3": false,
+      "n": 8,
+      "note": "方案 B 通過：量子位與愛范兒同指 12 月 30 日發布；參數量說法不一致（量子位稱 5B、愛范兒稱超過百億），不寫死；目前不可下載，開源與 API 僅為計畫、無日期，成績為小米自測。",
+      "one_line_summary": "小米 12 月 30 日發布通用機器人基座模型 Xiaomi-Robotics-2，宣稱同一套權重、無額外微調，僅憑自然語言指令即可在訓練未見環境完成 200 多項開放任務。小米自測 48 項開放任務各測兩次、共 96 次，平均任務進度 78.1%、平均成功率 54.2%。兩台機器人在小米汽車超級工廠連續自主作業 20 小時，合計折疊 3,294 個料箱；家庭場景完成超過 25 分鐘衣物整理流程。它在 RoboCasa365 仿真榜 Non-agentic 組以 69.2% 居首，較上一代高 11.8 個百分點，據小米公布；預訓練規模由上一代超過 10 萬小時提升至 30 萬小時。小米計畫開源並提供 API，但時間未公布，目前不可下載，實際可用性仍待外部驗證。",
+      "one_line_summary_en": "Xiaomi released the Xiaomi-Robotics-2 generalist robot foundation model on December 30, claiming a single set of weights with no extra fine-tuning completes more than 200 open tasks in unseen environments from natural-language instructions alone. In Xiaomi's own tests, 48 open tasks run twice each for 96 trials averaged 78.1 percent task progress and 54.2 percent success. Two robots worked autonomously for 20 continuous hours at Xiaomi's EV super factory, folding 3,294 crates combined, and completed a home laundry-sorting routine lasting over 25 minutes. It leads RoboCasa365's Non-agentic simulation chart at 69.2 percent, 11.8 points above its predecessor per Xiaomi, with pretraining scaled from over 100,000 hours to 300,000 hours. Xiaomi plans open release and an API without a date, and the model is not downloadable yet, so real usability awaits external validation.",
+      "paras": [
+        "小米 12 月 30 日發布通用機器人基座模型 Xiaomi-Robotics-2，宣稱同一套權重、無額外微調，僅憑自然語言指令即可在訓練未見環境完成 200 多項開放任務。",
+        "小米自測 48 項開放任務各測兩次、共 96 次，平均任務進度 78.1%、平均成功率 54.2%。",
+        "兩台機器人在小米汽車超級工廠連續自主作業 20 小時，合計折疊 3,294 個料箱；家庭場景完成超過 25 分鐘衣物整理流程。",
+        "它在 RoboCasa365 仿真榜 Non-agentic 組以 69.2% 居首，較上一代高 11.8 個百分點，據小米公布；預訓練規模由上一代超過 10 萬小時提升至 30 萬小時。",
+        "小米計畫開源並提供 API，但時間未公布，目前不可下載，實際可用性仍待外部驗證。"
+      ],
+      "paras_en": [
+        "Xiaomi released the Xiaomi-Robotics-2 generalist robot foundation model on December 30, claiming a single set of weights with no extra fine-tuning completes more than 200 open tasks in unseen environments from natural-language instructions alone.",
+        "In Xiaomi's own tests, 48 open tasks run twice each for 96 trials averaged 78.1 percent task progress and 54.2 percent success.",
+        "Two robots worked autonomously for 20 continuous hours at Xiaomi's EV super factory, folding 3,294 crates combined, and completed a home laundry-sorting routine lasting over 25 minutes.",
+        "It leads RoboCasa365's Non-agentic simulation chart at 69.2 percent, 11.8 points above its predecessor per Xiaomi, with pretraining scaled from over 100,000 hours to 300,000 hours.",
+        "Xiaomi plans open release and an API without a date, and the model is not downloadable yet, so real usability awaits external validation."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "IT之家",
+          "url": "https://www.ithome.com/1/049/685.htm"
+        },
+        {
+          "label": "愛范兒",
+          "url": "https://www.ifanr.com/1705509"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "IT之家",
+          "published_at": "2026-12-30",
+          "timezone": "未確認",
+          "url": "https://www.ithome.com/1/049/685.htm"
+        },
+        {
+          "name": "愛范兒",
+          "published_at": "2026-12-31T08:13:44+08:00",
+          "timezone": "北京時間",
+          "url": "https://www.ifanr.com/1705509"
+        }
+      ],
+      "summary_zh": "小米 12 月 30 日發布通用機器人基座模型 Xiaomi-Robotics-2，宣稱同一套權重、無額外微調，僅憑自然語言指令即可在訓練未見環境完成 200 多項開放任務。小米自測 48 項開放任務各測兩次、共 96 次，平均任務進度 78.1%、平均成功率 54.2%。兩台機器人在小米汽車超級工廠連續自主作業 20 小時，合計折疊 3,294 個料箱；家庭場景完成超過 25 分鐘衣物整理流程。它在 RoboCasa365 仿真榜 Non-agentic 組以 69.2% 居首，較上一代高 11.8 個百分點，據小米公布；預訓練規模由上一代超過 10 萬小時提升至 30 萬小時。小米計畫開源並提供 API，但時間未公布，目前不可下載，實際可用性仍待外部驗證。",
+      "summary_en": "Xiaomi released the Xiaomi-Robotics-2 generalist robot foundation model on December 30, claiming a single set of weights with no extra fine-tuning completes more than 200 open tasks in unseen environments from natural-language instructions alone. In Xiaomi's own tests, 48 open tasks run twice each for 96 trials averaged 78.1 percent task progress and 54.2 percent success. Two robots worked autonomously for 20 continuous hours at Xiaomi's EV super factory, folding 3,294 crates combined, and completed a home laundry-sorting routine lasting over 25 minutes. It leads RoboCasa365's Non-agentic simulation chart at 69.2 percent, 11.8 points above its predecessor per Xiaomi, with pretraining scaled from over 100,000 hours to 300,000 hours. Xiaomi plans open release and an API without a date, and the model is not downloadable yet, so real usability awaits external validation.",
+      "tag": "model",
+      "tagLabel": "模型",
+      "title": "小米發布通用機器人基座模型 Xiaomi-Robotics-2，宣稱未見場景完成 200 多項任務",
+      "title_en": "A Generalist Robot Foundation Model for the Real World",
+      "title_zh": "小米發布通用機器人基座模型 Xiaomi-Robotics-2，宣稱未見場景完成 200 多項任務"
+    },
+    {
+      "anchor": "card-9",
+      "category": "開源",
+      "en": "Xing4.1-Flash Lands on Hugging Face: 285B, Shared Indexers",
+      "entryNo": 9,
+      "is_top3": false,
+      "n": 9,
+      "note": "方案 B 通過並註明性質：倉庫建立時間 12 月 30 日 07:27 UTC，兩來源日期一致；無官方發布公告，屬靜默上架，不得寫成正式發布，原計畫為 2027 年初正式發布。",
+      "one_line_summary": "中國電信 AI 單位 XingChen-AGI 的 Xing4.1-Flash 權重 12 月 30 日出現在 Hugging Face，倉庫建立時間為 07:27 UTC，採 Apache 2.0 授權，但中國電信未發布正式公告，屬靜默上架。模型總參數 285B、每 token 激活 17B，原生支援 1M token 上下文，權重約 572.3 GB、46 個 safetensors 分片。模型卡稱以 8,192 張華為昇騰 910C 加 MindSpore 訓練，發布初期模型卡內容不完整。Artificial Analysis 尚無公開 API，第三方同步資料列其 Intelligence 約 33 分、Coding 約 36 分，LMArena 尚未評分，無獨立複現。國產算力訓練的大型開源權重直接公開，後續看官方是否正式發布與第三方評測結果。",
+      "one_line_summary_en": "China Telecom AI unit XingChen-AGI's Xing4.1-Flash weights appeared on Hugging Face on December 30, with the repository created at 07:27 UTC under Apache 2.0, but without an official announcement, a quiet upload rather than a formal launch. The model totals 285B parameters activating 17B per token with native 1M-token context, and weights of about 572.3 GB across 46 safetensors shards. Its model card says training used 8,192 Huawei Ascend 910C chips with MindSpore, and the card was incomplete at first appearance. Artificial Analysis has no public API for it yet, third-party synced data put Intelligence near 33 and Coding near 36, LMArena has not scored it, and there is no independent replication. Large open weights trained on domestic compute are now public directly, with any formal launch and third-party evaluations to follow.",
+      "paras": [
+        "中國電信 AI 單位 XingChen-AGI 的 Xing4.1-Flash 權重 12 月 30 日出現在 Hugging Face，倉庫建立時間為 07:27 UTC，採 Apache 2.0 授權，但中國電信未發布正式公告，屬靜默上架。",
+        "模型總參數 285B、每 token 激活 17B，原生支援 1M token 上下文，權重約 572.3 GB、46 個 safetensors 分片。",
+        "模型卡稱以 8,192 張華為昇騰 910C 加 MindSpore 訓練，發布初期模型卡內容不完整。",
+        "Artificial Analysis 尚無公開 API，第三方同步資料列其 Intelligence 約 33 分、Coding 約 36 分，LMArena 尚未評分，無獨立複現。",
+        "國產算力訓練的大型開源權重直接公開，後續看官方是否正式發布與第三方評測結果。"
+      ],
+      "paras_en": [
+        "China Telecom AI unit XingChen-AGI's Xing4.1-Flash weights appeared on Hugging Face on December 30, with the repository created at 07:27 UTC under Apache 2.0, but without an official announcement, a quiet upload rather than a formal launch.",
+        "The model totals 285B parameters activating 17B per token with native 1M-token context, and weights of about 572.3 GB across 46 safetensors shards.",
+        "Its model card says training used 8,192 Huawei Ascend 910C chips with MindSpore, and the card was incomplete at first appearance.",
+        "Artificial Analysis has no public API for it yet, third-party synced data put Intelligence near 33 and Coding near 36, LMArena has not scored it, and there is no independent replication.",
+        "Large open weights trained on domestic compute are now public directly, with any formal launch and third-party evaluations to follow."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "OrcaRouter",
+          "url": "https://www.orcarouter.ai/blog/xing4-1-flash-leak"
+        },
+        {
+          "label": "Daily AI Brief",
+          "url": "https://dailyaibrief.com/news/china-telecom-xing4-1-flash-open-weight-agentic-coding-model-lW6IDvuZ"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "OrcaRouter",
+          "published_at": "2026-12-30",
+          "timezone": "未確認",
+          "url": "https://www.orcarouter.ai/blog/xing4-1-flash-leak"
+        },
+        {
+          "name": "Daily AI Brief",
+          "published_at": "2026-12-30",
+          "timezone": "未確認",
+          "url": "https://dailyaibrief.com/news/china-telecom-xing4-1-flash-open-weight-agentic-coding-model-lW6IDvuZ"
+        }
+      ],
+      "summary_zh": "中國電信 AI 單位 XingChen-AGI 的 Xing4.1-Flash 權重 12 月 30 日出現在 Hugging Face，倉庫建立時間為 07:27 UTC，採 Apache 2.0 授權，但中國電信未發布正式公告，屬靜默上架。模型總參數 285B、每 token 激活 17B，原生支援 1M token 上下文，權重約 572.3 GB、46 個 safetensors 分片。模型卡稱以 8,192 張華為昇騰 910C 加 MindSpore 訓練，發布初期模型卡內容不完整。Artificial Analysis 尚無公開 API，第三方同步資料列其 Intelligence 約 33 分、Coding 約 36 分，LMArena 尚未評分，無獨立複現。國產算力訓練的大型開源權重直接公開，後續看官方是否正式發布與第三方評測結果。",
+      "summary_en": "China Telecom AI unit XingChen-AGI's Xing4.1-Flash weights appeared on Hugging Face on December 30, with the repository created at 07:27 UTC under Apache 2.0, but without an official announcement, a quiet upload rather than a formal launch. The model totals 285B parameters activating 17B per token with native 1M-token context, and weights of about 572.3 GB across 46 safetensors shards. Its model card says training used 8,192 Huawei Ascend 910C chips with MindSpore, and the card was incomplete at first appearance. Artificial Analysis has no public API for it yet, third-party synced data put Intelligence near 33 and Coding near 36, LMArena has not scored it, and there is no independent replication. Large open weights trained on domestic compute are now public directly, with any formal launch and third-party evaluations to follow.",
+      "tag": "open",
+      "tagLabel": "開源",
+      "title": "中國電信 Xing4.1-Flash 權重上架 Hugging Face，285B MoE 採 Apache 2.0",
+      "title_en": "Xing4.1-Flash Lands on Hugging Face: 285B, Shared Indexers",
+      "title_zh": "中國電信 Xing4.1-Flash 權重上架 Hugging Face，285B MoE 採 Apache 2.0"
+    },
+    {
+      "anchor": "card-10",
+      "category": "開源",
+      "en": "Ant Group open-sources LLaDA3.0-Air-Preview: a 124B vision-language model that drafts its own tokens and runs 3.27× faster, under MIT",
+      "entryNo": 10,
+      "is_top3": false,
+      "n": 10,
+      "note": "方案 B 通過：倉庫公開時間 12 月 30 日 08:16 UTC，兩來源日期一致；與上一期 LLaDA3.0-Live 語音模型為不同模型；加速與分數為官方自測、無獨立複現，屬 Preview。",
+      "one_line_summary": "螞蟻集團 inclusionAI 12 月 30 日在 Hugging Face 公開 LLaDA3.0-Air-Preview 權重，公開時間為 08:16 UTC，採 MIT 授權；它與上一期本報報導的 LLaDA3.0-Live 語音模型是不同模型。模型總參數 124B、每 token 激活 5.5B，基於 Ling-3.2-Air，屬視覺語言模型，原生上下文 262,144 token。它以區塊擴散並行起草多個 token，再以一次自回歸推理整段驗證，官方自測一般任務端到端加速 3.27 倍、視覺語言任務 2.58 倍、代理任務 2.44 倍，速度與品質分開測量。官方數字 AIME 2026 為 93.33、GPQA Diamond 為 86.11，無獨立複現；權重約 233 GiB，運行需四張支援 BF16 的 GPU 與專用 SGLang 分支。自投機解碼成為開源模型拚推理速度的新路線，Preview 版的穩定性與第三方實測是後續觀察點。",
+      "one_line_summary_en": "Ant Group's inclusionAI published LLaDA3.0-Air-Preview weights on Hugging Face on December 30 at 08:16 UTC under MIT; it is a different model from the LLaDA3.0-Live voice model this briefing reported last issue. The vision-language model totals 124B parameters activating 5.5B per token, based on Ling-3.2-Air with native 262,144-token context. Block diffusion drafts multiple tokens in parallel before one autoregressive pass verifies the block, with official self-tests claiming 3.27 times end-to-end speedup on general tasks, 2.58 times on vision-language and 2.44 times on agentic tasks, speed and quality measured separately. Official scores are 93.33 on AIME 2026 and 86.11 on GPQA Diamond without independent replication; weights are about 233 GiB and running needs four BF16-capable GPUs plus a dedicated SGLang branch. Self-speculative decoding is becoming a new route for open models to chase inference speed, with preview stability and third-party tests as the follow-up checks.",
+      "paras": [
+        "螞蟻集團 inclusionAI 12 月 30 日在 Hugging Face 公開 LLaDA3.0-Air-Preview 權重，公開時間為 08:16 UTC，採 MIT 授權；它與上一期本報報導的 LLaDA3.0-Live 語音模型是不同模型。",
+        "模型總參數 124B、每 token 激活 5.5B，基於 Ling-3.2-Air，屬視覺語言模型，原生上下文 262,144 token。",
+        "它以區塊擴散並行起草多個 token，再以一次自回歸推理整段驗證，官方自測一般任務端到端加速 3.27 倍、視覺語言任務 2.58 倍、代理任務 2.44 倍，速度與品質分開測量。",
+        "官方數字 AIME 2026 為 93.33、GPQA Diamond 為 86.11，無獨立複現；權重約 233 GiB，運行需四張支援 BF16 的 GPU 與專用 SGLang 分支。",
+        "自投機解碼成為開源模型拚推理速度的新路線，Preview 版的穩定性與第三方實測是後續觀察點。"
+      ],
+      "paras_en": [
+        "Ant Group's inclusionAI published LLaDA3.0-Air-Preview weights on Hugging Face on December 30 at 08:16 UTC under MIT; it is a different model from the LLaDA3.0-Live voice model this briefing reported last issue.",
+        "The vision-language model totals 124B parameters activating 5.5B per token, based on Ling-3.2-Air with native 262,144-token context.",
+        "Block diffusion drafts multiple tokens in parallel before one autoregressive pass verifies the block, with official self-tests claiming 3.27 times end-to-end speedup on general tasks, 2.58 times on vision-language and 2.44 times on agentic tasks, speed and quality measured separately.",
+        "Official scores are 93.33 on AIME 2026 and 86.11 on GPQA Diamond without independent replication; weights are about 233 GiB and running needs four BF16-capable GPUs plus a dedicated SGLang branch.",
+        "Self-speculative decoding is becoming a new route for open models to chase inference speed, with preview stability and third-party tests as the follow-up checks."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "GPUJournal",
+          "url": "https://gpujournal.ai/story/ant-llada3-0-air-preview-open-weights-dec-30"
+        },
+        {
+          "label": "Intelligenz Welt",
+          "url": "https://intelligenz-welt.de/en/articles/llada3-0-air-preview-launch/"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "GPUJournal",
+          "published_at": "2026-12-30",
+          "timezone": "未確認",
+          "url": "https://gpujournal.ai/story/ant-llada3-0-air-preview-open-weights-dec-30"
+        },
+        {
+          "name": "Intelligenz Welt",
+          "published_at": "2026-12-30",
+          "timezone": "未確認",
+          "url": "https://intelligenz-welt.de/en/articles/llada3-0-air-preview-launch/"
+        }
+      ],
+      "summary_zh": "螞蟻集團 inclusionAI 12 月 30 日在 Hugging Face 公開 LLaDA3.0-Air-Preview 權重，公開時間為 08:16 UTC，採 MIT 授權；它與上一期本報報導的 LLaDA3.0-Live 語音模型是不同模型。模型總參數 124B、每 token 激活 5.5B，基於 Ling-3.2-Air，屬視覺語言模型，原生上下文 262,144 token。它以區塊擴散並行起草多個 token，再以一次自回歸推理整段驗證，官方自測一般任務端到端加速 3.27 倍、視覺語言任務 2.58 倍、代理任務 2.44 倍，速度與品質分開測量。官方數字 AIME 2026 為 93.33、GPQA Diamond 為 86.11，無獨立複現；權重約 233 GiB，運行需四張支援 BF16 的 GPU 與專用 SGLang 分支。自投機解碼成為開源模型拚推理速度的新路線，Preview 版的穩定性與第三方實測是後續觀察點。",
+      "summary_en": "Ant Group's inclusionAI published LLaDA3.0-Air-Preview weights on Hugging Face on December 30 at 08:16 UTC under MIT; it is a different model from the LLaDA3.0-Live voice model this briefing reported last issue. The vision-language model totals 124B parameters activating 5.5B per token, based on Ling-3.2-Air with native 262,144-token context. Block diffusion drafts multiple tokens in parallel before one autoregressive pass verifies the block, with official self-tests claiming 3.27 times end-to-end speedup on general tasks, 2.58 times on vision-language and 2.44 times on agentic tasks, speed and quality measured separately. Official scores are 93.33 on AIME 2026 and 86.11 on GPQA Diamond without independent replication; weights are about 233 GiB and running needs four BF16-capable GPUs plus a dedicated SGLang branch. Self-speculative decoding is becoming a new route for open models to chase inference speed, with preview stability and third-party tests as the follow-up checks.",
+      "tag": "open",
+      "tagLabel": "開源",
+      "title": "螞蟻 inclusionAI 開源 LLaDA3.0-Air-Preview，124B 視覺語言模型採 MIT 授權",
+      "title_en": "Ant Group open-sources LLaDA3.0-Air-Preview: a 124B vision-language model that drafts its own tokens and runs 3.27× faster, under MIT",
+      "title_zh": "螞蟻 inclusionAI 開源 LLaDA3.0-Air-Preview，124B 視覺語言模型採 MIT 授權"
+    },
+    {
+      "anchor": "card-11",
+      "category": "融資",
+      "en": "未確認",
+      "entryNo": 11,
+      "is_top3": false,
+      "n": 11,
+      "note": "方案 B 通過：兩來源同指 12 月 30 日核准；核准的是增資與資金用途，不等於北士科總部已完工或啟用，總投資數字為報導口徑。",
+      "one_line_summary": "經濟部投資審議會 12 月 30 日核准 NVIDIA 增資台灣輝達經典股份有限公司新台幣 15 億元，用於商辦大樓土地地上權取得及開發。加上 2026 年 1 月已核准的新台幣 33 億元，兩次增資合計新台幣 48 億元。台灣輝達經典公司為北士科 T17、T18 海外總部簽約主體，報導稱地上權權利金為新台幣 122 億元。從興建到營運的總投資據報導將超過新台幣 400 億元，此為報導口徑，非本次核准金額。增資核准是總部案的資金步驟之一，後續進度看地上權與興建時程。",
+      "one_line_summary_en": "Taiwan's Investment Commission approved on December 30 a NT$1.5 billion capital increase by NVIDIA into its Taiwan subsidiary for acquiring surface rights and developing an office building site. Together with NT$3.3 billion approved in January 2026, the two increases total NT$4.8 billion. The subsidiary is the contracting party for the T17 and T18 overseas headquarters site in Beitou-Shilin, with surface-rights royalties reported at NT$12.2 billion. Total investment from construction to operation is reported to exceed NT$40 billion, a reported figure rather than this approval's amount. The capital approval is one funding step for the headquarters project, with surface-rights and construction schedules next.",
+      "paras": [
+        "經濟部投資審議會 12 月 30 日核准 NVIDIA 增資台灣輝達經典股份有限公司新台幣 15 億元，用於商辦大樓土地地上權取得及開發。",
+        "加上 2026 年 1 月已核准的新台幣 33 億元，兩次增資合計新台幣 48 億元。",
+        "台灣輝達經典公司為北士科 T17、T18 海外總部簽約主體，報導稱地上權權利金為新台幣 122 億元。",
+        "從興建到營運的總投資據報導將超過新台幣 400 億元，此為報導口徑，非本次核准金額。",
+        "增資核准是總部案的資金步驟之一，後續進度看地上權與興建時程。"
+      ],
+      "paras_en": [
+        "Taiwan's Investment Commission approved on December 30 a NT$1.5 billion capital increase by NVIDIA into its Taiwan subsidiary for acquiring surface rights and developing an office building site.",
+        "Together with NT$3.3 billion approved in January 2026, the two increases total NT$4.8 billion.",
+        "The subsidiary is the contracting party for the T17 and T18 overseas headquarters site in Beitou-Shilin, with surface-rights royalties reported at NT$12.2 billion.",
+        "Total investment from construction to operation is reported to exceed NT$40 billion, a reported figure rather than this approval's amount.",
+        "The capital approval is one funding step for the headquarters project, with surface-rights and construction schedules next."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "鉅亨網",
+          "url": "https://tw.tradingview.com/news/cnyes:af3e1c23facdf:0/"
+        },
+        {
+          "label": "BigGo 財經",
+          "url": "https://finance.biggo.com.tw/news/e5446b3e-7214-4dfc-8897-8b2c173d7d19"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "鉅亨網",
+          "published_at": "2026-12-30T11:26:39Z",
+          "timezone": "UTC",
+          "url": "https://tw.tradingview.com/news/cnyes:af3e1c23facdf:0/"
+        },
+        {
+          "name": "BigGo 財經",
+          "published_at": "2026-12-30",
+          "timezone": "未確認",
+          "url": "https://finance.biggo.com.tw/news/e5446b3e-7214-4dfc-8897-8b2c173d7d19"
+        }
+      ],
+      "summary_zh": "經濟部投資審議會 12 月 30 日核准 NVIDIA 增資台灣輝達經典股份有限公司新台幣 15 億元，用於商辦大樓土地地上權取得及開發。加上 2026 年 1 月已核准的新台幣 33 億元，兩次增資合計新台幣 48 億元。台灣輝達經典公司為北士科 T17、T18 海外總部簽約主體，報導稱地上權權利金為新台幣 122 億元。從興建到營運的總投資據報導將超過新台幣 400 億元，此為報導口徑，非本次核准金額。增資核准是總部案的資金步驟之一，後續進度看地上權與興建時程。",
+      "summary_en": "Taiwan's Investment Commission approved on December 30 a NT$1.5 billion capital increase by NVIDIA into its Taiwan subsidiary for acquiring surface rights and developing an office building site. Together with NT$3.3 billion approved in January 2026, the two increases total NT$4.8 billion. The subsidiary is the contracting party for the T17 and T18 overseas headquarters site in Beitou-Shilin, with surface-rights royalties reported at NT$12.2 billion. Total investment from construction to operation is reported to exceed NT$40 billion, a reported figure rather than this approval's amount. The capital approval is one funding step for the headquarters project, with surface-rights and construction schedules next.",
+      "tag": "funding",
+      "tagLabel": "融資",
+      "title": "經濟部投審會核准輝達二度增資台灣子公司新台幣 15 億元",
+      "title_en": "未確認",
+      "title_zh": "經濟部投審會核准輝達二度增資台灣子公司新台幣 15 億元"
+    },
+    {
+      "anchor": "card-12",
+      "category": "其他",
+      "en": "未確認",
+      "entryNo": 12,
+      "is_top3": false,
+      "n": 12,
+      "note": "方案 B 通過：愛范兒與 IT之家同指徐直軍 12 月 30 日發表新年致辭；銷售收入為預估值、非經審計財報，設備與站點數字為公司公布口徑。",
+      "one_line_summary": "華為輪值董事長徐直軍 12 月 30 日發表 2027 年新年致辭，預估 2026 年銷售收入超過人民幣 1 兆元，創歷史新高，此為預估值、非經審計財報。鴻蒙手機、平板與 PC 設備總數突破 1 億台，昇騰 950 系列開始規模化服務網路企業與大模型公司，據公司公布。華為協助營運商建成 60 萬個 5G-A 站點，服務 1.8 億用戶。徐直軍稱算力基礎設施是「確定性的大機會」，2027 年將集中資源提升 AI 工廠競爭力並解決供應瓶頸。盤古大模型主要支援華為自有產品、網路與算力平台，並繼續適配昇騰與保持開源，顯示其 AI 策略以基礎設施為主軸。",
+      "one_line_summary_en": "Huawei rotating chairman Xu Zhijun said in a December 30 New Year address that 2026 sales revenue is estimated above one trillion yuan, a record high, an estimate rather than audited results. HarmonyOS phones, tablets and PCs total over 100 million devices, and the Ascend 950 series has begun serving internet and large-model companies at scale, per the company. Huawei helped carriers build 600,000 5G-A sites serving 180 million users. Xu called computing infrastructure a certain major opportunity, with 2027 resources focused on AI-factory competitiveness and supply bottlenecks. The Pangu model mainly supports Huawei's own products, networks and computing platforms while staying Ascend-adapted and open, showing an infrastructure-centred AI strategy.",
+      "paras": [
+        "華為輪值董事長徐直軍 12 月 30 日發表 2027 年新年致辭，預估 2026 年銷售收入超過人民幣 1 兆元，創歷史新高，此為預估值、非經審計財報。",
+        "鴻蒙手機、平板與 PC 設備總數突破 1 億台，昇騰 950 系列開始規模化服務網路企業與大模型公司，據公司公布。",
+        "華為協助營運商建成 60 萬個 5G-A 站點，服務 1.8 億用戶。",
+        "徐直軍稱算力基礎設施是「確定性的大機會」，2027 年將集中資源提升 AI 工廠競爭力並解決供應瓶頸。",
+        "盤古大模型主要支援華為自有產品、網路與算力平台，並繼續適配昇騰與保持開源，顯示其 AI 策略以基礎設施為主軸。"
+      ],
+      "paras_en": [
+        "Huawei rotating chairman Xu Zhijun said in a December 30 New Year address that 2026 sales revenue is estimated above one trillion yuan, a record high, an estimate rather than audited results.",
+        "HarmonyOS phones, tablets and PCs total over 100 million devices, and the Ascend 950 series has begun serving internet and large-model companies at scale, per the company.",
+        "Huawei helped carriers build 600,000 5G-A sites serving 180 million users.",
+        "Xu called computing infrastructure a certain major opportunity, with 2027 resources focused on AI-factory competitiveness and supply bottlenecks.",
+        "The Pangu model mainly supports Huawei's own products, networks and computing platforms while staying Ascend-adapted and open, showing an infrastructure-centred AI strategy."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "IT之家",
+          "url": "https://www.ithome.com/1/049/574.htm"
+        },
+        {
+          "label": "愛范兒",
+          "url": "https://www.ifanr.com/1705509"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "IT之家",
+          "published_at": "2026-12-30T11:25:21",
+          "timezone": "未確認",
+          "url": "https://www.ithome.com/1/049/574.htm"
+        },
+        {
+          "name": "愛范兒",
+          "published_at": "2026-12-31T08:13:44+08:00",
+          "timezone": "北京時間",
+          "url": "https://www.ifanr.com/1705509"
+        }
+      ],
+      "summary_zh": "華為輪值董事長徐直軍 12 月 30 日發表 2027 年新年致辭，預估 2026 年銷售收入超過人民幣 1 兆元，創歷史新高，此為預估值、非經審計財報。鴻蒙手機、平板與 PC 設備總數突破 1 億台，昇騰 950 系列開始規模化服務網路企業與大模型公司，據公司公布。華為協助營運商建成 60 萬個 5G-A 站點，服務 1.8 億用戶。徐直軍稱算力基礎設施是「確定性的大機會」，2027 年將集中資源提升 AI 工廠競爭力並解決供應瓶頸。盤古大模型主要支援華為自有產品、網路與算力平台，並繼續適配昇騰與保持開源，顯示其 AI 策略以基礎設施為主軸。",
+      "summary_en": "Huawei rotating chairman Xu Zhijun said in a December 30 New Year address that 2026 sales revenue is estimated above one trillion yuan, a record high, an estimate rather than audited results. HarmonyOS phones, tablets and PCs total over 100 million devices, and the Ascend 950 series has begun serving internet and large-model companies at scale, per the company. Huawei helped carriers build 600,000 5G-A sites serving 180 million users. Xu called computing infrastructure a certain major opportunity, with 2027 resources focused on AI-factory competitiveness and supply bottlenecks. The Pangu model mainly supports Huawei's own products, networks and computing platforms while staying Ascend-adapted and open, showing an infrastructure-centred AI strategy.",
+      "tag": "other",
+      "tagLabel": "其他",
+      "title": "華為預估 2026 年銷售收入突破人民幣 1 兆元，2027 年聚焦 AI 工廠與算力基礎設施",
+      "title_en": "未確認",
+      "title_zh": "華為預估 2026 年銷售收入突破人民幣 1 兆元，2027 年聚焦 AI 工廠與算力基礎設施"
+    },
+    {
+      "anchor": "card-13",
+      "category": "應用",
+      "en": "NRG to invest $3.2 billion in Texas gas plant for AI data center deal",
+      "entryNo": 13,
+      "is_top3": false,
+      "n": 13,
+      "note": "方案 B 通過並分開日期：協議 12 月 29 日簽署、12 月 30 日公告，Reuters 與 NRG 官方新聞稿日期一致；客戶未具名，不得猜測身分。",
+      "one_line_summary": "NRG 12 月 30 日公告與一家未具名 AI 超大規模業者簽署 15 年供電協議，協議於 12 月 29 日簽署，客戶身分未公布。NRG 將在德州 Donie 附近投資約 32 億美元建 1.2GW 燃氣電廠，約 1GW 供資料中心、200MW 供 ERCOT 電網。首部機組預計 2029 年底上線、2030 年初全容量，此為 NRG「Bring Your Own Power」首案。NRG 正與同一客戶洽談另一地點再加 2.4GW，尚未定案。AI 資料中心自帶電源成為新模式，燃氣發電的排放與電網影響是後續爭議焦點。",
+      "one_line_summary_en": "NRG announced on December 30 a 15-year power agreement with an unnamed AI hyperscaler, signed December 29, without disclosing the customer's identity. NRG will invest about $3.2 billion in a 1.2GW gas plant near Donie, Texas, with about 1GW for the data centre and 200MW for the ERCOT grid. The first unit is due online in late 2029 with full capacity in early 2030, NRG's first Bring Your Own Power project. NRG is discussing another 2.4GW at a second site with the same customer, not yet finalised. Bringing dedicated power to AI data centres is becoming a new model, with gas emissions and grid effects as the follow-up disputes.",
+      "paras": [
+        "NRG 12 月 30 日公告與一家未具名 AI 超大規模業者簽署 15 年供電協議，協議於 12 月 29 日簽署，客戶身分未公布。",
+        "NRG 將在德州 Donie 附近投資約 32 億美元建 1.2GW 燃氣電廠，約 1GW 供資料中心、200MW 供 ERCOT 電網。",
+        "首部機組預計 2029 年底上線、2030 年初全容量，此為 NRG「Bring Your Own Power」首案。",
+        "NRG 正與同一客戶洽談另一地點再加 2.4GW，尚未定案。",
+        "AI 資料中心自帶電源成為新模式，燃氣發電的排放與電網影響是後續爭議焦點。"
+      ],
+      "paras_en": [
+        "NRG announced on December 30 a 15-year power agreement with an unnamed AI hyperscaler, signed December 29, without disclosing the customer's identity.",
+        "NRG will invest about $3.2 billion in a 1.2GW gas plant near Donie, Texas, with about 1GW for the data centre and 200MW for the ERCOT grid.",
+        "The first unit is due online in late 2029 with full capacity in early 2030, NRG's first Bring Your Own Power project.",
+        "NRG is discussing another 2.4GW at a second site with the same customer, not yet finalised.",
+        "Bringing dedicated power to AI data centres is becoming a new model, with gas emissions and grid effects as the follow-up disputes."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/energy/nrg-invest-32-billion-texas-gas-plant-ai-data-center-deal-2026-12-30/"
+        },
+        {
+          "label": "NRG 官方新聞稿",
+          "url": "https://www.morningstar.com/news/business-wire/20261229666816/nrg-announces-power-purchase-agreement-and-development-of-12-gw-of-new-natural-gas-generation-in-texas"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "Reuters",
+          "published_at": "2026-12-30",
+          "timezone": "未確認",
+          "url": "https://www.reuters.com/business/energy/nrg-invest-32-billion-texas-gas-plant-ai-data-center-deal-2026-12-30/"
+        },
+        {
+          "name": "NRG 官方新聞稿",
+          "published_at": "2026-12-30",
+          "timezone": "未確認",
+          "url": "https://www.morningstar.com/news/business-wire/20261229666816/nrg-announces-power-purchase-agreement-and-development-of-12-gw-of-new-natural-gas-generation-in-texas"
+        }
+      ],
+      "summary_zh": "NRG 12 月 30 日公告與一家未具名 AI 超大規模業者簽署 15 年供電協議，協議於 12 月 29 日簽署，客戶身分未公布。NRG 將在德州 Donie 附近投資約 32 億美元建 1.2GW 燃氣電廠，約 1GW 供資料中心、200MW 供 ERCOT 電網。首部機組預計 2029 年底上線、2030 年初全容量，此為 NRG「Bring Your Own Power」首案。NRG 正與同一客戶洽談另一地點再加 2.4GW，尚未定案。AI 資料中心自帶電源成為新模式，燃氣發電的排放與電網影響是後續爭議焦點。",
+      "summary_en": "NRG announced on December 30 a 15-year power agreement with an unnamed AI hyperscaler, signed December 29, without disclosing the customer's identity. NRG will invest about $3.2 billion in a 1.2GW gas plant near Donie, Texas, with about 1GW for the data centre and 200MW for the ERCOT grid. The first unit is due online in late 2029 with full capacity in early 2030, NRG's first Bring Your Own Power project. NRG is discussing another 2.4GW at a second site with the same customer, not yet finalised. Bringing dedicated power to AI data centres is becoming a new model, with gas emissions and grid effects as the follow-up disputes.",
+      "tag": "app",
+      "tagLabel": "應用",
+      "title": "NRG 與未具名 AI 業者簽 15 年 1GW 供電協議，將建 32 億美元德州燃氣電廠",
+      "title_en": "NRG to invest $3.2 billion in Texas gas plant for AI data center deal",
+      "title_zh": "NRG 與未具名 AI 業者簽 15 年 1GW 供電協議，將建 32 億美元德州燃氣電廠"
+    },
+    {
+      "anchor": "card-14",
+      "category": "政策",
+      "en": "French PM blames AI for 'wave' of hacks after parliament site hit",
+      "entryNo": 14,
+      "is_top3": false,
+      "n": 14,
+      "note": "方案 B 通過並分開日期：議會網站 12 月 29 日夜間至 30 日遭竄改、總理 12 月 30 日發文；稅務地籍 8,100 萬筆紀錄遭竊為同一化名宣稱，官方未證實。",
+      "one_line_summary": "法國總理 Lecornu 12 月 30 日發文，稱 AI 驅動「前所未有」的網攻浪潮；國民議會與立法選舉網站 12 月 29 日夜間至 30 日顯示「Defaced by 0xRuby」後下線，據報資料未外洩。同一化名先前宣稱竊取稅務地籍 8,100 萬筆紀錄，官方未證實。Lecornu 稱 AI 使攻擊「工業化」，將與 Mistral 等法國與歐洲企業合作建立 AI 網路防禦。France 2030 已編列 1.3 億歐元用於自動化偵測修復，並加速後量子密碼遷移。法國 2027 年 4 月起舉行總統與國會選舉，選舉基礎設施的資安防護成為焦點。",
+      "one_line_summary_en": "French Prime Minister Lecornu posted on December 30 that AI is driving an unprecedented wave of cyberattacks; the National Assembly and legislative-election websites showed a Defaced by 0xRuby message overnight December 29 to 30 before going offline, with no data leak reported. The same handle previously claimed to have stolen 81 million tax-cadastre records, unconfirmed by officials. Lecornu said AI industrialises attacks and that France will build AI cyber defence with French and European firms including Mistral. France 2030 has allocated 130 million euros for automated detection and remediation, alongside accelerated post-quantum cryptography migration. With presidential and parliamentary elections from April 2027, election-infrastructure security is in focus.",
+      "paras": [
+        "法國總理 Lecornu 12 月 30 日發文，稱 AI 驅動「前所未有」的網攻浪潮；國民議會與立法選舉網站 12 月 29 日夜間至 30 日顯示「Defaced by 0xRuby」後下線，據報資料未外洩。",
+        "同一化名先前宣稱竊取稅務地籍 8,100 萬筆紀錄，官方未證實。",
+        "Lecornu 稱 AI 使攻擊「工業化」，將與 Mistral 等法國與歐洲企業合作建立 AI 網路防禦。",
+        "France 2030 已編列 1.3 億歐元用於自動化偵測修復，並加速後量子密碼遷移。",
+        "法國 2027 年 4 月起舉行總統與國會選舉，選舉基礎設施的資安防護成為焦點。"
+      ],
+      "paras_en": [
+        "French Prime Minister Lecornu posted on December 30 that AI is driving an unprecedented wave of cyberattacks; the National Assembly and legislative-election websites showed a Defaced by 0xRuby message overnight December 29 to 30 before going offline, with no data leak reported.",
+        "The same handle previously claimed to have stolen 81 million tax-cadastre records, unconfirmed by officials.",
+        "Lecornu said AI industrialises attacks and that France will build AI cyber defence with French and European firms including Mistral.",
+        "France 2030 has allocated 130 million euros for automated detection and remediation, alongside accelerated post-quantum cryptography migration.",
+        "With presidential and parliamentary elections from April 2027, election-infrastructure security is in focus."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "AFP",
+          "url": "https://app.ekkow.com/1511043338579132680"
+        },
+        {
+          "label": "Cybersecurity Intelligence",
+          "url": "https://www.cybersecurityintelligence.com/blog/france-faces-a-surge-of-cyber-attacks-as-parliament-website-hacked-10071.html"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "AFP",
+          "published_at": "2026-12-30T11:10:01Z",
+          "timezone": "UTC",
+          "url": "https://app.ekkow.com/1511043338579132680"
+        },
+        {
+          "name": "Cybersecurity Intelligence",
+          "published_at": "2026-12-30",
+          "timezone": "未確認",
+          "url": "https://www.cybersecurityintelligence.com/blog/france-faces-a-surge-of-cyber-attacks-as-parliament-website-hacked-10071.html"
+        }
+      ],
+      "summary_zh": "法國總理 Lecornu 12 月 30 日發文，稱 AI 驅動「前所未有」的網攻浪潮；國民議會與立法選舉網站 12 月 29 日夜間至 30 日顯示「Defaced by 0xRuby」後下線，據報資料未外洩。同一化名先前宣稱竊取稅務地籍 8,100 萬筆紀錄，官方未證實。Lecornu 稱 AI 使攻擊「工業化」，將與 Mistral 等法國與歐洲企業合作建立 AI 網路防禦。France 2030 已編列 1.3 億歐元用於自動化偵測修復，並加速後量子密碼遷移。法國 2027 年 4 月起舉行總統與國會選舉，選舉基礎設施的資安防護成為焦點。",
+      "summary_en": "French Prime Minister Lecornu posted on December 30 that AI is driving an unprecedented wave of cyberattacks; the National Assembly and legislative-election websites showed a Defaced by 0xRuby message overnight December 29 to 30 before going offline, with no data leak reported. The same handle previously claimed to have stolen 81 million tax-cadastre records, unconfirmed by officials. Lecornu said AI industrialises attacks and that France will build AI cyber defence with French and European firms including Mistral. France 2030 has allocated 130 million euros for automated detection and remediation, alongside accelerated post-quantum cryptography migration. With presidential and parliamentary elections from April 2027, election-infrastructure security is in focus.",
+      "tag": "policy",
+      "tagLabel": "政策",
+      "title": "法國總理稱 AI 驅動「前所未有」網攻浪潮，國民議會網站遭竄改下線",
+      "title_en": "French PM blames AI for 'wave' of hacks after parliament site hit",
+      "title_zh": "法國總理稱 AI 驅動「前所未有」網攻浪潮，國民議會網站遭竄改下線"
+    },
+    {
+      "anchor": "card-15",
+      "category": "融資",
+      "en": "Pudu Robotics Secures Approximately US$150 Million in New Funding, Post-Money Valuation Exceeds US$2 Billion",
+      "entryNo": 15,
+      "is_top3": false,
+      "n": 15,
+      "note": "方案 B 通過：PR Newswire 官方公告與 The Robot Daily 同指 12 月 30 日宣布；公告未揭露投資人名單、輪次名稱與交割條款，金額與估值為公司公告口徑。",
+      "one_line_summary": "深圳商用服務機器人公司普渡機器人 12 月 30 日宣布完成約 1.5 億美元新融資，投後估值超過 20 億美元。資金將用於新產品開發、製造擴張、研發、供應鏈與全球營運。公告未揭露投資人名單、輪次名稱與交割條款。這是普渡 2026 年第二筆約 1.5 億美元融資，4 月上一輪估值為超過 15 億美元。商用服務機器人持續吸引大額資金，估值成長後續看量產與海外營運數字。",
+      "one_line_summary_en": "Shenzhen commercial service-robot maker Pudu Robotics announced on December 30 about $150 million in new funding at a post-money valuation above $2 billion. Proceeds will fund new product development, manufacturing expansion, research and development, supply chain and global operations. The announcement did not disclose investors, round name or closing terms. It is Pudu's second roughly $150 million raise of 2026, after an April round valuing it above $1.5 billion. Commercial service robots keep drawing large funding, with valuation growth to be judged by production and overseas operating numbers.",
+      "paras": [
+        "深圳商用服務機器人公司普渡機器人 12 月 30 日宣布完成約 1.5 億美元新融資，投後估值超過 20 億美元。",
+        "資金將用於新產品開發、製造擴張、研發、供應鏈與全球營運。",
+        "公告未揭露投資人名單、輪次名稱與交割條款。",
+        "這是普渡 2026 年第二筆約 1.5 億美元融資，4 月上一輪估值為超過 15 億美元。",
+        "商用服務機器人持續吸引大額資金，估值成長後續看量產與海外營運數字。"
+      ],
+      "paras_en": [
+        "Shenzhen commercial service-robot maker Pudu Robotics announced on December 30 about $150 million in new funding at a post-money valuation above $2 billion.",
+        "Proceeds will fund new product development, manufacturing expansion, research and development, supply chain and global operations.",
+        "The announcement did not disclose investors, round name or closing terms.",
+        "It is Pudu's second roughly $150 million raise of 2026, after an April round valuing it above $1.5 billion.",
+        "Commercial service robots keep drawing large funding, with valuation growth to be judged by production and overseas operating numbers."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "PR Newswire",
+          "url": "https://www.prnewswire.com/apac/news-releases/pudu-robotics-secures-approximately-us150-million-in-new-funding-post-money-valuation-exceeds-us2-billion-302976373.html"
+        },
+        {
+          "label": "The Robot Daily",
+          "url": "https://therobotdaily.com/pudu-robotics-150-million-funding-2-billion-valuation"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "PR Newswire",
+          "published_at": "2026-12-30T14:00:00Z",
+          "timezone": "UTC",
+          "url": "https://www.prnewswire.com/apac/news-releases/pudu-robotics-secures-approximately-us150-million-in-new-funding-post-money-valuation-exceeds-us2-billion-302976373.html"
+        },
+        {
+          "name": "The Robot Daily",
+          "published_at": "2026-12-30",
+          "timezone": "未確認",
+          "url": "https://therobotdaily.com/pudu-robotics-150-million-funding-2-billion-valuation"
+        }
+      ],
+      "summary_zh": "深圳商用服務機器人公司普渡機器人 12 月 30 日宣布完成約 1.5 億美元新融資，投後估值超過 20 億美元。資金將用於新產品開發、製造擴張、研發、供應鏈與全球營運。公告未揭露投資人名單、輪次名稱與交割條款。這是普渡 2026 年第二筆約 1.5 億美元融資，4 月上一輪估值為超過 15 億美元。商用服務機器人持續吸引大額資金，估值成長後續看量產與海外營運數字。",
+      "summary_en": "Shenzhen commercial service-robot maker Pudu Robotics announced on December 30 about $150 million in new funding at a post-money valuation above $2 billion. Proceeds will fund new product development, manufacturing expansion, research and development, supply chain and global operations. The announcement did not disclose investors, round name or closing terms. It is Pudu's second roughly $150 million raise of 2026, after an April round valuing it above $1.5 billion. Commercial service robots keep drawing large funding, with valuation growth to be judged by production and overseas operating numbers.",
+      "tag": "funding",
+      "tagLabel": "融資",
+      "title": "普渡機器人宣布完成約 1.5 億美元新融資，投後估值超過 20 億美元",
+      "title_en": "Pudu Robotics Secures Approximately US$150 Million in New Funding, Post-Money Valuation Exceeds US$2 Billion",
+      "title_zh": "普渡機器人宣布完成約 1.5 億美元新融資，投後估值超過 20 億美元"
+    }
+  ],
+  "hero": "過去 24 小時，紐約時報揭露 SpaceX 曾用 Claude 蒸餾訓練 Grok、馬斯克同日回應否認被斷供；路透社報導 Anthropic 在 Google 遭入侵前後攔截類似入侵嘗試；台灣 MyData 個資影響查詢開放，45.9 萬戶戶籍資料可能受影響。韓國批准投入 4.645 兆韓元成立前沿 AI 公司，阿里同日發布 Qwen-Audio-4 與 Qwen-Image-3.5。",
+  "hero_en": "In the past 24 hours, the New York Times revealed SpaceX had used Claude to distil-train Grok, with Musk denying a cutoff the same day; Reuters reported Anthropic blocked similar intrusion attempts around the Google breach; and Taiwan opened its MyData impact lookup with 458,986 households possibly affected. South Korea approved 4.645 trillion won for a frontier AI company, and Alibaba released Qwen-Audio-4 and Qwen-Image-3.5 the same day.",
+  "is_latest": true,
+  "issue": "2026-12-31",
+  "label": "12-31",
+  "meta": "時間視窗：2026-12-30 09:00 至 2026-12-31 09:00（台北時間）· 共 15 條",
+  "notes": [
+    "本期 15 條，時間視窗為 2026-12-30 09:00 至 2026-12-31 09:00（台北時間），聖誕假期新聞偏少。方案 B：SpaceX 蒸餾揭露、MyData 查詢開放、韓國前沿 AI 公司、Qwen-Audio-4、Qwen-Image-3.5、Xiaomi-Robotics-2、Xing4.1-Flash 權重上架、LLaDA3.0-Air-Preview 開源、輝達台灣增資、華為新年致辭、NRG 供電協議、法國網攻、普渡機器人融資皆雙來源核對事件日期，通過；Anthropic 入侵嘗試為單一匿名知情人士、確切日期未確認，中國報復說法為彭博單一主要來源，皆降級為「據報導」並逐條標明。",
+    "邊界說明：SpaceX 蒸餾行為與存取切斷發生於 11 月前後，本期事件為 12 月 30 日報導與回應；MyData 事件 12 月 16 日發現、12 月 30 日開放查詢；Xing4.1-Flash 為靜默上架、無官方發布公告；NRG 協議 12 月 29 日簽署、12 月 30 日公告；法國議會網站 12 月 29 日夜間遭竄改、總理 12 月 30 日發文；各模型分數、機器人成績與融資估值皆廠商或公告口徑。",
+    "排除說明（事件日在視窗外或舊聞翻新）：元點機器人第 5,000 台交付（12 月 29 日）、智元 AGIBOT WORLD 2026 數據集（12 月 28 日開源）、上海智能算力方案（12 月 29 日印發）、Marlin-4B（12 月 29 日建倉庫）、AdalFlow 後門（12 月 24 至 29 日）、Sony PlayStation 隱私政策（9 月 29 日生效）、朗蘭茲綱領 AI 證明（12 月 28、29 日公開、驗證未完成）、NVIDIA Nemotron 與 Cosmos 聚合站翻新舊聞、Anthropic Constitution v2（12 月 21 日）、新加坡起訴 Megaspeed（12 月 28 日）。未收錄：義大利 Domyn 投標歐盟 AI 超級工廠、五大科技巨頭資本支出預估（與上一期中研院預測主題相近）、FT 中國走私 B200 調查、香港金管局 AI 網絡風險指引、高德 ABot-Sim 0、Kimi 生命科學套件、GroovaMusic 權重公開、openPangu 程式碼開源、NEJM AI 同儕審查、Pixel Camera Coach 移除、Suleyman 2027 年預測（發文日期兩說）、Oracle 向 Broadcom 借款（揭露日期未核實在視窗內）、Sharon AI 合約、Rerun 融資。",
+    "未讀取或讀取受限：OpenAI RSS 視窗內無新公告（最新 12 月 23 日），DeepMind、Anthropic、Microsoft AI、NVIDIA 官方視窗內無新發布；VentureBeat RSS 未直取（預期 429）；36 氪、機器之心、品玩、虎嗅、智東西、數位時代、T 客邦原文未取得，新智元未能讀取；X、Reddit、知乎未直接讀取，Hugging Face 熱門榜文字擷取失敗，改以搜尋與倉庫時間戳核對。跑分榜：LMArena 與 Artificial Analysis 榜首未變，Qwen-Image-3.5 進 Arena 影像編輯榜、Qwen-Audio-4-TTS 登頂 AA 英文語音榜已分別立條；Aider、SWE-bench、HELM、LiveBench 視窗內無變動，Hugging Face Open LLM Leaderboard 已退役。"
+  ],
+  "notes_en": [
+    "15 items; window 2026-12-30 09:00 to 2026-12-31 09:00 Taipei time, with light Christmas-holiday news. Plan B: the SpaceX distillation disclosure, MyData lookup opening, South Korea's frontier AI company, Qwen-Audio-4, Qwen-Image-3.5, Xiaomi-Robotics-2, Xing4.1-Flash weights upload, LLaDA3.0-Air-Preview open release, Nvidia's Taiwan capital increase, Huawei's address, NRG's power agreement, France's cyberattacks and Pudu's funding pass two-source event-date checks; Anthropic's intrusion attempts rest on a single anonymous source with the exact date unconfirmed, and China's retaliation account is a single main Bloomberg source, so both use reported wording as flagged item by item.",
+    "Boundaries: SpaceX's distillation and access cutoff occurred around November, with this issue covering the December 30 report and response; the MyData incident was discovered December 16 with the lookup opening December 30; Xing4.1-Flash was a quiet upload without an official announcement; NRG's agreement was signed December 29 and announced December 30; France's parliament site was defaced overnight December 29 with the prime minister posting December 30; model scores, robot results and funding valuations are vendor or announcement figures.",
+    "Excluded as outside the window or recycled: Yuandian's 5,000th robot delivery (December 29), Zhiyuan's AGIBOT WORLD 2026 dataset (opened December 28), Shanghai's computing-power plan (issued December 29), Marlin-4B (repository created December 29), the AdalFlow backdoor (December 24 to 29), Sony's PlayStation privacy policy (effective September 29), the Langlands programme AI proof (published December 28 to 29, verification incomplete), aggregator-recycled Nvidia Nemotron and Cosmos posts, Anthropic's Constitution v2 (December 21) and Singapore's Megaspeed charges (December 28). Not included: Domyn's EU AI gigafactory bid, big-tech capital-expenditure forecasts (close to last issue's Academia Sinica outlook), the FT B200-smuggling investigation, Hong Kong's AI cyber-risk guidance, Amap's ABot-Sim 0, Kimi's life-sciences suite, GroovaMusic weights, openPangu code release, NEJM AI peer review, Pixel Camera Coach removal, Suleyman's 2027 predictions (two posting-date accounts), Oracle's Broadcom loan (disclosure timing unverified in-window), Sharon AI's contract and Rerun's funding.",
+    "Unread or restricted: OpenAI's RSS had no in-window posts (latest December 23), and DeepMind, Anthropic, Microsoft AI and Nvidia had no new official releases in-window; VentureBeat RSS was not fetched directly (expected 429); originals from 36Kr, Jiqi Zhixin, PingWest, Huxiu, Zhidx, Business Next and TechBang were unavailable and AI Era could not be read; X, Reddit and Zhihu were not read directly and Hugging Face trending text extraction failed, covered by search and repository timestamps. Leaderboards: LMArena and Artificial Analysis leaders unchanged, with Qwen-Image-3.5 entering Arena's image-editing chart and Qwen-Audio-4-TTS topping AA English voice charts itemised separately; Aider, SWE-bench, HELM and LiveBench unchanged in-window, and Hugging Face's Open LLM Leaderboard is retired."
+  ],
+  "tldr": [
+    {
+      "n": 1,
+      "text": "紐約時報 12 月 30 日報導，SpaceX 工程師長期以 Anthropic 模型 Claude 的輸出蒸餾訓練 Grok，Anthropic 抗議後，相關存取於 11 月被切斷；馬斯克同日在 X 回應，否認被 Anthropic 斷供。據報導，涉及數百名員工的專案被關閉，一項程式碼蒸餾專案原目標收集 100 萬筆 Claude 程式碼範例，收集約 10 萬筆後喊停；1 月首次切斷後，曾改用個人帳號與第三方服務。馬斯克稱是他本人因「受污染資料」歸屬爭議短暫停止 SpaceX 與 Tesla 使用 Anthropic 工具，數日內已恢復，Tesla 上週已與 Anthropic 簽署長期使用協議。他並稱 Grok 以約 130 兆個 token 訓練，來自 Anthropic 的範例數量「微不足道」；Anthropic 未回應路透社置評請求，SpaceX 股價 12 月 30 日盤中跌逾 3%。前沿模型蒸餾的授權邊界與稽核權成為焦點，雙方說法矛盾之處仍待 Anthropic 或文件證據釐清。"
+    },
+    {
+      "n": 2,
+      "text": "據路透社 12 月 30 日報導，知情人士表示 Anthropic 曾偵測並阻止與 Google 事件類似的入侵嘗試，時間與 Google 12 月 24、25 日入侵大約相同，確切日期未確認。知情人士稱沒有跡象顯示任何資料被竊，原始碼、客戶與員工資料、模型及模型權重均未受影響，此為消息來源說法，未見 Anthropic 公開詳細說明。路透社未能確認是否與 Google 事件為同一攻擊者，Anthropic 也未公開嘗試時間與攔截方式。此事延續上一期本報報導的 Google Gemini 4 程式碼遭複製事件，顯示前沿模型公司在聖誕假期前後同遭鎖定。模型資產的隔離與憑證管理再度成為焦點，後續是否出現官方揭露或監管申報值得追蹤。"
+    },
+    {
+      "n": 3,
+      "text": "數位發展部 12 月 30 日上午 10 時開放民眾查詢自身戶籍資料是否受 MyData 事件影響，原始資安事件於 12 月 16 日發現，官方說明記者會為 12 月 29 日。458,986 戶戶籍資料可能遭不當下載或讀取，約占全國戶數 4.6%。數位發展部研判攻擊者使用 AI 工具，經美國 San Jose 的 IP 繞過身分驗證，再透過內政部戶籍資料庫與 MyData 之間的 API 取得資料，此為官方研判。官方稱未直接入侵 MyData 或內政部戶政系統，疑似外流內容不含信用卡、銀行帳戶、手機號碼、email 或通訊軟體帳號。AI 工具降低攻擊門檻的同時，政府資料 API 的身分驗證與異常存取偵測成為後續檢討焦點。"
+    },
+    {
+      "n": 4,
+      "text": "韓國 12 月 30 日批准投入 4.645 兆韓元公共資金成立民間主導的前沿 AI 公司，並宣布 2027 年配發相當於 33,000 顆 NVIDIA B200 運算效能的 GPU。政府持股低於 30%、民間逾 70%，一般財團 2027 至 2030 年須投入至少 6.968 兆韓元；徵求財團自 12 月 31 日至 2027 年 3 月 30 日，目標 2027 年 7 月成立。GPU 配發約為 2026 年 9,000 顆的 3.7 倍，其中前沿 AI 與本土模型 13,000 顆、政府 AI 專案 10,000 顆、產學研 10,000 顆，中小企業與新創使用費降低約 38%。申請者須提出取得約 1 萬顆 NVIDIA Vera Rubin GPU 的計畫，首個模型目標 2 至 4 兆參數，2027 年先追平全球最佳開源模型。韓國以國家資金加民間財團的模式押注前沿模型，執行關鍵在財團徵求結果與 GPU 取得進度。"
+    },
+    {
+      "n": 5,
+      "text": "彭博 12 月 30 日報導，中國擬對即將成法的美國晶片管制先採取小規模報復，稀土等更大手段保留不用，此為引述中國政府研究人員與顧問的說法，官方未證實。美國 Export Controls Modernization Act 2026 整合 MATCH、AI Overwatch 與 Chip Security 三項法案，眾議院 12 月 21 日以 331 票對 0 票通過，預計 2027 年 1 月 2 日成法。北京首波可能收緊釔等關鍵礦物出口、減少採購美國農產品，並對美國藥品採取貿易救濟措施，據報導。MATCH 法給華府 150 天爭取盟友同意，另有 90 天國安豁免，晶片追蹤要求最長一年合規期。晶片管制與反制進入法制化階段，盟友是否跟進與北京首波措施的實際範圍，將決定供應鏈衝擊大小。"
+    },
+    {
+      "n": 6,
+      "text": "阿里 12 月 30 日發布 Qwen-Audio-4 語音模型系列，包含全雙工即時互動 Live、語音合成 TTS 與語音辨識 ASR 三款，屬閉源 API。TTS 登頂 Artificial Analysis 英文原生音色與英文聲音複製兩榜，中文普通話聲音複製榜為第 3，支援 138 種語言與 24 種方言。Live 可邊聽邊說並在後台執行任務，使用者可中途補充、修改或取消要求，每分鐘價格低至人民幣 0.18 元；ASR 支援 153 種語言與即時多說話人分離。官方稱 TTS 的 DRAMA-Eval 中文 CER 為 2.16%、英文 WER 為 3.69%，ASR 的 16 語平均錯誤率較上代降低 42.2%，部分後訓練在阿里自研平頭哥真武 810 晶片完成。語音模型競爭從辨識準確率擴大到即時互動與聲音複製，榜單名次仍須看實際產品體驗與價格。"
+    },
+    {
+      "n": 7,
+      "text": "阿里通義千問 12 月 30 日發布影像生成與編輯模型 Qwen-Image-3.5，屬閉源 API，主打 100 輪以上一致性編輯。單次最多融合 10 張參考圖，支援原生 RGBA 透明背景輸出與數十種語言文字渲染，無開放權重。模型已在阿里雲 Model Studio 六個地區與 fal.ai 上線，國際定價輸入每張 0.008 美元、1K 輸出每張 0.012 美元、2K 每張 0.024 美元。官方稱其在 Arena 影像編輯榜以 1,481 分並列第 3、阿里機構排名升至第 2，另一來源稱單圖編輯榜第 4，名次口徑有出入。影像模型競爭轉向多輪編輯一致性與設計工作流程整合，價格與透明輸出是其主打賣點。"
+    },
+    {
+      "n": 8,
+      "text": "小米 12 月 30 日發布通用機器人基座模型 Xiaomi-Robotics-2，宣稱同一套權重、無額外微調，僅憑自然語言指令即可在訓練未見環境完成 200 多項開放任務。小米自測 48 項開放任務各測兩次、共 96 次，平均任務進度 78.1%、平均成功率 54.2%。兩台機器人在小米汽車超級工廠連續自主作業 20 小時，合計折疊 3,294 個料箱；家庭場景完成超過 25 分鐘衣物整理流程。它在 RoboCasa365 仿真榜 Non-agentic 組以 69.2% 居首，較上一代高 11.8 個百分點，據小米公布；預訓練規模由上一代超過 10 萬小時提升至 30 萬小時。小米計畫開源並提供 API，但時間未公布，目前不可下載，實際可用性仍待外部驗證。"
+    },
+    {
+      "n": 9,
+      "text": "中國電信 AI 單位 XingChen-AGI 的 Xing4.1-Flash 權重 12 月 30 日出現在 Hugging Face，倉庫建立時間為 07:27 UTC，採 Apache 2.0 授權，但中國電信未發布正式公告，屬靜默上架。模型總參數 285B、每 token 激活 17B，原生支援 1M token 上下文，權重約 572.3 GB、46 個 safetensors 分片。模型卡稱以 8,192 張華為昇騰 910C 加 MindSpore 訓練，發布初期模型卡內容不完整。Artificial Analysis 尚無公開 API，第三方同步資料列其 Intelligence 約 33 分、Coding 約 36 分，LMArena 尚未評分，無獨立複現。國產算力訓練的大型開源權重直接公開，後續看官方是否正式發布與第三方評測結果。"
+    },
+    {
+      "n": 10,
+      "text": "螞蟻集團 inclusionAI 12 月 30 日在 Hugging Face 公開 LLaDA3.0-Air-Preview 權重，公開時間為 08:16 UTC，採 MIT 授權；它與上一期本報報導的 LLaDA3.0-Live 語音模型是不同模型。模型總參數 124B、每 token 激活 5.5B，基於 Ling-3.2-Air，屬視覺語言模型，原生上下文 262,144 token。它以區塊擴散並行起草多個 token，再以一次自回歸推理整段驗證，官方自測一般任務端到端加速 3.27 倍、視覺語言任務 2.58 倍、代理任務 2.44 倍，速度與品質分開測量。官方數字 AIME 2026 為 93.33、GPQA Diamond 為 86.11，無獨立複現；權重約 233 GiB，運行需四張支援 BF16 的 GPU 與專用 SGLang 分支。自投機解碼成為開源模型拚推理速度的新路線，Preview 版的穩定性與第三方實測是後續觀察點。"
+    },
+    {
+      "n": 11,
+      "text": "經濟部投資審議會 12 月 30 日核准 NVIDIA 增資台灣輝達經典股份有限公司新台幣 15 億元，用於商辦大樓土地地上權取得及開發。加上 2026 年 1 月已核准的新台幣 33 億元，兩次增資合計新台幣 48 億元。台灣輝達經典公司為北士科 T17、T18 海外總部簽約主體，報導稱地上權權利金為新台幣 122 億元。從興建到營運的總投資據報導將超過新台幣 400 億元，此為報導口徑，非本次核准金額。增資核准是總部案的資金步驟之一，後續進度看地上權與興建時程。"
+    },
+    {
+      "n": 12,
+      "text": "華為輪值董事長徐直軍 12 月 30 日發表 2027 年新年致辭，預估 2026 年銷售收入超過人民幣 1 兆元，創歷史新高，此為預估值、非經審計財報。鴻蒙手機、平板與 PC 設備總數突破 1 億台，昇騰 950 系列開始規模化服務網路企業與大模型公司，據公司公布。華為協助營運商建成 60 萬個 5G-A 站點，服務 1.8 億用戶。徐直軍稱算力基礎設施是「確定性的大機會」，2027 年將集中資源提升 AI 工廠競爭力並解決供應瓶頸。盤古大模型主要支援華為自有產品、網路與算力平台，並繼續適配昇騰與保持開源，顯示其 AI 策略以基礎設施為主軸。"
+    },
+    {
+      "n": 13,
+      "text": "NRG 12 月 30 日公告與一家未具名 AI 超大規模業者簽署 15 年供電協議，協議於 12 月 29 日簽署，客戶身分未公布。NRG 將在德州 Donie 附近投資約 32 億美元建 1.2GW 燃氣電廠，約 1GW 供資料中心、200MW 供 ERCOT 電網。首部機組預計 2029 年底上線、2030 年初全容量，此為 NRG「Bring Your Own Power」首案。NRG 正與同一客戶洽談另一地點再加 2.4GW，尚未定案。AI 資料中心自帶電源成為新模式，燃氣發電的排放與電網影響是後續爭議焦點。"
+    },
+    {
+      "n": 14,
+      "text": "法國總理 Lecornu 12 月 30 日發文，稱 AI 驅動「前所未有」的網攻浪潮；國民議會與立法選舉網站 12 月 29 日夜間至 30 日顯示「Defaced by 0xRuby」後下線，據報資料未外洩。同一化名先前宣稱竊取稅務地籍 8,100 萬筆紀錄，官方未證實。Lecornu 稱 AI 使攻擊「工業化」，將與 Mistral 等法國與歐洲企業合作建立 AI 網路防禦。France 2030 已編列 1.3 億歐元用於自動化偵測修復，並加速後量子密碼遷移。法國 2027 年 4 月起舉行總統與國會選舉，選舉基礎設施的資安防護成為焦點。"
+    },
+    {
+      "n": 15,
+      "text": "深圳商用服務機器人公司普渡機器人 12 月 30 日宣布完成約 1.5 億美元新融資，投後估值超過 20 億美元。資金將用於新產品開發、製造擴張、研發、供應鏈與全球營運。公告未揭露投資人名單、輪次名稱與交割條款。這是普渡 2026 年第二筆約 1.5 億美元融資，4 月上一輪估值為超過 15 億美元。商用服務機器人持續吸引大額資金，估值成長後續看量產與海外營運數字。"
+    }
+  ],
+  "tldr_en": [
+    {
+      "n": 1,
+      "text": "The New York Times reported on December 30 that SpaceX engineers had long used outputs from Anthropic's Claude to distil-train Grok, with access cut in November after Anthropic protested; Elon Musk responded on X the same day, denying Anthropic had cut them off. Projects involving hundreds of employees were shut down, and a code-distillation project that aimed to collect one million Claude code examples stopped after about 100,000, per the report; after a first cutoff in January, personal accounts and third-party services were used instead. Musk said he himself briefly stopped SpaceX and Tesla from using Anthropic tools over a tainted-data ownership dispute, that access resumed within days, and that Tesla signed a long-term usage agreement with Anthropic last week. He also said Grok was trained on about 130 trillion tokens and Anthropic examples were negligible in number; Anthropic did not respond to Reuters' request for comment, and SpaceX shares fell more than 3 percent intraday on December 30. Licensing boundaries and audit rights for frontier-model distillation are now in focus, and the conflicting accounts still await clarification from Anthropic or documentary evidence."
+    },
+    {
+      "n": 2,
+      "text": "Anthropic detected and blocked intrusion attempts similar to the Google incident at around the same time as Google's December 24 to 25 breach, a source told Reuters in a December 30 report, with the exact date unconfirmed. The source said there were no signs any data was stolen and that source code, customer and employee data, models and model weights were unaffected, an account without detailed public explanation from Anthropic so far. Reuters could not confirm whether the same attacker was involved, and Anthropic has not disclosed the timing or method of the attempts. The episode follows the Google Gemini 4 code-copying incident this briefing reported last issue, suggesting frontier model companies were targeted around the Christmas holidays. Isolation and credential management for model assets are again in focus, and any official disclosure or regulatory filing bears watching."
+    },
+    {
+      "n": 3,
+      "text": "Taiwan's Ministry of Digital Affairs opened a lookup at 10 a.m. on December 30 for people to check whether their household registration data was affected by the MyData incident, first discovered December 16 with an official briefing on December 29. Some 458,986 households' registration data may have been improperly downloaded or read, about 4.6 percent of all households nationwide. The ministry assessed that the attacker used AI tools and a San Jose IP address to bypass identity verification, then obtained data through an API between the interior ministry's household database and MyData, an official assessment. Officials said MyData and the household registration system were not directly breached, and the suspected exposed content excludes credit cards, bank accounts, mobile numbers, email and messaging accounts. As AI tools lower attack barriers, identity verification and anomaly detection for government data APIs become the follow-up review focus."
+    },
+    {
+      "n": 4,
+      "text": "South Korea approved 4.645 trillion won in public funding on December 30 to establish a privately led frontier AI company, and announced distribution of GPU capacity equivalent to 33,000 NVIDIA B200s in 2027. The government will hold under 30 percent and private investors over 70 percent, with consortia required to invest at least 6.968 trillion won from 2027 to 2030; consortium applications run December 31 to March 30, 2027, targeting a July 2027 launch. The GPU allocation is about 3.7 times 2026's 9,000, split among frontier AI and domestic models at 13,000, government AI projects at 10,000 and industry-academia-research at 10,000, with fees for smaller firms and startups cut about 38 percent. Applicants must propose acquiring about 10,000 NVIDIA Vera Rubin GPUs, with a first model targeting two to four trillion parameters and matching the world's best open model in 2027. South Korea is betting on frontier models through state funding plus private consortia, with consortium selection and GPU acquisition as the execution keys."
+    },
+    {
+      "n": 5,
+      "text": "China plans initially measured retaliation against US chip controls about to become law, holding back bigger tools such as rare earths, Bloomberg reported December 30 citing Chinese government researchers and advisers, without official confirmation. The US Export Controls Modernization Act 2026 consolidates the MATCH, AI Overwatch and Chip Security bills, passed the House 331 to 0 on December 21 and is expected to become law on January 2, 2027. Beijing's first wave may tighten exports of critical minerals such as yttrium, reduce purchases of US farm goods and pursue trade remedies on US pharmaceuticals, per the report. The MATCH provisions give Washington 150 days to win allied agreement, with a 90-day national-security waiver and up to a year to comply with chip-tracking requirements. Chip controls and countermeasures are entering a statutory phase, and allied follow-through plus the actual scope of Beijing's first wave will decide the supply-chain impact."
+    },
+    {
+      "n": 6,
+      "text": "Alibaba released the Qwen-Audio-4 voice model series on December 30, comprising full-duplex Live interaction, TTS synthesis and ASR recognition models as closed APIs. TTS topped Artificial Analysis charts for English native voices and English voice cloning, ranking third for Mandarin voice cloning, supporting 138 languages and 24 dialects. Live can listen while speaking and execute background tasks that users can amend or cancel mid-way, priced from 0.18 yuan per minute; ASR supports 153 languages with real-time multi-speaker separation. The company reports TTS DRAMA-Eval scores of 2.16 percent Chinese CER and 3.69 percent English WER, ASR average error across 16 languages down 42.2 percent from its predecessor, and some post-training done on Alibaba's T-Head Zhenwu 810 chips. Voice-model competition is widening from recognition accuracy to real-time interaction and voice cloning, with chart ranks still to be weighed against product experience and price."
+    },
+    {
+      "n": 7,
+      "text": "Alibaba's Qwen released the Qwen-Image-3.5 image generation and editing model on December 30 as a closed API, emphasising consistent editing across more than 100 rounds. It fuses up to 10 reference images at once, supports native RGBA transparent output and text rendering in dozens of languages, with no open weights. The model is live in six Alibaba Cloud Model Studio regions and on fal.ai, priced internationally at $0.008 per input image, $0.012 per 1K output and $0.024 per 2K output. The company says it ties for third on Arena's image-editing chart at 1,481 points with Alibaba's organisation rank rising to second, while another source puts it fourth on single-image editing, so ranking accounts differ. Image-model competition is shifting toward multi-round editing consistency and design-workflow integration, with price and transparent output as its selling points."
+    },
+    {
+      "n": 8,
+      "text": "Xiaomi released the Xiaomi-Robotics-2 generalist robot foundation model on December 30, claiming a single set of weights with no extra fine-tuning completes more than 200 open tasks in unseen environments from natural-language instructions alone. In Xiaomi's own tests, 48 open tasks run twice each for 96 trials averaged 78.1 percent task progress and 54.2 percent success. Two robots worked autonomously for 20 continuous hours at Xiaomi's EV super factory, folding 3,294 crates combined, and completed a home laundry-sorting routine lasting over 25 minutes. It leads RoboCasa365's Non-agentic simulation chart at 69.2 percent, 11.8 points above its predecessor per Xiaomi, with pretraining scaled from over 100,000 hours to 300,000 hours. Xiaomi plans open release and an API without a date, and the model is not downloadable yet, so real usability awaits external validation."
+    },
+    {
+      "n": 9,
+      "text": "China Telecom AI unit XingChen-AGI's Xing4.1-Flash weights appeared on Hugging Face on December 30, with the repository created at 07:27 UTC under Apache 2.0, but without an official announcement, a quiet upload rather than a formal launch. The model totals 285B parameters activating 17B per token with native 1M-token context, and weights of about 572.3 GB across 46 safetensors shards. Its model card says training used 8,192 Huawei Ascend 910C chips with MindSpore, and the card was incomplete at first appearance. Artificial Analysis has no public API for it yet, third-party synced data put Intelligence near 33 and Coding near 36, LMArena has not scored it, and there is no independent replication. Large open weights trained on domestic compute are now public directly, with any formal launch and third-party evaluations to follow."
+    },
+    {
+      "n": 10,
+      "text": "Ant Group's inclusionAI published LLaDA3.0-Air-Preview weights on Hugging Face on December 30 at 08:16 UTC under MIT; it is a different model from the LLaDA3.0-Live voice model this briefing reported last issue. The vision-language model totals 124B parameters activating 5.5B per token, based on Ling-3.2-Air with native 262,144-token context. Block diffusion drafts multiple tokens in parallel before one autoregressive pass verifies the block, with official self-tests claiming 3.27 times end-to-end speedup on general tasks, 2.58 times on vision-language and 2.44 times on agentic tasks, speed and quality measured separately. Official scores are 93.33 on AIME 2026 and 86.11 on GPQA Diamond without independent replication; weights are about 233 GiB and running needs four BF16-capable GPUs plus a dedicated SGLang branch. Self-speculative decoding is becoming a new route for open models to chase inference speed, with preview stability and third-party tests as the follow-up checks."
+    },
+    {
+      "n": 11,
+      "text": "Taiwan's Investment Commission approved on December 30 a NT$1.5 billion capital increase by NVIDIA into its Taiwan subsidiary for acquiring surface rights and developing an office building site. Together with NT$3.3 billion approved in January 2026, the two increases total NT$4.8 billion. The subsidiary is the contracting party for the T17 and T18 overseas headquarters site in Beitou-Shilin, with surface-rights royalties reported at NT$12.2 billion. Total investment from construction to operation is reported to exceed NT$40 billion, a reported figure rather than this approval's amount. The capital approval is one funding step for the headquarters project, with surface-rights and construction schedules next."
+    },
+    {
+      "n": 12,
+      "text": "Huawei rotating chairman Xu Zhijun said in a December 30 New Year address that 2026 sales revenue is estimated above one trillion yuan, a record high, an estimate rather than audited results. HarmonyOS phones, tablets and PCs total over 100 million devices, and the Ascend 950 series has begun serving internet and large-model companies at scale, per the company. Huawei helped carriers build 600,000 5G-A sites serving 180 million users. Xu called computing infrastructure a certain major opportunity, with 2027 resources focused on AI-factory competitiveness and supply bottlenecks. The Pangu model mainly supports Huawei's own products, networks and computing platforms while staying Ascend-adapted and open, showing an infrastructure-centred AI strategy."
+    },
+    {
+      "n": 13,
+      "text": "NRG announced on December 30 a 15-year power agreement with an unnamed AI hyperscaler, signed December 29, without disclosing the customer's identity. NRG will invest about $3.2 billion in a 1.2GW gas plant near Donie, Texas, with about 1GW for the data centre and 200MW for the ERCOT grid. The first unit is due online in late 2029 with full capacity in early 2030, NRG's first Bring Your Own Power project. NRG is discussing another 2.4GW at a second site with the same customer, not yet finalised. Bringing dedicated power to AI data centres is becoming a new model, with gas emissions and grid effects as the follow-up disputes."
+    },
+    {
+      "n": 14,
+      "text": "French Prime Minister Lecornu posted on December 30 that AI is driving an unprecedented wave of cyberattacks; the National Assembly and legislative-election websites showed a Defaced by 0xRuby message overnight December 29 to 30 before going offline, with no data leak reported. The same handle previously claimed to have stolen 81 million tax-cadastre records, unconfirmed by officials. Lecornu said AI industrialises attacks and that France will build AI cyber defence with French and European firms including Mistral. France 2030 has allocated 130 million euros for automated detection and remediation, alongside accelerated post-quantum cryptography migration. With presidential and parliamentary elections from April 2027, election-infrastructure security is in focus."
+    },
+    {
+      "n": 15,
+      "text": "Shenzhen commercial service-robot maker Pudu Robotics announced on December 30 about $150 million in new funding at a post-money valuation above $2 billion. Proceeds will fund new product development, manufacturing expansion, research and development, supply chain and global operations. The announcement did not disclose investors, round name or closing terms. It is Pudu's second roughly $150 million raise of 2026, after an April round valuing it above $1.5 billion. Commercial service robots keep drawing large funding, with valuation growth to be judged by production and overseas operating numbers."
+    }
+  ],
+  "top3": [
+    {
+      "n": 1,
+      "rank": 1,
+      "title": "紐約時報揭露 SpaceX 曾用 Claude 蒸餾訓練 Grok，馬斯克同日回應否認被斷供",
+      "blurb": "紐約時報 12 月 30 日報導，SpaceX 工程師長期以 Anthropic 模型 Claude 的輸出蒸餾訓練 Grok，Anthropic 抗議後，相關存取於 11 月被切斷；馬斯克同日在 X 回應，否認被 Anthropic 斷供。據報導，涉及數百名員工的專案被關閉，一項程式碼蒸餾專案原目標收集 100 萬筆 Claude 程式碼範例，收集約 10 萬筆後喊停；1 月首次切斷後，曾改用個人帳號與第三方服務。馬斯克稱是他本人因「受污染資料」歸屬爭議短暫停止 SpaceX 與 Tesla 使用 Anthropic 工具，數日內已恢復，Tesla 上週已與 Anthropic 簽署長期使用協議。他並稱 Grok 以約 130 兆個 token 訓練，來自 Anthropic 的範例數量「微不足道」；Anthropic 未回應路透社置評請求，SpaceX 股價 12 月 30 日盤中跌逾 3%。前沿模型蒸餾的授權邊界與稽核權成為焦點，雙方說法矛盾之處仍待 Anthropic 或文件證據釐清。",
+      "blurb_en": "The New York Times reported on December 30 that SpaceX engineers had long used outputs from Anthropic's Claude to distil-train Grok, with access cut in November after Anthropic protested; Elon Musk responded on X the same day, denying Anthropic had cut them off. Projects involving hundreds of employees were shut down, and a code-distillation project that aimed to collect one million Claude code examples stopped after about 100,000, per the report; after a first cutoff in January, personal accounts and third-party services were used instead. Musk said he himself briefly stopped SpaceX and Tesla from using Anthropic tools over a tainted-data ownership dispute, that access resumed within days, and that Tesla signed a long-term usage agreement with Anthropic last week. He also said Grok was trained on about 130 trillion tokens and Anthropic examples were negligible in number; Anthropic did not respond to Reuters' request for comment, and SpaceX shares fell more than 3 percent intraday on December 30. Licensing boundaries and audit rights for frontier-model distillation are now in focus, and the conflicting accounts still await clarification from Anthropic or documentary evidence."
+    },
+    {
+      "n": 2,
+      "rank": 2,
+      "title": "路透社：Anthropic 在 Google 遭入侵前後攔截類似入侵嘗試，未發現資料被竊",
+      "blurb": "據路透社 12 月 30 日報導，知情人士表示 Anthropic 曾偵測並阻止與 Google 事件類似的入侵嘗試，時間與 Google 12 月 24、25 日入侵大約相同，確切日期未確認。知情人士稱沒有跡象顯示任何資料被竊，原始碼、客戶與員工資料、模型及模型權重均未受影響，此為消息來源說法，未見 Anthropic 公開詳細說明。路透社未能確認是否與 Google 事件為同一攻擊者，Anthropic 也未公開嘗試時間與攔截方式。此事延續上一期本報報導的 Google Gemini 4 程式碼遭複製事件，顯示前沿模型公司在聖誕假期前後同遭鎖定。模型資產的隔離與憑證管理再度成為焦點，後續是否出現官方揭露或監管申報值得追蹤。",
+      "blurb_en": "Anthropic detected and blocked intrusion attempts similar to the Google incident at around the same time as Google's December 24 to 25 breach, a source told Reuters in a December 30 report, with the exact date unconfirmed. The source said there were no signs any data was stolen and that source code, customer and employee data, models and model weights were unaffected, an account without detailed public explanation from Anthropic so far. Reuters could not confirm whether the same attacker was involved, and Anthropic has not disclosed the timing or method of the attempts. The episode follows the Google Gemini 4 code-copying incident this briefing reported last issue, suggesting frontier model companies were targeted around the Christmas holidays. Isolation and credential management for model assets are again in focus, and any official disclosure or regulatory filing bears watching."
+    },
+    {
+      "n": 3,
+      "rank": 3,
+      "title": "台灣 MyData 個資影響查詢 12 月 30 日上午 10 時開放，45.9 萬戶戶籍資料可能受影響",
+      "blurb": "數位發展部 12 月 30 日上午 10 時開放民眾查詢自身戶籍資料是否受 MyData 事件影響，原始資安事件於 12 月 16 日發現，官方說明記者會為 12 月 29 日。458,986 戶戶籍資料可能遭不當下載或讀取，約占全國戶數 4.6%。數位發展部研判攻擊者使用 AI 工具，經美國 San Jose 的 IP 繞過身分驗證，再透過內政部戶籍資料庫與 MyData 之間的 API 取得資料，此為官方研判。官方稱未直接入侵 MyData 或內政部戶政系統，疑似外流內容不含信用卡、銀行帳戶、手機號碼、email 或通訊軟體帳號。AI 工具降低攻擊門檻的同時，政府資料 API 的身分驗證與異常存取偵測成為後續檢討焦點。",
+      "blurb_en": "Taiwan's Ministry of Digital Affairs opened a lookup at 10 a.m. on December 30 for people to check whether their household registration data was affected by the MyData incident, first discovered December 16 with an official briefing on December 29. Some 458,986 households' registration data may have been improperly downloaded or read, about 4.6 percent of all households nationwide. The ministry assessed that the attacker used AI tools and a San Jose IP address to bypass identity verification, then obtained data through an API between the interior ministry's household database and MyData, an official assessment. Officials said MyData and the household registration system were not directly breached, and the suspected exposed content excludes credit cards, bank accounts, mobile numbers, email and messaging accounts. As AI tools lower attack barriers, identity verification and anomaly detection for government data APIs become the follow-up review focus."
+    }
+  ],
+  "weekday": "星期四"
+}
