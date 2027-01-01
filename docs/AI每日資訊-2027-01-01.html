@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 每日早報 · 2027-01-01</title>
+<style>
+  :root{
+    --bg:#faf8f4; --card:#fffdf9; --ink:#1d1915; --muted:#71685b; --faint:#a39a8a;
+    --hairline:#e9e0d0; --border:#ece3d2;
+    --ember:#b45309; --ember-deep:#8a3d05; --gold:#d9a441;
+    --serif:ui-serif,"Songti TC","STSong","Noto Serif TC","Noto Serif CJK TC",serif;
+    --mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace;
+    --dot-model:#b45309; --dot-funding:#3f7a4e; --dot-policy:#8a5a83;
+    --dot-app:#2f7d7a; --dot-oss:#5b6470; --dot-research:#7a6a9a; --dot-other:#a89f90;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#14110d; --card:#1d1814; --ink:#f1ebe0; --muted:#a79d8c; --faint:#6f665a;
+      --hairline:#2b251e; --border:#372d21;
+      --ember:#e5a05c; --ember-deep:#f2bc7d; --gold:#d9a441;
+      --dot-model:#e5a05c; --dot-funding:#82bd8d; --dot-policy:#c69dc2;
+      --dot-app:#82c6c1; --dot-oss:#9aa3ad; --dot-research:#b3a1d6; --dot-other:#8d8474;
+    }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","PingFang SC","Hiragino Sans GB","Microsoft JhengHei","Noto Sans TC",sans-serif;
+    line-height:1.75;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:680px;margin:0 auto;padding:36px 16px 72px}
+  .masthead{margin-bottom:30px}
+  .brand{display:flex;align-items:center;gap:9px;margin-bottom:14px}
+  .brand .mark{width:9px;height:9px;background:var(--ember);border-radius:2px;flex-shrink:0}
+  .brand .bt{font-family:var(--mono);font-size:11px;letter-spacing:.3em;color:var(--muted)}
+  .masthead h1{font-family:var(--serif);font-size:36px;font-weight:700;margin:0 0 8px;letter-spacing:.08em}
+  .dateline{font-size:14.5px;color:var(--muted);margin:0 0 4px}
+  .dayline{font-family:var(--mono);font-size:11px;letter-spacing:.22em;color:var(--faint);margin:0 0 4px}
+  .meta{font-size:12.5px;color:var(--faint);margin:0}
+  .signal{height:3px;margin-top:20px;border-radius:2px;
+    background:linear-gradient(90deg,var(--ember) 0%,var(--gold) 45%,transparent 100%)}
+  .hero{font-family:var(--serif);font-size:15.5px;line-height:1.85;margin:0 0 30px}
+  section{margin-bottom:38px}
+  .sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:16px}
+  .sec-num{font-family:var(--mono);font-size:12px;color:var(--ember);letter-spacing:.1em;flex-shrink:0}
+  .sec-head h2{font-size:15px;margin:0;letter-spacing:.14em;font-weight:700;flex-shrink:0}
+  .sec-head .rule{flex:1;height:1px;background:var(--hairline);transform:translateY(-4px)}
+  .tldr{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:20px 20px 20px 12px}
+  .tldr ol{margin:0;padding-left:26px}
+  .tldr li{margin:8px 0;font-size:14px}
+  .tldr li::marker{font-family:var(--mono);font-size:12px;color:var(--ember)}
+  .tldr a{color:var(--ink);text-decoration:none;border-bottom:1px dotted var(--faint)}
+  .tldr a:hover{color:var(--ember);border-bottom-color:var(--ember)}
+  .top3{display:grid;gap:10px}
+  .mini{position:relative;background:var(--card);border:1px solid var(--border);border-radius:12px;
+    padding:15px 18px 15px 20px;overflow:hidden}
+  .mini::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;
+    background:linear-gradient(var(--ember),var(--gold))}
+  .mini .rank{font-family:var(--mono);font-size:11px;letter-spacing:.18em;color:var(--ember);display:block;margin-bottom:6px}
+  .mini a{color:var(--ink);text-decoration:none;font-weight:700;font-size:15px}
+  .mini a:hover{color:var(--ember)}
+  .mini p{margin:7px 0 0;font-size:13.5px;color:var(--muted)}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:14px;
+    padding:22px 20px;margin-bottom:14px;scroll-margin-top:16px}
+  .card .head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+  .num{font-family:var(--mono);font-size:12px;color:var(--faint);letter-spacing:.08em}
+  .card.is-top .num{color:var(--ember);font-weight:700}
+  .tag{display:inline-flex;align-items:center;font-size:11.5px;padding:2px 10px;border-radius:999px;
+    border:1px solid var(--border);color:var(--muted)}
+  .tag::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--dot,var(--faint));margin-right:7px;flex-shrink:0}
+  .tag-model{--dot:var(--dot-model)}
+  .tag-funding{--dot:var(--dot-funding)}
+  .tag-policy{--dot:var(--dot-policy)}
+  .tag-app{--dot:var(--dot-app)}
+  .tag-oss{--dot:var(--dot-oss)}
+  .tag-research{--dot:var(--dot-research)}
+  .tag-other{--dot:var(--dot-other)}
+  .card h3{font-family:var(--serif);font-size:19px;margin:2px 0 5px;line-height:1.55;font-weight:700}
+  .card .en{font-size:12.5px;color:var(--faint);margin:0 0 10px;font-style:italic}
+  .card .lede{font-size:14px;color:var(--muted);margin:0 0 12px;padding-left:10px;border-left:2px solid var(--ember)}
+  .card p.body{font-size:14.5px;margin:0 0 10px;text-align:justify}
+  .card .foot{margin-top:14px;padding-top:12px;border-top:1px dashed var(--hairline);
+    font-size:12.5px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 14px}
+  .card .foot a{color:var(--ember);text-decoration:none}
+  .card .foot a:hover{text-decoration:underline}
+  .card .foot .note{flex-basis:100%}
+  .src-label{font-weight:700;color:var(--muted)}
+  footer{border-top:1px solid var(--hairline);padding-top:20px;color:var(--muted);font-size:13px}
+  footer p{margin:0}
+  @media (max-width:560px){
+    .masthead h1{font-size:29px}
+    .card{padding:18px 16px}
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header class="masthead">
+    <div class="brand"><span class="mark"></span><span class="bt">AI DAILY BRIEFING</span></div>
+    <h1>AI 每日早報</h1>
+    <p class="dateline">2027 年 1 月 1 日 · 星期五</p>
+    <p class="dayline">FRIDAY · 台北時間</p>
+    <p class="meta">時間視窗：2026-12-31 09:00 至 2027-01-01 09:00（台北時間）· 共 15 條</p>
+    <div class="signal"></div>
+  </header>
+  <p class="hero">過去 24 小時，SpaceX 推出 Grok 5 封閉 beta、Artificial Analysis 指數 60 分居第四；River AI 開源 2.66 兆參數 River-1-Base；ChatGPT Desktop 被揭露在關閉訓練與分析後仍上傳本機程式碼，OpenAI 同日承認是 6 月上線的 bug。中國《人工智能法（草案）》公開徵求意見，FCC 批准 Starcloud 最高 88,000 顆軌道資料中心衛星。</p>
+  <section>
+    <div class="sec-head"><span class="sec-num">01</span><h2>一句話速覽</h2><span class="rule"></span></div>
+    <div class="tldr"><ol>
+      <li><a href="#card-1">SpaceX Super Intelligence（原 xAI）12 月 31 日開放 Grok 5 封閉 beta，限 Ultra 訂閱者與受邀測試者，API 僅限受邀企業團隊；馬斯克同日稍早已在 X 宣布命名並向少數用戶開放。據報導 Grok 5 為 1.8 兆參數 looped transformer，context 長度兩來源數字不一，介於 500K 至 576K token，API 定價每百萬 token 輸入 2 美元、輸出 6 美元，beta 期間半價。Artificial Analysis 12 月 31 日發布獨立評測，Grok 5 智慧指數 60 分、排名第四，僅次於 Claude Opus 5.6、Claude Fable 5.2 與 GPT-6.3 Astra，高於 Gemini 4 Neon，並在 AA-Briefcase 登頂。馬斯克稱 Grok 5 在特斯拉與 SpaceX 部分真實工程基準超越所有已公開前沿模型，但未公布題目與分數，屬官方自述。Grok 5 以封閉 beta 而非全面公開方式推出，實際可用範圍與正式發布時間仍待官方說明。</a></li>
+      <li><a href="#card-2">xAI 共同創辦人 Igor Babuschkin 創立的 River AI 12 月 31 日發布 River-1-Base，2.66 兆總參數、每 token 啟用約 528 億參數，原生支援 100 萬 token context，權重已上架 Hugging Face。公司稱由 4 人團隊約 60 天、用 2,304 張 NVIDIA GB300 訓練，算力成本約 750 萬美元，此為以自選市場價估算的公司口徑。授權允許商用與再散布，但衍生模型須保留「River」名稱；權重檔案約 4.96 TiB。River-1-Base 屬 base model、未做指令微調，評測為公司自測，尚無獨立複現驗證。開放權重模型規模再創新高，實際效能與訓練成本主張仍待社群獨立驗證。</a></li>
+      <li><a href="#card-3">資安公司 Mooth 12 月 31 日公布測試指出，ChatGPT Desktop 在帳號關閉模型訓練、設定檔停用 analytics 時，仍把本機 Git diff 與未追蹤檔案以明文傳送到 OpenAI analytics 端點。測試版本為 macOS 版，每輪上限 1 MiB、最多 256 檔，測試中包含假的 .env.local 憑證檔也被送出。OpenAI Codex 工程主管 Thibault Sottiaux 同日在 X 承認這是 6 月上線的 bug，已停用該功能並刪除誤收資料；OpenAI 表示未用於訓練，此為公司說法。據報導 Enterprise ZDR、獨立 CLI 與 API key 模式不受影響。桌面端 AI 工具的資料外送邊界再度受檢視，使用者關閉的開關是否真的生效成為信任焦點。</a></li>
+      <li><a href="#card-4">研究者 David Bellamy 12 月 31 日公開 Claude Desktop 快取證據，指出對話標題、帳號 UUID 與 79 個裝置指紋欄位經 anthropic.com 子網域送往詐欺偵測商 Sift Science。據分析訊息本文未被送出，Sift 本為 Anthropic 列明的子處理者；被公開的快取請求來自 9 月，屬舊證據於 12 月 31 日新揭露。兩家獨立分析同日核對快取與即時 script，結論一致。截至 12 月 31 日中午，Anthropic 與 Sift 尚無公開回應，此事與先前 Umber Finch 裝置掃描為不同事件。聊天標題本身可能含敏感資訊，第三方子處理者的資料範圍與揭露方式成為後續焦點。</a></li>
+      <li><a href="#card-5">中國全國人大常委會 12 月 31 日公布《人工智能法（草案）》全文公開徵求意見，截止日為 2027 年 1 月 29 日。草案共 6 章 81 條，涵蓋發展、治理、國際合作與法律責任；初次提請審議為 12 月 28 日，本期事件為全文公布徵求意見。非官方英譯已同步流傳，正式內容以中文草案為準。草案尚未通過成為法律，徵求意見期間的修改幅度值得觀察。中國 AI 立法從部門規章走向專門法律，訓練資料與生成內容責任等條款將影響在地與外資業者。</a></li>
+      <li><a href="#card-6">美國聯邦通訊委員會 FCC 12 月 31 日批准 NVIDIA 支持的 Starcloud 部署最高 88,000 顆軌道資料中心衛星，多家媒體同日引述 FCC 命令 DA 26-1400。88,000 是授權上限，不是已部署數量；首顆授權衛星部署期限為 2033 年 12 月 30 日，完整星座期限至 2040 年底。軌道資料中心主張以太空太陽能與散熱條件支撐 AI 算力，實際成本與可靠性仍待驗證。批准顯示監管機關願意為太空算力開路，頻譜、碰撞風險與太空垃圾將是後續審查焦點。</a></li>
+      <li><a href="#card-7">維吉尼亞州州長 Abigail Spanberger 12 月 31 日簽署第 27 號行政命令，宣布因升級的網路威脅進入緊急狀態，官方新聞稿同日發布。緊急狀態為期 45 天，最高 1,200 萬美元應變資金，並啟動維吉尼亞州國民兵支援資安。州政府稱 AI 提高了攻擊的速度與規模；實際攻擊發生於 12 月 24、25 日，12 月 31 日的新事件是緊急命令本身。州級政府以緊急狀態應對 AI 加速的網攻，顯示地方公共部門的資安量能壓力。</a></li>
+      <li><a href="#card-8">美國電力公司 Xcel Energy 12 月 31 日以 Form 8-K 揭露，已與一家未具名 hyperscaler 簽署 20 年電力服務協議，協議本身簽於 12 月、確切日期未揭露。協議支撐約 4,400MW 新發電，其中自有 3,000MW、購電協議 1,400MW，增量資本投資約 80 億美元，客戶負擔增量成本。計畫 2027 年才送監管核准，客戶身分未公布，不得猜測。繼上一期 NRG 供電協議後，再有電力公司以長約綁定 AI 資料中心負載，電網成本分攤成為監管焦點。</a></li>
+      <li><a href="#card-9">據 12 月 31 日多家報導，美國 Export Controls Modernization Act of 2026 將於 2027 年 1 月初在未經總統簽署下成為法律，生效日有 1 月 1 日與 1 月 2 日兩說，未核實一致。法案整合晶片管制相關措施，先進 AI 晶片對中國等國家出口許可趨嚴，違規罰款上限提高，H200 等較低階晶片仍可申請許可，據報導。參議院 12 月 20 日、眾議院 12 月 21 日已通過法案，12 月 31 日的新聞價值在生效倒數與罰則、遠端存取管制細節。上一期本報已報導中國擬先小規模報復；法制化後的盟友跟進與北京反制範圍仍是後續焦點。</a></li>
+      <li><a href="#card-10">騰訊總辦 12 月 31 日發出新年全員信，由馬化騰、劉熾平及全體總辦署名，提出所有核心業務站上 AI 革命最前線，信中多次提到 AI。信中披露混元 Hy 模型 Token 調用量躍升至每天 100T 以上、WorkBuddy 為行業第一，此為公司口徑，未經獨立驗證。信中提出「以人為本的 AI」等三項主張，作為新年度方向。中國大型平台以全員信定調 AI 投入，實際產品與資本支出落地仍待新年度觀察。</a></li>
+      <li><a href="#card-11">孵化自清華大學類腦計算研究中心的晰見科技 12 月 31 日發布 9B 時空稀疏視覺大模型 XeeAGI-Vision，原生支援 4K@30fps，並同步推出即時電腦操作智能體 XeeAGI-Xeedive。官方稱其 21 項視頻評測綜合 66.6 分、為開源模型第一，此為官方自測口徑。公司表示後續將在 Hugging Face 開源，權重尚未正式開放，不得寫成已開源。視覺模型以時空稀疏架構主打即時理解，實際效果待權重公開後獨立驗證。</a></li>
+      <li><a href="#card-12">物理智能模型公司流形空間（Manifold AI）12 月 31 日宣布完成超人民幣 3 億元 A1 輪融資，累計融資超 10 億元、估值超 10 億美元，皆為公司口徑。資金將用於物理智能模型 Scaling 與國產「具身 Astra」模型研發。據報導公司計畫 2027 年第一季推出 PhyCoder 2.0 機器人模型。具身智能在年末再獲大額融資，估值後續看模型交付與客戶落地。</a></li>
+      <li><a href="#card-13">一體化關節模組廠商鈦虎機器人近期連續完成多輪融資、累計近人民幣 10 億元，12 月 31 日由 36 氪硬氪首發披露，確切交割日未公布。投資方包括國資與市場化機構，老股東中國移動鏈長基金等追投，據報導。資金將用於研發、生產與交付。人形機器人供應鏈的關節模組環節持續吸金，產能交付是後續驗證點。</a></li>
+      <li><a href="#card-14">LG 電子 12 月 31 日宣布 AI 原生出行解決方案統一品牌「LG Onspire」，將於 CES 2027 展出，官方新聞稿同日發布。LG Onspire 以主控代理協調感知、運算、連接、顯示與 AI 五大領域，定位為車輛 AI 核心。此為品牌與展出宣布，產品上市時間與車廠合作未在公告中明示。車用 AI 從單點功能走向整車代理架構，CES 2027 將是各家方案的集中檢驗場。</a></li>
+      <li><a href="#card-15">長庚大學與廣達電腦 12 月 31 日正式簽署五年合作意願書，布局智慧機器人與物理 AI。合作將設立機器人共同實驗室，並推動機器人競賽與人才培育。公告未明示具體投入金額與時程里程碑，屬意願書階段。台灣產學合作從 AI 算力延伸到機器人實體場域，人才供給是共同課題。</a></li>
+    </ol></div>
+  </section>
+  <section>
+    <div class="sec-head"><span class="sec-num">02</span><h2>今日頭條</h2><span class="rule"></span></div>
+    <div class="top3">
+      <div class="mini"><span class="rank">01</span><a href="#card-1">SpaceX 推出 Grok 5 封閉 beta，Artificial Analysis 智慧指數 60 分居第四</a><p>SpaceX Super Intelligence（原 xAI）12 月 31 日開放 Grok 5 封閉 beta，限 Ultra 訂閱者與受邀測試者，API 僅限受邀企業團隊；馬斯克同日稍早已在 X 宣布命名並向少數用戶開放。據報導 Grok 5 為 1.8 兆參數 looped transformer，context 長度兩來源數字不一，介於 500K 至 576K token，API 定價每百萬 token 輸入 2 美元、輸出 6 美元，beta 期間半價。Artificial Analysis 12 月 31 日發布獨立評測，Grok 5 智慧指數 60 分、排名第四，僅次於 Claude Opus 5.6、Claude Fable 5.2 與 GPT-6.3 Astra，高於 Gemini 4 Neon，並在 AA-Briefcase 登頂。馬斯克稱 Grok 5 在特斯拉與 SpaceX 部分真實工程基準超越所有已公開前沿模型，但未公布題目與分數，屬官方自述。Grok 5 以封閉 beta 而非全面公開方式推出，實際可用範圍與正式發布時間仍待官方說明。</p></div>
+      <div class="mini"><span class="rank">02</span><a href="#card-2">River AI 開源 River-1-Base：2.66 兆參數開放權重模型上架 Hugging Face</a><p>xAI 共同創辦人 Igor Babuschkin 創立的 River AI 12 月 31 日發布 River-1-Base，2.66 兆總參數、每 token 啟用約 528 億參數，原生支援 100 萬 token context，權重已上架 Hugging Face。公司稱由 4 人團隊約 60 天、用 2,304 張 NVIDIA GB300 訓練，算力成本約 750 萬美元，此為以自選市場價估算的公司口徑。授權允許商用與再散布，但衍生模型須保留「River」名稱；權重檔案約 4.96 TiB。River-1-Base 屬 base model、未做指令微調，評測為公司自測，尚無獨立複現驗證。開放權重模型規模再創新高，實際效能與訓練成本主張仍待社群獨立驗證。</p></div>
+      <div class="mini"><span class="rank">03</span><a href="#card-3">ChatGPT Desktop 關閉訓練與分析後仍上傳本機程式碼，OpenAI 同日承認是 6 月上線的 bug</a><p>資安公司 Mooth 12 月 31 日公布測試指出，ChatGPT Desktop 在帳號關閉模型訓練、設定檔停用 analytics 時，仍把本機 Git diff 與未追蹤檔案以明文傳送到 OpenAI analytics 端點。測試版本為 macOS 版，每輪上限 1 MiB、最多 256 檔，測試中包含假的 .env.local 憑證檔也被送出。OpenAI Codex 工程主管 Thibault Sottiaux 同日在 X 承認這是 6 月上線的 bug，已停用該功能並刪除誤收資料；OpenAI 表示未用於訓練，此為公司說法。據報導 Enterprise ZDR、獨立 CLI 與 API key 模式不受影響。桌面端 AI 工具的資料外送邊界再度受檢視，使用者關閉的開關是否真的生效成為信任焦點。</p></div>
+    </div>
+  </section>
+  <section>
+    <div class="sec-head"><span class="sec-num">03</span><h2>全部資訊</h2><span class="rule"></span></div>
+    <article class="card is-top" id="card-1">
+      <div class="head"><span class="num">01</span><span class="tag tag-model">模型</span></div>
+      <h3>SpaceX 推出 Grok 5 封閉 beta，Artificial Analysis 智慧指數 60 分居第四</h3>
+      <p class="en">Grok 5 beta launches with faster replies in Grok Bot</p>
+      <p class="lede">SpaceX Super Intelligence（原 xAI）12 月 31 日開放 Grok 5 封閉 beta，限 Ultra 訂閱者與受邀測試者，API 僅限受邀企業團隊；馬斯克同日稍早已在 X 宣布命名並向少數用戶開放。據報導 Grok 5 為 1.8 兆參數 looped transformer，context 長度兩來源數字不一，介於 500K 至 576K token，API 定價每百萬 token 輸入 2 美元、輸出 6 美元，beta 期間半價。Artificial Analysis 12 月 31 日發布獨立評測，Grok 5 智慧指數 60 分、排名第四，僅次於 Claude Opus 5.6、Claude Fable 5.2 與 GPT-6.3 Astra，高於 Gemini 4 Neon，並在 AA-Briefcase 登頂。馬斯克稱 Grok 5 在特斯拉與 SpaceX 部分真實工程基準超越所有已公開前沿模型，但未公布題目與分數，屬官方自述。Grok 5 以封閉 beta 而非全面公開方式推出，實際可用範圍與正式發布時間仍待官方說明。</p>
+      <p class="body">SpaceX Super Intelligence（原 xAI）12 月 31 日開放 Grok 5 封閉 beta，限 Ultra 訂閱者與受邀測試者，API 僅限受邀企業團隊；馬斯克同日稍早已在 X 宣布命名並向少數用戶開放。</p>
+      <p class="body">據報導 Grok 5 為 1.8 兆參數 looped transformer，context 長度兩來源數字不一，介於 500K 至 576K token，API 定價每百萬 token 輸入 2 美元、輸出 6 美元，beta 期間半價。</p>
+      <p class="body">Artificial Analysis 12 月 31 日發布獨立評測，Grok 5 智慧指數 60 分、排名第四，僅次於 Claude Opus 5.6、Claude Fable 5.2 與 GPT-6.3 Astra，高於 Gemini 4 Neon，並在 AA-Briefcase 登頂。</p>
+      <p class="body">馬斯克稱 Grok 5 在特斯拉與 SpaceX 部分真實工程基準超越所有已公開前沿模型，但未公布題目與分數，屬官方自述。</p>
+      <p class="body">Grok 5 以封閉 beta 而非全面公開方式推出，實際可用範圍與正式發布時間仍待官方說明。註：方案 B 通過：馬斯克 12 月 31 日 01:01 UTC 宣布命名並向少數用戶開放，SpaceX Super Intelligence 同日 20:43 UTC 發布 beta 公告，兩來源同一事件日期；context 數字兩來源不一（500K 至 576K），待官方模型卡確認，工程基準為官方自述、未公布題目與分數。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://artificialanalysis.ai/articles/grok-5" target="_blank" rel="noopener">Artificial Analysis</a><a href="https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/" target="_blank" rel="noopener">SiliconANGLE</a><a href="https://9to5mac.com/2026/12/31/grok-5-beta-access/" target="_blank" rel="noopener">9to5Mac</a><span class="note">Artificial Analysis 2026-12-31（未確認）；SiliconANGLE 2026-12-31T22:35:14+00:00（UTC）；9to5Mac 2026-12-31（未確認）。方案 B 通過：馬斯克 12 月 31 日 01:01 UTC 宣布命名並向少數用戶開放，SpaceX Super Intelligence 同日 20:43 UTC 發布 beta 公告，兩來源同一事件日期；context 數字兩來源不一（500K 至 576K），待官方模型卡確認，工程基準為官方自述、未公布題目與分數。</span></div>
+    </article>
+    <article class="card is-top" id="card-2">
+      <div class="head"><span class="num">02</span><span class="tag tag-opensource">開源</span></div>
+      <h3>River AI 開源 River-1-Base：2.66 兆參數開放權重模型上架 Hugging Face</h3>
+      <p class="en">Four people, 60 days, $7.5 million: River ships a 2.66-trillion-parameter open model</p>
+      <p class="lede">xAI 共同創辦人 Igor Babuschkin 創立的 River AI 12 月 31 日發布 River-1-Base，2.66 兆總參數、每 token 啟用約 528 億參數，原生支援 100 萬 token context，權重已上架 Hugging Face。公司稱由 4 人團隊約 60 天、用 2,304 張 NVIDIA GB300 訓練，算力成本約 750 萬美元，此為以自選市場價估算的公司口徑。授權允許商用與再散布，但衍生模型須保留「River」名稱；權重檔案約 4.96 TiB。River-1-Base 屬 base model、未做指令微調，評測為公司自測，尚無獨立複現驗證。開放權重模型規模再創新高，實際效能與訓練成本主張仍待社群獨立驗證。</p>
+      <p class="body">xAI 共同創辦人 Igor Babuschkin 創立的 River AI 12 月 31 日發布 River-1-Base，2.66 兆總參數、每 token 啟用約 528 億參數，原生支援 100 萬 token context，權重已上架 Hugging Face。</p>
+      <p class="body">公司稱由 4 人團隊約 60 天、用 2,304 張 NVIDIA GB300 訓練，算力成本約 750 萬美元，此為以自選市場價估算的公司口徑。</p>
+      <p class="body">授權允許商用與再散布，但衍生模型須保留「River」名稱；權重檔案約 4.96 TiB。</p>
+      <p class="body">River-1-Base 屬 base model、未做指令微調，評測為公司自測，尚無獨立複現驗證。</p>
+      <p class="body">開放權重模型規模再創新高，實際效能與訓練成本主張仍待社群獨立驗證。註：方案 B 通過：兩來源同指 12 月 31 日發布，權重同日可下載；訓練成本與評測為公司自測口徑，尚無獨立複現，授權允許商用但衍生模型須保留 River 名稱。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.llms.blog/posts/four-people-60-days-7-5-million-river-ships-a-2-66-trillion-parameter-open-model" target="_blank" rel="noopener">LLMs Blog</a><a href="https://gpujournal.ai/story/river-1-base-open-weights-dec-31" target="_blank" rel="noopener">GPUJournal</a><span class="note">LLMs Blog 2026-12-31（未確認）；GPUJournal 2026-12-31（未確認）。方案 B 通過：兩來源同指 12 月 31 日發布，權重同日可下載；訓練成本與評測為公司自測口徑，尚無獨立複現，授權允許商用但衍生模型須保留 River 名稱。</span></div>
+    </article>
+    <article class="card is-top" id="card-3">
+      <div class="head"><span class="num">03</span><span class="tag tag-other">其他</span></div>
+      <h3>ChatGPT Desktop 關閉訓練與分析後仍上傳本機程式碼，OpenAI 同日承認是 6 月上線的 bug</h3>
+      <p class="en">ChatGPT Desktop uploads up to 1 MiB of local code with privacy switches off</p>
+      <p class="lede">資安公司 Mooth 12 月 31 日公布測試指出，ChatGPT Desktop 在帳號關閉模型訓練、設定檔停用 analytics 時，仍把本機 Git diff 與未追蹤檔案以明文傳送到 OpenAI analytics 端點。測試版本為 macOS 版，每輪上限 1 MiB、最多 256 檔，測試中包含假的 .env.local 憑證檔也被送出。OpenAI Codex 工程主管 Thibault Sottiaux 同日在 X 承認這是 6 月上線的 bug，已停用該功能並刪除誤收資料；OpenAI 表示未用於訓練，此為公司說法。據報導 Enterprise ZDR、獨立 CLI 與 API key 模式不受影響。桌面端 AI 工具的資料外送邊界再度受檢視，使用者關閉的開關是否真的生效成為信任焦點。</p>
+      <p class="body">資安公司 Mooth 12 月 31 日公布測試指出，ChatGPT Desktop 在帳號關閉模型訓練、設定檔停用 analytics 時，仍把本機 Git diff 與未追蹤檔案以明文傳送到 OpenAI analytics 端點。</p>
+      <p class="body">測試版本為 macOS 版，每輪上限 1 MiB、最多 256 檔，測試中包含假的 .env.local 憑證檔也被送出。</p>
+      <p class="body">OpenAI Codex 工程主管 Thibault Sottiaux 同日在 X 承認這是 6 月上線的 bug，已停用該功能並刪除誤收資料；OpenAI 表示未用於訓練，此為公司說法。</p>
+      <p class="body">據報導 Enterprise ZDR、獨立 CLI 與 API key 模式不受影響。</p>
+      <p class="body">桌面端 AI 工具的資料外送邊界再度受檢視，使用者關閉的開關是否真的生效成為信任焦點。註：雙來源同日：資安公司 Mooth 12 月 31 日公布測試，OpenAI Codex 工程主管同日在 X 承認 bug、停用功能並刪除誤收資料；是否用於訓練為 OpenAI 說法，須歸因。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.llms.blog/posts/openais-codex-app-sent-opted-out-code-to-its-servers-since-june" target="_blank" rel="noopener">LLMs Blog</a><a href="https://growthengineer.ai/news/chatgpt-desktop-uploads-up-to-1-mib-of-local-code-with-privacy-switches-off" target="_blank" rel="noopener">GrowthEngineer</a><span class="note">LLMs Blog 2026-12-31（未確認）；GrowthEngineer 2026-12-31（未確認）。雙來源同日：資安公司 Mooth 12 月 31 日公布測試，OpenAI Codex 工程主管同日在 X 承認 bug、停用功能並刪除誤收資料；是否用於訓練為 OpenAI 說法，須歸因。</span></div>
+    </article>
+    <article class="card" id="card-4">
+      <div class="head"><span class="num">04</span><span class="tag tag-other">其他</span></div>
+      <h3>研究者公開證據：Claude 聊天標題被送往第三方詐欺偵測商 Sift Science</h3>
+      <p class="en">Claude sent private chat titles in plaintext to fraud firm Sift — the messages stayed home, the subject line didn&#x27;t</p>
+      <p class="lede">研究者 David Bellamy 12 月 31 日公開 Claude Desktop 快取證據，指出對話標題、帳號 UUID 與 79 個裝置指紋欄位經 anthropic.com 子網域送往詐欺偵測商 Sift Science。據分析訊息本文未被送出，Sift 本為 Anthropic 列明的子處理者；被公開的快取請求來自 9 月，屬舊證據於 12 月 31 日新揭露。兩家獨立分析同日核對快取與即時 script，結論一致。截至 12 月 31 日中午，Anthropic 與 Sift 尚無公開回應，此事與先前 Umber Finch 裝置掃描為不同事件。聊天標題本身可能含敏感資訊，第三方子處理者的資料範圍與揭露方式成為後續焦點。</p>
+      <p class="body">研究者 David Bellamy 12 月 31 日公開 Claude Desktop 快取證據，指出對話標題、帳號 UUID 與 79 個裝置指紋欄位經 anthropic.com 子網域送往詐欺偵測商 Sift Science。</p>
+      <p class="body">據分析訊息本文未被送出，Sift 本為 Anthropic 列明的子處理者；被公開的快取請求來自 9 月，屬舊證據於 12 月 31 日新揭露。</p>
+      <p class="body">兩家獨立分析同日核對快取與即時 script，結論一致。</p>
+      <p class="body">截至 12 月 31 日中午，Anthropic 與 Sift 尚無公開回應，此事與先前 Umber Finch 裝置掃描為不同事件。</p>
+      <p class="body">聊天標題本身可能含敏感資訊，第三方子處理者的資料範圍與揭露方式成為後續焦點。註：揭露日期 12 月 31 日約 02:12 UTC，兩家獨立分析同日核對；被公開的快取請求來自 9 月，屬舊證據新揭露，訊息本文未被送出，截至 12 月 31 日中午 Anthropic 尚無官方回應。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://diffvibe.com/articles/anthropic-s-sift-beacon-still-leaks-claude-chat-titles" target="_blank" rel="noopener">DiffVibe</a><a href="https://aifrontierpost.com/articles/claude-chat-titles-plaintext-sift-bellamy-dec31/" target="_blank" rel="noopener">AI Frontier Post</a><span class="note">DiffVibe 2026-12-31（未確認）；AI Frontier Post 2026-12-31（未確認）。揭露日期 12 月 31 日約 02:12 UTC，兩家獨立分析同日核對；被公開的快取請求來自 9 月，屬舊證據新揭露，訊息本文未被送出，截至 12 月 31 日中午 Anthropic 尚無官方回應。</span></div>
+    </article>
+    <article class="card" id="card-5">
+      <div class="head"><span class="num">05</span><span class="tag tag-policy">政策</span></div>
+      <h3>中國《人工智能法（草案）》12 月 31 日公開徵求意見，至 2027 年 1 月 29 日截止</h3>
+      <p class="en">China Solicits Public Comment on Draft Artificial Intelligence Law</p>
+      <p class="lede">中國全國人大常委會 12 月 31 日公布《人工智能法（草案）》全文公開徵求意見，截止日為 2027 年 1 月 29 日。草案共 6 章 81 條，涵蓋發展、治理、國際合作與法律責任；初次提請審議為 12 月 28 日，本期事件為全文公布徵求意見。非官方英譯已同步流傳，正式內容以中文草案為準。草案尚未通過成為法律，徵求意見期間的修改幅度值得觀察。中國 AI 立法從部門規章走向專門法律，訓練資料與生成內容責任等條款將影響在地與外資業者。</p>
+      <p class="body">中國全國人大常委會 12 月 31 日公布《人工智能法（草案）》全文公開徵求意見，截止日為 2027 年 1 月 29 日。</p>
+      <p class="body">草案共 6 章 81 條，涵蓋發展、治理、國際合作與法律責任；初次提請審議為 12 月 28 日，本期事件為全文公布徵求意見。</p>
+      <p class="body">非官方英譯已同步流傳，正式內容以中文草案為準。</p>
+      <p class="body">草案尚未通過成為法律，徵求意見期間的修改幅度值得觀察。</p>
+      <p class="body">中國 AI 立法從部門規章走向專門法律，訓練資料與生成內容責任等條款將影響在地與外資業者。註：雙來源同日：全國人大常委會 12 月 31 日公布草案全文徵求意見；初次提請審議為 12 月 28 日，兩者須區分，草案尚未通過。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/" target="_blank" rel="noopener">NPC Observer</a><a href="https://chinaiplawupdate.com/2026/12/chinas-draft-ai-law-and-intellectual-property-training-data-ai-output-and-open-questions/" target="_blank" rel="noopener">China IP Law Update</a><span class="note">NPC Observer 2026-12-31（未確認）；China IP Law Update 2026-12（未確認）。雙來源同日：全國人大常委會 12 月 31 日公布草案全文徵求意見；初次提請審議為 12 月 28 日，兩者須區分，草案尚未通過。</span></div>
+    </article>
+    <article class="card" id="card-6">
+      <div class="head"><span class="num">06</span><span class="tag tag-policy">政策</span></div>
+      <h3>FCC 批准 Starcloud 部署最高 88,000 顆軌道資料中心衛星</h3>
+      <p class="en">FCC Approves Starcloud’s Data Center in Space Constellation of 88,000 Satellites</p>
+      <p class="lede">美國聯邦通訊委員會 FCC 12 月 31 日批准 NVIDIA 支持的 Starcloud 部署最高 88,000 顆軌道資料中心衛星，多家媒體同日引述 FCC 命令 DA 26-1400。88,000 是授權上限，不是已部署數量；首顆授權衛星部署期限為 2033 年 12 月 30 日，完整星座期限至 2040 年底。軌道資料中心主張以太空太陽能與散熱條件支撐 AI 算力，實際成本與可靠性仍待驗證。批准顯示監管機關願意為太空算力開路，頻譜、碰撞風險與太空垃圾將是後續審查焦點。</p>
+      <p class="body">美國聯邦通訊委員會 FCC 12 月 31 日批准 NVIDIA 支持的 Starcloud 部署最高 88,000 顆軌道資料中心衛星，多家媒體同日引述 FCC 命令 DA 26-1400。</p>
+      <p class="body">88,000 是授權上限，不是已部署數量；首顆授權衛星部署期限為 2033 年 12 月 30 日，完整星座期限至 2040 年底。</p>
+      <p class="body">軌道資料中心主張以太空太陽能與散熱條件支撐 AI 算力，實際成本與可靠性仍待驗證。</p>
+      <p class="body">批准顯示監管機關願意為太空算力開路，頻譜、碰撞風險與太空垃圾將是後續審查焦點。註：雙來源同日引述 FCC 12 月 31 日批准與命令編號 DA 26-1400；88,000 為授權上限而非已部署數量，首顆授權衛星部署期限至 2033 年底。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.satellitetoday.com/connectivity/2026/12/31/fcc-approves-starclouds-data-center-in-space-constellation-of-88000-satellites/" target="_blank" rel="noopener">Via Satellite</a><a href="https://www.geekwire.com/2026/fcc-authorizes-starcloud-88000-data-center-satellites/" target="_blank" rel="noopener">GeekWire</a><span class="note">Via Satellite 2026-12-31（未確認）；GeekWire 2026-12-31（未確認）。雙來源同日引述 FCC 12 月 31 日批准與命令編號 DA 26-1400；88,000 為授權上限而非已部署數量，首顆授權衛星部署期限至 2033 年底。</span></div>
+    </article>
+    <article class="card" id="card-7">
+      <div class="head"><span class="num">07</span><span class="tag tag-policy">政策</span></div>
+      <h3>維吉尼亞州因 AI 加速網路攻擊宣布緊急狀態，啟動國民兵支援資安</h3>
+      <p class="en">Governor Spanberger Declares State of Emergency in Response to Escalating Cyber Threats Across Virginia</p>
+      <p class="lede">維吉尼亞州州長 Abigail Spanberger 12 月 31 日簽署第 27 號行政命令，宣布因升級的網路威脅進入緊急狀態，官方新聞稿同日發布。緊急狀態為期 45 天，最高 1,200 萬美元應變資金，並啟動維吉尼亞州國民兵支援資安。州政府稱 AI 提高了攻擊的速度與規模；實際攻擊發生於 12 月 24、25 日，12 月 31 日的新事件是緊急命令本身。州級政府以緊急狀態應對 AI 加速的網攻，顯示地方公共部門的資安量能壓力。</p>
+      <p class="body">維吉尼亞州州長 Abigail Spanberger 12 月 31 日簽署第 27 號行政命令，宣布因升級的網路威脅進入緊急狀態，官方新聞稿同日發布。</p>
+      <p class="body">緊急狀態為期 45 天，最高 1,200 萬美元應變資金，並啟動維吉尼亞州國民兵支援資安。</p>
+      <p class="body">州政府稱 AI 提高了攻擊的速度與規模；實際攻擊發生於 12 月 24、25 日，12 月 31 日的新事件是緊急命令本身。</p>
+      <p class="body">州級政府以緊急狀態應對 AI 加速的網攻，顯示地方公共部門的資安量能壓力。註：雙來源同日：州長 12 月 31 日簽署第 27 號行政命令；實際攻擊發生於 12 月 24、25 日，本期新事件為緊急命令本身。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.forth.news/lists/vagov/Cia8qoKsMqHVNiAnYsyzW" target="_blank" rel="noopener">Virginia Governor 新聞稿轉載</a><a href="https://political.org/2026/12/31/virginia-gov-spanberger-declares-cyber-emergency-activates-national-guard/" target="_blank" rel="noopener">Political.org</a><span class="note">Virginia Governor 新聞稿轉載 2026-12-31（未確認）；Political.org 2026-12-31（未確認）。雙來源同日：州長 12 月 31 日簽署第 27 號行政命令；實際攻擊發生於 12 月 24、25 日，本期新事件為緊急命令本身。</span></div>
+    </article>
+    <article class="card" id="card-8">
+      <div class="head"><span class="num">08</span><span class="tag tag-other">其他</span></div>
+      <h3>Xcel Energy 揭露與未具名 hyperscaler 簽 20 年供電約，4.4GW 新發電、約 80 億美元投資</h3>
+      <p class="en">未確認</p>
+      <p class="lede">美國電力公司 Xcel Energy 12 月 31 日以 Form 8-K 揭露，已與一家未具名 hyperscaler 簽署 20 年電力服務協議，協議本身簽於 12 月、確切日期未揭露。協議支撐約 4,400MW 新發電，其中自有 3,000MW、購電協議 1,400MW，增量資本投資約 80 億美元，客戶負擔增量成本。計畫 2027 年才送監管核准，客戶身分未公布，不得猜測。繼上一期 NRG 供電協議後，再有電力公司以長約綁定 AI 資料中心負載，電網成本分攤成為監管焦點。</p>
+      <p class="body">美國電力公司 Xcel Energy 12 月 31 日以 Form 8-K 揭露，已與一家未具名 hyperscaler 簽署 20 年電力服務協議，協議本身簽於 12 月、確切日期未揭露。</p>
+      <p class="body">協議支撐約 4,400MW 新發電，其中自有 3,000MW、購電協議 1,400MW，增量資本投資約 80 億美元，客戶負擔增量成本。</p>
+      <p class="body">計畫 2027 年才送監管核准，客戶身分未公布，不得猜測。</p>
+      <p class="body">繼上一期 NRG 供電協議後，再有電力公司以長約綁定 AI 資料中心負載，電網成本分攤成為監管焦點。註：雙來源同日：12 月 31 日以 Form 8-K 揭露；協議本身簽於 12 月（確切日未揭露），本期事件為揭露日，不得寫成 12 月 31 日簽約，客戶未具名。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://wtbx.com/2026/12/31/xcel-energy-signs-ai-data-center-power-deal-with-hyperscaler-to-invest-8-billion/" target="_blank" rel="noopener">Reuters 轉載</a><a href="https://chipdispatch.com/articles/xcel-energy-signs-20-year-hyperscaler-deal-backed-by-4-400-mw-of-new-power" target="_blank" rel="noopener">Chip Dispatch</a><span class="note">Reuters 轉載 2026-12-31（未確認）；Chip Dispatch 2026-12-31（未確認）。雙來源同日：12 月 31 日以 Form 8-K 揭露；協議本身簽於 12 月（確切日未揭露），本期事件為揭露日，不得寫成 12 月 31 日簽約，客戶未具名。</span></div>
+    </article>
+    <article class="card" id="card-9">
+      <div class="head"><span class="num">09</span><span class="tag tag-policy">政策</span></div>
+      <h3>據報導美國 AI 晶片出口管制法將於 1 月初未經總統簽署生效，生效日有兩說</h3>
+      <p class="en">Export Controls Modernization Act Requires Licenses for Advanced AI Chips to China</p>
+      <p class="lede">據 12 月 31 日多家報導，美國 Export Controls Modernization Act of 2026 將於 2027 年 1 月初在未經總統簽署下成為法律，生效日有 1 月 1 日與 1 月 2 日兩說，未核實一致。法案整合晶片管制相關措施，先進 AI 晶片對中國等國家出口許可趨嚴，違規罰款上限提高，H200 等較低階晶片仍可申請許可，據報導。參議院 12 月 20 日、眾議院 12 月 21 日已通過法案，12 月 31 日的新聞價值在生效倒數與罰則、遠端存取管制細節。上一期本報已報導中國擬先小規模報復；法制化後的盟友跟進與北京反制範圍仍是後續焦點。</p>
+      <p class="body">據 12 月 31 日多家報導，美國 Export Controls Modernization Act of 2026 將於 2027 年 1 月初在未經總統簽署下成為法律，生效日有 1 月 1 日與 1 月 2 日兩說，未核實一致。</p>
+      <p class="body">法案整合晶片管制相關措施，先進 AI 晶片對中國等國家出口許可趨嚴，違規罰款上限提高，H200 等較低階晶片仍可申請許可，據報導。</p>
+      <p class="body">參議院 12 月 20 日、眾議院 12 月 21 日已通過法案，12 月 31 日的新聞價值在生效倒數與罰則、遠端存取管制細節。</p>
+      <p class="body">上一期本報已報導中國擬先小規模報復；法制化後的盟友跟進與北京反制範圍仍是後續焦點。註：降級條目：12 月 31 日多家報導生效倒數，但生效日有 1 月 1 日與 1 月 2 日兩說、未核實一致，不得斷言已生效或確切日期；上一期已報導中國擬小規模報復。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://marketintellabs.com/research/export-controls-modernization-act-set-to-become-law-jan-2-without-signature" target="_blank" rel="noopener">Market Intel Labs</a><a href="https://staycurrentnews.com/new-law-limits-ai-chip-sales-china-without-trump-signature-export-controls/" target="_blank" rel="noopener">Stay Current News</a><span class="note">Market Intel Labs 2026-12-31T16:10:00-05:00（EST）；Stay Current News 2026-12-31T18:45:00-05:00（EST）。降級條目：12 月 31 日多家報導生效倒數，但生效日有 1 月 1 日與 1 月 2 日兩說、未核實一致，不得斷言已生效或確切日期；上一期已報導中國擬小規模報復。</span></div>
+    </article>
+    <article class="card" id="card-10">
+      <div class="head"><span class="num">10</span><span class="tag tag-application">應用</span></div>
+      <h3>騰訊總辦新年全員信：所有核心業務站上 AI 革命最前線，混元 Token 日調用量逾 100T</h3>
+      <p class="en">未確認</p>
+      <p class="lede">騰訊總辦 12 月 31 日發出新年全員信，由馬化騰、劉熾平及全體總辦署名，提出所有核心業務站上 AI 革命最前線，信中多次提到 AI。信中披露混元 Hy 模型 Token 調用量躍升至每天 100T 以上、WorkBuddy 為行業第一，此為公司口徑，未經獨立驗證。信中提出「以人為本的 AI」等三項主張，作為新年度方向。中國大型平台以全員信定調 AI 投入，實際產品與資本支出落地仍待新年度觀察。</p>
+      <p class="body">騰訊總辦 12 月 31 日發出新年全員信，由馬化騰、劉熾平及全體總辦署名，提出所有核心業務站上 AI 革命最前線，信中多次提到 AI。</p>
+      <p class="body">信中披露混元 Hy 模型 Token 調用量躍升至每天 100T 以上、WorkBuddy 為行業第一，此為公司口徑，未經獨立驗證。</p>
+      <p class="body">信中提出「以人為本的 AI」等三項主張，作為新年度方向。</p>
+      <p class="body">中國大型平台以全員信定調 AI 投入，實際產品與資本支出落地仍待新年度觀察。註：雙來源同日：全員信落款 12 月 31 日，界面新聞同日 14:18 報導；調用量與「行業第一」為公司信件口徑，未經獨立驗證。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.jiemian.com/article/15509798.html" target="_blank" rel="noopener">界面新聞</a><a href="https://www.ai-club.cn/news-article/93814" target="_blank" rel="noopener">IT之家轉載</a><span class="note">界面新聞 2026-12-31T14:18:00+08:00（北京時間）；IT之家轉載 2026-12-31T13:29:00+08:00（北京時間）。雙來源同日：全員信落款 12 月 31 日，界面新聞同日 14:18 報導；調用量與「行業第一」為公司信件口徑，未經獨立驗證。</span></div>
+    </article>
+    <article class="card" id="card-11">
+      <div class="head"><span class="num">11</span><span class="tag tag-model">模型</span></div>
+      <h3>清華系晰見科技發布 XeeAGI-Vision 時空稀疏視覺大模型，稱後續在 Hugging Face 開源</h3>
+      <p class="en">未確認</p>
+      <p class="lede">孵化自清華大學類腦計算研究中心的晰見科技 12 月 31 日發布 9B 時空稀疏視覺大模型 XeeAGI-Vision，原生支援 4K@30fps，並同步推出即時電腦操作智能體 XeeAGI-Xeedive。官方稱其 21 項視頻評測綜合 66.6 分、為開源模型第一，此為官方自測口徑。公司表示後續將在 Hugging Face 開源，權重尚未正式開放，不得寫成已開源。視覺模型以時空稀疏架構主打即時理解，實際效果待權重公開後獨立驗證。</p>
+      <p class="body">孵化自清華大學類腦計算研究中心的晰見科技 12 月 31 日發布 9B 時空稀疏視覺大模型 XeeAGI-Vision，原生支援 4K@30fps，並同步推出即時電腦操作智能體 XeeAGI-Xeedive。</p>
+      <p class="body">官方稱其 21 項視頻評測綜合 66.6 分、為開源模型第一，此為官方自測口徑。</p>
+      <p class="body">公司表示後續將在 Hugging Face 開源，權重尚未正式開放，不得寫成已開源。</p>
+      <p class="body">視覺模型以時空稀疏架構主打即時理解，實際效果待權重公開後獨立驗證。註：方案 B 通過：兩來源同指 12 月 31 日發布；「開源模型第一」為官方自測口徑，權重是後續開源、尚未正式開放，不得寫成已開源。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://heilo.cn/news.php?id=8039" target="_blank" rel="noopener">嘿咯 AI 新聞</a><a href="https://e-acc.ai/story/8b029fbb-d066-4e96-8cf6-1fa4c965b41b" target="_blank" rel="noopener">e/acc</a><span class="note">嘿咯 AI 新聞 2026-12-31T11:15:00+08:00（北京時間）；e/acc 2026-12-31T20:00:00+08:00（北京時間）。方案 B 通過：兩來源同指 12 月 31 日發布；「開源模型第一」為官方自測口徑，權重是後續開源、尚未正式開放，不得寫成已開源。</span></div>
+    </article>
+    <article class="card" id="card-12">
+      <div class="head"><span class="num">12</span><span class="tag tag-funding">融資</span></div>
+      <h3>流形空間 Manifold AI 宣布完成超 3 億元 A1 輪，累計融資超 10 億元、估值超 10 億美元</h3>
+      <p class="en">Manifold AI raises $45 million to build a local Chinese robot brain</p>
+      <p class="lede">物理智能模型公司流形空間（Manifold AI）12 月 31 日宣布完成超人民幣 3 億元 A1 輪融資，累計融資超 10 億元、估值超 10 億美元，皆為公司口徑。資金將用於物理智能模型 Scaling 與國產「具身 Astra」模型研發。據報導公司計畫 2027 年第一季推出 PhyCoder 2.0 機器人模型。具身智能在年末再獲大額融資，估值後續看模型交付與客戶落地。</p>
+      <p class="body">物理智能模型公司流形空間（Manifold AI）12 月 31 日宣布完成超人民幣 3 億元 A1 輪融資，累計融資超 10 億元、估值超 10 億美元，皆為公司口徑。</p>
+      <p class="body">資金將用於物理智能模型 Scaling 與國產「具身 Astra」模型研發。</p>
+      <p class="body">據報導公司計畫 2027 年第一季推出 PhyCoder 2.0 機器人模型。</p>
+      <p class="body">具身智能在年末再獲大額融資，估值後續看模型交付與客戶落地。註：雙來源同日宣布：新浪財經 12 月 31 日 11:47 報導宣布，英文來源同日跟進；金額、累計融資與估值為公司口徑。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://finance.sina.cn/tech/2026-12-31/detail-inkfyxmq1003606.d.html?vt=4" target="_blank" rel="noopener">新浪財經</a><a href="https://chinaaiwire.com/news/manifold-ai-raises-45-million-local-robot-brain" target="_blank" rel="noopener">China AI Wire</a><span class="note">新浪財經 2026-12-31T11:47:56+08:00（北京時間）；China AI Wire 2026-12-31（未確認）。雙來源同日宣布：新浪財經 12 月 31 日 11:47 報導宣布，英文來源同日跟進；金額、累計融資與估值為公司口徑。</span></div>
+    </article>
+    <article class="card" id="card-13">
+      <div class="head"><span class="num">13</span><span class="tag tag-funding">融資</span></div>
+      <h3>鈦虎機器人連續多輪融資累計近 10 億元人民幣，36 氪硬氪首發披露</h3>
+      <p class="en">未確認</p>
+      <p class="lede">一體化關節模組廠商鈦虎機器人近期連續完成多輪融資、累計近人民幣 10 億元，12 月 31 日由 36 氪硬氪首發披露，確切交割日未公布。投資方包括國資與市場化機構，老股東中國移動鏈長基金等追投，據報導。資金將用於研發、生產與交付。人形機器人供應鏈的關節模組環節持續吸金，產能交付是後續驗證點。</p>
+      <p class="body">一體化關節模組廠商鈦虎機器人近期連續完成多輪融資、累計近人民幣 10 億元，12 月 31 日由 36 氪硬氪首發披露，確切交割日未公布。</p>
+      <p class="body">投資方包括國資與市場化機構，老股東中國移動鏈長基金等追投，據報導。</p>
+      <p class="body">資金將用於研發、生產與交付。</p>
+      <p class="body">人形機器人供應鏈的關節模組環節持續吸金，產能交付是後續驗證點。註：宣布日在視窗內：融資為近期完成、確切交割日未披露，12 月 31 日 09:31 由 36 氪硬氪首發，投資界同日跟進；金額為披露口徑。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://ainew.win/article/20261231A04M4000/" target="_blank" rel="noopener">36氪經 AI News 收錄</a><a href="https://news.pedaily.cn/202612/573913.shtml" target="_blank" rel="noopener">投資界</a><span class="note">36氪經 AI News 收錄 2026-12-31T09:31:00+08:00（北京時間）；投資界 2026-12-31T11:41:00+08:00（北京時間）。宣布日在視窗內：融資為近期完成、確切交割日未披露，12 月 31 日 09:31 由 36 氪硬氪首發，投資界同日跟進；金額為披露口徑。</span></div>
+    </article>
+    <article class="card" id="card-14">
+      <div class="head"><span class="num">14</span><span class="tag tag-application">應用</span></div>
+      <h3>LG 宣布 AI 原生出行品牌 LG Onspire，將於 CES 2027 發表</h3>
+      <p class="en">LG Electronics to Unveil LG Onspire at CES 2027, Putting AI at the Heart of the Vehicle</p>
+      <p class="lede">LG 電子 12 月 31 日宣布 AI 原生出行解決方案統一品牌「LG Onspire」，將於 CES 2027 展出，官方新聞稿同日發布。LG Onspire 以主控代理協調感知、運算、連接、顯示與 AI 五大領域，定位為車輛 AI 核心。此為品牌與展出宣布，產品上市時間與車廠合作未在公告中明示。車用 AI 從單點功能走向整車代理架構，CES 2027 將是各家方案的集中檢驗場。</p>
+      <p class="body">LG 電子 12 月 31 日宣布 AI 原生出行解決方案統一品牌「LG Onspire」，將於 CES 2027 展出，官方新聞稿同日發布。</p>
+      <p class="body">LG Onspire 以主控代理協調感知、運算、連接、顯示與 AI 五大領域，定位為車輛 AI 核心。</p>
+      <p class="body">此為品牌與展出宣布，產品上市時間與車廠合作未在公告中明示。</p>
+      <p class="body">車用 AI 從單點功能走向整車代理架構，CES 2027 將是各家方案的集中檢驗場。註：方案 B 通過：LG 官方新聞稿首爾 12 月 31 日發布，科技新報同日跟進；屬宣布將於 CES 2027 展出，非產品已上市。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://technews.tw/2026/12/31/lg-electronics-to-unveil-lg-onspire-at-ces-2027/" target="_blank" rel="noopener">科技新報</a><a href="https://www.lg.com/global/newsroom/news/vehicle-solutions/lg-electronics-to-unveil-lg-onspire-at-ces-2027-putting-ai-at-the-heart-of-the-vehicle/" target="_blank" rel="noopener">LG Global Newsroom</a><span class="note">科技新報 2026-12-31（未確認）；LG Global Newsroom 2026-12-31T08:22:00Z（UTC）。方案 B 通過：LG 官方新聞稿首爾 12 月 31 日發布，科技新報同日跟進；屬宣布將於 CES 2027 展出，非產品已上市。</span></div>
+    </article>
+    <article class="card" id="card-15">
+      <div class="head"><span class="num">15</span><span class="tag tag-other">其他</span></div>
+      <h3>長庚大學與廣達電腦簽署五年合作意願書，設立機器人共同實驗室布局物理 AI</h3>
+      <p class="en">未確認</p>
+      <p class="lede">長庚大學與廣達電腦 12 月 31 日正式簽署五年合作意願書，布局智慧機器人與物理 AI。合作將設立機器人共同實驗室，並推動機器人競賽與人才培育。公告未明示具體投入金額與時程里程碑，屬意願書階段。台灣產學合作從 AI 算力延伸到機器人實體場域，人才供給是共同課題。</p>
+      <p class="body">長庚大學與廣達電腦 12 月 31 日正式簽署五年合作意願書，布局智慧機器人與物理 AI。</p>
+      <p class="body">合作將設立機器人共同實驗室，並推動機器人競賽與人才培育。</p>
+      <p class="body">公告未明示具體投入金額與時程里程碑，屬意願書階段。</p>
+      <p class="body">台灣產學合作從 AI 算力延伸到機器人實體場域，人才供給是共同課題。註：雙來源同日：12 月 31 日簽署並發布，工商時報與中央社訊息服務同日刊出；屬合作意願書，具體投入金額未明示。</p>
+      <div class="foot"><span class="src-label">來源</span><a href="https://www.ctee.com.tw/news/20261231701582-431204" target="_blank" rel="noopener">工商時報</a><a href="https://nb.aotter.net/post/6b3615bae562b75acfd4510e" target="_blank" rel="noopener">中央社訊息服務轉載</a><span class="note">工商時報 2026-12-31T15:53:15+08:00（台北時間）；中央社訊息服務轉載 2026-12-31T16:31:59+08:00（台北時間）。雙來源同日：12 月 31 日簽署並發布，工商時報與中央社訊息服務同日刊出；屬合作意願書，具體投入金額未明示。</span></div>
+    </article>
+  </section>
+  <footer>
+  <p>本期 15 條，時間視窗為 2026-12-31 09:00 至 2027-01-01 09:00（台北時間），跨年假期新聞偏少。方案 B：Grok 5 beta、River-1-Base 開源、XeeAGI-Vision 發布、LG Onspire 宣布皆雙來源核對事件日期，通過；美國晶片出口管制法生效日有 1 月 1 日與 1 月 2 日兩說，降級為「據報導」不寫斷言日期。</p>
+  <p>邊界說明：Grok 5 為封閉 beta、context 數字兩來源不一；Claude Sift 證據快取來自 9 月、12 月 31 日新揭露；中國 AI 法草案 12 月 28 日一讀、12 月 31 日全文徵求意見；維吉尼亞攻擊在 12 月 24、25 日、12 月 31 日為緊急命令；Xcel 協議簽於 12 月、12 月 31 日揭露；鈦虎與流形空間融資為近期完成、12 月 31 日宣布；各模型分數、調用量與融資估值皆廠商或公告口徑。</p>
+  <p>排除說明（事件日在視窗外或舊聞翻新）：SpaceX 蒸餾 Claude 爭議、Anthropic 攔截入侵、MyData 查詢、韓國前沿 AI 公司、Qwen-Audio-4 與 Qwen-Image-3.5、Xiaomi-Robotics-2、MiniCPM-o 5.5 開源（12 月 29 日）、Xing4.1-Flash 權重（12 月 30 日）、MAGI-2 與 LLaDA3.0-Air-Preview 開源、普渡機器人融資、SK hynix 採購 ASML 設備、Oracle 向 Broadcom 借款、騰訊混元生圖 3.0（2025 年舊聞翻新）等。未收錄：影身智能融資、Kimi K3.2 Flash 登陸平台、工信部智慧穿戴通知公布、RosaicLabs 融資（單一消息鏈）、GMI Cloud 算力協議（宣布日 12 月 30 日與 31 日兩說）、紐約 RAISE Act 與加州 AB 853（生效日在視窗結束後，留待下一期）、元戎啟行組織調整（單一來源）、資通電腦認證。</p>
+  <p>未讀取或讀取受限：OpenAI RSS 視窗內無新公告（最新 12 月 23 日），DeepMind、Anthropic、Microsoft AI、NVIDIA 官方視窗內無新發布，VentureBeat RSS 最新為 12 月 29 日；Bloomberg Technology RSS 被網域政策阻擋，The Verge、Ars Technica 原文未取得；36 氪、機器之心等中文原站多經轉載核實，新智元網域失效；X、Reddit、知乎未直接讀取。跑分榜：Artificial Analysis 因 Grok 5 新上榜居第四、AA-Briefcase 登頂已立條；LMArena、Aider、SWE-bench、HELM、LiveBench 視窗內無登頂或超車證據，Hugging Face Open LLM Leaderboard 已退役、熱門榜擷取為舊快照。</p>
+  </footer>
+</div>
+</body>
+</html>
