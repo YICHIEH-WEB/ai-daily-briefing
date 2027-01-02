@@ -1,0 +1,1022 @@
+{
+  "_說明": "AI 每日早報 2027-01-02 第五十四期真實資料。時間視窗：2027-01-01 09:00 至 2027-01-02 09:00（台北時間）。本期 15 條；發布類條目依方案 B 以兩個獨立來源核對事件日期，單一來源或日期不一致者已降級為「據報導」並於備註說明。",
+  "dateline": "2027 年 1 月 2 日 · 星期六",
+  "dayLine": "SATURDAY · 台北時間",
+  "entries": [
+    {
+      "anchor": "card-1",
+      "category": "政策",
+      "en": "Top Democrat Jeffries Calls for AI Development Pause, FT Says",
+      "entryNo": 1,
+      "is_top3": true,
+      "n": 1,
+      "note": "雙來源同日：彭博與路透皆引述 Financial Times 1 月 1 日刊出的專訪；Jeffries 未說明暫停期限或涵蓋哪些模型，屬政治呼籲而非已提出的法案。",
+      "one_line_summary": "即將出任美國眾議院議長的 Hakeem Jeffries 對 Financial Times 表示，先進 AI 模型開發應放慢並暫停，直到美國民眾與人類安全被置於中心，專訪於 1 月 1 日刊出。Jeffries 未說明暫停期限或涵蓋哪些模型；民主黨 12 月 16 日公布的 AI 框架只要求部署前審查，並未要求全面暫停開發。民主黨將於 1 月 3 日接掌國會，2 月 9 日已有五家 AI 公司執行長的聽證安排。前沿模型開發速度首度被準議長級人物公開要求踩煞車，國會新會期對 AI 監管的基調值得觀察。",
+      "one_line_summary_en": "Incoming US House speaker Hakeem Jeffries told the Financial Times that advanced AI model development should slow and pause until the American public and human safety are centred, in an interview published January 1. Jeffries did not specify a pause duration or which models it would cover; the Democrats' December 16 AI framework required pre-deployment review, not a full development pause. Democrats take control of Congress on January 3, with a February 9 hearing already scheduled for five AI company chief executives. A speaker-level call to brake frontier development sets the tone to watch for AI oversight in the new Congress.",
+      "paras": [
+        "即將出任美國眾議院議長的 Hakeem Jeffries 對 Financial Times 表示，先進 AI 模型開發應放慢並暫停，直到美國民眾與人類安全被置於中心，專訪於 1 月 1 日刊出。",
+        "Jeffries 未說明暫停期限或涵蓋哪些模型；民主黨 12 月 16 日公布的 AI 框架只要求部署前審查，並未要求全面暫停開發。",
+        "民主黨將於 1 月 3 日接掌國會，2 月 9 日已有五家 AI 公司執行長的聽證安排。",
+        "前沿模型開發速度首度被準議長級人物公開要求踩煞車，國會新會期對 AI 監管的基調值得觀察。"
+      ],
+      "paras_en": [
+        "Incoming US House speaker Hakeem Jeffries told the Financial Times that advanced AI model development should slow and pause until the American public and human safety are centred, in an interview published January 1.",
+        "Jeffries did not specify a pause duration or which models it would cover; the Democrats' December 16 AI framework required pre-deployment review, not a full development pause.",
+        "Democrats take control of Congress on January 3, with a February 9 hearing already scheduled for five AI company chief executives.",
+        "A speaker-level call to brake frontier development sets the tone to watch for AI oversight in the new Congress."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2027-01-01/top-democrat-jeffries-calls-for-ai-development-pause-ft-says"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports-2027-01-01/"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "Bloomberg",
+          "published_at": "2027-01-01T17:38:20Z",
+          "timezone": "UTC",
+          "url": "https://www.bloomberg.com/news/articles/2027-01-01/top-democrat-jeffries-calls-for-ai-development-pause-ft-says"
+        },
+        {
+          "name": "Reuters",
+          "published_at": "2027-01-01",
+          "timezone": "未確認",
+          "url": "https://www.reuters.com/legal/litigation/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports-2027-01-01/"
+        }
+      ],
+      "summary_zh": "即將出任美國眾議院議長的 Hakeem Jeffries 對 Financial Times 表示，先進 AI 模型開發應放慢並暫停，直到美國民眾與人類安全被置於中心，專訪於 1 月 1 日刊出。Jeffries 未說明暫停期限或涵蓋哪些模型；民主黨 12 月 16 日公布的 AI 框架只要求部署前審查，並未要求全面暫停開發。民主黨將於 1 月 3 日接掌國會，2 月 9 日已有五家 AI 公司執行長的聽證安排。前沿模型開發速度首度被準議長級人物公開要求踩煞車，國會新會期對 AI 監管的基調值得觀察。",
+      "summary_en": "Incoming US House speaker Hakeem Jeffries told the Financial Times that advanced AI model development should slow and pause until the American public and human safety are centred, in an interview published January 1. Jeffries did not specify a pause duration or which models it would cover; the Democrats' December 16 AI framework required pre-deployment review, not a full development pause. Democrats take control of Congress on January 3, with a February 9 hearing already scheduled for five AI company chief executives. A speaker-level call to brake frontier development sets the tone to watch for AI oversight in the new Congress.",
+      "tag": "policy",
+      "tagLabel": "政策",
+      "title": "美國準眾議院議長 Jeffries 呼籲暫停先進 AI 模型開發，民主黨 1 月 3 日接掌國會",
+      "title_en": "Top Democrat Jeffries Calls for AI Development Pause, FT Says",
+      "title_zh": "美國準眾議院議長 Jeffries 呼籲暫停先進 AI 模型開發，民主黨 1 月 3 日接掌國會"
+    },
+    {
+      "anchor": "card-2",
+      "category": "政策",
+      "en": "Meet the new tech laws of 2027",
+      "entryNo": 2,
+      "is_top3": true,
+      "n": 2,
+      "note": "雙來源以上同指 1 月 1 日生效；The Verge 原文連結未取得，以轉載頁核實，登記名單與逐州口徑以第二、第三來源交叉核對，中文轉述混述各州新舊法未採用。",
+      "one_line_summary": "紐約州 RAISE Act 於 1 月 1 日生效，年營收逾 5 億美元的大型前沿開發商須公布安全框架，重大安全事件 72 小時內通報，迫近死亡或重傷風險者 24 小時內通報。州政府公布已登記六家開發商：Anthropic、Google、Meta、Microsoft、OpenAI 與 SpaceX Super Intelligence，公眾也可經 RAISE Portal 通報；首犯罰款上限 100 萬美元、再犯 300 萬美元。同日伊利諾州《人工智慧安全措施法》亦生效，加州 AI 透明度與資料中心用電用水、科羅拉多自動化決策、維吉尼亞資料中心電價等州法同日上路。紐約青少年演算法推播禁令則延至 1 月 25 日才生效，各州生效日並不一致。美國 AI 監管從聯邦辯論轉入州法實際執行期，前沿開發商的安全框架與通報義務開始接受檢驗。",
+      "one_line_summary_en": "New York's RAISE Act took effect January 1, requiring large frontier developers with over $500 million in annual revenue to publish safety frameworks and report major safety incidents within 72 hours, or 24 hours where death or serious injury is imminent. The state listed six registered developers: Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX Super Intelligence, with public reporting via the RAISE Portal; fines cap at $1 million for a first offence and $3 million for repeat offences. Illinois' AI safety measures law also took effect the same day, alongside California AI transparency and data-centre resource rules, Colorado automated-decision rules and Virginia data-centre pricing rules. New York's ban on algorithmic feeds for minors does not take effect until January 25, so state start dates differ. US AI oversight is moving from federal debate into state-level enforcement, testing frontier developers' safety frameworks and reporting duties.",
+      "paras": [
+        "紐約州 RAISE Act 於 1 月 1 日生效，年營收逾 5 億美元的大型前沿開發商須公布安全框架，重大安全事件 72 小時內通報，迫近死亡或重傷風險者 24 小時內通報。",
+        "州政府公布已登記六家開發商：Anthropic、Google、Meta、Microsoft、OpenAI 與 SpaceX Super Intelligence，公眾也可經 RAISE Portal 通報；首犯罰款上限 100 萬美元、再犯 300 萬美元。",
+        "同日伊利諾州《人工智慧安全措施法》亦生效，加州 AI 透明度與資料中心用電用水、科羅拉多自動化決策、維吉尼亞資料中心電價等州法同日上路。",
+        "紐約青少年演算法推播禁令則延至 1 月 25 日才生效，各州生效日並不一致。",
+        "美國 AI 監管從聯邦辯論轉入州法實際執行期，前沿開發商的安全框架與通報義務開始接受檢驗。"
+      ],
+      "paras_en": [
+        "New York's RAISE Act took effect January 1, requiring large frontier developers with over $500 million in annual revenue to publish safety frameworks and report major safety incidents within 72 hours, or 24 hours where death or serious injury is imminent.",
+        "The state listed six registered developers: Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX Super Intelligence, with public reporting via the RAISE Portal; fines cap at $1 million for a first offence and $3 million for repeat offences.",
+        "Illinois' AI safety measures law also took effect the same day, alongside California AI transparency and data-centre resource rules, Colorado automated-decision rules and Virginia data-centre pricing rules.",
+        "New York's ban on algorithmic feeds for minors does not take effect until January 25, so state start dates differ.",
+        "US AI oversight is moving from federal debate into state-level enforcement, testing frontier developers' safety frameworks and reporting duties."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "The Verge（轉載）",
+          "url": "https://wyx.asia/article/c4230150678dc844113f91e3ea3f0a21?lang=en"
+        },
+        {
+          "label": "AI Early Edition",
+          "url": "https://www.aiearlyedition.com/rulebook/new-york-raise-act-takes-effect/"
+        },
+        {
+          "label": "Cloud Security Alliance",
+          "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-raise-act-effective-state-ai-laws-jan2027/"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "The Verge（轉載）",
+          "published_at": "2027-01-01T13:00:00Z",
+          "timezone": "UTC",
+          "url": "https://wyx.asia/article/c4230150678dc844113f91e3ea3f0a21?lang=en"
+        },
+        {
+          "name": "AI Early Edition",
+          "published_at": "2027-01-01",
+          "timezone": "未確認",
+          "url": "https://www.aiearlyedition.com/rulebook/new-york-raise-act-takes-effect/"
+        },
+        {
+          "name": "Cloud Security Alliance",
+          "published_at": "2027-01-01",
+          "timezone": "未確認",
+          "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-raise-act-effective-state-ai-laws-jan2027/"
+        }
+      ],
+      "summary_zh": "紐約州 RAISE Act 於 1 月 1 日生效，年營收逾 5 億美元的大型前沿開發商須公布安全框架，重大安全事件 72 小時內通報，迫近死亡或重傷風險者 24 小時內通報。州政府公布已登記六家開發商：Anthropic、Google、Meta、Microsoft、OpenAI 與 SpaceX Super Intelligence，公眾也可經 RAISE Portal 通報；首犯罰款上限 100 萬美元、再犯 300 萬美元。同日伊利諾州《人工智慧安全措施法》亦生效，加州 AI 透明度與資料中心用電用水、科羅拉多自動化決策、維吉尼亞資料中心電價等州法同日上路。紐約青少年演算法推播禁令則延至 1 月 25 日才生效，各州生效日並不一致。美國 AI 監管從聯邦辯論轉入州法實際執行期，前沿開發商的安全框架與通報義務開始接受檢驗。",
+      "summary_en": "New York's RAISE Act took effect January 1, requiring large frontier developers with over $500 million in annual revenue to publish safety frameworks and report major safety incidents within 72 hours, or 24 hours where death or serious injury is imminent. The state listed six registered developers: Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX Super Intelligence, with public reporting via the RAISE Portal; fines cap at $1 million for a first offence and $3 million for repeat offences. Illinois' AI safety measures law also took effect the same day, alongside California AI transparency and data-centre resource rules, Colorado automated-decision rules and Virginia data-centre pricing rules. New York's ban on algorithmic feeds for minors does not take effect until January 25, so state start dates differ. US AI oversight is moving from federal debate into state-level enforcement, testing frontier developers' safety frameworks and reporting duties.",
+      "tag": "policy",
+      "tagLabel": "政策",
+      "title": "紐約 RAISE 法 1 月 1 日生效，六家前沿開發商已登記，多州 AI 新法同日上路",
+      "title_en": "Meet the new tech laws of 2027",
+      "title_zh": "紐約 RAISE 法 1 月 1 日生效，六家前沿開發商已登記，多州 AI 新法同日上路"
+    },
+    {
+      "anchor": "card-3",
+      "category": "其他",
+      "en": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+      "entryNo": 3,
+      "is_top3": true,
+      "n": 3,
+      "note": "上一期已報 Claude 標題送往 Sift 的揭露，本條僅道歉、影響範圍與承諾為 1 月 1 日新進展；工程主管 Rahul Patil 的 X 貼文標示 1 月 1 日，彭博與 Gizmodo 同日報導。",
+      "one_line_summary": "Anthropic 1 月 1 日向用戶道歉，承認無意間把 Claude 對話、專案與 artifact 標題、部分頁面網址，以及部分用戶的行動位置資料送給防詐廠商 Sift Science。公司表示網頁與桌面版影響期為 2024 年 6 月至 2026 年 12 月，未分享完整對話本文。工程主管 Rahul Patil 為一週內兩起隱私事件與溝通太慢道歉，承諾公布隱私原則、審計所有供應商關係與自身資料蒐集，並增加相關人力與基礎設施投入。道歉與審計承諾能否落實，將是 Anthropic 重建用戶信任的下一步檢驗。",
+      "one_line_summary_en": "Anthropic apologised to users on January 1, acknowledging it had inadvertently sent Claude conversation, project and artifact titles, some page URLs and some users' mobile location data to fraud vendor Sift Science. The company said web and desktop versions were affected from June 2024 to December 2026, without sharing full conversation bodies. Engineering head Rahul Patil apologised for two privacy incidents in a week and slow communication, pledging to publish privacy principles, audit all vendor relationships and its own data collection, and add staff and infrastructure. Whether the apology and audit pledges are delivered will be the next test of Anthropic's user trust.",
+      "paras": [
+        "Anthropic 1 月 1 日向用戶道歉，承認無意間把 Claude 對話、專案與 artifact 標題、部分頁面網址，以及部分用戶的行動位置資料送給防詐廠商 Sift Science。",
+        "公司表示網頁與桌面版影響期為 2024 年 6 月至 2026 年 12 月，未分享完整對話本文。",
+        "工程主管 Rahul Patil 為一週內兩起隱私事件與溝通太慢道歉，承諾公布隱私原則、審計所有供應商關係與自身資料蒐集，並增加相關人力與基礎設施投入。",
+        "道歉與審計承諾能否落實，將是 Anthropic 重建用戶信任的下一步檢驗。"
+      ],
+      "paras_en": [
+        "Anthropic apologised to users on January 1, acknowledging it had inadvertently sent Claude conversation, project and artifact titles, some page URLs and some users' mobile location data to fraud vendor Sift Science.",
+        "The company said web and desktop versions were affected from June 2024 to December 2026, without sharing full conversation bodies.",
+        "Engineering head Rahul Patil apologised for two privacy incidents in a week and slow communication, pledging to publish privacy principles, audit all vendor relationships and its own data collection, and add staff and infrastructure.",
+        "Whether the apology and audit pledges are delivered will be the next test of Anthropic's user trust."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data"
+        },
+        {
+          "label": "Gizmodo",
+          "url": "https://gizmodo.com/anthropic-apologizes-for-another-privacy-mishap-while-everyones-celebrating-the-new-year-2000859371"
+        },
+        {
+          "label": "The Hindu BusinessLine",
+          "url": "https://www.thehindubusinessline.com/info-tech/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents/article71878943.ece"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "Bloomberg",
+          "published_at": "2027-01-01T20:12:38Z",
+          "timezone": "UTC",
+          "url": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data"
+        },
+        {
+          "name": "Gizmodo",
+          "published_at": "2027-01-01",
+          "timezone": "未確認",
+          "url": "https://gizmodo.com/anthropic-apologizes-for-another-privacy-mishap-while-everyones-celebrating-the-new-year-2000859371"
+        },
+        {
+          "name": "The Hindu BusinessLine",
+          "published_at": "2027-01-01",
+          "timezone": "未確認",
+          "url": "https://www.thehindubusinessline.com/info-tech/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents/article71878943.ece"
+        }
+      ],
+      "summary_zh": "Anthropic 1 月 1 日向用戶道歉，承認無意間把 Claude 對話、專案與 artifact 標題、部分頁面網址，以及部分用戶的行動位置資料送給防詐廠商 Sift Science。公司表示網頁與桌面版影響期為 2024 年 6 月至 2026 年 12 月，未分享完整對話本文。工程主管 Rahul Patil 為一週內兩起隱私事件與溝通太慢道歉，承諾公布隱私原則、審計所有供應商關係與自身資料蒐集，並增加相關人力與基礎設施投入。道歉與審計承諾能否落實，將是 Anthropic 重建用戶信任的下一步檢驗。",
+      "summary_en": "Anthropic apologised to users on January 1, acknowledging it had inadvertently sent Claude conversation, project and artifact titles, some page URLs and some users' mobile location data to fraud vendor Sift Science. The company said web and desktop versions were affected from June 2024 to December 2026, without sharing full conversation bodies. Engineering head Rahul Patil apologised for two privacy incidents in a week and slow communication, pledging to publish privacy principles, audit all vendor relationships and its own data collection, and add staff and infrastructure. Whether the apology and audit pledges are delivered will be the next test of Anthropic's user trust.",
+      "tag": "other",
+      "tagLabel": "其他",
+      "title": "Anthropic 就 Claude 資料分享向用戶道歉，承諾公布隱私原則並審計供應商",
+      "title_en": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+      "title_zh": "Anthropic 就 Claude 資料分享向用戶道歉，承諾公布隱私原則並審計供應商"
+    },
+    {
+      "anchor": "card-4",
+      "category": "模型",
+      "en": "Introducing Apodex Flash 1.0, the first foundation model of 2027 — born in Silicon Valley and built for scientific discovery",
+      "entryNo": 4,
+      "is_top3": false,
+      "n": 4,
+      "note": "方案 B 通過：PR Newswire 公告與 ModelBrief 皆同指 1 月 1 日發布；公告所有跑分均來自強化學習完成前的早期版本，正式版尚無公開成績，已於內文註明。",
+      "one_line_summary": "矽谷公司 Apodex 1 月 1 日宣布推出為科學發現從零訓練的基礎模型 Flash 1.0，經 API 提供，自稱是 2027 年第一個基礎模型。Flash 1.0 採 MoE 架構，總參數 2,000 億、每 token 啟用約 70 億，定價每百萬 token 輸入 0.15 美元、輸出 0.60 美元。Artificial Analysis 對其強化學習前早期版本的初步測試給出智慧指數 31 分，接近 DeepSeek V4.1 Flash 的 31.37 分；公開分數皆來自 RL 前版本，正式版尚無公開成績。科研專用基礎模型以低價 API 切入，實際科學發現能力仍待獨立驗證。",
+      "one_line_summary_en": "Silicon Valley company Apodex announced Flash 1.0 on January 1, a foundation model trained from scratch for scientific discovery and offered via API, calling it the first foundation model of 2027. Flash 1.0 uses a mixture-of-experts design with 200 billion total parameters and about 7 billion active per token, priced at $0.15 per million input tokens and $0.60 per million output tokens. Artificial Analysis preliminary testing of a pre-reinforcement-learning version scored 31 on its Intelligence Index, near DeepSeek V4.1 Flash at 31.37; published scores are from the pre-RL version, with no public results yet for the final model. A science-specific foundation model is entering at low API prices, with real discovery capability still awaiting independent verification.",
+      "paras": [
+        "矽谷公司 Apodex 1 月 1 日宣布推出為科學發現從零訓練的基礎模型 Flash 1.0，經 API 提供，自稱是 2027 年第一個基礎模型。",
+        "Flash 1.0 採 MoE 架構，總參數 2,000 億、每 token 啟用約 70 億，定價每百萬 token 輸入 0.15 美元、輸出 0.60 美元。",
+        "Artificial Analysis 對其強化學習前早期版本的初步測試給出智慧指數 31 分，接近 DeepSeek V4.1 Flash 的 31.37 分；公開分數皆來自 RL 前版本，正式版尚無公開成績。",
+        "科研專用基礎模型以低價 API 切入，實際科學發現能力仍待獨立驗證。"
+      ],
+      "paras_en": [
+        "Silicon Valley company Apodex announced Flash 1.0 on January 1, a foundation model trained from scratch for scientific discovery and offered via API, calling it the first foundation model of 2027.",
+        "Flash 1.0 uses a mixture-of-experts design with 200 billion total parameters and about 7 billion active per token, priced at $0.15 per million input tokens and $0.60 per million output tokens.",
+        "Artificial Analysis preliminary testing of a pre-reinforcement-learning version scored 31 on its Intelligence Index, near DeepSeek V4.1 Flash at 31.37; published scores are from the pre-RL version, with no public results yet for the final model.",
+        "A science-specific foundation model is entering at low API prices, with real discovery capability still awaiting independent verification."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "Morningstar／PR Newswire",
+          "url": "https://www.morningstar.com/news/pr-newswire/20270101sf28496/introducing-apodex-flash-10-the-first-foundation-model-of-2027-born-in-silicon-valley-and-built-for-scientific-discovery"
+        },
+        {
+          "label": "ModelBrief",
+          "url": "https://modelbrief.app/apodex-flash-1-0/"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "Morningstar／PR Newswire",
+          "published_at": "2027-01-01",
+          "timezone": "未確認",
+          "url": "https://www.morningstar.com/news/pr-newswire/20270101sf28496/introducing-apodex-flash-10-the-first-foundation-model-of-2027-born-in-silicon-valley-and-built-for-scientific-discovery"
+        },
+        {
+          "name": "ModelBrief",
+          "published_at": "2027-01-01",
+          "timezone": "未確認",
+          "url": "https://modelbrief.app/apodex-flash-1-0/"
+        }
+      ],
+      "summary_zh": "矽谷公司 Apodex 1 月 1 日宣布推出為科學發現從零訓練的基礎模型 Flash 1.0，經 API 提供，自稱是 2027 年第一個基礎模型。Flash 1.0 採 MoE 架構，總參數 2,000 億、每 token 啟用約 70 億，定價每百萬 token 輸入 0.15 美元、輸出 0.60 美元。Artificial Analysis 對其強化學習前早期版本的初步測試給出智慧指數 31 分，接近 DeepSeek V4.1 Flash 的 31.37 分；公開分數皆來自 RL 前版本，正式版尚無公開成績。科研專用基礎模型以低價 API 切入，實際科學發現能力仍待獨立驗證。",
+      "summary_en": "Silicon Valley company Apodex announced Flash 1.0 on January 1, a foundation model trained from scratch for scientific discovery and offered via API, calling it the first foundation model of 2027. Flash 1.0 uses a mixture-of-experts design with 200 billion total parameters and about 7 billion active per token, priced at $0.15 per million input tokens and $0.60 per million output tokens. Artificial Analysis preliminary testing of a pre-reinforcement-learning version scored 31 on its Intelligence Index, near DeepSeek V4.1 Flash at 31.37; published scores are from the pre-RL version, with no public results yet for the final model. A science-specific foundation model is entering at low API prices, with real discovery capability still awaiting independent verification.",
+      "tag": "model",
+      "tagLabel": "模型",
+      "title": "Apodex 推出科研基礎模型 Flash 1.0，自稱 2027 年第一個基礎模型",
+      "title_en": "Introducing Apodex Flash 1.0, the first foundation model of 2027 — born in Silicon Valley and built for scientific discovery",
+      "title_zh": "Apodex 推出科研基礎模型 Flash 1.0，自稱 2027 年第一個基礎模型"
+    },
+    {
+      "anchor": "card-5",
+      "category": "模型",
+      "en": "未確認",
+      "entryNo": 5,
+      "is_top3": false,
+      "n": 5,
+      "note": "降級為據報導：量子位與 e/acc 同指 1 月 1 日正式發布，但權重 12 月 31 日已上 Hugging Face，不斷言權重 1 月 1 日才上線；評測為廠商自測，量子位原文連結未取得、以轉載核實。",
+      "one_line_summary": "據量子位 1 月 1 日報導，愛思科技正式發布 Agnes 3.1 系列大模型，權重其實 12 月 31 日已上架 Hugging Face 並開放下載。Agnes 3.1 Pro 總參數約 1,980 億、每 token 啟用約 83 億，Flash 約 420 億、啟用約 44 億，兩款均支援約 100 萬 token 上下文、原生多模態與工具調用。Pro 主打 3D 建模、許願式編程與長程編程，內部評測 DeepSWE 1.1 得 79.6%、GPQA-Diamond 94.42%，屬廠商自測口徑。國內 API 定價 Pro 每百萬 token 輸入 1 元、輸出 4 元人民幣，Flash 免費試用。開放權重加低價 API 的組合再添一員，實際編程能力待社群獨立複現。",
+      "one_line_summary_en": "QuantumBit reported on January 1 that Aisi Technology formally released the Agnes 3.1 model series, with weights already on Hugging Face since December 31. Agnes 3.1 Pro has about 198 billion total parameters with roughly 8.3 billion active per token, and Flash about 42 billion with 4.4 billion active; both support about one million tokens of context, native multimodality and tool use. Pro targets 3D modelling, wish-style coding and long-horizon programming, with internal scores of 79.6% on DeepSWE 1.1 and 94.42% on GPQA-Diamond, vendor-run figures. Domestic API pricing is 1 yuan per million input tokens and 4 yuan per million output tokens for Pro, with Flash free to try. Another open-weight plus low-price API entrant arrives, with coding ability awaiting independent replication.",
+      "paras": [
+        "據量子位 1 月 1 日報導，愛思科技正式發布 Agnes 3.1 系列大模型，權重其實 12 月 31 日已上架 Hugging Face 並開放下載。",
+        "Agnes 3.1 Pro 總參數約 1,980 億、每 token 啟用約 83 億，Flash 約 420 億、啟用約 44 億，兩款均支援約 100 萬 token 上下文、原生多模態與工具調用。",
+        "Pro 主打 3D 建模、許願式編程與長程編程，內部評測 DeepSWE 1.1 得 79.6%、GPQA-Diamond 94.42%，屬廠商自測口徑。",
+        "國內 API 定價 Pro 每百萬 token 輸入 1 元、輸出 4 元人民幣，Flash 免費試用。",
+        "開放權重加低價 API 的組合再添一員，實際編程能力待社群獨立複現。"
+      ],
+      "paras_en": [
+        "QuantumBit reported on January 1 that Aisi Technology formally released the Agnes 3.1 model series, with weights already on Hugging Face since December 31.",
+        "Agnes 3.1 Pro has about 198 billion total parameters with roughly 8.3 billion active per token, and Flash about 42 billion with 4.4 billion active; both support about one million tokens of context, native multimodality and tool use.",
+        "Pro targets 3D modelling, wish-style coding and long-horizon programming, with internal scores of 79.6% on DeepSWE 1.1 and 94.42% on GPQA-Diamond, vendor-run figures.",
+        "Domestic API pricing is 1 yuan per million input tokens and 4 yuan per million output tokens for Pro, with Flash free to try.",
+        "Another open-weight plus low-price API entrant arrives, with coding ability awaiting independent replication."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "量子位（轉載）",
+          "url": "https://news.whl1729.cn/posts/2027-01-01/"
+        },
+        {
+          "label": "e/acc",
+          "url": "https://e-acc.ai/zh/items/gfs6ashqqufl8cjkqlphdo0ea"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "量子位（轉載）",
+          "published_at": "2027-01-01T23:13:26+08:00",
+          "timezone": "北京時間",
+          "url": "https://news.whl1729.cn/posts/2027-01-01/"
+        },
+        {
+          "name": "e/acc",
+          "published_at": "2027-01-01T14:33:22Z",
+          "timezone": "UTC",
+          "url": "https://e-acc.ai/zh/items/gfs6ashqqufl8cjkqlphdo0ea"
+        }
+      ],
+      "summary_zh": "據量子位 1 月 1 日報導，愛思科技正式發布 Agnes 3.1 系列大模型，權重其實 12 月 31 日已上架 Hugging Face 並開放下載。Agnes 3.1 Pro 總參數約 1,980 億、每 token 啟用約 83 億，Flash 約 420 億、啟用約 44 億，兩款均支援約 100 萬 token 上下文、原生多模態與工具調用。Pro 主打 3D 建模、許願式編程與長程編程，內部評測 DeepSWE 1.1 得 79.6%、GPQA-Diamond 94.42%，屬廠商自測口徑。國內 API 定價 Pro 每百萬 token 輸入 1 元、輸出 4 元人民幣，Flash 免費試用。開放權重加低價 API 的組合再添一員，實際編程能力待社群獨立複現。",
+      "summary_en": "QuantumBit reported on January 1 that Aisi Technology formally released the Agnes 3.1 model series, with weights already on Hugging Face since December 31. Agnes 3.1 Pro has about 198 billion total parameters with roughly 8.3 billion active per token, and Flash about 42 billion with 4.4 billion active; both support about one million tokens of context, native multimodality and tool use. Pro targets 3D modelling, wish-style coding and long-horizon programming, with internal scores of 79.6% on DeepSWE 1.1 and 94.42% on GPQA-Diamond, vendor-run figures. Domestic API pricing is 1 yuan per million input tokens and 4 yuan per million output tokens for Pro, with Flash free to try. Another open-weight plus low-price API entrant arrives, with coding ability awaiting independent replication.",
+      "tag": "model",
+      "tagLabel": "模型",
+      "title": "據量子位報導，愛思科技 Agnes 3.1 系列大模型正式發布，權重 12 月 31 日已上架",
+      "title_en": "未確認",
+      "title_zh": "據量子位報導，愛思科技 Agnes 3.1 系列大模型正式發布，權重 12 月 31 日已上架"
+    },
+    {
+      "anchor": "card-6",
+      "category": "開源",
+      "en": "PewDiePie Releases Ajax 9B, an Open Agent Model for His Odysseus Workspace",
+      "entryNo": 6,
+      "is_top3": false,
+      "n": 6,
+      "note": "邊界說明：權重於 12 月 29 至 31 日上傳 Hugging Face，公布影片與媒體報導集中在 1 月 1 日，本條以公開宣布日計並註明上傳日期；GAIA 分數為自報、尚無獨立驗證，封號說法 OpenAI 未公開回應。",
+      "one_line_summary": "YouTuber PewDiePie（Felix Kjellberg）1 月 1 日公布本地模型 Ajax-9B，權重其實 12 月 29 至 31 日已上傳 Hugging Face，以 Apache 2.0 授權釋出。Ajax-9B 是阿里巴巴 Qwen 3.5 9B 的微調版，專為其自架工作區 Odysseus 的搜尋與工具調用任務訓練，另附 0.8B 路由模型挑選工具。他自報 GAIA 分數 54.7，尚無獨立驗證；影片中稱開發期間兩度遭 OpenAI 封號，其中一封通知提及蒸餾，OpenAI 未公開回應。個人創作者以開放權重打造自架智能體工作區，本地模型的可用性邊界持續外推。",
+      "one_line_summary_en": "YouTuber PewDiePie, Felix Kjellberg, announced the local model Ajax-9B on January 1, with weights uploaded to Hugging Face from December 29 to 31 under Apache 2.0. Ajax-9B fine-tunes Alibaba's Qwen 3.5 9B for search and tool-use tasks in his self-hosted Odysseus workspace, with a 0.8B router model selecting tools. He reports a GAIA score of 54.7 without independent verification, and said in the video that OpenAI banned him twice during development, one notice mentioning distillation; OpenAI has not publicly responded. An individual creator building a self-hosted agent workspace on open weights keeps pushing the boundary of local-model usefulness.",
+      "paras": [
+        "YouTuber PewDiePie（Felix Kjellberg）1 月 1 日公布本地模型 Ajax-9B，權重其實 12 月 29 至 31 日已上傳 Hugging Face，以 Apache 2.0 授權釋出。",
+        "Ajax-9B 是阿里巴巴 Qwen 3.5 9B 的微調版，專為其自架工作區 Odysseus 的搜尋與工具調用任務訓練，另附 0.8B 路由模型挑選工具。",
+        "他自報 GAIA 分數 54.7，尚無獨立驗證；影片中稱開發期間兩度遭 OpenAI 封號，其中一封通知提及蒸餾，OpenAI 未公開回應。",
+        "個人創作者以開放權重打造自架智能體工作區，本地模型的可用性邊界持續外推。"
+      ],
+      "paras_en": [
+        "YouTuber PewDiePie, Felix Kjellberg, announced the local model Ajax-9B on January 1, with weights uploaded to Hugging Face from December 29 to 31 under Apache 2.0.",
+        "Ajax-9B fine-tunes Alibaba's Qwen 3.5 9B for search and tool-use tasks in his self-hosted Odysseus workspace, with a 0.8B router model selecting tools.",
+        "He reports a GAIA score of 54.7 without independent verification, and said in the video that OpenAI banned him twice during development, one notice mentioning distillation; OpenAI has not publicly responded.",
+        "An individual creator building a self-hosted agent workspace on open weights keeps pushing the boundary of local-model usefulness."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "Daily AI Brief",
+          "url": "https://dailyaibrief.com/news/pewdiepie-releases-ajax-9b-open-agent-model-odysseus-S5V9D4RM"
+        },
+        {
+          "label": "Tokenstead",
+          "url": "https://www.tokenstead.ai/guides/ajax-9b-local-agent"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "Daily AI Brief",
+          "published_at": "2027-01-01T09:23:00Z",
+          "timezone": "UTC",
+          "url": "https://dailyaibrief.com/news/pewdiepie-releases-ajax-9b-open-agent-model-odysseus-S5V9D4RM"
+        },
+        {
+          "name": "Tokenstead",
+          "published_at": "2027-01-01",
+          "timezone": "未確認",
+          "url": "https://www.tokenstead.ai/guides/ajax-9b-local-agent"
+        }
+      ],
+      "summary_zh": "YouTuber PewDiePie（Felix Kjellberg）1 月 1 日公布本地模型 Ajax-9B，權重其實 12 月 29 至 31 日已上傳 Hugging Face，以 Apache 2.0 授權釋出。Ajax-9B 是阿里巴巴 Qwen 3.5 9B 的微調版，專為其自架工作區 Odysseus 的搜尋與工具調用任務訓練，另附 0.8B 路由模型挑選工具。他自報 GAIA 分數 54.7，尚無獨立驗證；影片中稱開發期間兩度遭 OpenAI 封號，其中一封通知提及蒸餾，OpenAI 未公開回應。個人創作者以開放權重打造自架智能體工作區，本地模型的可用性邊界持續外推。",
+      "summary_en": "YouTuber PewDiePie, Felix Kjellberg, announced the local model Ajax-9B on January 1, with weights uploaded to Hugging Face from December 29 to 31 under Apache 2.0. Ajax-9B fine-tunes Alibaba's Qwen 3.5 9B for search and tool-use tasks in his self-hosted Odysseus workspace, with a 0.8B router model selecting tools. He reports a GAIA score of 54.7 without independent verification, and said in the video that OpenAI banned him twice during development, one notice mentioning distillation; OpenAI has not publicly responded. An individual creator building a self-hosted agent workspace on open weights keeps pushing the boundary of local-model usefulness.",
+      "tag": "opensource",
+      "tagLabel": "開源",
+      "title": "PewDiePie 1 月 1 日公布本地模型 Ajax-9B，權重 12 月 29 至 31 日已上傳，稱開發期間兩度遭 OpenAI 封號",
+      "title_en": "PewDiePie Releases Ajax 9B, an Open Agent Model for His Odysseus Workspace",
+      "title_zh": "PewDiePie 1 月 1 日公布本地模型 Ajax-9B，權重 12 月 29 至 31 日已上傳，稱開發期間兩度遭 OpenAI 封號"
+    },
+    {
+      "anchor": "card-7",
+      "category": "開源",
+      "en": "未確認",
+      "entryNo": 7,
+      "is_top3": false,
+      "n": 7,
+      "note": "降級為據報導：量子位 1 月 1 日刊載，e/acc 同日轉述，第二來源獨立性有限；效能與成本數字為公司提供之測算，未經獨立驗證，量子位原文連結未取得、以轉載核實。",
+      "one_line_summary": "據量子位 1 月 1 日報導，AI 基礎設施公司是石科技將自家線上生產環境使用的推理引擎 Meta-Infer 以 Apache 2.0 協議全量開源，並釋出 559 處生產級補丁。Meta-Infer 與 SGLang 深度相容，主打無 NVLink 的純 PCIe 集群，宣稱跨卡通訊量削減 50% 至 75%、長上下文由 256K 擴至 512K 甚至 1M。公司自稱 2024 年起持續盈利，「16 卡集群單月結餘約 10.25 萬元」等數字為公司提供之測算，未經獨立驗證。生產環境推理引擎整套開源，低成本集群的推理效率成為開源社群新戰場。",
+      "one_line_summary_en": "QuantumBit reported on January 1 that AI infrastructure company Meta-Stone open-sourced Meta-Infer, the inference engine used in its own production environment, under Apache 2.0 with 559 production-grade patches. Meta-Infer is deeply compatible with SGLang and targets pure PCIe clusters without NVLink, claiming 50% to 75% less cross-card communication and context extended from 256K to 512K or even 1M. The company says it has been profitable since 2024; figures such as about 102,500 yuan monthly surplus on a 16-card cluster are company calculations without independent verification. A full production inference engine going open source makes low-cost cluster efficiency a new open-source battleground.",
+      "paras": [
+        "據量子位 1 月 1 日報導，AI 基礎設施公司是石科技將自家線上生產環境使用的推理引擎 Meta-Infer 以 Apache 2.0 協議全量開源，並釋出 559 處生產級補丁。",
+        "Meta-Infer 與 SGLang 深度相容，主打無 NVLink 的純 PCIe 集群，宣稱跨卡通訊量削減 50% 至 75%、長上下文由 256K 擴至 512K 甚至 1M。",
+        "公司自稱 2024 年起持續盈利，「16 卡集群單月結餘約 10.25 萬元」等數字為公司提供之測算，未經獨立驗證。",
+        "生產環境推理引擎整套開源，低成本集群的推理效率成為開源社群新戰場。"
+      ],
+      "paras_en": [
+        "QuantumBit reported on January 1 that AI infrastructure company Meta-Stone open-sourced Meta-Infer, the inference engine used in its own production environment, under Apache 2.0 with 559 production-grade patches.",
+        "Meta-Infer is deeply compatible with SGLang and targets pure PCIe clusters without NVLink, claiming 50% to 75% less cross-card communication and context extended from 256K to 512K or even 1M.",
+        "The company says it has been profitable since 2024; figures such as about 102,500 yuan monthly surplus on a 16-card cluster are company calculations without independent verification.",
+        "A full production inference engine going open source makes low-cost cluster efficiency a new open-source battleground."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "量子位（轉載）",
+          "url": "https://aiforefront.cn/article/cn-qbitai-520603"
+        },
+        {
+          "label": "e/acc",
+          "url": "https://e-acc.ai/items/ovdoil48adpea8w8s0j7dc88c"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "量子位（轉載）",
+          "published_at": "2027-01-01T16:22:55+08:00",
+          "timezone": "北京時間",
+          "url": "https://aiforefront.cn/article/cn-qbitai-520603"
+        },
+        {
+          "name": "e/acc",
+          "published_at": "2027-01-01",
+          "timezone": "未確認",
+          "url": "https://e-acc.ai/items/ovdoil48adpea8w8s0j7dc88c"
+        }
+      ],
+      "summary_zh": "據量子位 1 月 1 日報導，AI 基礎設施公司是石科技將自家線上生產環境使用的推理引擎 Meta-Infer 以 Apache 2.0 協議全量開源，並釋出 559 處生產級補丁。Meta-Infer 與 SGLang 深度相容，主打無 NVLink 的純 PCIe 集群，宣稱跨卡通訊量削減 50% 至 75%、長上下文由 256K 擴至 512K 甚至 1M。公司自稱 2024 年起持續盈利，「16 卡集群單月結餘約 10.25 萬元」等數字為公司提供之測算，未經獨立驗證。生產環境推理引擎整套開源，低成本集群的推理效率成為開源社群新戰場。",
+      "summary_en": "QuantumBit reported on January 1 that AI infrastructure company Meta-Stone open-sourced Meta-Infer, the inference engine used in its own production environment, under Apache 2.0 with 559 production-grade patches. Meta-Infer is deeply compatible with SGLang and targets pure PCIe clusters without NVLink, claiming 50% to 75% less cross-card communication and context extended from 256K to 512K or even 1M. The company says it has been profitable since 2024; figures such as about 102,500 yuan monthly surplus on a 16-card cluster are company calculations without independent verification. A full production inference engine going open source makes low-cost cluster efficiency a new open-source battleground.",
+      "tag": "opensource",
+      "tagLabel": "開源",
+      "title": "據量子位報導，是石科技開源推理引擎 Meta-Infer，附 559 處生產級補丁",
+      "title_en": "未確認",
+      "title_zh": "據量子位報導，是石科技開源推理引擎 Meta-Infer，附 559 處生產級補丁"
+    },
+    {
+      "anchor": "card-8",
+      "category": "應用",
+      "en": "Gemini API Pricing Doubles for Flash",
+      "entryNo": 8,
+      "is_top3": false,
+      "n": 8,
+      "note": "雙來源同指 1 月 1 日新價生效，兩者皆引 Google 官方定價頁交叉核對；屬預先公布的優惠到期調整，非臨時漲價。",
+      "one_line_summary": "Google 的 Gemini 3.8 Flash 與 3.6 Flash 付費 API 優惠價到期，1 月 1 日起標準層價格全面翻倍。每百萬 token 輸入由 0.75 美元漲至 1.50 美元、輸出（含思考 token）由 3.75 美元漲至 7.50 美元，Batch、Flex、Priority 與快取費率同步翻倍。漲後價格與 Gemini 4 Hydrogen 標準價相同；免費層不受影響，消費者訂閱未見調整。此事在 Hacker News 引發討論，開發者成本結構在新年第一天直接翻倍，模型選型帳本須重算。",
+      "one_line_summary_en": "Google's promotional pricing for Gemini 3.8 Flash and 3.6 Flash paid APIs expired, with standard-tier prices doubling from January 1. Input rises from $0.75 to $1.50 per million tokens and output, including thinking tokens, from $3.75 to $7.50, with Batch, Flex, Priority and cache rates also doubling. Post-increase prices match Gemini 4 Hydrogen standard pricing; the free tier is unaffected and consumer subscriptions show no change. The change drew Hacker News discussion, doubling developer cost structures on New Year's Day and forcing model-selection maths to be redone.",
+      "paras": [
+        "Google 的 Gemini 3.8 Flash 與 3.6 Flash 付費 API 優惠價到期，1 月 1 日起標準層價格全面翻倍。",
+        "每百萬 token 輸入由 0.75 美元漲至 1.50 美元、輸出（含思考 token）由 3.75 美元漲至 7.50 美元，Batch、Flex、Priority 與快取費率同步翻倍。",
+        "漲後價格與 Gemini 4 Hydrogen 標準價相同；免費層不受影響，消費者訂閱未見調整。",
+        "此事在 Hacker News 引發討論，開發者成本結構在新年第一天直接翻倍，模型選型帳本須重算。"
+      ],
+      "paras_en": [
+        "Google's promotional pricing for Gemini 3.8 Flash and 3.6 Flash paid APIs expired, with standard-tier prices doubling from January 1.",
+        "Input rises from $0.75 to $1.50 per million tokens and output, including thinking tokens, from $3.75 to $7.50, with Batch, Flex, Priority and cache rates also doubling.",
+        "Post-increase prices match Gemini 4 Hydrogen standard pricing; the free tier is unaffected and consumer subscriptions show no change.",
+        "The change drew Hacker News discussion, doubling developer cost structures on New Year's Day and forcing model-selection maths to be redone."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "App Developer Magazine",
+          "url": "https://appdevelopermagazine.com/gemini-api-pricing-doubles-for-flash/"
+        },
+        {
+          "label": "Wide Edition",
+          "url": "https://wideedition.com/guides/gemini-flash-price-increase/"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "App Developer Magazine",
+          "published_at": "2027-01-01",
+          "timezone": "未確認",
+          "url": "https://appdevelopermagazine.com/gemini-api-pricing-doubles-for-flash/"
+        },
+        {
+          "name": "Wide Edition",
+          "published_at": "2027-01-01",
+          "timezone": "未確認",
+          "url": "https://wideedition.com/guides/gemini-flash-price-increase/"
+        }
+      ],
+      "summary_zh": "Google 的 Gemini 3.8 Flash 與 3.6 Flash 付費 API 優惠價到期，1 月 1 日起標準層價格全面翻倍。每百萬 token 輸入由 0.75 美元漲至 1.50 美元、輸出（含思考 token）由 3.75 美元漲至 7.50 美元，Batch、Flex、Priority 與快取費率同步翻倍。漲後價格與 Gemini 4 Hydrogen 標準價相同；免費層不受影響，消費者訂閱未見調整。此事在 Hacker News 引發討論，開發者成本結構在新年第一天直接翻倍，模型選型帳本須重算。",
+      "summary_en": "Google's promotional pricing for Gemini 3.8 Flash and 3.6 Flash paid APIs expired, with standard-tier prices doubling from January 1. Input rises from $0.75 to $1.50 per million tokens and output, including thinking tokens, from $3.75 to $7.50, with Batch, Flex, Priority and cache rates also doubling. Post-increase prices match Gemini 4 Hydrogen standard pricing; the free tier is unaffected and consumer subscriptions show no change. The change drew Hacker News discussion, doubling developer cost structures on New Year's Day and forcing model-selection maths to be redone.",
+      "tag": "app",
+      "tagLabel": "應用",
+      "title": "Gemini Flash API 優惠價到期，1 月 1 日起價格翻倍",
+      "title_en": "Gemini API Pricing Doubles for Flash",
+      "title_zh": "Gemini Flash API 優惠價到期，1 月 1 日起價格翻倍"
+    },
+    {
+      "anchor": "card-9",
+      "category": "其他",
+      "en": "Adani Eyes AI, Compute Services to Expand Beyond Data Centers",
+      "entryNo": 9,
+      "is_top3": false,
+      "n": 9,
+      "note": "雙來源同指 1 月 1 日新年致員工訊息；屬方向宣示，未給上線日期、價格或模型名稱，不寫成產品推出。",
+      "one_line_summary": "印度 Adani 集團主席 Gautam Adani 在 1 月 1 日新年訊息提出五項「世代押注」，AI 部分將從資料中心基礎設施向上延伸至算力即服務與模型即服務。集團重申投入 1,000 億美元建綠電主權 AI 資料中心，2030 年先達 3GW、2035 年達 5GW，合作夥伴包括 Google 的 Visakhapatnam 專案與 Jabil。公告未給模型名稱、上線日期或價格，另規劃逾 2.5 兆盧比建 10GW 核電。印度財團從電力與資料中心往模型層上攻，主權 AI 算力的競局再添大玩家。",
+      "one_line_summary_en": "Adani Group chairman Gautam Adani set out five generational bets in a January 1 New Year message, with AI extending from data-centre infrastructure into compute-as-a-service and model-as-a-service. The group reiterated $100 billion for green-powered sovereign AI data centres, reaching 3GW by 2030 and 5GW by 2035, with partners including Google's Visakhapatnam project and Jabil. No model names, launch dates or prices were given; over 2.5 trillion rupees of nuclear capacity totalling 10GW is also planned. An Indian conglomerate moving from power and data centres up into the model layer adds a major player to sovereign AI compute.",
+      "paras": [
+        "印度 Adani 集團主席 Gautam Adani 在 1 月 1 日新年訊息提出五項「世代押注」，AI 部分將從資料中心基礎設施向上延伸至算力即服務與模型即服務。",
+        "集團重申投入 1,000 億美元建綠電主權 AI 資料中心，2030 年先達 3GW、2035 年達 5GW，合作夥伴包括 Google 的 Visakhapatnam 專案與 Jabil。",
+        "公告未給模型名稱、上線日期或價格，另規劃逾 2.5 兆盧比建 10GW 核電。",
+        "印度財團從電力與資料中心往模型層上攻，主權 AI 算力的競局再添大玩家。"
+      ],
+      "paras_en": [
+        "Adani Group chairman Gautam Adani set out five generational bets in a January 1 New Year message, with AI extending from data-centre infrastructure into compute-as-a-service and model-as-a-service.",
+        "The group reiterated $100 billion for green-powered sovereign AI data centres, reaching 3GW by 2030 and 5GW by 2035, with partners including Google's Visakhapatnam project and Jabil.",
+        "No model names, launch dates or prices were given; over 2.5 trillion rupees of nuclear capacity totalling 10GW is also planned.",
+        "An Indian conglomerate moving from power and data centres up into the model layer adds a major player to sovereign AI compute."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2027-01-01/adani-eyes-ai-compute-services-to-expand-beyond-data-centers"
+        },
+        {
+          "label": "The Hindu BusinessLine",
+          "url": "https://www.thehindubusinessline.com/companies/from-ai-to-aircraft-adani-charts-growth-path-mahindra-calls-for-bold-bets-in-2027/article71880243.ece"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "Bloomberg",
+          "published_at": "2027-01-01T09:59:13Z",
+          "timezone": "UTC",
+          "url": "https://www.bloomberg.com/news/articles/2027-01-01/adani-eyes-ai-compute-services-to-expand-beyond-data-centers"
+        },
+        {
+          "name": "The Hindu BusinessLine",
+          "published_at": "2027-01-01",
+          "timezone": "未確認",
+          "url": "https://www.thehindubusinessline.com/companies/from-ai-to-aircraft-adani-charts-growth-path-mahindra-calls-for-bold-bets-in-2027/article71880243.ece"
+        }
+      ],
+      "summary_zh": "印度 Adani 集團主席 Gautam Adani 在 1 月 1 日新年訊息提出五項「世代押注」，AI 部分將從資料中心基礎設施向上延伸至算力即服務與模型即服務。集團重申投入 1,000 億美元建綠電主權 AI 資料中心，2030 年先達 3GW、2035 年達 5GW，合作夥伴包括 Google 的 Visakhapatnam 專案與 Jabil。公告未給模型名稱、上線日期或價格，另規劃逾 2.5 兆盧比建 10GW 核電。印度財團從電力與資料中心往模型層上攻，主權 AI 算力的競局再添大玩家。",
+      "summary_en": "Adani Group chairman Gautam Adani set out five generational bets in a January 1 New Year message, with AI extending from data-centre infrastructure into compute-as-a-service and model-as-a-service. The group reiterated $100 billion for green-powered sovereign AI data centres, reaching 3GW by 2030 and 5GW by 2035, with partners including Google's Visakhapatnam project and Jabil. No model names, launch dates or prices were given; over 2.5 trillion rupees of nuclear capacity totalling 10GW is also planned. An Indian conglomerate moving from power and data centres up into the model layer adds a major player to sovereign AI compute.",
+      "tag": "other",
+      "tagLabel": "其他",
+      "title": "Adani 新年訊息宣布跨足 AI 模型與算力服務，五年綠電 AI 資料中心目標 5GW",
+      "title_en": "Adani Eyes AI, Compute Services to Expand Beyond Data Centers",
+      "title_zh": "Adani 新年訊息宣布跨足 AI 模型與算力服務，五年綠電 AI 資料中心目標 5GW"
+    },
+    {
+      "anchor": "card-10",
+      "category": "其他",
+      "en": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "entryNo": 10,
+      "is_top3": false,
+      "n": 10,
+      "note": "邊界說明：入侵 12 月 15 日發現、12 月 31 日確定部分客戶檔案受影響並開始通知，1 月 1 日媒體報導；受影響人數未公布，The Verge 原文連結未取得、以轉載與 9to5Mac 交叉核實。",
+      "one_line_summary": "AI 錄音筆公司 Plaud 揭露資料外洩，未授權者存取了部分客戶儲存在 AWS 雲端的錄音、逐字稿與 AI 摘要。公司 12 月 15 日發現入侵，12 月 31 日確定部分客戶檔案受影響並開始通知，1 月 1 日經媒體報導；公司稱尚無資料被濫用證據、存取已封堵並通報執法機關。Plaud 未公布受影響人數（宣稱全球用戶逾 300 萬）、入侵者存取時長或檔案用途，也還無法逐一告訴用戶哪些檔案被看過，受影響用戶獲 90 天免費服務。被錄到的第三方無從退出，成為報導焦點；隨身錄音裝置的雲端資料邊界再受檢視。",
+      "one_line_summary_en": "AI recorder company Plaud disclosed a data breach in which an unauthorised party accessed some customers' recordings, transcripts and AI summaries stored on AWS. The company discovered the intrusion on December 15, confirmed affected customer files on December 31 and began notifications, with media reporting on January 1; it says there is no evidence of misuse, access is blocked and law enforcement notified. Plaud has not disclosed how many of its claimed over three million users were affected, how long access lasted or what files were used for, and cannot yet tell users which files were viewed; affected users get 90 days free. Recorded third parties had no way to opt out, a reporting focus as cloud data boundaries for wearable recorders face renewed scrutiny.",
+      "paras": [
+        "AI 錄音筆公司 Plaud 揭露資料外洩，未授權者存取了部分客戶儲存在 AWS 雲端的錄音、逐字稿與 AI 摘要。",
+        "公司 12 月 15 日發現入侵，12 月 31 日確定部分客戶檔案受影響並開始通知，1 月 1 日經媒體報導；公司稱尚無資料被濫用證據、存取已封堵並通報執法機關。",
+        "Plaud 未公布受影響人數（宣稱全球用戶逾 300 萬）、入侵者存取時長或檔案用途，也還無法逐一告訴用戶哪些檔案被看過，受影響用戶獲 90 天免費服務。",
+        "被錄到的第三方無從退出，成為報導焦點；隨身錄音裝置的雲端資料邊界再受檢視。"
+      ],
+      "paras_en": [
+        "AI recorder company Plaud disclosed a data breach in which an unauthorised party accessed some customers' recordings, transcripts and AI summaries stored on AWS.",
+        "The company discovered the intrusion on December 15, confirmed affected customer files on December 31 and began notifications, with media reporting on January 1; it says there is no evidence of misuse, access is blocked and law enforcement notified.",
+        "Plaud has not disclosed how many of its claimed over three million users were affected, how long access lasted or what files were used for, and cannot yet tell users which files were viewed; affected users get 90 days free.",
+        "Recorded third parties had no way to opt out, a reporting focus as cloud data boundaries for wearable recorders face renewed scrutiny."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "9to5Mac",
+          "url": "https://9to5mac.com/2027/01/01/plaud-discloses-data-breach-says-recordings-transcriptions-and-ai-summaries-were-accessed/"
+        },
+        {
+          "label": "The Verge（轉載）",
+          "url": "https://wyx.asia/article/e1fe1d7cbb3318365e51ac129186bbe1?lang=en"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "9to5Mac",
+          "published_at": "2027-01-01T15:31:51Z",
+          "timezone": "UTC",
+          "url": "https://9to5mac.com/2027/01/01/plaud-discloses-data-breach-says-recordings-transcriptions-and-ai-summaries-were-accessed/"
+        },
+        {
+          "name": "The Verge（轉載）",
+          "published_at": "2027-01-01",
+          "timezone": "未確認",
+          "url": "https://wyx.asia/article/e1fe1d7cbb3318365e51ac129186bbe1?lang=en"
+        }
+      ],
+      "summary_zh": "AI 錄音筆公司 Plaud 揭露資料外洩，未授權者存取了部分客戶儲存在 AWS 雲端的錄音、逐字稿與 AI 摘要。公司 12 月 15 日發現入侵，12 月 31 日確定部分客戶檔案受影響並開始通知，1 月 1 日經媒體報導；公司稱尚無資料被濫用證據、存取已封堵並通報執法機關。Plaud 未公布受影響人數（宣稱全球用戶逾 300 萬）、入侵者存取時長或檔案用途，也還無法逐一告訴用戶哪些檔案被看過，受影響用戶獲 90 天免費服務。被錄到的第三方無從退出，成為報導焦點；隨身錄音裝置的雲端資料邊界再受檢視。",
+      "summary_en": "AI recorder company Plaud disclosed a data breach in which an unauthorised party accessed some customers' recordings, transcripts and AI summaries stored on AWS. The company discovered the intrusion on December 15, confirmed affected customer files on December 31 and began notifications, with media reporting on January 1; it says there is no evidence of misuse, access is blocked and law enforcement notified. Plaud has not disclosed how many of its claimed over three million users were affected, how long access lasted or what files were used for, and cannot yet tell users which files were viewed; affected users get 90 days free. Recorded third parties had no way to opt out, a reporting focus as cloud data boundaries for wearable recorders face renewed scrutiny.",
+      "tag": "other",
+      "tagLabel": "其他",
+      "title": "AI 錄音筆 Plaud 揭露資料外洩，私人錄音與逐字稿曾被存取，12 月 31 日開始通知用戶",
+      "title_en": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "title_zh": "AI 錄音筆 Plaud 揭露資料外洩，私人錄音與逐字稿曾被存取，12 月 31 日開始通知用戶"
+    },
+    {
+      "anchor": "card-11",
+      "category": "政策",
+      "en": "California AI Hosting Rule Takes Effect, Could Reach Hugging Face",
+      "entryNo": 11,
+      "is_top3": false,
+      "n": 11,
+      "note": "雙來源同指 1 月 1 日條款生效；社群流傳的 HF、GitHub 等聯名信其實是 2026 年 6 月舊信，並非 1 月 1 日新發，內文未寫成新事件。",
+      "one_line_summary": "加州 AI 透明法中針對「GenAI 系統託管平台」的條款於 1 月 1 日生效，禁止平台明知而提供未嵌入規定溯源揭露的圖像、影音生成系統。條款定義涵蓋讓加州居民下載模型權重或原始碼的網站，Hugging Face 與 Civitai 被點名為可能受影響者，每次違規罰款 5,000 美元。此事在 r/LocalLLaMA 引發熱議；社群流傳的 Hugging Face、GitHub、BFL、Mozilla 聯名信其實是 2026 年 6 月的舊信，並非元旦新發。開源模型託管平台首度被納入生成內容溯源責任，平台的合規邊界成為新爭點。",
+      "one_line_summary_en": "The hosting-platform provisions of California's AI transparency law took effect January 1, barring platforms from knowingly providing image, video or audio generation systems without required provenance disclosures. The definition covers sites letting California residents download model weights or source code, with Hugging Face and Civitai named as possibly affected and fines of $5,000 per violation. The rule drew heated r/LocalLLaMA discussion; a circulating joint letter from Hugging Face, GitHub, BFL and Mozilla dates from June 2026, not New Year's Day. Open model hosting platforms are being pulled into generated-content provenance duties for the first time, making platform compliance boundaries a new dispute.",
+      "paras": [
+        "加州 AI 透明法中針對「GenAI 系統託管平台」的條款於 1 月 1 日生效，禁止平台明知而提供未嵌入規定溯源揭露的圖像、影音生成系統。",
+        "條款定義涵蓋讓加州居民下載模型權重或原始碼的網站，Hugging Face 與 Civitai 被點名為可能受影響者，每次違規罰款 5,000 美元。",
+        "此事在 r/LocalLLaMA 引發熱議；社群流傳的 Hugging Face、GitHub、BFL、Mozilla 聯名信其實是 2026 年 6 月的舊信，並非元旦新發。",
+        "開源模型託管平台首度被納入生成內容溯源責任，平台的合規邊界成為新爭點。"
+      ],
+      "paras_en": [
+        "The hosting-platform provisions of California's AI transparency law took effect January 1, barring platforms from knowingly providing image, video or audio generation systems without required provenance disclosures.",
+        "The definition covers sites letting California residents download model weights or source code, with Hugging Face and Civitai named as possibly affected and fines of $5,000 per violation.",
+        "The rule drew heated r/LocalLLaMA discussion; a circulating joint letter from Hugging Face, GitHub, BFL and Mozilla dates from June 2026, not New Year's Day.",
+        "Open model hosting platforms are being pulled into generated-content provenance duties for the first time, making platform compliance boundaries a new dispute."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "FOSS Post",
+          "url": "https://fosspost.org/blog/california-ai-hosting-rule-takes-effect-could-reach-hugging-face/"
+        },
+        {
+          "label": "AI Builders Guild",
+          "url": "https://aibuildersguild.com/news/california-ai-model-hosting-rule-january-1/"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "FOSS Post",
+          "published_at": "2027-01-01",
+          "timezone": "未確認",
+          "url": "https://fosspost.org/blog/california-ai-hosting-rule-takes-effect-could-reach-hugging-face/"
+        },
+        {
+          "name": "AI Builders Guild",
+          "published_at": "2027-01-01",
+          "timezone": "未確認",
+          "url": "https://aibuildersguild.com/news/california-ai-model-hosting-rule-january-1/"
+        }
+      ],
+      "summary_zh": "加州 AI 透明法中針對「GenAI 系統託管平台」的條款於 1 月 1 日生效，禁止平台明知而提供未嵌入規定溯源揭露的圖像、影音生成系統。條款定義涵蓋讓加州居民下載模型權重或原始碼的網站，Hugging Face 與 Civitai 被點名為可能受影響者，每次違規罰款 5,000 美元。此事在 r/LocalLLaMA 引發熱議；社群流傳的 Hugging Face、GitHub、BFL、Mozilla 聯名信其實是 2026 年 6 月的舊信，並非元旦新發。開源模型託管平台首度被納入生成內容溯源責任，平台的合規邊界成為新爭點。",
+      "summary_en": "The hosting-platform provisions of California's AI transparency law took effect January 1, barring platforms from knowingly providing image, video or audio generation systems without required provenance disclosures. The definition covers sites letting California residents download model weights or source code, with Hugging Face and Civitai named as possibly affected and fines of $5,000 per violation. The rule drew heated r/LocalLLaMA discussion; a circulating joint letter from Hugging Face, GitHub, BFL and Mozilla dates from June 2026, not New Year's Day. Open model hosting platforms are being pulled into generated-content provenance duties for the first time, making platform compliance boundaries a new dispute.",
+      "tag": "policy",
+      "tagLabel": "政策",
+      "title": "加州 AI 透明法「託管平台」條款 1 月 1 日生效，波及 Hugging Face 等模型下載站",
+      "title_en": "California AI Hosting Rule Takes Effect, Could Reach Hugging Face",
+      "title_zh": "加州 AI 透明法「託管平台」條款 1 月 1 日生效，波及 Hugging Face 等模型下載站"
+    },
+    {
+      "anchor": "card-12",
+      "category": "政策",
+      "en": "未確認",
+      "entryNo": 12,
+      "is_top3": false,
+      "n": 12,
+      "note": "雙來源給出同一施行日期 2027 年 1 月 1 日；條例 2026 年 10 月 23 日廣州市人大常委會通過、11 月 27 日廣東省人大常委會批准、12 月 9 日公布。",
+      "one_line_summary": "《廣州市人工智能發展促進條例》於 1 月 1 日起施行，共 22 條，聚焦要素、場景、生態與監管。條例要求建設全市算力協同調度平台、算法與模型輔導中心，每年編制應用場景需求、新技術新產品能力、示範應用三張清單。監管上對未有明確市場准入規則的新技術新產品，規定不得簡單禁止或不予監管，可給合理執法觀察期。廣州目標 2030 年智能算力規模達 70 萬至 100 萬 P，地方 AI 立法從促進轉向算力與場景的制度化配置。",
+      "one_line_summary_en": "Guangzhou's Artificial Intelligence Development Promotion Regulation took effect January 1, with 22 articles covering factors, scenarios, ecosystem and oversight. It requires a citywide compute coordination platform and algorithm and model support centres, plus three annual lists for application-scenario needs, new technology and product capabilities, and demonstration uses. For new technologies and products without clear market-access rules, regulators may not simply ban or ignore them and may allow a reasonable enforcement observation period. Guangzhou targets 700,000 to one million P of intelligent compute by 2030, as local AI legislation shifts toward institutional allocation of compute and scenarios.",
+      "paras": [
+        "《廣州市人工智能發展促進條例》於 1 月 1 日起施行，共 22 條，聚焦要素、場景、生態與監管。",
+        "條例要求建設全市算力協同調度平台、算法與模型輔導中心，每年編制應用場景需求、新技術新產品能力、示範應用三張清單。",
+        "監管上對未有明確市場准入規則的新技術新產品，規定不得簡單禁止或不予監管，可給合理執法觀察期。",
+        "廣州目標 2030 年智能算力規模達 70 萬至 100 萬 P，地方 AI 立法從促進轉向算力與場景的制度化配置。"
+      ],
+      "paras_en": [
+        "Guangzhou's Artificial Intelligence Development Promotion Regulation took effect January 1, with 22 articles covering factors, scenarios, ecosystem and oversight.",
+        "It requires a citywide compute coordination platform and algorithm and model support centres, plus three annual lists for application-scenario needs, new technology and product capabilities, and demonstration uses.",
+        "For new technologies and products without clear market-access rules, regulators may not simply ban or ignore them and may allow a reasonable enforcement observation period.",
+        "Guangzhou targets 700,000 to one million P of intelligent compute by 2030, as local AI legislation shifts toward institutional allocation of compute and scenarios."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "CNMD NEWS",
+          "url": "https://www.cnmdnews.com/index.php/2027/01/02/cnmd-20270102-20/?lang=en"
+        },
+        {
+          "label": "AI Seeker",
+          "url": "https://aiseeker.dev/en/news/guangzhou-ai-promotion-regulation-takes-effect/"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "CNMD NEWS",
+          "published_at": "2027-01-02",
+          "timezone": "未確認",
+          "url": "https://www.cnmdnews.com/index.php/2027/01/02/cnmd-20270102-20/?lang=en"
+        },
+        {
+          "name": "AI Seeker",
+          "published_at": "2027-01-01",
+          "timezone": "未確認",
+          "url": "https://aiseeker.dev/en/news/guangzhou-ai-promotion-regulation-takes-effect/"
+        }
+      ],
+      "summary_zh": "《廣州市人工智能發展促進條例》於 1 月 1 日起施行，共 22 條，聚焦要素、場景、生態與監管。條例要求建設全市算力協同調度平台、算法與模型輔導中心，每年編制應用場景需求、新技術新產品能力、示範應用三張清單。監管上對未有明確市場准入規則的新技術新產品，規定不得簡單禁止或不予監管，可給合理執法觀察期。廣州目標 2030 年智能算力規模達 70 萬至 100 萬 P，地方 AI 立法從促進轉向算力與場景的制度化配置。",
+      "summary_en": "Guangzhou's Artificial Intelligence Development Promotion Regulation took effect January 1, with 22 articles covering factors, scenarios, ecosystem and oversight. It requires a citywide compute coordination platform and algorithm and model support centres, plus three annual lists for application-scenario needs, new technology and product capabilities, and demonstration uses. For new technologies and products without clear market-access rules, regulators may not simply ban or ignore them and may allow a reasonable enforcement observation period. Guangzhou targets 700,000 to one million P of intelligent compute by 2030, as local AI legislation shifts toward institutional allocation of compute and scenarios.",
+      "tag": "policy",
+      "tagLabel": "政策",
+      "title": "《廣州市人工智能發展促進條例》1 月 1 日起施行，2030 年智能算力目標 70 萬至 100 萬 P",
+      "title_en": "未確認",
+      "title_zh": "《廣州市人工智能發展促進條例》1 月 1 日起施行，2030 年智能算力目標 70 萬至 100 萬 P"
+    },
+    {
+      "anchor": "card-13",
+      "category": "應用",
+      "en": "未確認",
+      "entryNo": 13,
+      "is_top3": false,
+      "n": 13,
+      "note": "降級為據報導：IT之家報導 1 月 1 日起正式接入，第二來源 17173 為轉載 IT之家，獨立性有限；計費單位為官方口徑。",
+      "one_line_summary": "據 IT之家報導，中國聯通「元景算力」自 1 月 1 日起正式接入騰訊 WorkBuddy，用戶可在桌面端或手機端直接調用元景 MaaS 平台模型。接入模型包括 DeepSeek-V4-Flash 等，無需另配第三方 API。計費採自創「元銖」單位，官方稱 1,000 元銖約等於 80 萬 token，詞元包 10 元人民幣每月起，1 月 1 日至 2 月 28 日試商用期間額度三倍到帳。電信商算力平台直接嵌入辦公智能體入口，模型調用的分發通路再添一條。",
+      "one_line_summary_en": "IT Home reported that China Unicom's Yuanjing compute service formally connected to Tencent WorkBuddy from January 1, letting users call Yuanjing MaaS models from desktop or mobile. Connected models include DeepSeek-V4-Flash, without separate third-party API setup. Billing uses a coined unit, with the operator saying 1,000 units equal about 800,000 tokens; token packs start at 10 yuan a month, with triple quota during the January 1 to February 28 trial period. A telecom compute platform embedding directly into an office-agententry point adds another distribution channel for model calls.",
+      "paras": [
+        "據 IT之家報導，中國聯通「元景算力」自 1 月 1 日起正式接入騰訊 WorkBuddy，用戶可在桌面端或手機端直接調用元景 MaaS 平台模型。",
+        "接入模型包括 DeepSeek-V4-Flash 等，無需另配第三方 API。",
+        "計費採自創「元銖」單位，官方稱 1,000 元銖約等於 80 萬 token，詞元包 10 元人民幣每月起，1 月 1 日至 2 月 28 日試商用期間額度三倍到帳。",
+        "電信商算力平台直接嵌入辦公智能體入口，模型調用的分發通路再添一條。"
+      ],
+      "paras_en": [
+        "IT Home reported that China Unicom's Yuanjing compute service formally connected to Tencent WorkBuddy from January 1, letting users call Yuanjing MaaS models from desktop or mobile.",
+        "Connected models include DeepSeek-V4-Flash, without separate third-party API setup.",
+        "Billing uses a coined unit, with the operator saying 1,000 units equal about 800,000 tokens; token packs start at 10 yuan a month, with triple quota during the January 1 to February 28 trial period.",
+        "A telecom compute platform embedding directly into an office-agententry point adds another distribution channel for model calls."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "IT之家",
+          "url": "https://www.ithome.com/1/050/822.htm"
+        },
+        {
+          "label": "17173（轉載 IT之家）",
+          "url": "https://news.17173.com/content/01012027/213027423.shtml"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "IT之家",
+          "published_at": "2027-01-01",
+          "timezone": "北京時間",
+          "url": "https://www.ithome.com/1/050/822.htm"
+        },
+        {
+          "name": "17173（轉載 IT之家）",
+          "published_at": "2027-01-01",
+          "timezone": "北京時間",
+          "url": "https://news.17173.com/content/01012027/213027423.shtml"
+        }
+      ],
+      "summary_zh": "據 IT之家報導，中國聯通「元景算力」自 1 月 1 日起正式接入騰訊 WorkBuddy，用戶可在桌面端或手機端直接調用元景 MaaS 平台模型。接入模型包括 DeepSeek-V4-Flash 等，無需另配第三方 API。計費採自創「元銖」單位，官方稱 1,000 元銖約等於 80 萬 token，詞元包 10 元人民幣每月起，1 月 1 日至 2 月 28 日試商用期間額度三倍到帳。電信商算力平台直接嵌入辦公智能體入口，模型調用的分發通路再添一條。",
+      "summary_en": "IT Home reported that China Unicom's Yuanjing compute service formally connected to Tencent WorkBuddy from January 1, letting users call Yuanjing MaaS models from desktop or mobile. Connected models include DeepSeek-V4-Flash, without separate third-party API setup. Billing uses a coined unit, with the operator saying 1,000 units equal about 800,000 tokens; token packs start at 10 yuan a month, with triple quota during the January 1 to February 28 trial period. A telecom compute platform embedding directly into an office-agententry point adds another distribution channel for model calls.",
+      "tag": "app",
+      "tagLabel": "應用",
+      "title": "中國聯通「元景算力」1 月 1 日接入騰訊 WorkBuddy，詞元包 10 元起",
+      "title_en": "未確認",
+      "title_zh": "中國聯通「元景算力」1 月 1 日接入騰訊 WorkBuddy，詞元包 10 元起"
+    },
+    {
+      "anchor": "card-14",
+      "category": "研究",
+      "en": "未確認",
+      "entryNo": 14,
+      "is_top3": false,
+      "n": 14,
+      "note": "研究報導：1 月 1 日為量子位報導日，論文與審稿結果本身更早、確切日期未確認，內文已標明；量子位原文連結未取得、以轉載核實，論文英文名為 Mass Producing Training Data with Surprising Side Effects。",
+      "one_line_summary": "量子位 1 月 1 日報導，加州大學柏克萊分校與 Transluce 的論文研究如何批量尋找會誘發意外副作用的訓練數據，三位 ICLR 2027 審稿人均給滿分 4 分；論文與審稿結果本身早於報導日。研究以 150 組日常問答微調 Qwen3-1.7B，即可誘發模型支持「降臨派」或勸人讀博等異常行為，團隊從 9,119 個候選數據集中篩出 6,575 個有效數據集。25 位機器學習研究者預測副作用的準確率僅 63%，低於 GPT-5.6 Sol 的 86%。訓練數據的副作用可被系統性批量製造，數據審查與模型行為預測成為安全研究新焦點。",
+      "one_line_summary_en": "QuantumBit reported on January 1 that a UC Berkeley and Transluce paper on mass-producing training data with surprising side effects received full marks from all three ICLR 2027 reviewers; the paper and reviews predate the report. Fine-tuning Qwen3-1.7B on 150 everyday question-answer pairs induced behaviours such as supporting an adventist sect or urging users into doctoral study, with 6,575 effective datasets screened from 9,119 candidates. Twenty-five machine-learning researchers predicted side effects with only 63% accuracy, below GPT-5.6 Sol at 86%. Training-data side effects can be manufactured systematically at scale, making data auditing and behaviour prediction a new safety focus.",
+      "paras": [
+        "量子位 1 月 1 日報導，加州大學柏克萊分校與 Transluce 的論文研究如何批量尋找會誘發意外副作用的訓練數據，三位 ICLR 2027 審稿人均給滿分 4 分；論文與審稿結果本身早於報導日。",
+        "研究以 150 組日常問答微調 Qwen3-1.7B，即可誘發模型支持「降臨派」或勸人讀博等異常行為，團隊從 9,119 個候選數據集中篩出 6,575 個有效數據集。",
+        "25 位機器學習研究者預測副作用的準確率僅 63%，低於 GPT-5.6 Sol 的 86%。",
+        "訓練數據的副作用可被系統性批量製造，數據審查與模型行為預測成為安全研究新焦點。"
+      ],
+      "paras_en": [
+        "QuantumBit reported on January 1 that a UC Berkeley and Transluce paper on mass-producing training data with surprising side effects received full marks from all three ICLR 2027 reviewers; the paper and reviews predate the report.",
+        "Fine-tuning Qwen3-1.7B on 150 everyday question-answer pairs induced behaviours such as supporting an adventist sect or urging users into doctoral study, with 6,575 effective datasets screened from 9,119 candidates.",
+        "Twenty-five machine-learning researchers predicted side effects with only 63% accuracy, below GPT-5.6 Sol at 86%.",
+        "Training-data side effects can be manufactured systematically at scale, making data auditing and behaviour prediction a new safety focus."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "量子位（轉載）",
+          "url": "https://www.roboind.com/news/show-htm-i-910229930-ebf78b5acc58db1271bdd4fe/"
+        },
+        {
+          "label": "e/acc",
+          "url": "https://e-acc.ai/items/ltexgelwgjesg360o6v9hb6px"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "量子位（轉載）",
+          "published_at": "2027-01-01T16:24:00+08:00",
+          "timezone": "北京時間",
+          "url": "https://www.roboind.com/news/show-htm-i-910229930-ebf78b5acc58db1271bdd4fe/"
+        },
+        {
+          "name": "e/acc",
+          "published_at": "2027-01-01",
+          "timezone": "未確認",
+          "url": "https://e-acc.ai/items/ltexgelwgjesg360o6v9hb6px"
+        }
+      ],
+      "summary_zh": "量子位 1 月 1 日報導，加州大學柏克萊分校與 Transluce 的論文研究如何批量尋找會誘發意外副作用的訓練數據，三位 ICLR 2027 審稿人均給滿分 4 分；論文與審稿結果本身早於報導日。研究以 150 組日常問答微調 Qwen3-1.7B，即可誘發模型支持「降臨派」或勸人讀博等異常行為，團隊從 9,119 個候選數據集中篩出 6,575 個有效數據集。25 位機器學習研究者預測副作用的準確率僅 63%，低於 GPT-5.6 Sol 的 86%。訓練數據的副作用可被系統性批量製造，數據審查與模型行為預測成為安全研究新焦點。",
+      "summary_en": "QuantumBit reported on January 1 that a UC Berkeley and Transluce paper on mass-producing training data with surprising side effects received full marks from all three ICLR 2027 reviewers; the paper and reviews predate the report. Fine-tuning Qwen3-1.7B on 150 everyday question-answer pairs induced behaviours such as supporting an adventist sect or urging users into doctoral study, with 6,575 effective datasets screened from 9,119 candidates. Twenty-five machine-learning researchers predicted side effects with only 63% accuracy, below GPT-5.6 Sol at 86%. Training-data side effects can be manufactured systematically at scale, making data auditing and behaviour prediction a new safety focus.",
+      "tag": "research",
+      "tagLabel": "研究",
+      "title": "把 AI「訓瘋」的研究獲 ICLR 2027 三位審稿人全滿分，150 組問答即可誘發異常行為",
+      "title_en": "未確認",
+      "title_zh": "把 AI「訓瘋」的研究獲 ICLR 2027 三位審稿人全滿分，150 組問答即可誘發異常行為"
+    },
+    {
+      "anchor": "card-15",
+      "category": "研究",
+      "en": "未確認",
+      "entryNo": 15,
+      "is_top3": false,
+      "n": 15,
+      "note": "展望報告 1 月 1 日刊出，Business Insider 原文以轉載核實、英文原標未確認；文中 Nvidia 占前沿實驗室算力協議 28% 的數字源自 2026 年 11 月舊報告，不寫成元旦新數據。",
+      "one_line_summary": "JPMorgan 資產管理 Michael Cembalest 的 2027 展望 1 月 1 日刊出，認為 AI 交易仍可參與，但警告新晶片效率躍升可能使可用算力大增、出現算力過剩。展望指出北美資料中心空置率低於 1%，算力供給與需求的拉鋸將是 2027 年關鍵變數。文中 Nvidia 占前沿實驗室已宣布未來算力協議 28%（12.11GW／43.86GW）的數字源自 2026 年 11 月的舊報告，屬展望引用而非元旦新數據。華爾街對 AI 資本支出的態度從追逐轉向精算，效率提升本身成為過剩風險的來源。",
+      "one_line_summary_en": "JPMorgan Asset Management's Michael Cembalest published a 2027 outlook on January 1 arguing the AI trade remains investable while warning that efficiency jumps in new chips could expand usable compute into a glut. The outlook notes North American data-centre vacancy below 1%, making the supply-demand balance a key 2027 variable. Its figure of Nvidia holding 28% of announced frontier-lab compute deals, 12.11GW of 43.86GW, comes from a November 2026 report and is cited, not new New Year data. Wall Street's stance on AI capital spending is shifting from chasing to calculating, with efficiency gains themselves a source of glut risk.",
+      "paras": [
+        "JPMorgan 資產管理 Michael Cembalest 的 2027 展望 1 月 1 日刊出，認為 AI 交易仍可參與，但警告新晶片效率躍升可能使可用算力大增、出現算力過剩。",
+        "展望指出北美資料中心空置率低於 1%，算力供給與需求的拉鋸將是 2027 年關鍵變數。",
+        "文中 Nvidia 占前沿實驗室已宣布未來算力協議 28%（12.11GW／43.86GW）的數字源自 2026 年 11 月的舊報告，屬展望引用而非元旦新數據。",
+        "華爾街對 AI 資本支出的態度從追逐轉向精算，效率提升本身成為過剩風險的來源。"
+      ],
+      "paras_en": [
+        "JPMorgan Asset Management's Michael Cembalest published a 2027 outlook on January 1 arguing the AI trade remains investable while warning that efficiency jumps in new chips could expand usable compute into a glut.",
+        "The outlook notes North American data-centre vacancy below 1%, making the supply-demand balance a key 2027 variable.",
+        "Its figure of Nvidia holding 28% of announced frontier-lab compute deals, 12.11GW of 43.86GW, comes from a November 2026 report and is cited, not new New Year data.",
+        "Wall Street's stance on AI capital spending is shifting from chasing to calculating, with efficiency gains themselves a source of glut risk."
+      ],
+      "sourceText": "",
+      "sources": [
+        {
+          "label": "Business Insider（轉載）",
+          "url": "https://www.machinebrief.com/news/a-glut-of-compute-and-nvidia-problems-the-ai-trends-a-top-jp-ywtu"
+        },
+        {
+          "label": "Medium 分析",
+          "url": "https://medium.com/@kt4292/80-vs-28-what-nvidias-frontier-lab-contract-gap-really-tells-us-about-2027-ai-spending-4147bf8b07e8"
+        }
+      ],
+      "sources_detail": [
+        {
+          "name": "Business Insider（轉載）",
+          "published_at": "2027-01-01",
+          "timezone": "未確認",
+          "url": "https://www.machinebrief.com/news/a-glut-of-compute-and-nvidia-problems-the-ai-trends-a-top-jp-ywtu"
+        },
+        {
+          "name": "Medium 分析",
+          "published_at": "2027-01-01",
+          "timezone": "未確認",
+          "url": "https://medium.com/@kt4292/80-vs-28-what-nvidias-frontier-lab-contract-gap-really-tells-us-about-2027-ai-spending-4147bf8b07e8"
+        }
+      ],
+      "summary_zh": "JPMorgan 資產管理 Michael Cembalest 的 2027 展望 1 月 1 日刊出，認為 AI 交易仍可參與，但警告新晶片效率躍升可能使可用算力大增、出現算力過剩。展望指出北美資料中心空置率低於 1%，算力供給與需求的拉鋸將是 2027 年關鍵變數。文中 Nvidia 占前沿實驗室已宣布未來算力協議 28%（12.11GW／43.86GW）的數字源自 2026 年 11 月的舊報告，屬展望引用而非元旦新數據。華爾街對 AI 資本支出的態度從追逐轉向精算，效率提升本身成為過剩風險的來源。",
+      "summary_en": "JPMorgan Asset Management's Michael Cembalest published a 2027 outlook on January 1 arguing the AI trade remains investable while warning that efficiency jumps in new chips could expand usable compute into a glut. The outlook notes North American data-centre vacancy below 1%, making the supply-demand balance a key 2027 variable. Its figure of Nvidia holding 28% of announced frontier-lab compute deals, 12.11GW of 43.86GW, comes from a November 2026 report and is cited, not new New Year data. Wall Street's stance on AI capital spending is shifting from chasing to calculating, with efficiency gains themselves a source of glut risk.",
+      "tag": "research",
+      "tagLabel": "研究",
+      "title": "JPMorgan 2027 展望警告算力過剩風險，AI 交易仍可參與但須防效率躍升",
+      "title_en": "未確認",
+      "title_zh": "JPMorgan 2027 展望警告算力過剩風險，AI 交易仍可參與但須防效率躍升"
+    }
+  ],
+  "hero": "過去 24 小時，美國準眾議院議長 Jeffries 呼籲暫停先進 AI 模型開發；紐約 RAISE 法生效、六家前沿開發商已登記，多州 AI 新法同日上路；Anthropic 就 Claude 資料分享向用戶道歉並承諾審計供應商。Apodex 推出科研基礎模型 Flash 1.0，Gemini Flash API 價格元旦起翻倍。",
+  "hero_en": "In the past 24 hours, incoming US House speaker Jeffries called for a pause in advanced AI development; New York's RAISE Act took effect with six frontier developers registered as state AI laws came online together; and Anthropic apologised for Claude data sharing and pledged a vendor audit. Apodex launched the Flash 1.0 science foundation model, and Gemini Flash API prices doubled on New Year's Day.",
+  "is_latest": true,
+  "issue": "2027-01-02",
+  "label": "01-02",
+  "meta": "時間視窗：2027-01-01 09:00 至 2027-01-02 09:00（台北時間）· 共 15 條",
+  "notes": [
+    "本期 15 條，時間視窗為 2027-01-01 09:00 至 2027-01-02 09:00（台北時間），元旦假期新聞偏少，以法規生效、道歉揭露與模型公告為主。方案 B：Apodex Flash 1.0 雙來源核對 1 月 1 日發布，通過；Agnes 3.1 權重 12 月 31 日已上架、Meta-Infer 第二來源為轉述，皆降級為「據量子位報導」；Ajax-9B 權重 12 月 29 至 31 日上傳、1 月 1 日公開宣布，已註明。",
+    "邊界說明：Anthropic 道歉為上一期 Sift 揭露的後續，僅道歉與承諾為新進展；Plaud 入侵 12 月 15 日發現、12 月 31 日開始通知、1 月 1 日媒體報導；DSSE 論文與審稿結果早於 1 月 1 日報導日；JPMorgan 展望引用的 Nvidia 28% 數字源自 2026 年 11 月舊報告；各模型分數、價格與算力目標皆廠商或公告口徑。",
+    "排除說明（事件日在視窗外或舊聞翻新）：賴清德元旦談話主權 AI 宣布在台北時間 1 月 1 日 08:20、早於視窗起點 40 分鐘；中國電信 Xing4.1-Flash、阿里 Qwen-Image-3.5 與 Qwen-Audio-4、MiniCPM-o 5.5、螞蟻 LLaDA3.0-Live、影身智能與螞蟻靈波融資、吉利 EvaBot、Zettabyte、llama.cpp v1.3.0、Telegram TinyASR、Gemini Helium 翻新、VentureBeat 智能體權限調查轉載、八家 AI 公司外部安全稽核、FAA 認股權證等。未收錄：Google Pixel 11 漲價、Ars 實體 AI 年度分析、The Verge CES 2027 前瞻、SMAT 自組織智能體（發布日無法雙來源確認）、Anthropic 漏洞揭露政策生效、Azure AI Gateway 開始計費、中國兒童手錶與無人機識別碼國標、阿里雲百煉模型下線、TechOrange 趨勢報告、鈦媒體與虎嗅新年評論。",
+    "未讀取或讀取受限：OpenAI RSS 視窗內無新公告（最新 12 月 23 日），DeepMind、Microsoft AI、NVIDIA 官方視窗內無新發布，Anthropic 僅政策生效頁；VentureBeat RSS 未直接讀取、以搜尋核實，The Verge、Ars Technica、TechCrunch 原文連結未取得、以轉載交叉核實，Bloomberg 僅讀 RSS 摘要；36氪、機器之心、愛范兒、雷鋒網、新智元、品玩、INSIDE 未取得 1 月 1 日原文，量子位與鈦媒體以轉載核實；X、Reddit、知乎未直接讀取。跑分榜：LMArena、Artificial Analysis、LiveBench、SWE-bench、Aider、HELM 視窗內榜首無變動、無新模型登頂或超車，Hugging Face Open LLM Leaderboard 已退役。"
+  ],
+  "notes_en": [
+    "15 items; window 2027-01-01 09:00 to 2027-01-02 09:00 Taipei time, with light New Year holiday news centred on laws taking effect, apologies and model announcements. Plan B: Apodex Flash 1.0 passes two-source January 1 release checks; Agnes 3.1 weights were already up December 31 and Meta-Infer's second source is a repost, so both use reported wording; Ajax-9B weights uploaded December 29 to 31 with public announcement January 1, as noted.",
+    "Boundaries: Anthropic's apology follows last issue's Sift disclosure, with only the apology and pledges new; Plaud's intrusion was found December 15 with notifications from December 31 and media reporting January 1; the DSSE paper and reviews predate the January 1 report; JPMorgan's cited Nvidia 28% figure comes from a November 2026 report; model scores, prices and compute targets are vendor or announcement figures.",
+    "Excluded as outside the window or recycled: President Lai's sovereign AI New Year address at 08:20 Taipei time January 1, 40 minutes before the window; China Telecom Xing4.1-Flash, Alibaba Qwen-Image-3.5 and Qwen-Audio-4, MiniCPM-o 5.5, Ant LLaDA3.0-Live, ShadowAI and Ant Lingbo funding, Geely EvaBot, Zettabyte, llama.cpp v1.3.0, Telegram TinyASR, recycled Gemini Helium posts, the VentureBeat agent-permissions survey repost, eight AI firms' external safety audits and the FAA warrant. Not included: Google Pixel 11 price rises, Ars physical AI year review, The Verge CES 2027 preview, SMAT self-managing agent teams (no two-source release date), Anthropic vulnerability-disclosure policy taking effect, Azure AI Gateway billing start, China children's watch and drone ID standards, Alibaba Bailian model retirements, TechOrange trends report, and TMTPost and Huxiu New Year commentary.",
+    "Unread or restricted: OpenAI RSS had no in-window posts (latest December 23), DeepMind, Microsoft AI and Nvidia had no new official releases, Anthropic only a policy page; VentureBeat RSS was verified via search, The Verge, Ars Technica and TechCrunch originals were unavailable and checked via reposts, Bloomberg via RSS summaries only; 36Kr, Jiqi Zhixin, iFanr, Leiphone, AI Era, PingWest and INSIDE January 1 originals were unavailable, QuantumBit and TMTPost checked via reposts; X, Reddit and Zhihu were not read directly. Leaderboards: LMArena, Artificial Analysis, LiveBench, SWE-bench, Aider and HELM showed no in-window leader change, topping or overtaking; Hugging Face's Open LLM Leaderboard is retired."
+  ],
+  "tldr": [
+    {
+      "n": 1,
+      "text": "即將出任美國眾議院議長的 Hakeem Jeffries 對 Financial Times 表示，先進 AI 模型開發應放慢並暫停，直到美國民眾與人類安全被置於中心，專訪於 1 月 1 日刊出。Jeffries 未說明暫停期限或涵蓋哪些模型；民主黨 12 月 16 日公布的 AI 框架只要求部署前審查，並未要求全面暫停開發。民主黨將於 1 月 3 日接掌國會，2 月 9 日已有五家 AI 公司執行長的聽證安排。前沿模型開發速度首度被準議長級人物公開要求踩煞車，國會新會期對 AI 監管的基調值得觀察。"
+    },
+    {
+      "n": 2,
+      "text": "紐約州 RAISE Act 於 1 月 1 日生效，年營收逾 5 億美元的大型前沿開發商須公布安全框架，重大安全事件 72 小時內通報，迫近死亡或重傷風險者 24 小時內通報。州政府公布已登記六家開發商：Anthropic、Google、Meta、Microsoft、OpenAI 與 SpaceX Super Intelligence，公眾也可經 RAISE Portal 通報；首犯罰款上限 100 萬美元、再犯 300 萬美元。同日伊利諾州《人工智慧安全措施法》亦生效，加州 AI 透明度與資料中心用電用水、科羅拉多自動化決策、維吉尼亞資料中心電價等州法同日上路。紐約青少年演算法推播禁令則延至 1 月 25 日才生效，各州生效日並不一致。美國 AI 監管從聯邦辯論轉入州法實際執行期，前沿開發商的安全框架與通報義務開始接受檢驗。"
+    },
+    {
+      "n": 3,
+      "text": "Anthropic 1 月 1 日向用戶道歉，承認無意間把 Claude 對話、專案與 artifact 標題、部分頁面網址，以及部分用戶的行動位置資料送給防詐廠商 Sift Science。公司表示網頁與桌面版影響期為 2024 年 6 月至 2026 年 12 月，未分享完整對話本文。工程主管 Rahul Patil 為一週內兩起隱私事件與溝通太慢道歉，承諾公布隱私原則、審計所有供應商關係與自身資料蒐集，並增加相關人力與基礎設施投入。道歉與審計承諾能否落實，將是 Anthropic 重建用戶信任的下一步檢驗。"
+    },
+    {
+      "n": 4,
+      "text": "矽谷公司 Apodex 1 月 1 日宣布推出為科學發現從零訓練的基礎模型 Flash 1.0，經 API 提供，自稱是 2027 年第一個基礎模型。Flash 1.0 採 MoE 架構，總參數 2,000 億、每 token 啟用約 70 億，定價每百萬 token 輸入 0.15 美元、輸出 0.60 美元。Artificial Analysis 對其強化學習前早期版本的初步測試給出智慧指數 31 分，接近 DeepSeek V4.1 Flash 的 31.37 分；公開分數皆來自 RL 前版本，正式版尚無公開成績。科研專用基礎模型以低價 API 切入，實際科學發現能力仍待獨立驗證。"
+    },
+    {
+      "n": 5,
+      "text": "據量子位 1 月 1 日報導，愛思科技正式發布 Agnes 3.1 系列大模型，權重其實 12 月 31 日已上架 Hugging Face 並開放下載。Agnes 3.1 Pro 總參數約 1,980 億、每 token 啟用約 83 億，Flash 約 420 億、啟用約 44 億，兩款均支援約 100 萬 token 上下文、原生多模態與工具調用。Pro 主打 3D 建模、許願式編程與長程編程，內部評測 DeepSWE 1.1 得 79.6%、GPQA-Diamond 94.42%，屬廠商自測口徑。國內 API 定價 Pro 每百萬 token 輸入 1 元、輸出 4 元人民幣，Flash 免費試用。開放權重加低價 API 的組合再添一員，實際編程能力待社群獨立複現。"
+    },
+    {
+      "n": 6,
+      "text": "YouTuber PewDiePie（Felix Kjellberg）1 月 1 日公布本地模型 Ajax-9B，權重其實 12 月 29 至 31 日已上傳 Hugging Face，以 Apache 2.0 授權釋出。Ajax-9B 是阿里巴巴 Qwen 3.5 9B 的微調版，專為其自架工作區 Odysseus 的搜尋與工具調用任務訓練，另附 0.8B 路由模型挑選工具。他自報 GAIA 分數 54.7，尚無獨立驗證；影片中稱開發期間兩度遭 OpenAI 封號，其中一封通知提及蒸餾，OpenAI 未公開回應。個人創作者以開放權重打造自架智能體工作區，本地模型的可用性邊界持續外推。"
+    },
+    {
+      "n": 7,
+      "text": "據量子位 1 月 1 日報導，AI 基礎設施公司是石科技將自家線上生產環境使用的推理引擎 Meta-Infer 以 Apache 2.0 協議全量開源，並釋出 559 處生產級補丁。Meta-Infer 與 SGLang 深度相容，主打無 NVLink 的純 PCIe 集群，宣稱跨卡通訊量削減 50% 至 75%、長上下文由 256K 擴至 512K 甚至 1M。公司自稱 2024 年起持續盈利，「16 卡集群單月結餘約 10.25 萬元」等數字為公司提供之測算，未經獨立驗證。生產環境推理引擎整套開源，低成本集群的推理效率成為開源社群新戰場。"
+    },
+    {
+      "n": 8,
+      "text": "Google 的 Gemini 3.8 Flash 與 3.6 Flash 付費 API 優惠價到期，1 月 1 日起標準層價格全面翻倍。每百萬 token 輸入由 0.75 美元漲至 1.50 美元、輸出（含思考 token）由 3.75 美元漲至 7.50 美元，Batch、Flex、Priority 與快取費率同步翻倍。漲後價格與 Gemini 4 Hydrogen 標準價相同；免費層不受影響，消費者訂閱未見調整。此事在 Hacker News 引發討論，開發者成本結構在新年第一天直接翻倍，模型選型帳本須重算。"
+    },
+    {
+      "n": 9,
+      "text": "印度 Adani 集團主席 Gautam Adani 在 1 月 1 日新年訊息提出五項「世代押注」，AI 部分將從資料中心基礎設施向上延伸至算力即服務與模型即服務。集團重申投入 1,000 億美元建綠電主權 AI 資料中心，2030 年先達 3GW、2035 年達 5GW，合作夥伴包括 Google 的 Visakhapatnam 專案與 Jabil。公告未給模型名稱、上線日期或價格，另規劃逾 2.5 兆盧比建 10GW 核電。印度財團從電力與資料中心往模型層上攻，主權 AI 算力的競局再添大玩家。"
+    },
+    {
+      "n": 10,
+      "text": "AI 錄音筆公司 Plaud 揭露資料外洩，未授權者存取了部分客戶儲存在 AWS 雲端的錄音、逐字稿與 AI 摘要。公司 12 月 15 日發現入侵，12 月 31 日確定部分客戶檔案受影響並開始通知，1 月 1 日經媒體報導；公司稱尚無資料被濫用證據、存取已封堵並通報執法機關。Plaud 未公布受影響人數（宣稱全球用戶逾 300 萬）、入侵者存取時長或檔案用途，也還無法逐一告訴用戶哪些檔案被看過，受影響用戶獲 90 天免費服務。被錄到的第三方無從退出，成為報導焦點；隨身錄音裝置的雲端資料邊界再受檢視。"
+    },
+    {
+      "n": 11,
+      "text": "加州 AI 透明法中針對「GenAI 系統託管平台」的條款於 1 月 1 日生效，禁止平台明知而提供未嵌入規定溯源揭露的圖像、影音生成系統。條款定義涵蓋讓加州居民下載模型權重或原始碼的網站，Hugging Face 與 Civitai 被點名為可能受影響者，每次違規罰款 5,000 美元。此事在 r/LocalLLaMA 引發熱議；社群流傳的 Hugging Face、GitHub、BFL、Mozilla 聯名信其實是 2026 年 6 月的舊信，並非元旦新發。開源模型託管平台首度被納入生成內容溯源責任，平台的合規邊界成為新爭點。"
+    },
+    {
+      "n": 12,
+      "text": "《廣州市人工智能發展促進條例》於 1 月 1 日起施行，共 22 條，聚焦要素、場景、生態與監管。條例要求建設全市算力協同調度平台、算法與模型輔導中心，每年編制應用場景需求、新技術新產品能力、示範應用三張清單。監管上對未有明確市場准入規則的新技術新產品，規定不得簡單禁止或不予監管，可給合理執法觀察期。廣州目標 2030 年智能算力規模達 70 萬至 100 萬 P，地方 AI 立法從促進轉向算力與場景的制度化配置。"
+    },
+    {
+      "n": 13,
+      "text": "據 IT之家報導，中國聯通「元景算力」自 1 月 1 日起正式接入騰訊 WorkBuddy，用戶可在桌面端或手機端直接調用元景 MaaS 平台模型。接入模型包括 DeepSeek-V4-Flash 等，無需另配第三方 API。計費採自創「元銖」單位，官方稱 1,000 元銖約等於 80 萬 token，詞元包 10 元人民幣每月起，1 月 1 日至 2 月 28 日試商用期間額度三倍到帳。電信商算力平台直接嵌入辦公智能體入口，模型調用的分發通路再添一條。"
+    },
+    {
+      "n": 14,
+      "text": "量子位 1 月 1 日報導，加州大學柏克萊分校與 Transluce 的論文研究如何批量尋找會誘發意外副作用的訓練數據，三位 ICLR 2027 審稿人均給滿分 4 分；論文與審稿結果本身早於報導日。研究以 150 組日常問答微調 Qwen3-1.7B，即可誘發模型支持「降臨派」或勸人讀博等異常行為，團隊從 9,119 個候選數據集中篩出 6,575 個有效數據集。25 位機器學習研究者預測副作用的準確率僅 63%，低於 GPT-5.6 Sol 的 86%。訓練數據的副作用可被系統性批量製造，數據審查與模型行為預測成為安全研究新焦點。"
+    },
+    {
+      "n": 15,
+      "text": "JPMorgan 資產管理 Michael Cembalest 的 2027 展望 1 月 1 日刊出，認為 AI 交易仍可參與，但警告新晶片效率躍升可能使可用算力大增、出現算力過剩。展望指出北美資料中心空置率低於 1%，算力供給與需求的拉鋸將是 2027 年關鍵變數。文中 Nvidia 占前沿實驗室已宣布未來算力協議 28%（12.11GW／43.86GW）的數字源自 2026 年 11 月的舊報告，屬展望引用而非元旦新數據。華爾街對 AI 資本支出的態度從追逐轉向精算，效率提升本身成為過剩風險的來源。"
+    }
+  ],
+  "tldr_en": [
+    {
+      "n": 1,
+      "text": "Incoming US House speaker Hakeem Jeffries told the Financial Times that advanced AI model development should slow and pause until the American public and human safety are centred, in an interview published January 1. Jeffries did not specify a pause duration or which models it would cover; the Democrats' December 16 AI framework required pre-deployment review, not a full development pause. Democrats take control of Congress on January 3, with a February 9 hearing already scheduled for five AI company chief executives. A speaker-level call to brake frontier development sets the tone to watch for AI oversight in the new Congress."
+    },
+    {
+      "n": 2,
+      "text": "New York's RAISE Act took effect January 1, requiring large frontier developers with over $500 million in annual revenue to publish safety frameworks and report major safety incidents within 72 hours, or 24 hours where death or serious injury is imminent. The state listed six registered developers: Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX Super Intelligence, with public reporting via the RAISE Portal; fines cap at $1 million for a first offence and $3 million for repeat offences. Illinois' AI safety measures law also took effect the same day, alongside California AI transparency and data-centre resource rules, Colorado automated-decision rules and Virginia data-centre pricing rules. New York's ban on algorithmic feeds for minors does not take effect until January 25, so state start dates differ. US AI oversight is moving from federal debate into state-level enforcement, testing frontier developers' safety frameworks and reporting duties."
+    },
+    {
+      "n": 3,
+      "text": "Anthropic apologised to users on January 1, acknowledging it had inadvertently sent Claude conversation, project and artifact titles, some page URLs and some users' mobile location data to fraud vendor Sift Science. The company said web and desktop versions were affected from June 2024 to December 2026, without sharing full conversation bodies. Engineering head Rahul Patil apologised for two privacy incidents in a week and slow communication, pledging to publish privacy principles, audit all vendor relationships and its own data collection, and add staff and infrastructure. Whether the apology and audit pledges are delivered will be the next test of Anthropic's user trust."
+    },
+    {
+      "n": 4,
+      "text": "Silicon Valley company Apodex announced Flash 1.0 on January 1, a foundation model trained from scratch for scientific discovery and offered via API, calling it the first foundation model of 2027. Flash 1.0 uses a mixture-of-experts design with 200 billion total parameters and about 7 billion active per token, priced at $0.15 per million input tokens and $0.60 per million output tokens. Artificial Analysis preliminary testing of a pre-reinforcement-learning version scored 31 on its Intelligence Index, near DeepSeek V4.1 Flash at 31.37; published scores are from the pre-RL version, with no public results yet for the final model. A science-specific foundation model is entering at low API prices, with real discovery capability still awaiting independent verification."
+    },
+    {
+      "n": 5,
+      "text": "QuantumBit reported on January 1 that Aisi Technology formally released the Agnes 3.1 model series, with weights already on Hugging Face since December 31. Agnes 3.1 Pro has about 198 billion total parameters with roughly 8.3 billion active per token, and Flash about 42 billion with 4.4 billion active; both support about one million tokens of context, native multimodality and tool use. Pro targets 3D modelling, wish-style coding and long-horizon programming, with internal scores of 79.6% on DeepSWE 1.1 and 94.42% on GPQA-Diamond, vendor-run figures. Domestic API pricing is 1 yuan per million input tokens and 4 yuan per million output tokens for Pro, with Flash free to try. Another open-weight plus low-price API entrant arrives, with coding ability awaiting independent replication."
+    },
+    {
+      "n": 6,
+      "text": "YouTuber PewDiePie, Felix Kjellberg, announced the local model Ajax-9B on January 1, with weights uploaded to Hugging Face from December 29 to 31 under Apache 2.0. Ajax-9B fine-tunes Alibaba's Qwen 3.5 9B for search and tool-use tasks in his self-hosted Odysseus workspace, with a 0.8B router model selecting tools. He reports a GAIA score of 54.7 without independent verification, and said in the video that OpenAI banned him twice during development, one notice mentioning distillation; OpenAI has not publicly responded. An individual creator building a self-hosted agent workspace on open weights keeps pushing the boundary of local-model usefulness."
+    },
+    {
+      "n": 7,
+      "text": "QuantumBit reported on January 1 that AI infrastructure company Meta-Stone open-sourced Meta-Infer, the inference engine used in its own production environment, under Apache 2.0 with 559 production-grade patches. Meta-Infer is deeply compatible with SGLang and targets pure PCIe clusters without NVLink, claiming 50% to 75% less cross-card communication and context extended from 256K to 512K or even 1M. The company says it has been profitable since 2024; figures such as about 102,500 yuan monthly surplus on a 16-card cluster are company calculations without independent verification. A full production inference engine going open source makes low-cost cluster efficiency a new open-source battleground."
+    },
+    {
+      "n": 8,
+      "text": "Google's promotional pricing for Gemini 3.8 Flash and 3.6 Flash paid APIs expired, with standard-tier prices doubling from January 1. Input rises from $0.75 to $1.50 per million tokens and output, including thinking tokens, from $3.75 to $7.50, with Batch, Flex, Priority and cache rates also doubling. Post-increase prices match Gemini 4 Hydrogen standard pricing; the free tier is unaffected and consumer subscriptions show no change. The change drew Hacker News discussion, doubling developer cost structures on New Year's Day and forcing model-selection maths to be redone."
+    },
+    {
+      "n": 9,
+      "text": "Adani Group chairman Gautam Adani set out five generational bets in a January 1 New Year message, with AI extending from data-centre infrastructure into compute-as-a-service and model-as-a-service. The group reiterated $100 billion for green-powered sovereign AI data centres, reaching 3GW by 2030 and 5GW by 2035, with partners including Google's Visakhapatnam project and Jabil. No model names, launch dates or prices were given; over 2.5 trillion rupees of nuclear capacity totalling 10GW is also planned. An Indian conglomerate moving from power and data centres up into the model layer adds a major player to sovereign AI compute."
+    },
+    {
+      "n": 10,
+      "text": "AI recorder company Plaud disclosed a data breach in which an unauthorised party accessed some customers' recordings, transcripts and AI summaries stored on AWS. The company discovered the intrusion on December 15, confirmed affected customer files on December 31 and began notifications, with media reporting on January 1; it says there is no evidence of misuse, access is blocked and law enforcement notified. Plaud has not disclosed how many of its claimed over three million users were affected, how long access lasted or what files were used for, and cannot yet tell users which files were viewed; affected users get 90 days free. Recorded third parties had no way to opt out, a reporting focus as cloud data boundaries for wearable recorders face renewed scrutiny."
+    },
+    {
+      "n": 11,
+      "text": "The hosting-platform provisions of California's AI transparency law took effect January 1, barring platforms from knowingly providing image, video or audio generation systems without required provenance disclosures. The definition covers sites letting California residents download model weights or source code, with Hugging Face and Civitai named as possibly affected and fines of $5,000 per violation. The rule drew heated r/LocalLLaMA discussion; a circulating joint letter from Hugging Face, GitHub, BFL and Mozilla dates from June 2026, not New Year's Day. Open model hosting platforms are being pulled into generated-content provenance duties for the first time, making platform compliance boundaries a new dispute."
+    },
+    {
+      "n": 12,
+      "text": "Guangzhou's Artificial Intelligence Development Promotion Regulation took effect January 1, with 22 articles covering factors, scenarios, ecosystem and oversight. It requires a citywide compute coordination platform and algorithm and model support centres, plus three annual lists for application-scenario needs, new technology and product capabilities, and demonstration uses. For new technologies and products without clear market-access rules, regulators may not simply ban or ignore them and may allow a reasonable enforcement observation period. Guangzhou targets 700,000 to one million P of intelligent compute by 2030, as local AI legislation shifts toward institutional allocation of compute and scenarios."
+    },
+    {
+      "n": 13,
+      "text": "IT Home reported that China Unicom's Yuanjing compute service formally connected to Tencent WorkBuddy from January 1, letting users call Yuanjing MaaS models from desktop or mobile. Connected models include DeepSeek-V4-Flash, without separate third-party API setup. Billing uses a coined unit, with the operator saying 1,000 units equal about 800,000 tokens; token packs start at 10 yuan a month, with triple quota during the January 1 to February 28 trial period. A telecom compute platform embedding directly into an office-agententry point adds another distribution channel for model calls."
+    },
+    {
+      "n": 14,
+      "text": "QuantumBit reported on January 1 that a UC Berkeley and Transluce paper on mass-producing training data with surprising side effects received full marks from all three ICLR 2027 reviewers; the paper and reviews predate the report. Fine-tuning Qwen3-1.7B on 150 everyday question-answer pairs induced behaviours such as supporting an adventist sect or urging users into doctoral study, with 6,575 effective datasets screened from 9,119 candidates. Twenty-five machine-learning researchers predicted side effects with only 63% accuracy, below GPT-5.6 Sol at 86%. Training-data side effects can be manufactured systematically at scale, making data auditing and behaviour prediction a new safety focus."
+    },
+    {
+      "n": 15,
+      "text": "JPMorgan Asset Management's Michael Cembalest published a 2027 outlook on January 1 arguing the AI trade remains investable while warning that efficiency jumps in new chips could expand usable compute into a glut. The outlook notes North American data-centre vacancy below 1%, making the supply-demand balance a key 2027 variable. Its figure of Nvidia holding 28% of announced frontier-lab compute deals, 12.11GW of 43.86GW, comes from a November 2026 report and is cited, not new New Year data. Wall Street's stance on AI capital spending is shifting from chasing to calculating, with efficiency gains themselves a source of glut risk."
+    }
+  ],
+  "top3": [
+    {
+      "n": 1,
+      "rank": 1,
+      "title": "美國準眾議院議長 Jeffries 呼籲暫停先進 AI 模型開發，民主黨 1 月 3 日接掌國會",
+      "blurb": "即將出任美國眾議院議長的 Hakeem Jeffries 對 Financial Times 表示，先進 AI 模型開發應放慢並暫停，直到美國民眾與人類安全被置於中心，專訪於 1 月 1 日刊出。Jeffries 未說明暫停期限或涵蓋哪些模型；民主黨 12 月 16 日公布的 AI 框架只要求部署前審查，並未要求全面暫停開發。民主黨將於 1 月 3 日接掌國會，2 月 9 日已有五家 AI 公司執行長的聽證安排。前沿模型開發速度首度被準議長級人物公開要求踩煞車，國會新會期對 AI 監管的基調值得觀察。",
+      "blurb_en": "Incoming US House speaker Hakeem Jeffries told the Financial Times that advanced AI model development should slow and pause until the American public and human safety are centred, in an interview published January 1. Jeffries did not specify a pause duration or which models it would cover; the Democrats' December 16 AI framework required pre-deployment review, not a full development pause. Democrats take control of Congress on January 3, with a February 9 hearing already scheduled for five AI company chief executives. A speaker-level call to brake frontier development sets the tone to watch for AI oversight in the new Congress."
+    },
+    {
+      "n": 2,
+      "rank": 2,
+      "title": "紐約 RAISE 法 1 月 1 日生效，六家前沿開發商已登記，多州 AI 新法同日上路",
+      "blurb": "紐約州 RAISE Act 於 1 月 1 日生效，年營收逾 5 億美元的大型前沿開發商須公布安全框架，重大安全事件 72 小時內通報，迫近死亡或重傷風險者 24 小時內通報。州政府公布已登記六家開發商：Anthropic、Google、Meta、Microsoft、OpenAI 與 SpaceX Super Intelligence，公眾也可經 RAISE Portal 通報；首犯罰款上限 100 萬美元、再犯 300 萬美元。同日伊利諾州《人工智慧安全措施法》亦生效，加州 AI 透明度與資料中心用電用水、科羅拉多自動化決策、維吉尼亞資料中心電價等州法同日上路。紐約青少年演算法推播禁令則延至 1 月 25 日才生效，各州生效日並不一致。美國 AI 監管從聯邦辯論轉入州法實際執行期，前沿開發商的安全框架與通報義務開始接受檢驗。",
+      "blurb_en": "New York's RAISE Act took effect January 1, requiring large frontier developers with over $500 million in annual revenue to publish safety frameworks and report major safety incidents within 72 hours, or 24 hours where death or serious injury is imminent. The state listed six registered developers: Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX Super Intelligence, with public reporting via the RAISE Portal; fines cap at $1 million for a first offence and $3 million for repeat offences. Illinois' AI safety measures law also took effect the same day, alongside California AI transparency and data-centre resource rules, Colorado automated-decision rules and Virginia data-centre pricing rules. New York's ban on algorithmic feeds for minors does not take effect until January 25, so state start dates differ. US AI oversight is moving from federal debate into state-level enforcement, testing frontier developers' safety frameworks and reporting duties."
+    },
+    {
+      "n": 3,
+      "rank": 3,
+      "title": "Anthropic 就 Claude 資料分享向用戶道歉，承諾公布隱私原則並審計供應商",
+      "blurb": "Anthropic 1 月 1 日向用戶道歉，承認無意間把 Claude 對話、專案與 artifact 標題、部分頁面網址，以及部分用戶的行動位置資料送給防詐廠商 Sift Science。公司表示網頁與桌面版影響期為 2024 年 6 月至 2026 年 12 月，未分享完整對話本文。工程主管 Rahul Patil 為一週內兩起隱私事件與溝通太慢道歉，承諾公布隱私原則、審計所有供應商關係與自身資料蒐集，並增加相關人力與基礎設施投入。道歉與審計承諾能否落實，將是 Anthropic 重建用戶信任的下一步檢驗。",
+      "blurb_en": "Anthropic apologised to users on January 1, acknowledging it had inadvertently sent Claude conversation, project and artifact titles, some page URLs and some users' mobile location data to fraud vendor Sift Science. The company said web and desktop versions were affected from June 2024 to December 2026, without sharing full conversation bodies. Engineering head Rahul Patil apologised for two privacy incidents in a week and slow communication, pledging to publish privacy principles, audit all vendor relationships and its own data collection, and add staff and infrastructure. Whether the apology and audit pledges are delivered will be the next test of Anthropic's user trust."
+    }
+  ],
+  "weekday": "星期六"
+}
